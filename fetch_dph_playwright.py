@@ -1,8 +1,9 @@
 import json
 import re
 from playwright.sync_api import sync_playwright
-
-SAMPLE_PATH = r"C:\JOE\georgia-info\sample_data.json"
+import os
+# 수정 전: SAMPLE_PATH = r"C:\JOE\georgia-info\sample_data.json"
+SAMPLE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sample_data.json")
 
 KO_TO_EN_HINTS = {
     "아리랑": "Arirang", "비비큐": "bb.q", "충만치킨": "Choong Man", "페리카나": "Pelicana",
@@ -105,7 +106,8 @@ def main():
 
     updated = 0
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=False)
+        is_ci = os.environ.get("GITHUB_ACTIONS") == "true"
+        browser = p.chromium.launch(headless=is_ci)
         context = browser.new_context(ignore_https_errors=True)
         page = context.new_page()
 

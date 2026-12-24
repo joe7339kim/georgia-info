@@ -1,0 +1,42 @@
+name: Auto Update Georgia Dining Scores
+
+on:
+  schedule:
+    # 매주 일요일 UTC 08:00 (미국 동부시간 EST 기준 새벽 3시) 자동 실행
+    - cron: '0 8 * * 0'
+  # GitHub 웹사이트에서 [Run workflow] 버튼으로 언제든 수동 즉시 실행 가능
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-scores:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. 저장소 코드 체크아웃
+        uses: actions/checkout@v4
+
+      - name: 2. Python 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 3. Playwright 및 크롬 브라우저 설치
+        run: |
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: 4. 조지아 보건부(GA DPH) 최신 위생점수 수집 실행
+        run: |
+          python fetch_dph_playwright.py
+
+      - name: 5. 변경된 sample_data.json 자동 커밋 및 푸시
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add sample_data.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update dining inspection scores" && git push)
+
