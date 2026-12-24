@@ -31427,21 +31427,21 @@
     "en_name": "Super Hibachi Buffet",
     "ko_name": "Super Hibachi Buffet",
     "address": "1630 Pleasant Hill Rd. Ste 300 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "뷔페 · 그릴 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "뷔페 · 그릴 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 뷔페 · 그릴",
@@ -31538,21 +31538,21 @@
     "en_name": "슈퍼 그랜드 부페",
     "ko_name": "슈퍼 그랜드 부페",
     "address": "1630 Pleasant Hill Rd. Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "뷔페 · 그릴 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "뷔페 · 그릴 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 뷔페 · 그릴",
@@ -31723,21 +31723,21 @@
     "en_name": "비비면 둘루스",
     "ko_name": "비비면 둘루스",
     "address": "2180 Pleasant Hill Rd Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -31908,21 +31908,21 @@
     "en_name": "피노키오 분식(스와니 아씨마트 내)",
     "ko_name": "피노키오 분식(스와니 아씨마트 내)",
     "address": "1291 Old Peachtree Rd. #B-6 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -31945,21 +31945,21 @@
     "en_name": "타이거 K 컵밥",
     "ko_name": "타이거 K 컵밥",
     "address": "3675 Satellite Blvd. Ste750 Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "July 31, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32019,21 +32019,21 @@
     "en_name": "국가대표 떡볶이 (스와니)",
     "ko_name": "국가대표 떡볶이 (스와니)",
     "address": "1291 Old Peachtree Rd. Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32130,21 +32130,21 @@
     "en_name": "맛나 분식 (스와니)",
     "ko_name": "맛나 분식 (스와니)",
     "address": "2850 Lawrenceville Suwanee Rd. #E Suwanee GA 30024",
-    "score_or_grade": "95 / A",
-    "score_or_grade_en": "95 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 17, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 95점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 95 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32167,21 +32167,21 @@
     "en_name": "장터분식(순대,김밥)",
     "ko_name": "장터분식(순대,김밥)",
     "address": "2550 Pleasant Hill Rd. #300B Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32204,21 +32204,21 @@
     "en_name": "쉼플",
     "ko_name": "쉼플",
     "address": "2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 89 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32278,21 +32278,21 @@
     "en_name": "라꾸",
     "ko_name": "라꾸",
     "address": "2550 Pleasant Hill Rd. #112 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -32389,21 +32389,21 @@
     "en_name": "Louisiana Shack",
     "ko_name": "Louisiana Shack",
     "address": "755 Lawrendeille, -Suwanee Rd. #1550 Lawrenceville GA 30043",
-    "score_or_grade": "91 / A",
-    "score_or_grade_en": "91 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "July 7, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 91점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 91 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -32648,21 +32648,21 @@
     "en_name": "진 월남국수 & 스시",
     "ko_name": "진 월남국수 & 스시",
     "address": "2790 Lawrenceville Suwanee Rd. #185 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "April 2, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -32685,21 +32685,21 @@
     "en_name": "포 하우스(2호점)",
     "ko_name": "포 하우스(2호점)",
     "address": "3131 Lawrenceville- Suwanee Rd. # B-4 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "월남국수 · 아시안 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
@@ -32907,21 +32907,21 @@
     "en_name": "Pho & Hibachi (아씨 후드코트)",
     "ko_name": "Pho & Hibachi (아씨 후드코트)",
     "address": "1291 Old Peachtree Rd. NW. Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "월남국수 · 아시안 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
@@ -32944,21 +32944,21 @@
     "en_name": "아이 러브 포 (I LUV PHO)(둘루스)",
     "ko_name": "아이 러브 포 (I LUV PHO)(둘루스)",
     "address": "4500 Satellite Blvd. #1100 Duluth GA 30096",
-    "score_or_grade": "95 / A",
-    "score_or_grade_en": "95 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 17, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 95점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 95 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "월남국수 · 아시안 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
@@ -33018,21 +33018,21 @@
     "en_name": "롤 앤 포 드래곤",
     "ko_name": "롤 앤 포 드래곤",
     "address": "2180 Merchants Way Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "월남국수 · 아시안 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
@@ -33129,21 +33129,21 @@
     "en_name": "기소야",
     "ko_name": "기소야",
     "address": "1291 Old Peachtree Rd. #110 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33166,21 +33166,21 @@
     "en_name": "Dai- Saki 스시",
     "ko_name": "Dai- Saki 스시",
     "address": "2725 Hamilton Mill Rd. #2200 Buford GA 30519",
-    "score_or_grade": "94 / A",
-    "score_or_grade_en": "94 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 94점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 94 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33203,21 +33203,21 @@
     "en_name": "J-ONE Hibachi Sushi",
     "ko_name": "J-ONE Hibachi Sushi",
     "address": "3350 Steve Reynolds Blvd. #302 Duluth GA 30096",
-    "score_or_grade": "88 / B",
-    "score_or_grade_en": "88 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 88점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 88 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33351,21 +33351,21 @@
     "en_name": "도시스시",
     "ko_name": "도시스시",
     "address": "3473 Old Norcross Rd. #308 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33388,21 +33388,21 @@
     "en_name": "오주리 이자카야",
     "ko_name": "오주리 이자카야",
     "address": "3525 Mall Blvd. NW #3 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33462,21 +33462,21 @@
     "en_name": "이자가야 O. Zuri",
     "ko_name": "이자가야 O. Zuri",
     "address": "3525 Mall Blvd. NW #3 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33499,21 +33499,21 @@
     "en_name": "오대양 수산 활어 전문 홀세일",
     "ko_name": "오대양 수산 활어 전문 홀세일",
     "address": "3940 Buford Hwy #A108 Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 6, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -33610,21 +33610,21 @@
     "en_name": "히카리(둘루스 H-마트 내)",
     "ko_name": "히카리(둘루스 H-마트 내)",
     "address": "2550 Pleasant Hill Rd. Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34054,21 +34054,21 @@
     "en_name": "와사비 & 스시(스와니 아씨마트 내)",
     "ko_name": "와사비 & 스시(스와니 아씨마트 내)",
     "address": "1291 Old Peachtree Rd. #B-5 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34091,21 +34091,21 @@
     "en_name": "쇼건 (뷰포드)",
     "ko_name": "쇼건 (뷰포드)",
     "address": "3420 Buford Dr. E710 Buford GA 30519",
-    "score_or_grade": "83 / B",
-    "score_or_grade_en": "83 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "September 22, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 83점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 83 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34461,21 +34461,21 @@
     "en_name": "싱싱한 회 센타(To Go 전문)",
     "ko_name": "싱싱한 회 센타(To Go 전문)",
     "address": "2476 Pleasant Hill Rd. #103 Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34498,21 +34498,21 @@
     "en_name": "스시 니코니코",
     "ko_name": "스시 니코니코",
     "address": "3260 Buford Dr. Buford GA 30519",
-    "score_or_grade": "87 / B",
-    "score_or_grade_en": "87 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "September 21, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 87점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 87 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34683,21 +34683,21 @@
     "en_name": "나루 일식",
     "ko_name": "나루 일식",
     "address": "3473 Old Norcross Rd. #308 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "일식 · 스시 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "일식 · 스시 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
@@ -34831,21 +34831,21 @@
     "en_name": "영차우루",
     "ko_name": "영차우루",
     "address": "2550 Pleasant Hill Rd Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -34942,21 +34942,21 @@
     "en_name": "옥 짜장",
     "ko_name": "옥 짜장",
     "address": "2550 Pleasant Hill Rd. #408 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35016,21 +35016,21 @@
     "en_name": "Taste of China",
     "ko_name": "Taste of China",
     "address": "2645 N. Berkeley Lake Rd. NE E-135 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 1, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35090,21 +35090,21 @@
     "en_name": "소림마라",
     "ko_name": "소림마라",
     "address": "3350 steve reynolds Blvd #405 Duluth GA 30096",
-    "score_or_grade": "88 / B",
-    "score_or_grade_en": "88 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 88점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 88 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35127,21 +35127,21 @@
     "en_name": "Kitchen Master Asian Fusion",
     "ko_name": "Kitchen Master Asian Fusion",
     "address": "3131 Lawrenceville- Suwanee Rd. Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35238,21 +35238,21 @@
     "en_name": "중국집 2호점(스와니 아씨몰 내)",
     "ko_name": "중국집 2호점(스와니 아씨몰 내)",
     "address": "1291 Old Peachtree Rd. #103 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35275,21 +35275,21 @@
     "en_name": "홍콩 반점",
     "ko_name": "홍콩 반점",
     "address": "3230 Steve Reynolds Blvd. #116 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35386,21 +35386,21 @@
     "en_name": "밍스 바베큐",
     "ko_name": "밍스 바베큐",
     "address": "2131 Pleasant Hill Rd. #134 Duluth GA 30096",
-    "score_or_grade": "93 / A",
-    "score_or_grade_en": "93 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 21, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 93점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 93 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "중식 · 중화요리 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
@@ -35719,21 +35719,21 @@
     "en_name": "비비큐 치킨 스와니",
     "ko_name": "비비큐 치킨 스와니",
     "address": "2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
-    "score_or_grade": "95 / A",
-    "score_or_grade_en": "95 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 17, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 95점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 95 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "치킨 · 펍 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
@@ -35830,21 +35830,21 @@
     "en_name": "스와니 양념치킨(구 처갓집)",
     "ko_name": "스와니 양념치킨(구 처갓집)",
     "address": "1291 Old Peachtree Rd. #204 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "치킨 · 펍 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
@@ -35904,21 +35904,21 @@
     "en_name": "본본치킨",
     "ko_name": "본본치킨",
     "address": "3131 Lawrenceville Suwanee Rd. #A6 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "치킨 · 펍 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
@@ -35941,21 +35941,21 @@
     "en_name": "충만치킨(둘루스)",
     "ko_name": "충만치킨(둘루스)",
     "address": "2180 Pleasant Hill Rd. #B18 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "치킨 · 펍 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
@@ -36015,21 +36015,21 @@
     "en_name": "허니 피그",
     "ko_name": "허니 피그",
     "address": "3473 Old Norcross Rd. #304 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36163,21 +36163,21 @@
     "en_name": "삼봉냉면 (스와니)",
     "ko_name": "삼봉냉면 (스와니)",
     "address": "2850 LAWRENCEVILLE SUWANEE RD. STE M3 SUWANEE GA 30024",
-    "score_or_grade": "95 / A",
-    "score_or_grade_en": "95 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 17, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 95점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 95 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36237,21 +36237,21 @@
     "en_name": "엄마밥상 한식당",
     "ko_name": "엄마밥상 한식당",
     "address": "2645 N. Berkeley Lake Rd. NW. #F 140 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 1, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36311,21 +36311,21 @@
     "en_name": "무제한 차돌박이,삽겹살",
     "ko_name": "무제한 차돌박이,삽겹살",
     "address": "1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36385,21 +36385,21 @@
     "en_name": "두부공방 둘루스",
     "ko_name": "두부공방 둘루스",
     "address": "2180 PLEASANT HILL RD #D DULUTH GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "12-16-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36644,21 +36644,21 @@
     "en_name": "마루 코리안 비비큐",
     "ko_name": "마루 코리안 비비큐",
     "address": "3525 Mall blvd #3 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36681,21 +36681,21 @@
     "en_name": "소공동 순두부 해밀턴",
     "ko_name": "소공동 순두부 해밀턴",
     "address": "2725 Hamilton Mill Rd. Buford GA 30519",
-    "score_or_grade": "94 / A",
-    "score_or_grade_en": "94 / A",
+    "score_or_grade": "96점 · A등급",
+    "score_or_grade_en": "Score 96 · Grade A",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "04-02-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 94점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 96점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 94 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 96 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36755,21 +36755,21 @@
     "en_name": "88 순두부",
     "ko_name": "88 순두부",
     "address": "3675 Satellite Blvd. Ste720 Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
     "status_color": "green",
-    "updated_date": "July 31, 2026",
+    "updated_date": "12-16-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36866,21 +36866,21 @@
     "en_name": "소공동 순두부 (아씨 109)",
     "ko_name": "소공동 순두부 (아씨 109)",
     "address": "1291 Old Peachtree Rd. NW. #404 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36903,21 +36903,21 @@
     "en_name": "고등어 구이",
     "ko_name": "고등어 구이",
     "address": "2855 Lawrenceville-Suwanee Rd #740 Suwanee GA 30024",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 89 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -36977,21 +36977,21 @@
     "en_name": "강식당",
     "ko_name": "강식당",
     "address": "2255 Pleasant Hill Rd. #400 Duluth GA 30096",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 25, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 89 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37014,21 +37014,21 @@
     "en_name": "무봉리 순대국(둘루스)",
     "ko_name": "무봉리 순대국(둘루스)",
     "address": "2550 Pleasant Hill Rd. #111 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "분식 · 떡볶이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
@@ -37051,21 +37051,21 @@
     "en_name": "담온",
     "ko_name": "담온",
     "address": "3131 Lawrenceville Suwanee Rd. #A2 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37088,21 +37088,21 @@
     "en_name": "쉐프 제이케이",
     "ko_name": "쉐프 제이케이",
     "address": "1500 peachtree industrial Blvd #190 suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37125,21 +37125,21 @@
     "en_name": "카우와우 코리안 바베큐",
     "ko_name": "카우와우 코리안 바베큐",
     "address": "2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
-    "score_or_grade": "95 / A",
-    "score_or_grade_en": "95 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 17, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 95점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 95 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37162,21 +37162,21 @@
     "en_name": "애향",
     "ko_name": "애향",
     "address": "3230 Steve Reynolds Blvd Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37199,21 +37199,21 @@
     "en_name": "Bally 부대찌게",
     "ko_name": "Bally 부대찌게",
     "address": "1291 Old Peachtree Rd NW #201 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37236,21 +37236,21 @@
     "en_name": "단체 예약 받습니다",
     "ko_name": "단체 예약 받습니다",
     "address": "2550 Pleasant Hill Rd #204 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37273,21 +37273,21 @@
     "en_name": "두부마을",
     "ko_name": "두부마을",
     "address": "2180 Pleasant Hill Rd. Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "12-16-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37680,21 +37680,21 @@
     "en_name": "곰 샤브샤브(스와니)",
     "ko_name": "곰 샤브샤브(스와니)",
     "address": "3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37791,21 +37791,21 @@
     "en_name": "청담",
     "ko_name": "청담",
     "address": "2550 Pleasant Hill Rd. #401 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37828,21 +37828,21 @@
     "en_name": "철기시대",
     "ko_name": "철기시대",
     "address": "2131 Pleasant Hill Rd. #B-4 Duluth GA 30096",
-    "score_or_grade": "93 / A",
-    "score_or_grade_en": "93 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 21, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 93점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 93 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37902,21 +37902,21 @@
     "en_name": "장원정",
     "ko_name": "장원정",
     "address": "2645 N. Berkeley Lake Rd. #A-103 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 1, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -37976,21 +37976,21 @@
     "en_name": "한밭",
     "ko_name": "한밭",
     "address": "3525 Mall Blvd. #B-2 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -38087,21 +38087,21 @@
     "en_name": "소들녘",
     "ko_name": "소들녘",
     "address": "2790 Lawrenceville Suwanee Rd. #170 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "April 2, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -38124,21 +38124,21 @@
     "en_name": "원조 장충동 왕족발",
     "ko_name": "원조 장충동 왕족발",
     "address": "3455 Peachtree Ind Blvd. #960 E Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 3, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -38198,21 +38198,21 @@
     "en_name": "서울 순두부",
     "ko_name": "서울 순두부",
     "address": "2550 Pleasant Hill Rd. #101 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "12-16-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
@@ -38235,21 +38235,21 @@
     "en_name": "탐앤탐스 블랙 둘루스",
     "ko_name": "탐앤탐스 블랙 둘루스",
     "address": "3473 Old Norcross Rd. #100A DULUTH GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38420,21 +38420,21 @@
     "en_name": "한신포차 (백종원)",
     "ko_name": "한신포차 (백종원)",
     "address": "3525 Mall Blvd . Ste 6B Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38457,21 +38457,21 @@
     "en_name": "쎄시봉",
     "ko_name": "쎄시봉",
     "address": "3473 Old Norcross Rd. Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 9, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38494,21 +38494,21 @@
     "en_name": "왕대포",
     "ko_name": "왕대포",
     "address": "3230 Steve Reynolds Blvd. #102 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38568,21 +38568,21 @@
     "en_name": "해와 달 민속 주점",
     "ko_name": "해와 달 민속 주점",
     "address": "3555 Gwinnett Place Dr. #101 Duluth GA 30096",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "March 25, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 89 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38642,21 +38642,21 @@
     "en_name": "황소곱창",
     "ko_name": "황소곱창",
     "address": "2645 North Berkeley Lake Rd. #129 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 1, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38679,21 +38679,21 @@
     "en_name": "별대포",
     "ko_name": "별대포",
     "address": "3525 Mall Blvd. Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 5, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38753,21 +38753,21 @@
     "en_name": "도레미 퓨전 소주방",
     "ko_name": "도레미 퓨전 소주방",
     "address": "2550 Pleasant Hill Rd. #410 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -38938,21 +38938,21 @@
     "en_name": "Cup N Coffee. Co",
     "ko_name": "Cup N Coffee. Co",
     "address": "3350 Steve Reynolds Blvd. #405 Duluth GA 30096",
-    "score_or_grade": "88 / B",
-    "score_or_grade_en": "88 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 88점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 88 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39012,21 +39012,21 @@
     "en_name": "Tea Square",
     "ko_name": "Tea Square",
     "address": "3131 Lawrenceville Suwanee Rd. #A-2 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39123,21 +39123,21 @@
     "en_name": "카페 블루 (몰오브 조지아)",
     "ko_name": "카페 블루 (몰오브 조지아)",
     "address": "3200 Woodward Crossing B-103 Buford GA 30519",
-    "score_or_grade": "81 / B",
-    "score_or_grade_en": "81 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "September 8, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 81점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 81 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39160,21 +39160,21 @@
     "en_name": "디바인 커피",
     "ko_name": "디바인 커피",
     "address": "2550 Pleasant Hill Rd. #419 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39308,21 +39308,21 @@
     "en_name": "낙원 떡집 (아씨 몰)",
     "ko_name": "낙원 떡집 (아씨 몰)",
     "address": "1291 Old Peachtree Rd. NW. #206 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39345,21 +39345,21 @@
     "en_name": "참사랑 떡 잔치집",
     "ko_name": "참사랑 떡 잔치집",
     "address": "2550 Pleasant Hill Rd. #201 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39456,21 +39456,21 @@
     "en_name": "JS 키친",
     "ko_name": "JS 키친",
     "address": "3492 Satellite Blvd. #130 Duluth GA 30096",
-    "score_or_grade": "83 / B",
-    "score_or_grade_en": "83 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 83점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "반찬 · 캐더링 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 83 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "반찬 · 캐더링 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 반찬 · 캐더링",
@@ -39567,21 +39567,21 @@
     "en_name": "청기와 잔치나라",
     "ko_name": "청기와 잔치나라",
     "address": "2255 Pleasant Hill Rd. #400 Duluth GA 30096",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "August 25, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "반찬 · 캐더링 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 89 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "반찬 · 캐더링 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 반찬 · 캐더링",
@@ -39752,21 +39752,21 @@
     "en_name": "하얀풍차(뉴코아 단지 내)",
     "ko_name": "하얀풍차(뉴코아 단지 내)",
     "address": "3230 Steve Reynolds Blvd. #105 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 28, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 96 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39789,21 +39789,21 @@
     "en_name": "뚜레쥬르(둘루스 H-마트 내)",
     "ko_name": "뚜레쥬르(둘루스 H-마트 내)",
     "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
-    "score_or_grade": "84 / B",
-    "score_or_grade_en": "84 / B",
+    "score_or_grade": "100점 · A등급",
+    "score_or_grade_en": "Score 100 · Grade A",
     "status_color": "green",
-    "updated_date": "November 23, 2026",
+    "updated_date": "06-30-2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 84점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "최근 위생검사 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 84 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "Latest Inspection: 100 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39826,21 +39826,21 @@
     "en_name": "헨젤과 그레텔",
     "ko_name": "헨젤과 그레텔",
     "address": "1291 Old Peachtree Rd. #405&406 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39900,21 +39900,21 @@
     "en_name": "빈센트 베이커리 카페 스와니 (5호점)",
     "ko_name": "빈센트 베이커리 카페 스와니 (5호점)",
     "address": "3131 Lawrenceville Suwanee Rd. # B-3 Suwanee GA 30024",
-    "score_or_grade": "86 / B",
-    "score_or_grade_en": "86 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 86점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 86 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39937,21 +39937,21 @@
     "en_name": "스위트 헛 (둘루스)",
     "ko_name": "스위트 헛 (둘루스)",
     "address": "2180 Pleasant Hill Blvd, Suite 18 Duluth GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "December 10, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -39974,21 +39974,21 @@
     "en_name": "파리 바게뜨(둘루스)",
     "ko_name": "파리 바게뜨(둘루스)",
     "address": "3492 Satellite Blvd #100, Duluth GA 30096",
-    "score_or_grade": "83 / B",
-    "score_or_grade_en": "83 / B",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 12, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 83점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 83 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -40196,21 +40196,21 @@
     "en_name": "모짜르트 베이커리(아씨마트 내)",
     "ko_name": "모짜르트 베이커리(아씨마트 내)",
     "address": "1291 Old Peachtree Rd. #300 B1 Suwanee GA 30024",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "November 4, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "감점 없음 (100점 만점)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 100 (A)",
-      "deduction": "No deductions (100/100)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
@@ -40233,21 +40233,21 @@
     "en_name": "모짜르트 베이커리(둘루스)",
     "ko_name": "모짜르트 베이커리(둘루스)",
     "address": "2131 Pleasant Hill Rd. #148 Duluth GA 30096",
-    "score_or_grade": "93 / A",
-    "score_or_grade_en": "93 / A",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
-    "updated_date": "October 21, 2026",
+    "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "정기점검 · 최신 93점 (A등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Routine · Latest 93 (A)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
