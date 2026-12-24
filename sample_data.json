@@ -1,5 +1,42 @@
 [
   {
+    "id": "rest-suwanee-confectionsbakerycafejohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Confections Bakery & Cafe - Johns Creek",
+    "ko_name": "컨펙션 베이커리 &  카페 존스크릭",
+    "address": "8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
+    "score_or_grade": "96점 · A등급",
+    "score_or_grade_en": "Score 96 · Grade A",
+    "status_color": "green",
+    "updated_date": "02-06-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준",
+      "cos": "주간 자동 업데이트 연동",
+      "repeat": "제보 반영 완료"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 96 (Grade A)",
+      "deduction": "Per official health report",
+      "cos": "Weekly auto-sync enabled",
+      "repeat": "User report verified"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소입니다. 하단 보건국 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 컨펙션 베이커리 &  카페 존스크릭 (Confections Bakery & Cafe - Johns Creek)\n• 분류: 베이커리 / 카페\n• 등록 주소: 8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
+      "tip": "주간 자동 업데이트 시 조지아 보건부 최신 위생점수가 자동으로 연동됩니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining venue in Suwanee (Gwinnett County). Click Health Report below for inspection records.",
+      "detailed_report": "• Name: Confections Bakery & Cafe - Johns Creek (컨펙션 베이커리 &  카페 존스크릭)\n• Category: 베이커리 / 카페\n• Address: 8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
+      "tip": "Official inspection scores sync automatically during weekly updates."
+    }
+  },
+  {
     "id": "hosp-cumming-northsidehospitalf",
     "category": "hospital",
     "category_label": "병원·의료",

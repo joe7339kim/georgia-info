@@ -90,20 +90,58 @@ def get_search_terms(item):
 
     return terms[:2]
 
+import sys
+from datetime import datetime, timedelta
+
+def has_numeric_score(item):
+    return bool(re.search(r"\d{2,3}", str(item.get("score_or_grade", ""))))
+
+def parse_item_date(date_str):
+    s = str(date_str or "").strip()
+    for fmt in ("%B %d, %Y", "%m-%d-%Y", "%Y-%m-%d"):
+        try:
+            return datetime.strptime(s, fmt)
+        except ValueError:
+            continue
+    return None
+
 def main():
+    only_new = "--only-new" in sys.argv
+    only_today = "--today" in sys.argv
+    only_week = "--week" in sys.argv
+
+    now = datetime.now()
+    today_str = now.strftime("%B %d, %Y")
+    week_cutoff = now - timedelta(days=7)
+
     with open(SAMPLE_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
 
-    # 기존 점수 보유 식당 포함 전체 식당을 매주 최신 점수로 재갱신
-    targets = [
-        item for item in data
-        if item.get("category") == "restaurant"
-    ]
-    print(f"🔍 전체 식당 {len(targets)}곳 조지아 보건부(GA DPH) 최신 위생점수 갱신 시작...")
+    restaurants = [item for item in data if item.get("category") == "restaurant"]
+
+    if only_today:
+        targets = [item for item in restaurants if item.get("updated_date") == today_str]
+        mode_label = f"오늘({today_str}) 등록·수정된 식당"
+    elif only_week:
+        targets = [
+            item for item in restaurants
+            if (dt := parse_item_date(item.get("updated_date"))) and dt >= week_cutoff
+        ]
+        mode_label = "이번 주(최근 7일) 등록·수정된 식당"
+    elif only_new:
+        targets = [item for item in restaurants if not has_numeric_score(item)]
+        mode_label = "위생점수 미등록(DPH 조회) 식당"
+    else:
+        targets = restaurants
+        mode_label = "전체 식당"
+
+    print(f"🔍 {mode_label} {len(targets)}곳 조지아 보건부(GA DPH) 최신 위생점수 갱신 시작...")
+    if not targets:
+        print("✅ 조회할 대상 식당이 없습니다.")
+        return
 
     updated = 0
     with sync_playwright() as p:
-        is_ci = os.environ.get("GITHUB_ACTIONS") == "true"
         browser = p.chromium.launch(headless=False)
         context = browser.new_context(ignore_https_errors=True)
         page = context.new_page()
@@ -151,7 +189,12 @@ def main():
                                         item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} (Grade {grade})"
                                     updated += 1
                                     matched_in_turn = True
-                                    print(f"[{idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {score}점 ({grade}등급) [{insp_date}]")
+
+                                    # 매 건 매칭 즉시 실시간 저장
+                                    with open(SAMPLE_PATH, "w", encoding="utf-8") as f:
+                                        json.dump(data, f, ensure_ascii=False, indent=2)
+
+                                    print(f"[{idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {score}점 ({grade}등급) [{insp_date}] (저장됨)")
                                     break
                     if matched_in_turn:
                         break
@@ -161,10 +204,8 @@ def main():
 
         browser.close()
 
-    with open(SAMPLE_PATH, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-
     print(f"\n🎉 완료! 총 {updated}곳의 최신 보건국 위생점수가 갱신되었습니다.")
 
 if __name__ == "__main__":
     main()
+
