@@ -1,0 +1,3601 @@
+[
+  {
+    "id": "rest-buford-thrillkoreansteakand",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Thrill Korean Steak And Bar",
+    "ko_name": "Thrill Korean Steak And Bar",
+    "address": "2925 Buford Dr Building 1300 Buford, Ga 30519",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
+    "status_color": "green",
+    "updated_date": "October 16, 2026",
+    "raw_details": "THRILL KOREAN STEAK AND BAR | 2925 Buford Dr Building 1300 Buford, GA 30519 | 2925 Buford Dr Building 1300 Buford, GA 30519 | approx 5,878 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | October 16, 2026 | 96 A | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 96 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 96점(A등급)을 받은 뷰포드 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 96점 (A등급)\n• 검사 일자: October 16, 2026\n• 등록 주소: 2925 Buford Dr Building 1300 Buford, Ga 30519",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Buford venue scoring 96 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 96 (Grade A)\n• Inspection Date: October 16, 2026\n• Address: 2925 Buford Dr Building 1300 Buford, Ga 30519",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-kpotkoreanbbqhotpot",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Kpot Korean Bbq & Hot Pot",
+    "ko_name": "Kpot Korean Bbq & Hot Pot",
+    "address": "830 Lawrenceville-Suwanee Rd Lawrenceville, Ga 30043",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "December 7, 2026",
+    "raw_details": "KPOT KOREAN BBQ & HOT POT | 830 Lawrenceville-Suwanee Rd Lawrenceville, GA 30043 | 830 Lawrenceville-Suwanee Rd Lawrenceville, GA 30043 | approx 5,880 mi away | Food 2025 | Routine | December 7, 2026 | 95 A | View Inspection | IT'S DIFFERENT BBQ COMPANY",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: December 7, 2026\n• 등록 주소: 830 Lawrenceville-Suwanee Rd Lawrenceville, Ga 30043",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: December 7, 2026\n• Address: 830 Lawrenceville-Suwanee Rd Lawrenceville, Ga 30043",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-twossamkoreandishes",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Two Ssam Korean Dishes",
+    "ko_name": "Two Ssam Korean Dishes",
+    "address": "2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+    "score_or_grade": "99 / A",
+    "score_or_grade_en": "99 / A",
+    "status_color": "green",
+    "updated_date": "November 12, 2026",
+    "raw_details": "TWO SSAM KOREAN DISHES | 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, GA 30024 | 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, GA 30024 | approx 5,881 mi away | Food 2025 | Routine | November 12, 2026 | 99 A | View Inspection | COW WOW KOREAN BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 99점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 99 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 99점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 99점 (A등급)\n• 검사 일자: November 12, 2026\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 99 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 99 (Grade A)\n• Inspection Date: November 12, 2026\n• Address: 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-cowwowkoreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cow Wow Korean Bbq",
+    "ko_name": "Cow Wow Korean Bbq",
+    "address": "2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+    "score_or_grade": "94 / A",
+    "score_or_grade_en": "94 / A",
+    "status_color": "green",
+    "updated_date": "July 31, 2026",
+    "raw_details": "COW WOW KOREAN BBQ | 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, GA 30024 | 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, GA 30024 | approx 5,881 mi away | Food 2025 | Routine | July 31, 2026 | 94 A | View Inspection | BBQ \"OLIVE\" CHICKEN",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 94점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 94 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 94점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 94점 (A등급)\n• 검사 일자: July 31, 2026\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 94 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 94 (Grade A)\n• Inspection Date: July 31, 2026\n• Address: 2850 Lawrenceville-Suwanee Rd Suite F Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-allthatkoreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "All That Korean Bbq",
+    "ko_name": "All That Korean Bbq",
+    "address": "2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, Ga 30024",
+    "score_or_grade": "80 / B",
+    "score_or_grade_en": "80 / B",
+    "status_color": "yellow",
+    "updated_date": "December 18, 2026",
+    "raw_details": "ALL THAT KOREAN BBQ | 2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, GA 30024 | 2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, GA 30024 | approx 5,881 mi away | Food 2025 | Routine | December 18, 2026 | 80 B | View Inspection | KAY'S PIZZA WINGS AND BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 80점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 80 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 80점(B등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 80점 (B등급)\n• 검사 일자: December 18, 2026\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 80 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 80 (Grade B)\n• Inspection Date: December 18, 2026\n• Address: 2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-sgdtofuhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Sgd Tofu House",
+    "ko_name": "Sgd Tofu House",
+    "address": "3131 Lawrenceville-Suwanee Rd Suite B1 Suwanee, Ga 30024",
+    "score_or_grade": "92 / A",
+    "score_or_grade_en": "92 / A",
+    "status_color": "green",
+    "updated_date": "November 12, 2026",
+    "raw_details": "SGD TOFU HOUSE | 3131 Lawrenceville-Suwanee Rd Suite B1 Suwanee, GA 30024 | 3131 Lawrenceville-Suwanee Rd Suite B1 Suwanee, GA 30024 | approx 5,882 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | November 12, 2026 | 92 A | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 92점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 92 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 92점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 92점 (A등급)\n• 검사 일자: November 12, 2026\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd Suite B1 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 92 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 92 (Grade A)\n• Inspection Date: November 12, 2026\n• Address: 3131 Lawrenceville-Suwanee Rd Suite B1 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-sogongdongtofu",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "So Gong Dong Tofu",
+    "ko_name": "So Gong Dong Tofu",
+    "address": "1291 Old Peachtree Rd Nw Suite 403 & 404 Suwanee, Ga 30024",
+    "score_or_grade": "83 / B",
+    "score_or_grade_en": "83 / B",
+    "status_color": "yellow",
+    "updated_date": "July 14, 2026",
+    "raw_details": "So Gong Dong Tofu | 1291 Old Peachtree Rd NW Suite 403 & 404 Suwanee, GA 30024 | 1291 Old Peachtree Rd NW Suite 403 & 404 Suwanee, GA 30024 | approx 5,883 mi away | Food 2025 | Routine | July 14, 2026 | 83 B | View Inspection | Tofu Village and BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 83점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 83 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 83점(B등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 83점 (B등급)\n• 검사 일자: July 14, 2026\n• 등록 주소: 1291 Old Peachtree Rd Nw Suite 403 & 404 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 83 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 83 (Grade B)\n• Inspection Date: July 14, 2026\n• Address: 1291 Old Peachtree Rd Nw Suite 403 & 404 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-tofuvillageandbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Tofu Village And Bbq",
+    "ko_name": "Tofu Village And Bbq",
+    "address": "2180 Pleasant Hill Rd Suite A 10-11 Duluth, Ga 30096",
+    "score_or_grade": "84 / B",
+    "score_or_grade_en": "84 / B",
+    "status_color": "yellow",
+    "updated_date": "October 8, 2026",
+    "raw_details": "Tofu Village and BBQ | 2180 Pleasant Hill Rd Suite A 10-11 Duluth, GA 30096 | 2180 Pleasant Hill Rd Suite A 10-11 Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | October 8, 2026 | 84 B | View Inspection | CHUNG KI WA BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 84점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 84 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 84점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 84점 (B등급)\n• 검사 일자: October 8, 2026\n• 등록 주소: 2180 Pleasant Hill Rd Suite A 10-11 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 84 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 84 (Grade B)\n• Inspection Date: October 8, 2026\n• Address: 2180 Pleasant Hill Rd Suite A 10-11 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-seoultofuhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Seoul Tofu House",
+    "ko_name": "Seoul Tofu House",
+    "address": "2550 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+    "score_or_grade": "89 / B",
+    "score_or_grade_en": "89 / B",
+    "status_color": "yellow",
+    "updated_date": "September 11, 2026",
+    "raw_details": "SEOUL TOFU HOUSE | 2550 Pleasant Hill Rd Suite 101 Duluth, GA 30096 | 2550 Pleasant Hill Rd Suite 101 Duluth, GA 30096 | approx 5,887 mi away | Food 2025 | Follow-up | September 11, 2026 | 89 B | View Inspection | SO GONG DONG TOFU & BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 89점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 89 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 89점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 89점 (B등급)\n• 검사 일자: September 11, 2026\n• 등록 주소: 2550 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 89 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 89 (Grade B)\n• Inspection Date: September 11, 2026\n• Address: 2550 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-sogongdongtofubbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "So Gong Dong Tofu & Bbq",
+    "ko_name": "So Gong Dong Tofu & Bbq",
+    "address": "2645 N Berkeley Lake Rd Nw #136 Duluth, Ga 30096",
+    "score_or_grade": "86 / B",
+    "score_or_grade_en": "86 / B",
+    "status_color": "yellow",
+    "updated_date": "July 14, 2026",
+    "raw_details": "SO GONG DONG TOFU & BBQ | 2645 N Berkeley Lake Rd NW #136 Duluth, GA 30096 | 2645 N Berkeley Lake Rd NW #136 Duluth, GA 30096 | approx 5,888 mi away | Food 2025 | Routine | July 14, 2026 | 86 B | View Inspection | PITFIRE BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 86점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 86 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 86점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 86점 (B등급)\n• 검사 일자: July 14, 2026\n• 등록 주소: 2645 N Berkeley Lake Rd Nw #136 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 86 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 86 (Grade B)\n• Inspection Date: July 14, 2026\n• Address: 2645 N Berkeley Lake Rd Nw #136 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-gopchangsalon",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Gopchang Salon",
+    "ko_name": "Gopchang Salon",
+    "address": "2850 Lawrenceville-Suwanee Rd Suite 10-12 Suwanee, Ga 30024",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "November 17, 2026",
+    "raw_details": "GOPCHANG SALON | 2850 Lawrenceville-Suwanee Rd Suite 10-12 Suwanee, GA 30024 | 2850 Lawrenceville-Suwanee Rd Suite 10-12 Suwanee, GA 30024 | approx 5,881 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | November 17, 2026 | 95 A | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: November 17, 2026\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd Suite 10-12 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: November 17, 2026\n• Address: 2850 Lawrenceville-Suwanee Rd Suite 10-12 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-hwangsogopchang",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Hwangso Gopchang",
+    "ko_name": "Hwangso Gopchang",
+    "address": "2645 N Berkeley Lake Rd Nw Suite 129-130 Duluth, Ga 30096",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
+    "status_color": "green",
+    "updated_date": "October 8, 2026",
+    "raw_details": "HWANGSO GOPCHANG | 2645 N Berkeley Lake Rd NW Suite 129-130 Duluth, GA 30096 | 2645 N Berkeley Lake Rd NW Suite 129-130 Duluth, GA 30096 | approx 5,888 mi away | Food 2025 | Routine | October 8, 2026 | 100 A | View Inspection | Copyright © 2026 My Health Department. All rights re",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "감점 없음 (100점 만점)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 100 (A)",
+      "deduction": "No deductions (100/100)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 100점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 100점 (A등급)\n• 검사 일자: October 8, 2026\n• 등록 주소: 2645 N Berkeley Lake Rd Nw Suite 129-130 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 100 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 100 (Grade A)\n• Inspection Date: October 8, 2026\n• Address: 2645 N Berkeley Lake Rd Nw Suite 129-130 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-pocha",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Pocha",
+    "ko_name": "포차",
+    "address": "3515 Mall Blvd Nw Duluth, Ga 30096",
+    "score_or_grade": "84 / B",
+    "score_or_grade_en": "84 / B",
+    "status_color": "yellow",
+    "updated_date": "November 9, 2026",
+    "raw_details": "POCHA | 3515 Mall Blvd NW Duluth, GA 30096 | 3515 Mall Blvd NW Duluth, GA 30096 | approx 5,886 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | November 9, 2026 | 84 B | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 84점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 84 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 84점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 84점 (B등급)\n• 검사 일자: November 9, 2026\n• 등록 주소: 3515 Mall Blvd Nw Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 84 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 84 (Grade B)\n• Inspection Date: November 9, 2026\n• Address: 3515 Mall Blvd Nw Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-hanshinpocha",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Hanshin Pocha",
+    "ko_name": "Hanshin Pocha",
+    "address": "3525 Mall Blvd Nw Suite 6B Duluth, Ga 30096",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
+    "status_color": "green",
+    "updated_date": "August 5, 2026",
+    "raw_details": "HANSHIN POCHA | 3525 Mall Blvd NW Suite 6B Duluth, GA 30096 | 3525 Mall Blvd NW Suite 6B Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | August 5, 2026 | 96 A | View Inspection | SSING POCHA",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 96 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 96점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 96점 (A등급)\n• 검사 일자: August 5, 2026\n• 등록 주소: 3525 Mall Blvd Nw Suite 6B Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 96 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 96 (Grade A)\n• Inspection Date: August 5, 2026\n• Address: 3525 Mall Blvd Nw Suite 6B Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-ssingpocha",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Ssing Pocha",
+    "ko_name": "씽 포차",
+    "address": "2645 N Berkeley Lake Rd Nw Suite D 228 Duluth, Ga 30096",
+    "score_or_grade": "89 / B",
+    "score_or_grade_en": "89 / B",
+    "status_color": "yellow",
+    "updated_date": "October 8, 2026",
+    "raw_details": "SSING POCHA | 2645 N Berkeley Lake Rd NW Suite D 228 Duluth, GA 30096 | 2645 N Berkeley Lake Rd NW Suite D 228 Duluth, GA 30096 | approx 5,888 mi away | Food 2025 | Routine | October 8, 2026 | 89 B | View Inspection | Copyright © 2026 My Health Department. All rights reserved.",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 89점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 89 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 89점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 89점 (B등급)\n• 검사 일자: October 8, 2026\n• 등록 주소: 2645 N Berkeley Lake Rd Nw Suite D 228 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 89 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 89 (Grade B)\n• Inspection Date: October 8, 2026\n• Address: 2645 N Berkeley Lake Rd Nw Suite D 228 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-buford-mozartbakerycafe",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Mozart Bakery & Cafe",
+    "ko_name": "모차르트 Bakery & Cafe",
+    "address": "3350 Buford Dr Suite A150 Buford, Ga 30519",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
+    "status_color": "green",
+    "updated_date": "September 17, 2026",
+    "raw_details": "MOZART BAKERY & CAFE | 3350 Buford Dr Suite A150 Buford, GA 30519 | 3350 Buford Dr Suite A150 Buford, GA 30519 | approx 5,878 mi away | Food 2025 | Follow-up | September 17, 2026 | 100 A | View Inspection | GJAC CAFE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "감점 없음 (100점 만점)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 100 (A)",
+      "deduction": "No deductions (100/100)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 100점(A등급)을 받은 뷰포드 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 100점 (A등급)\n• 검사 일자: September 17, 2026\n• 등록 주소: 3350 Buford Dr Suite A150 Buford, Ga 30519",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Buford venue scoring 100 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 100 (Grade A)\n• Inspection Date: September 17, 2026\n• Address: 3350 Buford Dr Suite A150 Buford, Ga 30519",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-cafemozartbakery",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cafe Mozart Bakery",
+    "ko_name": "Cafe 모차르트 Bakery",
+    "address": "2790 Lawrenceville-Suwanee Rd Suite 120 Suwanee, Ga 30024",
+    "score_or_grade": "82 / B",
+    "score_or_grade_en": "82 / B",
+    "status_color": "yellow",
+    "updated_date": "December 17, 2026",
+    "raw_details": "CAFE MOZART BAKERY | 2790 Lawrenceville-Suwanee Rd Suite 120 Suwanee, GA 30024 | 2790 Lawrenceville-Suwanee Rd Suite 120 Suwanee, GA 30024 | approx 5,881 mi away | Food 2025 | Routine | December 17, 2026 | 82 B | View Inspection | POETREE CAFE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 82점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 82 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 82점(B등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 82점 (B등급)\n• 검사 일자: December 17, 2026\n• 등록 주소: 2790 Lawrenceville-Suwanee Rd Suite 120 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 82 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 82 (Grade B)\n• Inspection Date: December 17, 2026\n• Address: 2790 Lawrenceville-Suwanee Rd Suite 120 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-hanselandgretelbaker",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Hansel And Gretel Bakery Cafe",
+    "ko_name": "헨젤과 그레텔 Bakery Cafe",
+    "address": "686 Peachtree Industrial Blvd Suite 215 Suwanee, Ga 30024",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
+    "status_color": "green",
+    "updated_date": "October 15, 2026",
+    "raw_details": "HANSEL AND GRETEL BAKERY CAFE | 686 Peachtree Industrial Blvd Suite 215 Suwanee, GA 30024 | 686 Peachtree Industrial Blvd Suite 215 Suwanee, GA 30024 | approx 5,883 mi away | Food 2025 | Routine | October 15, 2026 | 96 A | View Inspection | REVEILLE CAFE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 96 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 96점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 96점 (A등급)\n• 검사 일자: October 15, 2026\n• 등록 주소: 686 Peachtree Industrial Blvd Suite 215 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 96 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 96 (Grade A)\n• Inspection Date: October 15, 2026\n• Address: 686 Peachtree Industrial Blvd Suite 215 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-hanselandgretelbaker",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Hansel And Gretel Bakery Cafe",
+    "ko_name": "헨젤과 그레텔 Bakery Cafe",
+    "address": "2131 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+    "score_or_grade": "93 / A",
+    "score_or_grade_en": "93 / A",
+    "status_color": "green",
+    "updated_date": "October 21, 2026",
+    "raw_details": "HANSEL AND GRETEL BAKERY CAFE | 2131 Pleasant Hill Rd Suite 101 Duluth, GA 30096 | 2131 Pleasant Hill Rd Suite 101 Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | October 21, 2026 | 93 A | View Inspection | SWEET HUT BAKERY AND CAFE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 93점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 93 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 93점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 93점 (A등급)\n• 검사 일자: October 21, 2026\n• 등록 주소: 2131 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 93 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 93 (Grade A)\n• Inspection Date: October 21, 2026\n• Address: 2131 Pleasant Hill Rd Suite 101 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-jangsujang",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Jang Su Jang",
+    "ko_name": "장수장",
+    "address": "3645 Satellite Blvd Duluth, Ga 30096",
+    "score_or_grade": "87 / B",
+    "score_or_grade_en": "87 / B",
+    "status_color": "yellow",
+    "updated_date": "November 3, 2026",
+    "raw_details": "JANG SU JANG | 3645 Satellite Blvd Duluth, GA 30096 | 3645 Satellite Blvd Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | November 3, 2026 | 87 B | View Inspection | JANG DOK DAE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 87점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 87 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 87점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 87점 (B등급)\n• 검사 일자: November 3, 2026\n• 등록 주소: 3645 Satellite Blvd Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 87 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 87 (Grade B)\n• Inspection Date: November 3, 2026\n• Address: 3645 Satellite Blvd Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-golmokdaejang",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Golmok Daejang",
+    "ko_name": "골목대장",
+    "address": "2605 Pleasant Hill Rd Suite 600A Duluth, Ga 30096",
+    "score_or_grade": "90 / A",
+    "score_or_grade_en": "90 / A",
+    "status_color": "green",
+    "updated_date": "September 24, 2026",
+    "raw_details": "GOLMOK DAEJANG | 2605 Pleasant Hill Rd Suite 600A Duluth, GA 30096 | 2605 Pleasant Hill Rd Suite 600A Duluth, GA 30096 | approx 5,887 mi away | Food 2025 | Required Additional Routine | September 24, 2026 | 90 A | View Inspection | Bojangles",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 90점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 90 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 90점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 90점 (A등급)\n• 검사 일자: September 24, 2026\n• 등록 주소: 2605 Pleasant Hill Rd Suite 600A Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 90 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 90 (Grade A)\n• Inspection Date: September 24, 2026\n• Address: 2605 Pleasant Hill Rd Suite 600A Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-suwanee-thebibimbabandbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "The Bibimbab And Bbq",
+    "ko_name": "더 비빔밥 & BBQ",
+    "address": "1291 Old Peachtree Rd Nw Suite 300 Suwanee, Ga 30024",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "December 15, 2026",
+    "raw_details": "THE BIBIMBAB AND BBQ | 1291 Old Peachtree Rd NW Suite 300 Suwanee, GA 30024 | 1291 Old Peachtree Rd NW Suite 300 Suwanee, GA 30024 | approx 5,883 mi away | Food 2025 | Routine | December 15, 2026 | 95 A | View Inspection | DIABLOS BBQ",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: December 15, 2026\n• 등록 주소: 1291 Old Peachtree Rd Nw Suite 300 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: December 15, 2026\n• Address: 1291 Old Peachtree Rd Nw Suite 300 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-honeypig",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Honey Pig",
+    "ko_name": "꿀돼지",
+    "address": "3473 Old Norcross Rd Suite 304 Duluth, Ga 30096",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "August 13, 2026",
+    "raw_details": "HONEY PIG | 3473 Old Norcross Rd Suite 304 Duluth, GA 30096 | 3473 Old Norcross Rd Suite 304 Duluth, GA 30096 | approx 5,886 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | August 13, 2026 | 95 A | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: August 13, 2026\n• 등록 주소: 3473 Old Norcross Rd Suite 304 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: August 13, 2026\n• Address: 3473 Old Norcross Rd Suite 304 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-seorabeol",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Seo Ra Beol",
+    "ko_name": "서라벌",
+    "address": "3040 Steve Reynolds Blvd Duluth, Ga 30096",
+    "score_or_grade": "80 / B",
+    "score_or_grade_en": "80 / B",
+    "status_color": "yellow",
+    "updated_date": "September 11, 2026",
+    "raw_details": "SEO RA BEOL | 3040 Steve Reynolds Blvd Duluth, GA 30096 | 3040 Steve Reynolds Blvd Duluth, GA 30096 | approx 5,887 mi away | MOST RECENT INSPECTION | Food 2025 | Required Additional Routine | September 11, 2026 | 80 B | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 80점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 80 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 80점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 80점 (B등급)\n• 검사 일자: September 11, 2026\n• 등록 주소: 3040 Steve Reynolds Blvd Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 80 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 80 (Grade B)\n• Inspection Date: September 11, 2026\n• Address: 3040 Steve Reynolds Blvd Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-pelicana",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Pelicana",
+    "ko_name": "페리카나",
+    "address": "2550 Pleasant Hill Rd Suite 103 Duluth, Ga 30096",
+    "score_or_grade": "97 / A",
+    "score_or_grade_en": "97 / A",
+    "status_color": "green",
+    "updated_date": "September 14, 2026",
+    "raw_details": "PELICANA | 2550 Pleasant Hill Rd Suite 103 Duluth, GA 30096 | 2550 Pleasant Hill Rd Suite 103 Duluth, GA 30096 | approx 5,887 mi away | MOST RECENT INSPECTION | Food 2025 | Routine | September 14, 2026 | 97 A | View Inspection",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 97점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 97 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 97점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 97점 (A등급)\n• 검사 일자: September 14, 2026\n• 등록 주소: 2550 Pleasant Hill Rd Suite 103 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 97 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 97 (Grade A)\n• Inspection Date: September 14, 2026\n• Address: 2550 Pleasant Hill Rd Suite 103 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-choongmanchickendulu",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Choong Man Chicken Duluth",
+    "ko_name": "충만치킨 Chicken Duluth",
+    "address": "2180 Pleasant Hill Rd Suite B18 Duluth, Ga 30096",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "September 22, 2026",
+    "raw_details": "CHOONG MAN CHICKEN DULUTH | 2180 Pleasant Hill Rd Suite B18 Duluth, GA 30096 | 2180 Pleasant Hill Rd Suite B18 Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | September 22, 2026 | 95 A | View Inspection | 98 K FRIED CHICKEN",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: September 22, 2026\n• 등록 주소: 2180 Pleasant Hill Rd Suite B18 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: September 22, 2026\n• Address: 2180 Pleasant Hill Rd Suite B18 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-sushicafe",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Sushi Cafe",
+    "ko_name": "스시 카페",
+    "address": "3294 Peachtree Industrial Blvd Suite 1005 Duluth, Ga 30096",
+    "score_or_grade": "88 / B",
+    "score_or_grade_en": "88 / B",
+    "status_color": "yellow",
+    "updated_date": "May 26, 2026",
+    "raw_details": "SUSHI CAFE | 3294 Peachtree Industrial Blvd Suite 1005 Duluth, GA 30096 | 3294 Peachtree Industrial Blvd Suite 1005 Duluth, GA 30096 | approx 5,888 mi away | Food 2025 | Routine | May 26, 2026 | 88 B | View Inspection | SUSHI OSAWA",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 88점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 88 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 88점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 88점 (B등급)\n• 검사 일자: May 26, 2026\n• 등록 주소: 3294 Peachtree Industrial Blvd Suite 1005 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 88 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 88 (Grade B)\n• Inspection Date: May 26, 2026\n• Address: 3294 Peachtree Industrial Blvd Suite 1005 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-paiksnoodle",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Paik'S Noodle",
+    "ko_name": "홍콩반점 (Paik's Noodle)",
+    "address": "3230 Steve Reynolds Blvd Suite 116 Duluth, Ga 30096",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
+    "status_color": "green",
+    "updated_date": "October 28, 2026",
+    "raw_details": "PAIK'S NOODLE | 3230 Steve Reynolds Blvd Suite 116 Duluth, GA 30096 | 3230 Steve Reynolds Blvd Suite 116 Duluth, GA 30096 | approx 5,887 mi away | Food 2025 | Routine | October 28, 2026 | 96 A | View Inspection | JADE NOODLE HOUSE",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 96 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 96점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 96점 (A등급)\n• 검사 일자: October 28, 2026\n• 등록 주소: 3230 Steve Reynolds Blvd Suite 116 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 96 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 96 (Grade A)\n• Inspection Date: October 28, 2026\n• Address: 3230 Steve Reynolds Blvd Suite 116 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-johnscreek-thankuchicken",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Thank U Chicken",
+    "ko_name": "땡큐치킨 (존스크릭)",
+    "address": "10305 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 땡큐치킨 (존스크릭) (Thank U Chicken)\n• 위치: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Thank U Chicken (땡큐치킨 (존스크릭))\n• Address: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usThank%20U%20Chicken&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-stonebowlhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Stone Bowl House",
+    "ko_name": "스톤볼하우스",
+    "address": "5805 State Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 스톤볼하우스 (Stone Bowl House)\n• 위치: 5805 State Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Stone Bowl House (스톤볼하우스)\n• Address: 5805 State Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usStone%20Bowl%20House&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-kangnamjapaneserestaurant",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Kang Nam Japanese Restaurant",
+    "ko_name": "강남일식",
+    "address": "5805 State Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 강남일식 (Kang Nam Japanese Restaurant)\n• 위치: 5805 State Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Kang Nam Japanese Restaurant (강남일식)\n• Address: 5805 State Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usKang%20Nam%20Japanese%20Restaurant&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-kbbqfactory",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "K-BBQ Factory",
+    "ko_name": "K-BBQ 팩토리",
+    "address": "10900 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: K-BBQ 팩토리 (K-BBQ Factory)\n• 위치: 10900 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: K-BBQ Factory (K-BBQ 팩토리)\n• Address: 10900 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usK-BBQ%20Factory&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-pelicanachicken",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Pelicana Chicken",
+    "ko_name": "페리카나 치킨 (존스크릭)",
+    "address": "10305 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 페리카나 치킨 (존스크릭) (Pelicana Chicken)\n• 위치: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Pelicana Chicken (페리카나 치킨 (존스크릭))\n• Address: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usPelicana%20Chicken&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-yettuh",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Yet Tuh",
+    "ko_name": "옛터 (존스크릭)",
+    "address": "9775 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 옛터 (존스크릭) (Yet Tuh)\n• 위치: 9775 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Yet Tuh (옛터 (존스크릭))\n• Address: 9775 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usYet%20Tuh&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-arikoreansteakhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Ari Korean Steakhouse",
+    "ko_name": "아리 코리안 스테이크하우스",
+    "address": "9700 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 아리 코리안 스테이크하우스 (Ari Korean Steakhouse)\n• 위치: 9700 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Ari Korean Steakhouse (아리 코리안 스테이크하우스)\n• Address: 9700 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usAri%20Korean%20Steakhouse&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-johnscreek-touslesjours",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Tous Les Jours",
+    "ko_name": "뚜레쥬르 (존스크릭)",
+    "address": "10305 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚜레쥬르 (존스크릭) (Tous Les Jours)\n• 위치: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tous Les Jours (뚜레쥬르 (존스크릭))\n• Address: 10305 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usTous%20Les%20Jours&city=Johns%20Creek"
+  },
+  {
+    "id": "rest-alpharetta-jangsujang",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Jang Su Jang",
+    "ko_name": "장수장 (알파레타)",
+    "address": "3645 Marketplace Blvd, Alpharetta, GA 30005",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 장수장 (알파레타) (Jang Su Jang)\n• 위치: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Jang Su Jang (장수장 (알파레타))\n• Address: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usJang%20Su%20Jang&city=Alpharetta"
+  },
+  {
+    "id": "rest-alpharetta-breakerskoreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Breakers Korean BBQ",
+    "ko_name": "브레이커스 코리안 BBQ (알파레타)",
+    "address": "3645 Marketplace Blvd, Alpharetta, GA 30005",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 브레이커스 코리안 BBQ (알파레타) (Breakers Korean BBQ)\n• 위치: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Breakers Korean BBQ (브레이커스 코리안 BBQ (알파레타))\n• Address: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usBreakers%20Korean%20BBQ&city=Alpharetta"
+  },
+  {
+    "id": "rest-alpharetta-parisbaguette",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Paris Baguette",
+    "ko_name": "파리바게뜨 (알파레타)",
+    "address": "3645 Marketplace Blvd, Alpharetta, GA 30005",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 파리바게뜨 (알파레타) (Paris Baguette)\n• 위치: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Paris Baguette (파리바게뜨 (알파레타))\n• Address: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usParis%20Baguette&city=Alpharetta"
+  },
+  {
+    "id": "rest-cumming-chosunok",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Cho Sun Ok",
+    "ko_name": "조선옥 (커밍)",
+    "address": "410 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 조선옥 (커밍) (Cho Sun Ok)\n• 위치: 410 Peachtree Pkwy, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Cho Sun Ok (조선옥 (커밍))\n• Address: 410 Peachtree Pkwy, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usCho%20Sun%20Ok&city=Cumming"
+  },
+  {
+    "id": "rest-cumming-mannakoreanrestaurant",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Manna Korean Restaurant",
+    "ko_name": "만나 한식당 (커밍)",
+    "address": "5485 Bethelview Rd, Cumming, GA 30040",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 만나 한식당 (커밍) (Manna Korean Restaurant)\n• 위치: 5485 Bethelview Rd, Cumming, GA 30040\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Manna Korean Restaurant (만나 한식당 (커밍))\n• Address: 5485 Bethelview Rd, Cumming, GA 30040\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usManna%20Korean%20Restaurant&city=Cumming"
+  },
+  {
+    "id": "rest-cumming-bbqchicken",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "bb.q Chicken",
+    "ko_name": "비비큐 치킨 (커밍)",
+    "address": "410 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 비비큐 치킨 (커밍) (bb.q Chicken)\n• 위치: 410 Peachtree Pkwy, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: bb.q Chicken (비비큐 치킨 (커밍))\n• Address: 410 Peachtree Pkwy, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usbb.q%20Chicken&city=Cumming"
+  },
+  {
+    "id": "rest-cumming-umaido",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Umaido",
+    "ko_name": "우마이도 (커밍/스와니)",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 우마이도 (커밍/스와니) (Umaido)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Umaido (우마이도 (커밍/스와니))\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usUmaido&city=Cumming"
+  },
+  {
+    "id": "rest-cumming-cupbop",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Cupbop",
+    "ko_name": "컵밥 (커밍)",
+    "address": "580 Atlanta Rd, Cumming, GA 30040",
+    "score_or_grade": "DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할 업소",
+      "deduction": "공식 위생검사 리포트 조회 가능",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Check official inspection report",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소입니다. 하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 컵밥 (커밍) (Cupbop)\n• 위치: 580 Atlanta Rd, Cumming, GA 30040\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Cupbop (컵밥 (커밍))\n• Address: 580 Atlanta Rd, Cumming, GA 30040\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    },
+    "official_url": "https://healthinspections.usCupbop&city=Cumming"
+  },
+  {
+    "id": "rest-suwanee-sushinamisuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Sushi Nami Suwanee",
+    "ko_name": "Sushi Nami Suwanee",
+    "address": "4369 Suwanee Dam Rd Unit 101 Suwanee, Ga 30024",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "September 14, 2026",
+    "raw_details": "SUSHI NAMI SUWANEE | 4369 Suwanee Dam Rd Unit 101 Suwanee, GA 30024 | 4369 Suwanee Dam Rd Unit 101 Suwanee, GA 30024 | approx 5,883 mi away | Food 2025 | Routine | September 14, 2026 | 95 A | View Inspection | Kobe Hibachi & Sushi",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 95 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 95점(A등급)을 받은 스와니 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 95점 (A등급)\n• 검사 일자: September 14, 2026\n• 등록 주소: 4369 Suwanee Dam Rd Unit 101 Suwanee, Ga 30024",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Suwanee venue scoring 95 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 95 (Grade A)\n• Inspection Date: September 14, 2026\n• Address: 4369 Suwanee Dam Rd Unit 101 Suwanee, Ga 30024",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-doshisushi",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Doshi Sushi",
+    "ko_name": "Doshi Sushi",
+    "address": "3473 Old Norcross Rd Suite 308 Duluth, Ga 30096",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
+    "status_color": "green",
+    "updated_date": "October 9, 2026",
+    "raw_details": "Doshi Sushi | 3473 Old Norcross Rd Suite 308 Duluth, GA 30096 | 3473 Old Norcross Rd Suite 308 Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | October 9, 2026 | 96 A | View Inspection | SUSHI MISONG",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 96 (A)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 96점(A등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 96점 (A등급)\n• 검사 일자: October 9, 2026\n• 등록 주소: 3473 Old Norcross Rd Suite 308 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 96 (Grade A) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 96 (Grade A)\n• Inspection Date: October 9, 2026\n• Address: 3473 Old Norcross Rd Suite 308 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-sushimisong",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Sushi Misong",
+    "ko_name": "Sushi Misong",
+    "address": "2300 Pleasant Hill Rd Sutie B3 Duluth, Ga 30096",
+    "score_or_grade": "85 / B",
+    "score_or_grade_en": "85 / B",
+    "status_color": "yellow",
+    "updated_date": "October 2, 2026",
+    "raw_details": "SUSHI MISONG | 2300 Pleasant Hill Rd Sutie B3 Duluth, GA 30096 | 2300 Pleasant Hill Rd Sutie B3 Duluth, GA 30096 | approx 5,886 mi away | Food 2025 | Routine | October 2, 2026 | 85 B | View Inspection | J-ONE HIBACHI SUSHI",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 85점 (B등급)",
+      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
+      "cos": "귀넷 보건국(GNR Health) 공식 검증",
+      "repeat": "자동 발굴·주간 업데이트 연동"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · Latest 85 (B)",
+      "deduction": "Per GNR Health report (see details below)",
+      "cos": "GNR Public Health Verified",
+      "repeat": "Auto-discovered & synced"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 보건국 공식 위생검사에서 85점(B등급)을 받은 둘루스 한인 업소입니다.",
+      "detailed_report": "• 최신 검사 점수: 85점 (B등급)\n• 검사 일자: October 2, 2026\n• 등록 주소: 2300 Pleasant Hill Rd Sutie B3 Duluth, Ga 30096",
+      "tip": "아래 '보건국 공식 조회' 버튼으로 세부 감점 항목 원문을 직접 확인하실 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Verified Duluth venue scoring 85 (Grade B) in GNR Public Health inspection.",
+      "detailed_report": "• Latest Score: 85 (Grade B)\n• Inspection Date: October 2, 2026\n• Address: 2300 Pleasant Hill Rd Sutie B3 Duluth, Ga 30096",
+      "tip": "Click 'Official Health Report' below to inspect full deduction notes."
+    }
+  },
+  {
+    "id": "rest-duluth-678koreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "678 Korean BBQ",
+    "ko_name": "강호동 백정 (678 BBQ)",
+    "address": "3880 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 강호동 백정 (678 BBQ) (678 Korean BBQ)\n• 위치: 3880 Satellite Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: 678 Korean BBQ (강호동 백정 (678 BBQ))\n• Address: 3880 Satellite Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-9292koreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "9292 Korean BBQ",
+    "ko_name": "9292 코리안 BBQ (둘루스)",
+    "address": "3360 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 9292 코리안 BBQ (둘루스) (9292 Korean BBQ)\n• 위치: 3360 Satellite Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: 9292 Korean BBQ (9292 코리안 BBQ (둘루스))\n• Address: 3360 Satellite Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-seorabeolkoreanrestaurant",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Seo Ra Beol Korean Restaurant",
+    "ko_name": "서라벌 한식당",
+    "address": "3040 Steve Reynolds Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 서라벌 한식당 (Seo Ra Beol Korean Restaurant)\n• 위치: 3040 Steve Reynolds Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Seo Ra Beol Korean Restaurant (서라벌 한식당)\n• Address: 3040 Steve Reynolds Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-jangdokdae",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Jang Dok Dae",
+    "ko_name": "장독대",
+    "address": "3585 Peachtree Industrial Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 장독대 (Jang Dok Dae)\n• 위치: 3585 Peachtree Industrial Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Jang Dok Dae (장독대)\n• Address: 3585 Peachtree Industrial Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-yettuhkoreanrestaurant",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Yet Tuh Korean Restaurant",
+    "ko_name": "옛터 (둘루스)",
+    "address": "3042 Oakcliff Rd, Doraville, GA 30340",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 옛터 (둘루스) (Yet Tuh Korean Restaurant)\n• 위치: 3042 Oakcliff Rd, Doraville, GA 30340\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Yet Tuh Korean Restaurant (옛터 (둘루스))\n• Address: 3042 Oakcliff Rd, Doraville, GA 30340\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-sokongdongtofuhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "So Kong Dong Tofu House",
+    "ko_name": "소공동 순두부 (둘루스)",
+    "address": "2180 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 소공동 순두부 (둘루스) (So Kong Dong Tofu House)\n• 위치: 2180 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: So Kong Dong Tofu House (소공동 순두부 (둘루스))\n• Address: 2180 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-chodangtofuhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Cho Dang Tofu House",
+    "ko_name": "초당 순두부",
+    "address": "3525 Mall Blvd NW, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 초당 순두부 (Cho Dang Tofu House)\n• 위치: 3525 Mall Blvd NW, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Cho Dang Tofu House (초당 순두부)\n• Address: 3525 Mall Blvd NW, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-myunggawon",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Myung Ga Won",
+    "ko_name": "명가원",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 명가원 (Myung Ga Won)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Myung Ga Won (명가원)\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-daebakkoreanbbq",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Dae Bak Korean BBQ",
+    "ko_name": "대박 코리안 BBQ",
+    "address": "2750 Buford Hwy, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 대박 코리안 BBQ (Dae Bak Korean BBQ)\n• 위치: 2750 Buford Hwy, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Dae Bak Korean BBQ (대박 코리안 BBQ)\n• Address: 2750 Buford Hwy, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-ironagekoreansteakhouse",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Iron Age Korean Steak House",
+    "ko_name": "아이언 에이지 (둘루스)",
+    "address": "2131 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 아이언 에이지 (둘루스) (Iron Age Korean Steak House)\n• 위치: 2131 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Iron Age Korean Steak House (아이언 에이지 (둘루스))\n• Address: 2131 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-danmooji",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Dan Moo Ji",
+    "ko_name": "단무지 분식",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 단무지 분식 (Dan Moo Ji)\n• 위치: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Dan Moo Ji (단무지 분식)\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-ddukbaegi",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Dduk Bae Gi",
+    "ko_name": "뚝배기",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚝배기 (Dduk Bae Gi)\n• 위치: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Dduk Bae Gi (뚝배기)\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-whitewindmillbakerycafe",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "White Windmill Bakery & Cafe",
+    "ko_name": "하얀풍차 베이커리 (둘루스)",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 하얀풍차 베이커리 (둘루스) (White Windmill Bakery & Cafe)\n• 위치: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: White Windmill Bakery & Cafe (하얀풍차 베이커리 (둘루스))\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-cafeblue",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Cafe Blue",
+    "ko_name": "카페 블루",
+    "address": "3585 Peachtree Industrial Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 카페 블루 (Cafe Blue)\n• 위치: 3585 Peachtree Industrial Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Cafe Blue (카페 블루)\n• Address: 3585 Peachtree Industrial Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-treestorybakerycafe",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Tree Story Bakery & Cafe",
+    "ko_name": "트리스토리 베이커리",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 트리스토리 베이커리 (Tree Story Bakery & Cafe)\n• 위치: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tree Story Bakery & Cafe (트리스토리 베이커리)\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-bonchonchickenduluth",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Bonchon Chicken Duluth",
+    "ko_name": "본촌치킨 (둘루스)",
+    "address": "2180 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 본촌치킨 (둘루스) (Bonchon Chicken Duluth)\n• 위치: 2180 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Bonchon Chicken Duluth (본촌치킨 (둘루스))\n• Address: 2180 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-bbqchickenduluth",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "bb.q Chicken Duluth",
+    "ko_name": "비비큐 치킨 (둘루스)",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 비비큐 치킨 (둘루스) (bb.q Chicken Duluth)\n• 위치: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: bb.q Chicken Duluth (비비큐 치킨 (둘루스))\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-yupddukduluth",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Yup Dduk Duluth",
+    "ko_name": "동대문 엽기떡볶이 (둘루스)",
+    "address": "3635 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 동대문 엽기떡볶이 (둘루스) (Yup Dduk Duluth)\n• 위치: 3635 Satellite Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Yup Dduk Duluth (동대문 엽기떡볶이 (둘루스))\n• Address: 3635 Satellite Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-duluth-haruichiban",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Haru Ichiban",
+    "ko_name": "하루이치방",
+    "address": "3646 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 하루이치방 (Haru Ichiban)\n• 위치: 3646 Satellite Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Haru Ichiban (하루이치방)\n• Address: 3646 Satellite Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-9292koreanbbqsuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "9292 Korean BBQ Suwanee",
+    "ko_name": "9292 코리안 BBQ (스와니)",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 9292 코리안 BBQ (스와니) (9292 Korean BBQ Suwanee)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: 9292 Korean BBQ Suwanee (9292 코리안 BBQ (스와니))\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-jangsujangsuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Jang Su Jang Suwanee",
+    "ko_name": "장수장 (스와니)",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 장수장 (스와니) (Jang Su Jang Suwanee)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Jang Su Jang Suwanee (장수장 (스와니))\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-choongmanchickensuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Choong Man Chicken Suwanee",
+    "ko_name": "충만치킨 (스와니)",
+    "address": "1291 Old Peachtree Rd NW, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 충만치킨 (스와니) (Choong Man Chicken Suwanee)\n• 위치: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Choong Man Chicken Suwanee (충만치킨 (스와니))\n• Address: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-touslesjourssuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Tous Les Jours Suwanee",
+    "ko_name": "뚜레쥬르 (스와니 H마트)",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚜레쥬르 (스와니 H마트) (Tous Les Jours Suwanee)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tous Les Jours Suwanee (뚜레쥬르 (스와니 H마트))\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-parisbaguettesuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Paris Baguette Suwanee",
+    "ko_name": "파리바게뜨 (스와니)",
+    "address": "1291 Old Peachtree Rd NW, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 파리바게뜨 (스와니) (Paris Baguette Suwanee)\n• 위치: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Paris Baguette Suwanee (파리바게뜨 (스와니))\n• Address: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-pelicanachickensuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Pelicana Chicken Suwanee",
+    "ko_name": "페리카나 치킨 (스와니)",
+    "address": "1291 Old Peachtree Rd NW, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 페리카나 치킨 (스와니) (Pelicana Chicken Suwanee)\n• 위치: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Pelicana Chicken Suwanee (페리카나 치킨 (스와니))\n• Address: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-sokongdongsuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "So Kong Dong Suwanee",
+    "ko_name": "소공동 순두부 (스와니)",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 소공동 순두부 (스와니) (So Kong Dong Suwanee)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: So Kong Dong Suwanee (소공동 순두부 (스와니))\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-whitewindmillsuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "White Windmill Suwanee",
+    "ko_name": "하얀풍차 베이커리 (스와니)",
+    "address": "1291 Old Peachtree Rd NW, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 하얀풍차 베이커리 (스와니) (White Windmill Suwanee)\n• 위치: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: White Windmill Suwanee (하얀풍차 베이커리 (스와니))\n• Address: 1291 Old Peachtree Rd NW, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-noodlestory",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Noodle Story",
+    "ko_name": "국수이야기",
+    "address": "2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 국수이야기 (Noodle Story)\n• 위치: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Noodle Story (국수이야기)\n• Address: 2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-suwanee-bonchonchickensuwanee",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Bonchon Chicken Suwanee",
+    "ko_name": "본촌치킨 (스와니)",
+    "address": "3630 Peachtree Pkwy, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 본촌치킨 (스와니) (Bonchon Chicken Suwanee)\n• 위치: 3630 Peachtree Pkwy, Suwanee, GA 30024\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Suwanee (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Bonchon Chicken Suwanee (본촌치킨 (스와니))\n• Address: 3630 Peachtree Pkwy, Suwanee, GA 30024\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-buford-bbqchickenbuford",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "bb.q Chicken Buford",
+    "ko_name": "비비큐 치킨 (뷰포드)",
+    "address": "3350 Buford Dr, Buford, GA 30519",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 비비큐 치킨 (뷰포드) (bb.q Chicken Buford)\n• 위치: 3350 Buford Dr, Buford, GA 30519\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Buford (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: bb.q Chicken Buford (비비큐 치킨 (뷰포드))\n• Address: 3350 Buford Dr, Buford, GA 30519\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-buford-ironagebuford",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Iron Age Buford",
+    "ko_name": "아이언 에이지 (몰오브조지아)",
+    "address": "3333 Buford Dr, Buford, GA 30519",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 아이언 에이지 (몰오브조지아) (Iron Age Buford)\n• 위치: 3333 Buford Dr, Buford, GA 30519\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Buford (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Iron Age Buford (아이언 에이지 (몰오브조지아))\n• Address: 3333 Buford Dr, Buford, GA 30519\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-buford-touslesjoursbuford",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Tous Les Jours Buford",
+    "ko_name": "뚜레쥬르 (뷰포드)",
+    "address": "3350 Buford Dr, Buford, GA 30519",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚜레쥬르 (뷰포드) (Tous Les Jours Buford)\n• 위치: 3350 Buford Dr, Buford, GA 30519\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Buford (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tous Les Jours Buford (뚜레쥬르 (뷰포드))\n• Address: 3350 Buford Dr, Buford, GA 30519\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-sugarhill-hanselgretelbakerysugarhill",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Sugar Hill",
+    "city_ko": "슈가힐",
+    "county": "Gwinnett",
+    "en_name": "Hansel & Gretel Bakery Sugar Hill",
+    "ko_name": "헨젤과 그레텔 (슈가힐)",
+    "address": "5019 W Broad St NE, Sugar Hill, GA 30518",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "귀넷 카운티 보건국(GNR) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GNR Health Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "슈가힐(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 헨젤과 그레텔 (슈가힐) (Hansel & Gretel Bakery Sugar Hill)\n• 위치: 5019 W Broad St NE, Sugar Hill, GA 30518\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Sugar Hill (Gwinnett County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Hansel & Gretel Bakery Sugar Hill (헨젤과 그레텔 (슈가힐))\n• Address: 5019 W Broad St NE, Sugar Hill, GA 30518\n• Jurisdiction: GNR Health (Gwinnett County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-hmartjohnscreekfoodcourt",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "H Mart Johns Creek Food Court",
+    "ko_name": "H마트 존스크릭 푸드코트",
+    "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: H마트 존스크릭 푸드코트 (H Mart Johns Creek Food Court)\n• 위치: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: H Mart Johns Creek Food Court (H마트 존스크릭 푸드코트)\n• Address: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-parisbaguettejohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Paris Baguette Johns Creek",
+    "ko_name": "파리바게뜨 (존스크릭)",
+    "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 파리바게뜨 (존스크릭) (Paris Baguette Johns Creek)\n• 위치: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Paris Baguette Johns Creek (파리바게뜨 (존스크릭))\n• Address: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-choongmanchickenjohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Choong Man Chicken Johns Creek",
+    "ko_name": "충만치킨 (존스크릭)",
+    "address": "5805 State Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 충만치킨 (존스크릭) (Choong Man Chicken Johns Creek)\n• 위치: 5805 State Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Choong Man Chicken Johns Creek (충만치킨 (존스크릭))\n• Address: 5805 State Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-bonchonjohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Bonchon Johns Creek",
+    "ko_name": "본촌치킨 (존스크릭)",
+    "address": "9700 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 본촌치킨 (존스크릭) (Bonchon Johns Creek)\n• 위치: 9700 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Bonchon Johns Creek (본촌치킨 (존스크릭))\n• Address: 9700 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-bbqchickenjohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "bb.q Chicken Johns Creek",
+    "ko_name": "비비큐 치킨 (존스크릭)",
+    "address": "10900 Medlock Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 비비큐 치킨 (존스크릭) (bb.q Chicken Johns Creek)\n• 위치: 10900 Medlock Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: bb.q Chicken Johns Creek (비비큐 치킨 (존스크릭))\n• Address: 10900 Medlock Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-johnscreek-whitewindmilljohnscreek",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "White Windmill Johns Creek",
+    "ko_name": "하얀풍차 베이커리 (존스크릭)",
+    "address": "5805 State Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 하얀풍차 베이커리 (존스크릭) (White Windmill Johns Creek)\n• 위치: 5805 State Bridge Rd, Johns Creek, GA 30097\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Johns Creek (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: White Windmill Johns Creek (하얀풍차 베이커리 (존스크릭))\n• Address: 5805 State Bridge Rd, Johns Creek, GA 30097\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-alpharetta-charkoreanbargrill",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Char Korean Bar & Grill",
+    "ko_name": "차르 코리안 바 & 그릴",
+    "address": "299 N Main St, Alpharetta, GA 30009",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 차르 코리안 바 & 그릴 (Char Korean Bar & Grill)\n• 위치: 299 N Main St, Alpharetta, GA 30009\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Char Korean Bar & Grill (차르 코리안 바 & 그릴)\n• Address: 299 N Main St, Alpharetta, GA 30009\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-alpharetta-bbqchickenalpharetta",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "bb.q Chicken Alpharetta",
+    "ko_name": "비비큐 치킨 (알파레타)",
+    "address": "5230 Windward Pkwy, Alpharetta, GA 30004",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 비비큐 치킨 (알파레타) (bb.q Chicken Alpharetta)\n• 위치: 5230 Windward Pkwy, Alpharetta, GA 30004\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: bb.q Chicken Alpharetta (비비큐 치킨 (알파레타))\n• Address: 5230 Windward Pkwy, Alpharetta, GA 30004\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-alpharetta-touslesjoursalpharetta",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Tous Les Jours Alpharetta",
+    "ko_name": "뚜레쥬르 (알파레타)",
+    "address": "3645 Marketplace Blvd, Alpharetta, GA 30005",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚜레쥬르 (알파레타) (Tous Les Jours Alpharetta)\n• 위치: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tous Les Jours Alpharetta (뚜레쥬르 (알파레타))\n• Address: 3645 Marketplace Blvd, Alpharetta, GA 30005\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-alpharetta-cupbopalpharetta",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Cupbop Alpharetta",
+    "ko_name": "컵밥 (알파레타)",
+    "address": "4180 Old Milton Pkwy, Alpharetta, GA 30005",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 컵밥 (알파레타) (Cupbop Alpharetta)\n• 위치: 4180 Old Milton Pkwy, Alpharetta, GA 30005\n• 관할 보건국: Georgia Department of Public Health (Fulton County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Alpharetta (Fulton County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Cupbop Alpharetta (컵밥 (알파레타))\n• Address: 4180 Old Milton Pkwy, Alpharetta, GA 30005\n• Jurisdiction: Georgia DPH (Fulton County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-parisbaguettecumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Paris Baguette Cumming",
+    "ko_name": "파리바게뜨 (커밍)",
+    "address": "410 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 파리바게뜨 (커밍) (Paris Baguette Cumming)\n• 위치: 410 Peachtree Pkwy, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Paris Baguette Cumming (파리바게뜨 (커밍))\n• Address: 410 Peachtree Pkwy, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-touslesjourscumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Tous Les Jours Cumming",
+    "ko_name": "뚜레쥬르 (커밍)",
+    "address": "410 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 뚜레쥬르 (커밍) (Tous Les Jours Cumming)\n• 위치: 410 Peachtree Pkwy, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tous Les Jours Cumming (뚜레쥬르 (커밍))\n• Address: 410 Peachtree Pkwy, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-seoulchikincumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Seoul Chikin Cumming",
+    "ko_name": "서울치킨 (커밍)",
+    "address": "580 Atlanta Rd, Cumming, GA 30040",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 서울치킨 (커밍) (Seoul Chikin Cumming)\n• 위치: 580 Atlanta Rd, Cumming, GA 30040\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Seoul Chikin Cumming (서울치킨 (커밍))\n• Address: 580 Atlanta Rd, Cumming, GA 30040\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-bonchoncumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Bonchon Cumming",
+    "ko_name": "본촌치킨 (커밍)",
+    "address": "410 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 본촌치킨 (커밍) (Bonchon Cumming)\n• 위치: 410 Peachtree Pkwy, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Bonchon Cumming (본촌치킨 (커밍))\n• Address: 410 Peachtree Pkwy, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-ktownbbqcumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "K-Town BBQ Cumming",
+    "ko_name": "K-타운 BBQ (커밍)",
+    "address": "2340 Atlanta Hwy, Cumming, GA 30040",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: K-타운 BBQ (커밍) (K-Town BBQ Cumming)\n• 위치: 2340 Atlanta Hwy, Cumming, GA 30040\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: K-Town BBQ Cumming (K-타운 BBQ (커밍))\n• Address: 2340 Atlanta Hwy, Cumming, GA 30040\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  },
+  {
+    "id": "rest-cumming-tofuhousecumming",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Tofu House Cumming",
+    "ko_name": "커밍 순두부",
+    "address": "3020 Old Atlanta Rd, Cumming, GA 30041",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "조지아 보건부(DPH) 관할",
+      "deduction": "상세 팝업 하단 공식 조회 링크 제공",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "GA DPH Jurisdiction",
+      "deduction": "Official report link available below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+      "detailed_report": "• 업소명: 커밍 순두부 (Tofu House Cumming)\n• 위치: 3020 Old Atlanta Rd, Cumming, GA 30041\n• 관할 보건국: Georgia Department of Public Health (Forsyth County)",
+      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Popular Korean dining in Cumming (Forsyth County). Click Official Health Report below for the latest score.",
+      "detailed_report": "• Name: Tofu House Cumming (커밍 순두부)\n• Address: 3020 Old Atlanta Rd, Cumming, GA 30041\n• Jurisdiction: Georgia DPH (Forsyth County)",
+      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
+    }
+  }
+]

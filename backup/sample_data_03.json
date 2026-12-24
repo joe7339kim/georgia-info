@@ -1,0 +1,762 @@
+[
+  {
+    "id": "rest-duluth-seorabeol",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Seo Ra Beol Korean Restaurant",
+    "ko_name": "서라벌",
+    "address": "3040 Steve Reynolds Blvd, Duluth, GA 30096",
+    "score_or_grade": "94 / A",
+    "score_or_grade_en": "94 / A",
+    "status_color": "green",
+    "updated_date": "2026-12-10",
+    "raw_details": "Observed potentially hazardous food (cooked rice) held at improper temperature. Corrected on site.",
+    "dining_metrics": {
+      "history": "정기점검 (Routine) · 91 → 94점",
+      "deduction": "조리된 밥 보온 온도 미달 (-4점)",
+      "cos": "현장 즉시 시정 완료 (COS)",
+      "repeat": "없음 (신규 지적 사항)"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · 91 → 94",
+      "deduction": "Cooked rice holding temp (-4 pts)",
+      "cos": "Corrected On-Site (COS)",
+      "repeat": "None (First-time note)"
+    },
+    "ai_summary": {
+      "one_line": "전반적으로 위생 상태가 양호한 A등급 대표 한식당입니다.",
+      "detailed_report": "• 최신 위생 검사 점수: 94점 (A등급)\n• 감점 사유: 보온통 내 공깃밥 보관 온도가 기준치보다 약간 낮아 감점되었으나 현장에서 즉시 시정되었습니다.\n• 양호 항목: 주방 바닥, 식기 세척기, 워크인 냉동고 청결 상태 우수.",
+      "tip": "주말 저녁 시간대에는 가족 단위 방문객이 많아 대기가 발생할 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Well-maintained Grade A Korean restaurant with strong overall hygiene.",
+      "detailed_report": "• Latest Inspection Score: 94 (Grade A)\n• Deduction Note: Cooked rice holding temperature was slightly below standard and was corrected immediately on site.\n• Passing Highlights: Kitchen floors, dishwashers, and walk-in freezers are clean and well-organized.",
+      "tip": "Expect a short wait during weekend dinner peak hours."
+    }
+  },
+  {
+    "id": "rest-duluth-mozart-bakery",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Mozart Bakery & Cafe",
+    "ko_name": "모차르트 베이커리",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "98 / A",
+    "score_or_grade_en": "98 / A",
+    "status_color": "green",
+    "updated_date": "2026-12-04",
+    "raw_details": "Minor violation: Unlabeled spray bottle near prep sink.",
+    "dining_metrics": {
+      "history": "정기점검 (Routine) · 96 → 98점",
+      "deduction": "세척 분무기 라벨 누락 (-1점)",
+      "cos": "현장 즉시 라벨 부착 (COS)",
+      "repeat": "없음 (매우 양호)"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · 96 → 98",
+      "deduction": "Unlabeled spray bottle (-1 pt)",
+      "cos": "Labeled On-Site (COS)",
+      "repeat": "None (Excellent)"
+    },
+    "ai_summary": {
+      "one_line": "98점으로 매우 깨끗하게 관리되고 있는 인기 베이커리입니다.",
+      "detailed_report": "• 최신 위생 검사 점수: 98점 (A등급)\n• 감점 사유: 세척용 분무기 겉면에 내용물 라벨이 누락된 경미한 사항 외에는 식재료 보관 및 조리 환경이 매우 청결합니다.",
+      "tip": "생크림 케이크와 단팥빵 등 주요 베이커리류 회전율이 빨라 신선도가 좋습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Top-rated bakery scoring 98 with spotless food prep and storage areas.",
+      "detailed_report": "• Latest Inspection Score: 98 (Grade A)\n• Deduction Note: Minor deduction for an unlabeled cleaning spray bottle near the prep sink; all food storage is immaculate.",
+      "tip": "High turnover on fresh cream cakes and pastries ensures daily freshness."
+    }
+  },
+  {
+    "id": "rest-suwanee-bonchon",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Bonchon Chicken Suwanee",
+    "ko_name": "본촌치킨 스와니점",
+    "address": "1500 Peachtree Industrial Blvd, Suwanee, GA 30024",
+    "score_or_grade": "86 / B",
+    "score_or_grade_en": "86 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-12-01",
+    "raw_details": "Employee handwashing sink blocked by boxes; sanitizer concentration too low in dish area.",
+    "dining_metrics": {
+      "history": "정기점검 (Routine) · 92 → 86점",
+      "deduction": "손 세척대 앞 박스 적치 (-4점) 등",
+      "cos": "소독액 농도 현장 재조정 (COS)",
+      "repeat": "없음 (재검사 예정)"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · 92 → 86",
+      "deduction": "Blocked hand sink (-4 pts) & sanitizer",
+      "cos": "Sanitizer adjusted on-site (COS)",
+      "repeat": "None (Follow-up due)"
+    },
+    "ai_summary": {
+      "one_line": "86점(B등급)으로 주방 동선 및 소독 농도 개선이 지적된 상태입니다.",
+      "detailed_report": "• 최신 위생 검사 점수: 86점 (B등급)\n• 감점 사유: 직원용 손 씻는 세면대 앞 박스 적치 및 식기 세척 구역 소독액 농도 미달.\n• 후속 조치: 현장에서 소독 농도 재조정 완료.",
+      "tip": "재검사 일정이 곧 진행될 예정이므로 방문 전 최신 점수 업데이트를 확인해 보세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Scored 86 (Grade B); noted for sink accessibility and sanitizer concentration.",
+      "detailed_report": "• Latest Inspection Score: 86 (Grade B)\n• Deduction Note: Boxes partially blocked the employee handwashing sink, and dish area sanitizer concentration was low.\n• Follow-up: Sanitizer levels were recalibrated on site during inspection.",
+      "tip": "A follow-up re-inspection is scheduled soon; check back for updated scores."
+    }
+  },
+  {
+    "id": "school-johnscreek-northview",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Northview High School",
+    "ko_name": "노스뷰 고등학교",
+    "address": "10625 Parsons Rd, Johns Creek, GA 30097",
+    "score_or_grade": "상위 1% / 98점",
+    "score_or_grade_en": "Top 1% / 98",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Cluster: Findley Oaks / Shakerag / Wilson Creek ES -> River Trail MS -> Northview HS. Graduation: 98.4%, AP: 28 courses, Asian: ~62%.",
+    "school_metrics": {
+      "cluster": "셰이커랙·윌슨크릭 초 → 리버트레일 중 → 노스뷰 고",
+      "academics": "수학 89% · 영어 86% (주 상위 1%)",
+      "college_prep": "졸업률 98.4% · 평균 SAT 1380 · AP 28과목",
+      "demographics": "아시안 약 62% · 교사:학생 1:17 · ESOL 체계적"
+    },
+    "school_metrics_en": {
+      "cluster": "Shakerag/Wilson Creek ES → River Trail MS → Northview HS",
+      "academics": "Math 89% · ELA 86% (State Top 1%)",
+      "college_prep": "98.4% Grad Rate · Avg SAT 1380 · 28 APs",
+      "demographics": "~62% Asian · 17:1 Ratio · Strong ESOL"
+    },
+    "ai_summary": {
+      "one_line": "조지아주 최상위권 학업 성취도와 명문대 진학 실적을 자랑하는 공립 고교입니다.",
+      "detailed_report": "조지아텍(Georgia Tech), UGA 및 아이비리그 진학률이 매우 높으며 STEM(과학·수학·공학)과 오케스트라 프로그램이 최상급입니다.",
+      "tip": "풀턴(Fulton) 카운티 소속으로 학업 경쟁이 치열한 편이므로 자녀의 성향과 AP 수강 로드를 미리 설계하는 것이 좋습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Premier public high school ranking in Georgia's top 1% for academic achievement.",
+      "detailed_report": "Renowned for strong STEM, orchestra, and AP programs with high college matriculation to Georgia Tech, UGA, and Ivy League institutions.",
+      "tip": "Located in Fulton County; academic rigor is competitive, so early AP course planning is recommended."
+    }
+  },
+  {
+    "id": "school-johnscreek-rivertrail",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "River Trail Middle School",
+    "ko_name": "리버트레일 중학교",
+    "address": "10795 Rogers Cir, Johns Creek, GA 30097",
+    "score_or_grade": "상위 1% / 97점",
+    "score_or_grade_en": "Top 1% / 97",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Feeder to Northview High School. Math proficiency: 91%, Reading: 87%, Accelerated Math & Band programs.",
+    "school_metrics": {
+      "cluster": "파인들리오크·셰이커랙 초 → 리버트레일 중 → 노스뷰 고",
+      "academics": "수학 91% · 영어 87% (주 상위 1%)",
+      "college_prep": "고교 선이수(Accelerated Math/Science) 과정 운영",
+      "demographics": "아시안 약 60% · 한인 학부모 커뮤니티 활발"
+    },
+    "school_metrics_en": {
+      "cluster": "Findley Oaks/Shakerag ES → River Trail MS → Northview HS",
+      "academics": "Math 91% · ELA 87% (State Top 1%)",
+      "college_prep": "Accelerated High School Credit Tracks",
+      "demographics": "~60% Asian · Active Parent Community"
+    },
+    "ai_summary": {
+      "one_line": "노스뷰 고등학교로 진학하는 핵심 명문 중학교로 수학·과학 심화 과정이 탄탄합니다.",
+      "detailed_report": "중학교 단계부터 고등학교 학점 선이수(대수학·물리과학) 트랙이 잘 짜여 있으며, 오케스트라·밴드 및 과학 올림피아드 활동이 활발합니다.",
+      "tip": "초기 정착 한인 학생을 위한 ESOL 적응 프로그램이 잘 갖추어져 있어 전학 후 적응이 빠른 편입니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Top-performing feeder middle school to Northview HS with strong STEM tracks.",
+      "detailed_report": "Offers accelerated high school credit courses in Algebra and Physical Science alongside award-winning orchestra and Science Olympiad teams.",
+      "tip": "Well-structured ESOL support helps newly relocated international students adapt smoothly."
+    }
+  },
+  {
+    "id": "school-suwanee-lambert",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Forsyth",
+    "en_name": "Lambert High School",
+    "ko_name": "램버트 고등학교",
+    "address": "805 Nichols Rd, Suwanee, GA 30024",
+    "score_or_grade": "상위 2% / 96점",
+    "score_or_grade_en": "Top 2% / 96",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Forsyth County Schools. Cluster: Johns Creek/Settles Bridge ES -> Riverwatch MS -> Lambert HS. Graduation: 97.9%.",
+    "school_metrics": {
+      "cluster": "세틀스브릿지 초 → 리버워치 중 → 램버트 고",
+      "academics": "수학 88% · 영어 85% (포사이스 카운티 최상위)",
+      "college_prep": "졸업률 97.9% · DECA/HOSA 아카데믹 클럽 전국 최강",
+      "demographics": "아시안 약 48% · 최신식 교내 시설"
+    },
+    "school_metrics_en": {
+      "cluster": "Settles Bridge ES → Riverwatch MS → Lambert HS",
+      "academics": "Math 88% · ELA 85% (Forsyth Top Tier)",
+      "college_prep": "97.9% Grad Rate · National DECA/HOSA Leader",
+      "demographics": "~48% Asian · Modern Campus Facilities"
+    },
+    "ai_summary": {
+      "one_line": "포사이스 카운티를 대표하는 명문 학군으로 쾌적한 시설과 대입 실적이 뛰어납니다.",
+      "detailed_report": "경영(DECA), 의료보건(HOSA), 로봇공학 등 진로 연계 아카데믹 클럽 활동이 미국 전국 대회에서도 상위권을 휩쓸 정도로 활성화되어 있습니다.",
+      "tip": "우편 주소는 스와니(Suwanee)이지만 귀넷이 아닌 포사이스(Forsyth) 카운티 소속이므로 이사 시 카운티 경계와 재산세율을 반드시 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Flagship Forsyth County high school known for modern facilities and career clubs.",
+      "detailed_report": "Nationally recognized DECA, HOSA, and robotics programs paired with strong AP offerings and college readiness.",
+      "tip": "Uses a Suwanee mailing address but belongs to Forsyth County—verify county lines and property tax rates when moving."
+    }
+  },
+  {
+    "id": "school-suwanee-northgwinnett",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "North Gwinnett High School",
+    "ko_name": "노스 귀넷 고등학교",
+    "address": "20 Level Creek Rd, Suwanee, GA 30024",
+    "score_or_grade": "상위 3% / 95점",
+    "score_or_grade_en": "Top 3% / 95",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Gwinnett County Public Schools. Cluster: Level Creek/Roberts/Suwanee ES -> North Gwinnett MS -> North Gwinnett HS.",
+    "school_metrics": {
+      "cluster": "레벨크릭·로버츠 초 → 노스귀넷 중 → 노스귀넷 고",
+      "academics": "수학 84% · 영어 82% (귀넷 공립 일반고 최상위)",
+      "college_prep": "졸업률 96.8% · AP 과목 26개 · 스포츠·예술 균형",
+      "demographics": "아시안 약 36% · 다인종 균형 잡힌 학풍"
+    },
+    "school_metrics_en": {
+      "cluster": "Level Creek/Roberts ES → North Gwinnett MS → North Gwinnett HS",
+      "academics": "Math 84% · ELA 82% (Gwinnett Top Public)",
+      "college_prep": "96.8% Grad Rate · 26 APs · Athletics & Arts",
+      "demographics": "~36% Asian · Diverse & Balanced Culture"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 카운티 공립 일반고 중 최고 선호도를 자랑하며 학업과 예체능이 조화로운 학교입니다.",
+      "detailed_report": "스와니 타운센터 인근 주거 단지를 끼고 있으며, 학업 성취도뿐만 아니라 스포츠, 밴드, 풋볼 등 미국 학교 특유의 활기찬 문화를 함께 경험할 수 있습니다.",
+      "tip": "귀넷 카운티 소속으로 시니어(65세 이상) 학군세 면제 혜택 등 카운티 세제 기준이 적용됩니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Top-ranked Gwinnett non-magnet high school balancing academics, arts, and sports.",
+      "detailed_report": "Located near Suwanee Town Center, offering 26 AP courses alongside championship athletics and fine arts programs.",
+      "tip": "Part of Gwinnett County Public Schools; eligible for Gwinnett senior school tax exemptions."
+    }
+  },
+  {
+    "id": "school-duluth-chattahoochee-elem",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Chattahoochee Elementary School",
+    "ko_name": "채타후치 초등학교",
+    "address": "2930 Albion Farm Rd, Duluth, GA 30097",
+    "score_or_grade": "우수 / 88점",
+    "score_or_grade_en": "Above Avg / 88",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Cluster: Chattahoochee ES -> Duluth MS -> Duluth HS. Reading: 74%, Math: 79%, Strong ESOL support.",
+    "school_metrics": {
+      "cluster": "채타후치 초 → 둘루스 중 → 둘루스 고",
+      "academics": "수학 79% · 영어 74% (둘루스 클러스터 내 최우수)",
+      "college_prep": "영재반(Gifted/FOCUS) 및 체계적 ESOL 집중 지원",
+      "demographics": "한인·아시안 학생 다수 · 한인 상권 차로 5분 거리"
+    },
+    "school_metrics_en": {
+      "cluster": "Chattahoochee ES → Duluth MS → Duluth HS",
+      "academics": "Math 79% · ELA 74% (Top in Duluth Cluster)",
+      "college_prep": "Gifted (FOCUS) & Dedicated ESOL Support",
+      "demographics": "Large Korean/Asian Community · 5 Min to Shops"
+    },
+    "ai_summary": {
+      "one_line": "둘루스 한인 생활권 중심에서 안정적인 교육 환경과 ESOL 지원을 갖춘 초등학교입니다.",
+      "detailed_report": "초기 미국 정착 가정의 자녀들이 언어 장벽 없이 적응할 수 있도록 ESOL 프로그램과 학부모 소통 창구가 매우 잘 운영됩니다.",
+      "tip": "귀넷 카운티는 학교별 방과후 프로그램(After-school) 정원이 빨리 마감되므로 학기 초 미리 등록하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Welcoming Duluth elementary school with strong ESOL and Gifted programs.",
+      "detailed_report": "Highest academic scores in the Duluth cluster with attentive bilingual family outreach and structured ESOL support.",
+      "tip": "Register early for on-campus after-school care as spots fill up quickly each semester."
+    }
+  },
+  {
+    "id": "hosp-duluth-northside",
+    "category": "hospital",
+    "category_label": "병원·의료",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Northside Hospital Duluth",
+    "ko_name": "노스사이드 병원 둘루스",
+    "address": "3620 Howell Ferry Rd, Duluth, GA 30096",
+    "score_or_grade": "종합병원 / ER 운영",
+    "score_or_grade_en": "General / 24-7 ER",
+    "status_color": "purple",
+    "updated_date": "2026-10-01",
+    "raw_details": "Acute Care Hospital, 24/7 Emergency Services, Imaging, Outpatient Surgery.",
+    "hospital_metrics": {
+      "emergency": "24시간 응급실(ER) · 뇌졸중 인증 센터",
+      "specialties": "정형외과 · MRI/CT 정밀영상 · 외래수술",
+      "korean_support": "무료 한국어 전화/화상 통역 · 한인 상권 5분",
+      "rating_insurance": "종합급성기병원 · 주요 사보험(PPO/HMO) 적용"
+    },
+    "hospital_metrics_en": {
+      "emergency": "24/7 Emergency Dept · Primary Stroke Center",
+      "specialties": "Orthopedics · MRI/CT Imaging · Outpatient Surgery",
+      "korean_support": "Free Korean Interpretation · 5 Min to K-Town",
+      "rating_insurance": "Acute Care Hospital · Major PPO/HMO Accepted"
+    },
+    "ai_summary": {
+      "one_line": "둘루스 중심부에 위치해 한인들이 가장 접근하기 편한 24시간 응급실 보유 종합병원입니다.",
+      "detailed_report": "• 24시간 응급실(ER) 운영 및 정밀 영상 촬영(MRI/CT), 외래 수술 센터 보유\n• 둘루스 한인 상권에서 차로 5~10분 거리라 위급 상황 시 이동 시간이 매우 짧습니다.",
+      "tip": "접수 시 요청하면 무료 한국어 전화/화상 통역 서비스를 제공받을 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Conveniently located acute-care hospital in central Duluth with 24/7 ER.",
+      "detailed_report": "• Offers 24/7 emergency care, advanced imaging (MRI/CT), outpatient surgery, and orthopedic care.\n• Just 5–10 minutes from central Duluth commercial districts.",
+      "tip": "Complimentary Korean medical interpretation services are available upon check-in."
+    }
+  },
+  {
+    "id": "hosp-johnscreek-emory",
+    "category": "hospital",
+    "category_label": "병원·의료",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Emory Johns Creek Hospital",
+    "ko_name": "에모리 존스크릭 병원",
+    "address": "6325 Hospital Pkwy, Johns Creek, GA 30097",
+    "score_or_grade": "CMS 4스타 / ER 운영",
+    "score_or_grade_en": "CMS 4-Star / ER",
+    "status_color": "purple",
+    "updated_date": "2026-10-01",
+    "raw_details": "CMS Overall Rating: 4 out of 5 stars, Maternity Center, 24/7 Emergency Department.",
+    "hospital_metrics": {
+      "emergency": "24시간 응급실(ER) · 흉통·뇌졸중 전문",
+      "specialties": "산부인과 · Level III NICU · 윈십 암센터",
+      "korean_support": "무료 한국어 의료통역 · 한인 산부인과/내과 다수",
+      "rating_insurance": "연방 CMS 별 4개 (4/5) · 에모리 네트워크"
+    },
+    "hospital_metrics_en": {
+      "emergency": "24/7 Emergency Dept · Chest Pain & Stroke",
+      "specialties": "Maternity · Level III NICU · Winship Cancer",
+      "korean_support": "Free Korean Interpreter · Korean OB/GYN Nearby",
+      "rating_insurance": "CMS 4-Star Rating · Emory Healthcare Network"
+    },
+    "ai_summary": {
+      "one_line": "에모리 대학병원 네트워크 소속으로 출산 및 전문 진료 평가가 우수한 병원입니다.",
+      "detailed_report": "• 연방 메디케어(CMS) 종합 평가 별 4개 획득 의료기관\n• 산부인과 및 신생아 집중 치료실(NICU) 시설이 우수해 한인 산모들이 선호합니다.",
+      "tip": "에모리 헬스케어 환자 포털(MyChart) 앱을 미리 가입해 두면 검사 결과 확인과 예약이 편리합니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Emory Healthcare hospital rated 4 stars by CMS with a renowned maternity center.",
+      "detailed_report": "• Holds a 4-out-of-5-star overall CMS quality rating.\n• Features a Level III NICU, maternity center, Winship cancer care, and 24/7 emergency department.",
+      "tip": "Set up the Emory MyChart app in advance for seamless appointment scheduling and lab results."
+    }
+  },
+  {
+    "id": "school-cumming-southforsyth",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "South Forsyth High School",
+    "ko_name": "사우스 포사이스 고등학교",
+    "address": "585 Peachtree Pkwy, Cumming, GA 30041",
+    "score_or_grade": "상위 1% / 97점",
+    "score_or_grade_en": "Top 1% / 97",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Forsyth County Schools. Cluster: Shiloh Point/Big Creek ES -> Piney Grove/South Forsyth MS -> South Forsyth HS. IB & AP programs.",
+    "school_metrics": {
+      "cluster": "샤일로포인트·빅크릭 초 → 파인이그로브 중 → 사우스포사이스 고",
+      "academics": "수학 89% · 영어 87% (주 상위 1%)",
+      "college_prep": "졸업률 98.1% · IB 디플로마 및 AP 27과목 운영",
+      "demographics": "아시안 약 52% · 한인 신규 유입 급증 지역"
+    },
+    "school_metrics_en": {
+      "cluster": "Shiloh Point/Big Creek ES → Piney Grove MS → South Forsyth HS",
+      "academics": "Math 89% · ELA 87% (State Top 1%)",
+      "college_prep": "98.1% Grad Rate · IB Diploma & 27 APs",
+      "demographics": "~52% Asian · Rapidly Growing Community"
+    },
+    "ai_summary": {
+      "one_line": "IB 프로그램과 최상위 학업 성취도로 한인 이주 가정이 급증하고 있는 커밍 대표 명문고입니다.",
+      "detailed_report": "조지아주 공립학교 중 드물게 국제바칼로레아(IB) 디플로마 과정을 운영하며, GA-400 도로 접근성이 좋아 알파레타·존스크릭 출퇴근 가정에 인기가 높습니다.",
+      "tip": "커밍 남부(Exit 12~13 일대)는 한인 마트·학원가가 빠르게 형성되고 있으며 신축 주택 단지가 많습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Top-tier Cumming high school offering both IB Diploma and extensive AP tracks.",
+      "detailed_report": "Ranks in the state's top 1% with 98.1% graduation rate and easy GA-400 access for Alpharetta and Atlanta commuters.",
+      "tip": "South Cumming (GA-400 Exits 12–13) features newer residential developments and expanding Korean retail."
+    }
+  },
+  {
+    "id": "hosp-cumming-northside",
+    "category": "hospital",
+    "category_label": "병원·의료",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "Northside Hospital Forsyth",
+    "ko_name": "노스사이드 병원 포사이스",
+    "address": "1200 Northside Forsyth Dr, Cumming, GA 30041",
+    "score_or_grade": "CMS 4스타 / 대형 ER",
+    "score_or_grade_en": "CMS 4-Star / ER",
+    "status_color": "purple",
+    "updated_date": "2026-10-01",
+    "raw_details": "Full-service acute care hospital, 24/7 Emergency Department, Women's Center, Heart & Vascular.",
+    "hospital_metrics": {
+      "emergency": "24시간 대형 응급실(ER) · GA-400 Exit 14",
+      "specialties": "심혈관 센터 · 여성·출산 병동 · 암 센터",
+      "korean_support": "24시간 무료 한국어 통역 · 외래 클리닉 단지 인접",
+      "rating_insurance": "연방 CMS 별 4개 (4/5) · 포사이스 최대 규모"
+    },
+    "hospital_metrics_en": {
+      "emergency": "Large 24/7 ER · Right off GA-400 Exit 14",
+      "specialties": "Heart & Vascular · Women's Center · Cancer",
+      "korean_support": "24/7 Korean Interpreter · Adjacent Specialist Bldg",
+      "rating_insurance": "CMS 4-Star Rating · Largest in Forsyth"
+    },
+    "ai_summary": {
+      "one_line": "포사이스 카운티 최대 규모의 종합병원으로 GA-400 바로 옆에 있어 접근성이 뛰어납니다.",
+      "detailed_report": "• 24시간 대형 응급실, 심혈관 센터, 여성·출산 전문 병동 및 암 센터 운영\n• 커밍과 스와니 북부 거주 한인들이 가장 많이 이용하는 거점 의료기관입니다.",
+      "tip": "GA-400 Exit 14 바로 인접해 있으며 외래 전문의 클리닉 빌딩이 단지 내에 함께 모여 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Major full-service medical center in Forsyth County right off GA-400 Exit 14.",
+      "detailed_report": "• Comprehensive 24/7 ER, Women's Center, Heart & Vascular Institute, and adjacent specialist medical buildings.\n• Primary regional hospital for Cumming and North Suwanee residents.",
+      "tip": "Located immediately off GA-400 Exit 14 with ample campus parking."
+    }
+  },
+  {
+    "id": "school-buford-high",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Buford High School",
+    "ko_name": "뷰포드 고등학교",
+    "address": "2455 Buford Hwy, Buford, GA 30518",
+    "score_or_grade": "상위 2% / 95점",
+    "score_or_grade_en": "Top 2% / 95",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Buford City Schools (Independent District). Cluster: Buford Academy -> Buford MS -> Buford HS. Graduation: 97.5%.",
+    "school_metrics": {
+      "cluster": "뷰포드 아카데미(초) → 뷰포드 중 → 뷰포드 고 (단독 시립학군)",
+      "academics": "수학 86% · 영어 84% (조지아 시립학군 최상위)",
+      "college_prep": "졸업률 97.5% · 최신식 캠퍼스 및 스포츠·예술 명문",
+      "demographics": "소규모 독립 학군 · 가족적 분위기 및 높은 학부모 만족도"
+    },
+    "school_metrics_en": {
+      "cluster": "Buford Academy → Buford MS → Buford HS (City District)",
+      "academics": "Math 86% · ELA 84% (Top City District)",
+      "college_prep": "97.5% Grad Rate · State-of-the-Art Campus",
+      "demographics": "Independent City District · High Parent Satisfaction"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 카운티와 별도로 운영되는 독립 시립학군(Buford City)으로 학업과 스포츠 모두 최상급입니다.",
+      "detailed_report": "막대한 시 재정을 바탕으로 최첨단 학교 시설과 우수한 교사진을 보유하고 있으며, 몰 오브 조지아(Mall of Georgia) 생활권과 맞닿아 있습니다.",
+      "tip": "뷰포드 우편번호(30518/30519)라도 '시립학군(Buford City)' 경계 안쪽 주소인지 반드시 확인해야 입학이 가능합니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Independent city school district renowned for state-champion academics and athletics.",
+      "detailed_report": "Operates independently from Gwinnett County with brand-new campus facilities near the Mall of Georgia.",
+      "tip": "Verify that a Buford address lies within official Buford City limits rather than unincorporated Gwinnett."
+    }
+  },
+  {
+    "id": "rest-buford-kangshodong",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Kang Ho Dong Baekjeong Buford",
+    "ko_name": "강호동 백정 (몰 오브 조지아)",
+    "address": "3333 Buford Dr, Buford, GA 30519",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
+    "status_color": "green",
+    "updated_date": "2026-12-08",
+    "raw_details": "Score: 95/A. Clean grill ventilation and cold storage compliance.",
+    "dining_metrics": {
+      "history": "정기점검 (Routine) · 94 → 95점",
+      "deduction": "주방 바닥 일부 물기 관리 (-3점)",
+      "cos": "현장 즉시 청소 완료 (COS)",
+      "repeat": "없음 (양호)"
+    },
+    "dining_metrics_en": {
+      "history": "Routine · 94 → 95",
+      "deduction": "Minor floor moisture near prep (-3 pts)",
+      "cos": "Cleaned On-Site (COS)",
+      "repeat": "None (Good)"
+    },
+    "ai_summary": {
+      "one_line": "몰 오브 조지아 인근에서 위생 상태가 깔끔하게 유지되고 있는 A등급 한식 고기구이점입니다.",
+      "detailed_report": "• 최신 위생 검사 점수: 95점 (A등급)\n• 냉장 육류 보관 온도 및 주방 환기·후드 청결 상태가 양호하게 평가되었습니다.",
+      "tip": "주말 쇼핑 시간대에는 웨이팅이 길어질 수 있으므로 방문 전 대기 현황을 확인하는 것이 좋습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Grade A Korean BBQ restaurant near Mall of Georgia scoring 95.",
+      "detailed_report": "• Latest Inspection Score: 95 (Grade A)\n• Passed cold meat storage temperature checks and kitchen exhaust ventilation standards.",
+      "tip": "Popular during weekend mall hours; consider arriving early for dinner."
+    }
+  },
+  {
+    "id": "school-alpharetta-high",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Alpharetta High School",
+    "ko_name": "알파레타 고등학교",
+    "address": "3595 Webb Bridge Rd, Alpharetta, GA 30005",
+    "score_or_grade": "상위 2% / 96점",
+    "score_or_grade_en": "Top 2% / 96",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Fulton County Schools. Cluster: Lake Windward/Creek View ES -> Webb Bridge MS -> Alpharetta HS. IB & AP programs.",
+    "school_metrics": {
+      "cluster": "레이크윈드워드·크릭뷰 초 → 웹브릿지 중 → 알파레타 고",
+      "academics": "수학 86% · 영어 85% (풀턴 북부 최상위권)",
+      "college_prep": "졸업률 97.4% · IB 디플로마 및 다수 AP 과목 개설",
+      "demographics": "아시안 약 42% · IT 전문직 가정 다수 거주"
+    },
+    "school_metrics_en": {
+      "cluster": "Lake Windward/Creek View ES → Webb Bridge MS → Alpharetta HS",
+      "academics": "Math 86% · ELA 85% (North Fulton Top Tier)",
+      "college_prep": "97.4% Grad Rate · IB Diploma & Broad APs",
+      "demographics": "~42% Asian · Tech Corridor Community"
+    },
+    "ai_summary": {
+      "one_line": "알파레타 IT 기업 벨트와 아발론(Avalon) 생활권 중심에 위치한 명문 공립 고등학교입니다.",
+      "detailed_report": "IB 디플로마와 STEM 프로그램이 탄탄하며, 인근 테크 기업 종사자 가정이 많아 교육열과 치안 수준이 매우 높습니다.",
+      "tip": "존스크릭과 맞닿아 있어 존스크릭 한인 상권과 알파레타 다운타운 편의시설을 동시에 누릴 수 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Top-performing North Fulton high school in the heart of Alpharetta's tech corridor.",
+      "detailed_report": "Strong IB Diploma and STEM pathways serving families near Avalon and downtown Alpharetta.",
+      "tip": "Borders Johns Creek, offering quick access to both Korean grocers and Alpharetta amenities."
+    }
+  },
+  {
+    "id": "hosp-alpharetta-wellstar",
+    "category": "hospital",
+    "category_label": "병원·의료",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "Wellstar North Fulton Medical Center",
+    "ko_name": "웰스타 노스 풀턴 메디컬 센터",
+    "address": "3000 Hospital Blvd, Roswell, GA 30076",
+    "score_or_grade": "Level II 외상센터 / ER",
+    "score_or_grade_en": "Level II Trauma / ER",
+    "status_color": "purple",
+    "updated_date": "2026-10-01",
+    "raw_details": "Level II Trauma Center, 24/7 Emergency Services, Stroke & Neurosciences Center.",
+    "hospital_metrics": {
+      "emergency": "Level II 외상센터 (중증응급) · 24시간 ER",
+      "specialties": "뇌신경·뇌졸중 센터 · 정형외과 · 심장내과",
+      "korean_support": "무료 한국어 통역 지원 · 알파레타/로즈웰 거점",
+      "rating_insurance": "주정부 지정 외상센터 · 주요 사보험 적용"
+    },
+    "hospital_metrics_en": {
+      "emergency": "Level II Trauma Center · 24/7 Emergency",
+      "specialties": "Neurosciences & Stroke · Orthopedics · Cardiac",
+      "korean_support": "Free Korean Interpretation · North Fulton Hub",
+      "rating_insurance": "State-Designated Trauma · Major Plans Accepted"
+    },
+    "ai_summary": {
+      "one_line": "알파레타·로즈웰 생활권의 중증 응급(Level II 외상센터) 및 뇌신경 치료 거점 병원입니다.",
+      "detailed_report": "• Level II 외상센터 지정 병원으로 중증 응급 환자 처치 역량이 뛰어납니다.\n• 뇌졸중 전문 치료 센터, 정형외과, 24시간 응급실을 운영합니다.",
+      "tip": "알파레타 남부 및 윈드워드(Windward) 거주 한인들이 위급 시 가장 빠르게 접근할 수 있는 대형 병원입니다."
+    },
+    "ai_summary_en": {
+      "one_line": "State-designated Level II Trauma Center serving Alpharetta and Roswell.",
+      "detailed_report": "• Equipped for critical trauma care, stroke & neurosciences, orthopedics, and 24/7 emergency medicine.",
+      "tip": "Closest major emergency and trauma facility for South Alpharetta and Windward residents."
+    }
+  }
+  ,{
+    "id": "school-braselton-millcreek",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Braselton",
+    "city_ko": "브래즐턴",
+    "county": "Gwinnett",
+    "en_name": "Mill Creek High School",
+    "ko_name": "밀크릭 고등학교",
+    "address": "4400 Braselton Hwy, Hoschton, GA 30548",
+    "score_or_grade": "상위 4% / 94점",
+    "score_or_grade_en": "Top 4% / 94",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Gwinnett County Public Schools. Cluster: Duncan Creek/Harmony/Puckett's Mill ES to Osborne MS to Mill Creek HS.",
+    "school_metrics": {
+      "cluster": "던컨크릭·퍼켓밀 초 → 오스본 중 → 밀크릭 고",
+      "academics": "수학 81% · 영어 80% (귀넷 북동부 거점 명문)",
+      "college_prep": "졸업률 95.8% · 대규모 AP 및 스포츠·밴드 최상급",
+      "demographics": "한인 신규 이주 급증 · 신축 대단지 다수 밀집"
+    },
+    "school_metrics_en": {
+      "cluster": "Duncan Creek/Puckett's Mill ES → Osborne MS → Mill Creek HS",
+      "academics": "Math 81% · ELA 80% (Northeast Gwinnett Leader)",
+      "college_prep": "95.8% Grad Rate · Broad APs & Top Athletics",
+      "demographics": "Rapidly Growing Korean Community · Newer Subdivisions"
+    },
+    "ai_summary": {
+      "one_line": "I-85 북동부 한인 이주 1순위 지역인 브래즐턴·호쉬턴 생활권의 대표 명문 고등학교입니다.",
+      "detailed_report": "조지아주 최대 규모급 캠퍼스와 탄탄한 AP 과정, 풋볼·야구·밴드 등 예체능 프로그램을 모두 갖추고 있어 자녀 교육과 신축 주택을 찾는 한인 가정이 몰리고 있습니다.",
+      "tip": "브래즐턴은 4개 카운티(귀넷·잭슨·배로우·홀)가 만나는 경계 지역이므로 주택 계약 전 '귀넷 카운티(Mill Creek 클러스터)' 배정 주소를 반드시 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Flagship Gwinnett high school serving the fast-growing Braselton and Hoschton area.",
+      "detailed_report": "Known for extensive AP offerings, championship athletics, and newer master-planned communities along the I-85 corridor.",
+      "tip": "Braselton spans four counties (Gwinnett, Jackson, Barrow, Hall)—verify Gwinnett County school zoning before purchasing a home."
+    }
+  },
+  {
+    "id": "school-braselton-seckinger",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Braselton",
+    "city_ko": "브래즐턴",
+    "county": "Gwinnett",
+    "en_name": "Seckinger High School",
+    "ko_name": "세클러 고등학교 (AI 특화)",
+    "address": "3655 Sardis Church Rd, Buford, GA 30519",
+    "score_or_grade": "AI 특화 / 신설명문",
+    "score_or_grade_en": "AI-Focused / New",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Gwinnett County AI-themed High School. Cluster: Ivy Creek/Patrick ES to Glenn C. Jones MS to Seckinger HS.",
+    "school_metrics": {
+      "cluster": "아이비크릭·패트릭 초 → 글렌C존스 중 → 세클러 고",
+      "academics": "조지아 최초 인공지능(AI)·데이터과학 특화 공립고",
+      "college_prep": "조지아텍·기업 연계 AI 커리큘럼 및 최신식 캠퍼스",
+      "demographics": "뷰포드·브래즐턴 경계 신도시 · 아시안 비율 빠르게 상승"
+    },
+    "school_metrics_en": {
+      "cluster": "Ivy Creek/Patrick ES → Glenn C. Jones MS → Seckinger HS",
+      "academics": "Georgia's First AI & Data Science Themed High School",
+      "college_prep": "Project-Based STEM & Modern Campus Facilities",
+      "demographics": "Buford/Braselton Corridor · Rising Asian Enrollment"
+    },
+    "ai_summary": {
+      "one_line": "귀넷 카운티가 야심 차게 설립한 인공지능(AI)·컴퓨터과학 특화 최신식 공립 고등학교입니다.",
+      "detailed_report": "전 학년 AI 리터러시, 로보틱스, 컴퓨터 사이언스 심화 트랙을 운영하며 최신 스마트 캠퍼스 시설을 갖추어 IT·공학 지망 한인 학생들에게 인기가 높습니다.",
+      "tip": "행정구역상 뷰포드·브래즐턴·호쉬턴 경계에 위치해 신축 타운홈 및 단독주택 단지와 인접해 있습니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Modern Gwinnett high school featuring an innovative Artificial Intelligence curriculum.",
+      "detailed_report": "Integrates AI, computer science, and data analytics across subjects in a state-of-the-art campus.",
+      "tip": "Serves newer residential developments along the Buford and Braselton border."
+    }
+  },
+  {
+    "id": "hosp-braselton-ngmc",
+    "category": "hospital",
+    "category_label": "병원·의료",
+    "city": "Braselton",
+    "city_ko": "브래즐턴",
+    "county": "Gwinnett",
+    "en_name": "Northeast Georgia Medical Center Braselton",
+    "ko_name": "노스이스트 조지아 병원 브래즐턴",
+    "address": "1400 River Pl, Braselton, GA 30517",
+    "score_or_grade": "CMS 4스타 / 대형 ER",
+    "score_or_grade_en": "CMS 4-Star / ER",
+    "status_color": "purple",
+    "updated_date": "2026-10-01",
+    "raw_details": "Full-service acute care hospital, 24/7 Emergency Department, Heart & Vascular, Maternity.",
+    "hospital_metrics": {
+      "emergency": "24시간 응급실(ER) · I-85 Exit 126 인접",
+      "specialties": "심장·혈관 센터 · 산부인과 · 정형외과",
+      "korean_support": "무료 한국어 화상통역 · 신축 호텔급 쾌적 병동",
+      "rating_insurance": "연방 CMS 별 4개 (4/5) · 브래즐턴/뷰포드 거점"
+    },
+    "hospital_metrics_en": {
+      "emergency": "24/7 Emergency Dept · Near I-85 Exit 126",
+      "specialties": "Heart & Vascular · Maternity · Orthopedics",
+      "korean_support": "Free Video Korean Interpreter · Modern Campus",
+      "rating_insurance": "CMS 4-Star Rating · Braselton/Buford Hub"
+    },
+    "ai_summary": {
+      "one_line": "브래즐턴·뷰포드·호쉬턴 거주 한인들의 핵심 거점 종합병원으로 시설이 매우 쾌적합니다.",
+      "detailed_report": "• 24시간 응급실(ER), 심장·혈관 센터, 산부인과 및 정밀 영상 진단 센터 운영\n• 호텔급 쾌적한 병동 환경으로 지역 내 환자 만족도가 매우 높습니다.",
+      "tip": "I-85 Exit 126 인근에 위치해 브래즐턴과 밀크릭 학군 거주지에서 차로 10분 내외로 이동 가능합니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Modern full-service medical center serving Braselton, Buford, and Hoschton.",
+      "detailed_report": "• Offers 24/7 emergency care, heart & vascular services, maternity care, and outpatient surgery.\n• Known for modern facilities and high patient satisfaction.",
+      "tip": "Conveniently located near I-85 Exit 126 within 10 minutes of Mill Creek neighborhoods."
+    }
+  },
+  {
+    "id": "school-sugarhill-lanier",
+    "category": "school",
+    "category_label": "학교·학군",
+    "city": "Sugar Hill",
+    "city_ko": "슈가힐",
+    "county": "Gwinnett",
+    "en_name": "Lanier High School",
+    "ko_name": "래니어 고등학교",
+    "address": "918 Buford Hwy, Sugar Hill, GA 30518",
+    "score_or_grade": "우수 / 90점",
+    "score_or_grade_en": "Above Avg / 90",
+    "status_color": "blue",
+    "updated_date": "2026-09-15",
+    "raw_details": "Gwinnett County Public Schools. Cluster: Sugar Hill/Sycamore/White Oak ES to Lanier MS to Lanier HS. CDAT STEM program.",
+    "school_metrics": {
+      "cluster": "슈가힐·시카모어·화이트오크 초 → 래니어 중 → 래니어 고",
+      "academics": "수학 76% · 영어 78% (CDAT 공학·디자인 특화)",
+      "college_prep": "졸업률 94.5% · STEM/CDAT 프로젝트 학습 프로그램",
+      "demographics": "슈가힐 다운타운 생활권 · 한인 가정 꾸준히 증가"
+    },
+    "school_metrics_en": {
+      "cluster": "Sugar Hill/Sycamore/White Oak ES → Lanier MS → Lanier HS",
+      "academics": "Math 76% · ELA 78% (CDAT STEM Academy)",
+      "college_prep": "94.5% Grad Rate · Project-Based STEM & Design",
+      "demographics": "Sugar Hill Town Center Area · Growing Korean Presence"
+    },
+    "ai_summary": {
+      "one_line": "슈가힐 시청 및 다운타운 상권과 인접해 생활 편의성과 STEM 교육이 조화를 이룬 학교입니다.",
+      "detailed_report": "교내 CDAT(디자인·기술 아카데미) 특화 트랙을 운영하며, 슈가힐 E-센터와 공원 등 가족 친화적 인프라가 바로 인접해 있습니다.",
+      "tip": "슈가힐 일부 북서쪽 구역은 '노스 귀넷 고등학교(North Gwinnett HS)' 학군으로 배정되므로 주소별 학군 조회가 필수입니다."
+    },
+    "ai_summary_en": {
+      "one_line": "Community-centered Sugar Hill high school featuring the specialized CDAT STEM academy.",
+      "detailed_report": "Offers project-based engineering, design, and AP pathways right near Sugar Hill's E-Center and parks.",
+      "tip": "Parts of Sugar Hill zone into North Gwinnett High School—always verify exact street address zoning."
+    }
+  }
+]
