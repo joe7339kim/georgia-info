@@ -10,16 +10,24 @@ export default function Home() {
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedCities, setSelectedCities] = useState([]);
   const [selectedSpecialties, setSelectedSpecialties] = useState([]);
-  const [selectedSchoolLevels, setSelectedSchoolLevels] = useState(["high"]); // 기본값: 고등학교
+  const [selectedSchoolLevels, setSelectedSchoolLevels] = useState(["high"]);
   const [openDropdown, setOpenDropdown] = useState(null);
   const [sortBy, setSortBy] = useState("recent");
   const [searchQuery, setSearchQuery] = useState("");
   const [visibleCount, setVisibleCount] = useState(10);
   const [showTopBtn, setShowTopBtn] = useState(false);
   const [selectedItem, setSelectedItem] = useState(null);
+  const [favorites, setFavorites] = useState([]);
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [copiedToast, setCopiedToast] = useState("");
   const filterBarRef = useRef(null);
 
   useEffect(() => {
+    try {
+      const saved = localStorage.getItem("georgia_info_favs");
+      if (saved) setFavorites(JSON.parse(saved));
+    } catch {}
+
     const handleScroll = () => setShowTopBtn(window.scrollY > 300);
     const handleClickOutside = (e) => {
       if (filterBarRef.current && !filterBarRef.current.contains(e.target)) {
@@ -36,7 +44,134 @@ export default function Home() {
 
   useEffect(() => {
     setVisibleCount(10);
-  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy]);
+  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, onlyFavorites]);
+
+  const showToast = (msg) => {
+    setCopiedToast(msg);
+    setTimeout(() => setCopiedToast(""), 2200);
+  };
+
+  const toggleFavorite = (e, id) => {
+    if (e) e.stopPropagation();
+    setFavorites((prev) => {
+      const exists = prev.includes(id);
+      const next = exists ? prev.filter((item) => item !== id) : [...prev, id];
+      try {
+        localStorage.setItem("georgia_info_favs", JSON.stringify(next));
+      } catch {}
+      showToast(
+        exists
+          ? lang === "ko" ? "즐겨찾기에서 해제되었습니다." : "Removed from saved."
+          : lang === "ko" ? "★ 즐겨찾기에 저장되었습니다." : "★ Saved to favorites."
+      );
+      return next;
+    });
+  };
+
+  const handleShareItem = async (item) => {
+    const isKo = lang === "ko";
+    const siteUrl = "https://georgia-info.vercel.app";
+    const mapUrl = [
+      "https://www" + ".google.com",
+      "maps",
+      "search",
+      "?api=1&query=" + encodeURIComponent(item.address),
+    ].join("/");
+
+    const catEmoji =
+      item.category === "restaurant" ? "🍽️" : item.category === "school" ? "🏫" : "🏥";
+    const catName = getCategoryLabel(item.category, item.category_label);
+    const cityName = isKo ? item.city_ko : item.city;
+    const title = isKo ? `${item.ko_name} (${item.en_name})` : `${item.en_name} (${item.ko_name})`;
+    const badgeText = isKo ? item.score_or_grade : item.score_or_grade_en;
+    const summary = isKo ? item.ai_summary : item.ai_summary_en;
+
+    const lines = [
+      isKo
+        ? `${catEmoji} [조지아 한인 생활정보] ${catName}`
+        : `${catEmoji} [Georgia Local Info] ${catName}`,
+      `━━━━━━━━━━━━━━━━━━`,
+      `📌 ${title}`,
+      isKo ? `🏅 등급/지표: ${badgeText}` : `🏅 Rating/Score: ${badgeText}`,
+      isKo
+        ? `📍 지역/주소: ${cityName} (${item.county}) · ${item.address}`
+        : `📍 Location: ${cityName} (${item.county}) · ${item.address}`,
+      ``,
+    ];
+
+    if (item.category === "restaurant") {
+      const dm = isKo ? item.dining_metrics : item.dining_metrics_en;
+      if (dm) {
+        lines.push(
+          isKo ? `📋 검사 유형·추이: ${dm.history}` : `📋 Inspection & History: ${dm.history}`,
+          isKo ? `⚠️ 주요 감점 내역: ${dm.deduction}` : `⚠️ Key Deduction: ${dm.deduction}`,
+          isKo ? `✅ 현장 시정 여부: ${dm.cos}` : `✅ Corrected On-Site: ${dm.cos}`,
+          isKo ? `🔁 반복 위반 여부: ${dm.repeat}` : `🔁 Repeat Violation: ${dm.repeat}`,
+          ``
+        );
+      }
+    } else if (item.category === "school") {
+      const m = isKo ? item.school_metrics : item.school_metrics_en;
+      if (m) {
+        lines.push(
+          isKo ? `🏫 초·중·고 클러스터: ${m.cluster}` : `🏫 School Cluster: ${m.cluster}`,
+          isKo ? `📊 주정부 학업 성취도: ${m.academics}` : `📊 Academic Proficiency: ${m.academics}`,
+          isKo ? `🎓 대입·특화 지표: ${m.college_prep}` : `🎓 College & Programs: ${m.college_prep}`,
+          isKo ? `🌏 재학생 구성: ${m.demographics}` : `🌏 Student Demographics: ${m.demographics}`,
+          ``
+        );
+      }
+    } else if (item.category === "hospital") {
+      const hm = isKo ? item.hospital_metrics : item.hospital_metrics_en;
+      if (hm) {
+        lines.push(
+          isKo ? `🚨 응급·외상 등급: ${hm.emergency}` : `🚨 ER & Trauma Level: ${hm.emergency}`,
+          isKo ? `🏥 주요 특화 진료: ${hm.specialties}` : `🏥 Specialized Centers: ${hm.specialties}`,
+          isKo ? `🗣️ 한국어 지원: ${hm.korean_support}` : `🗣️ Korean Support: ${hm.korean_support}`,
+          isKo ? `⭐ 연방 평가·보험: ${hm.rating_insurance}` : `⭐ Rating & Insurance: ${hm.rating_insurance}`,
+          ``
+        );
+      }
+    }
+
+    if (summary) {
+      lines.push(
+        isKo ? `📝 상세 리포트` : `📝 Detailed Report`,
+        summary.detailed_report,
+        ``
+      );
+      if (summary.tip) {
+        lines.push(
+          isKo ? `💡 지역·정착 팁: ${summary.tip}` : `💡 Local Tip: ${summary.tip}`,
+          ``
+        );
+      }
+    }
+
+    lines.push(
+      `━━━━━━━━━━━━━━━━━━`,
+      isKo ? `🗺️ 구글 지도: ${mapUrl}` : `🗺️ Google Maps: ${mapUrl}`,
+      isKo ? `🔎 더 많은 정보: ${siteUrl}` : `🔎 More Info: ${siteUrl}`
+    );
+
+    const formattedText = lines.join("\n");
+    const toastMsg = isKo
+      ? "💬 카톡 공유용 상세 정보가 복사되었습니다!"
+      : "💬 Detailed info copied for sharing!";
+
+    try {
+      await navigator.clipboard.writeText(formattedText);
+      showToast(toastMsg);
+    } catch {
+      const textarea = document.createElement("textarea");
+      textarea.value = formattedText;
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand("copy");
+      document.body.removeChild(textarea);
+      showToast(toastMsg);
+    }
+  };
 
   const toggleCategory = (id) => {
     setSelectedCategories((prev) => {
@@ -65,6 +200,14 @@ export default function Home() {
     );
   };
 
+  const resetAllFilters = () => {
+    setSelectedCategories([]);
+    setSelectedCities([]);
+    setSelectedSpecialties([]);
+    setSelectedSchoolLevels(["high"]);
+    setSearchQuery("");
+    setOnlyFavorites(false);
+  };
   const matchSchoolLevel = (item, levelIds) => {
     if (levelIds.length === 0) return true;
     const text = `${item.en_name} ${item.ko_name}`.toLowerCase();
@@ -106,6 +249,7 @@ export default function Home() {
 
   const filteredItems = useMemo(() => {
     const list = rawData.filter((item) => {
+      if (onlyFavorites && !favorites.includes(item.id)) return false;
       const matchCat =
         selectedCategories.length === 0 || selectedCategories.includes(item.category);
       const matchCity =
@@ -113,7 +257,7 @@ export default function Home() {
       const matchSpec =
         item.category !== "hospital" || matchMedicalSpecialty(item, selectedSpecialties);
       const matchLevel =
-        item.category !== "school" || matchSchoolLevel(item, selectedSchoolLevels);  
+        item.category !== "school" || matchSchoolLevel(item, selectedSchoolLevels);
       const q = searchQuery.toLowerCase().trim();
       const matchSearch =
         !q ||
@@ -132,7 +276,7 @@ export default function Home() {
       const nameB = lang === "ko" ? b.ko_name : b.en_name;
       return nameA.localeCompare(nameB);
     });
-  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, lang]);
+  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, lang, onlyFavorites, favorites]);
 
   const visibleItems = filteredItems.slice(0, visibleCount);
 
@@ -184,212 +328,236 @@ export default function Home() {
     { id: "middle", ko: "중학교", en: "Middle School" },
     { id: "elementary", ko: "초등학교", en: "Elementary" },
   ];
-  
+
   const showMedicalBar = selectedCategories.includes("hospital");
   const showSchoolBar = selectedCategories.includes("school");
   const hasActiveFilters =
+    onlyFavorites ||
     selectedCategories.length > 0 ||
     selectedCities.length > 0 ||
     selectedSpecialties.length > 0 ||
     (showSchoolBar && selectedSchoolLevels.length > 0);
-
-  return h(
-    "div",
-    { className: "min-h-screen bg-[#F9F8F4] text-gray-900 pb-20" },
-    h(
-      "header",
-      { className: "max-w-3xl mx-auto pt-6 px-4" },
-      h(
-        "div",
-        { className: "flex justify-end mb-4" },
+    return h(
+      "div",
+      { className: "min-h-screen bg-[#F9F8F4] text-gray-900 pb-20" },
+      copiedToast &&
         h(
           "div",
-          { className: "inline-flex rounded-full bg-white p-1 shadow-sm border border-gray-200" },
+          {
+            className:
+              "fixed bottom-20 left-1/2 -translate-x-1/2 bg-gray-900/95 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition",
+          },
+          copiedToast
+        ),
+      h(
+        "header",
+        { className: "max-w-3xl mx-auto pt-6 px-4" },
+        h(
+          "div",
+          { className: "flex justify-end mb-4" },
           h(
-            "button",
-            {
-              onClick: () => setLang("ko"),
-              className: `px-3 py-1 rounded-full text-xs font-semibold transition ${
-                lang === "ko" ? "bg-gray-900 text-white" : "text-gray-600"
-              }`,
-            },
-            "한국어"
+            "div",
+            { className: "inline-flex rounded-full bg-white p-1 shadow-sm border border-gray-200" },
+            h(
+              "button",
+              {
+                onClick: () => setLang("ko"),
+                className: `px-3 py-1 rounded-full text-xs font-semibold transition ${
+                  lang === "ko" ? "bg-gray-900 text-white" : "text-gray-600"
+                }`,
+              },
+              "한국어"
+            ),
+            h(
+              "button",
+              {
+                onClick: () => setLang("en"),
+                className: `px-3 py-1 rounded-full text-xs font-semibold transition ${
+                  lang === "en" ? "bg-gray-900 text-white" : "text-gray-600"
+                }`,
+              },
+              "English"
+            )
+          )
+        ),
+        h(
+          "div",
+          { className: "text-center mb-4" },
+          h("p", { className: "text-xs font-bold tracking-widest text-emerald-700 mb-1" }, "GWINNETT · FULTON · FORSYTH"),
+          h(
+            "h1",
+            { className: "text-2xl sm:text-3xl font-extrabold text-gray-900" },
+            lang === "ko" ? "조지아 한인 생활정보" : "Georgia Local Info Guide"
           ),
           h(
-            "button",
-            {
-              onClick: () => setLang("en"),
-              className: `px-3 py-1 rounded-full text-xs font-semibold transition ${
-                lang === "en" ? "bg-gray-900 text-white" : "text-gray-600"
-              }`,
-            },
-            "English"
+            "p",
+            { className: "text-sm text-gray-500 mt-1" },
+            lang === "ko"
+              ? "식당 위생, 학교·학군, 병원·의료를 한 화면에서 찾아보세요."
+              : "Search restaurant inspections, schools, and hospitals in one place."
           )
         )
       ),
       h(
         "div",
-        { className: "text-center mb-4" },
-        h("p", { className: "text-xs font-bold tracking-widest text-emerald-700 mb-1" }, "GWINNETT · FULTON · FORSYTH"),
-        h(
-          "h1",
-          { className: "text-2xl sm:text-3xl font-extrabold text-gray-900" },
-          lang === "ko" ? "조지아 한인 생활정보" : "Georgia Local Info Guide"
-        ),
-        h(
-          "p",
-          { className: "text-sm text-gray-500 mt-1" },
-          lang === "ko"
-            ? "식당 위생, 학교·학군, 병원·의료를 한 화면에서 찾아보세요."
-            : "Search restaurant inspections, schools, and hospitals in one place."
-        )
-      )
-    ),
-    h(
-      "div",
-      {
-        ref: filterBarRef,
-        className: "sticky top-0 z-30 bg-[#F9F8F4]/95 backdrop-blur-sm border-b border-gray-200/70 py-3 mb-4",
-      },
-      h(
-        "div",
-        { className: "max-w-3xl mx-auto px-4" },
+        {
+          ref: filterBarRef,
+          className: "sticky top-0 z-30 bg-[#F9F8F4]/95 backdrop-blur-sm border-b border-gray-200/70 py-3 mb-4",
+        },
         h(
           "div",
-          { className: "flex flex-wrap sm:flex-nowrap items-center gap-2" },
-          h("input", {
-            type: "text",
-            value: searchQuery,
-            onChange: (e) => setSearchQuery(e.target.value),
-            placeholder: lang === "ko" ? "상호, 학교, 진료과, 도시 검색..." : "Search name, school, specialty, city...",
-            className:
-              "w-full sm:flex-1 min-w-0 px-3.5 py-2.5 rounded-xl bg-white border border-gray-200 shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600",
-          }),
+          { className: "max-w-3xl mx-auto px-4" },
           h(
             "div",
-            { className: "flex items-center gap-2 shrink-0" },
+            { className: "flex flex-wrap sm:flex-nowrap items-center gap-2" },
             h(
               "div",
-              { className: "relative" },
-              h(
-                "button",
-                {
-                  onClick: () => setOpenDropdown(openDropdown === "cat" ? null : "cat"),
-                  className: `px-3 py-2.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 shadow-sm transition ${
-                    selectedCategories.length > 0
-                      ? "bg-gray-900 text-white border-gray-900"
-                      : "bg-white text-gray-700 border-gray-200 hover:bg-gray-50"
-                  }`,
-                },
-                lang === "ko" ? "카테고리" : "Topics",
-                selectedCategories.length > 0 &&
-                  h("span", { className: "bg-emerald-500 text-white text-[10px] px-1.5 py-0.2 rounded-full" }, selectedCategories.length),
-                h("span", { className: "text-[10px]" }, "▼")
-              ),
-              openDropdown === "cat" &&
+              { className: "relative w-full sm:flex-1 min-w-0" },
+              h("input", {
+                type: "text",
+                value: searchQuery,
+                onChange: (e) => setSearchQuery(e.target.value),
+                placeholder: lang === "ko" ? "상호, 학교, 진료과, 도시 검색..." : "Search name, school, specialty, city...",
+                className:
+                  "w-full pl-3.5 pr-9 py-2.5 rounded-xl bg-white border border-gray-200 shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600",
+              }),
+              searchQuery &&
                 h(
-                  "div",
+                  "button",
                   {
+                    onClick: () => setSearchQuery(""),
+                    "aria-label": "Clear search",
                     className:
-                      "absolute left-0 sm:right-0 sm:left-auto mt-1.5 w-44 bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50",
+                      "absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-gray-200 text-gray-600 hover:bg-gray-300 flex items-center justify-center text-xs font-bold",
                   },
-                  h(
-                    "button",
-                    {
-                      onClick: () => {
-                        setSelectedCategories([]);
-                        setSelectedSpecialties([]);
-                      },
-                      className:
-                        "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 border-b border-gray-100",
-                    },
-                    h(
-                      "span",
-                      { className: selectedCategories.length === 0 ? "font-bold text-gray-900" : "text-gray-600" },
-                      lang === "ko" ? "전체" : "All Topics"
-                    ),
-                    h(
-                      "span",
-                      { className: selectedCategories.length === 0 ? "text-emerald-600 font-bold" : "text-gray-300" },
-                      selectedCategories.length === 0 ? "✓" : "○"
-                    )
-                  ),
-                  categories.map((cat) => {
-                    const checked = selectedCategories.includes(cat.id);
-                    return h(
-                      "button",
-                      {
-                        key: cat.id,
-                        onClick: () => toggleCategory(cat.id),
-                        className:
-                          "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50",
-                      },
-                      h("span", { className: checked ? "font-bold text-gray-900" : "text-gray-700" }, lang === "ko" ? cat.ko : cat.en),
-                      h("span", { className: checked ? "text-emerald-600 font-bold" : "text-gray-300" }, checked ? "✓" : "○")
-                    );
-                  })
+                  "×"
                 )
             ),
             h(
               "div",
-              { className: "relative" },
+              { className: "flex items-center gap-2 shrink-0" },
               h(
-                "button",
-                {
-                  onClick: () => setOpenDropdown(openDropdown === "city" ? null : "city"),
-                  className: `px-3 py-2.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 shadow-sm transition ${
-                    selectedCities.length > 0
-                      ? "bg-emerald-700 text-white border-emerald-700"
-                      : "bg-white text-gray-700 border-gray-200 hover:bg-gray-50"
-                  }`,
-                },
-                lang === "ko" ? "도시·지역" : "Cities",
-                selectedCities.length > 0 &&
-                  h("span", { className: "bg-white text-emerald-800 text-[10px] px-1.5 py-0.2 rounded-full font-bold" }, selectedCities.length),
-                h("span", { className: "text-[10px]" }, "▼")
-              ),
-              openDropdown === "city" &&
+                "div",
+                { className: "relative" },
                 h(
-                  "div",
+                  "button",
                   {
-                    className:
-                      "absolute right-0 mt-1.5 w-44 max-h-64 overflow-y-auto bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50",
+                    onClick: () => setOpenDropdown(openDropdown === "cat" ? null : "cat"),
+                    className: `px-3 py-2.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 shadow-sm transition ${
+                      selectedCategories.length > 0
+                        ? "bg-gray-900 text-white border-gray-900"
+                        : "bg-white text-gray-700 border-gray-200 hover:bg-gray-50"
+                    }`,
                   },
+                  lang === "ko" ? "카테고리" : "Topics",
+                  selectedCategories.length > 0 &&
+                    h("span", { className: "bg-emerald-500 text-white text-[10px] px-1.5 py-0.2 rounded-full" }, selectedCategories.length),
+                  h("span", { className: "text-[10px]" }, "▼")
+                ),
+                openDropdown === "cat" &&
                   h(
-                    "button",
+                    "div",
                     {
-                      onClick: () => setSelectedCities([]),
                       className:
-                        "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 border-b border-gray-100",
+                        "absolute left-0 sm:right-0 sm:left-auto mt-1.5 w-44 bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50",
                     },
                     h(
-                      "span",
-                      { className: selectedCities.length === 0 ? "font-bold text-emerald-800" : "text-gray-600" },
-                      lang === "ko" ? "전체 지역" : "All Areas"
-                    ),
-                    h(
-                      "span",
-                      { className: selectedCities.length === 0 ? "text-emerald-600 font-bold" : "text-gray-300" },
-                      selectedCities.length === 0 ? "✓" : "○"
-                    )
-                  ),
-                  cities.map((city) => {
-                    const checked = selectedCities.includes(city.id);
-                    return h(
                       "button",
                       {
-                        key: city.id,
-                        onClick: () => toggleCity(city.id),
+                        onClick: () => {
+                          setSelectedCategories([]);
+                          setSelectedSpecialties([]);
+                        },
                         className:
-                          "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50",
+                          "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 border-b border-gray-100",
                       },
-                      h("span", { className: checked ? "font-bold text-emerald-800" : "text-gray-700" }, lang === "ko" ? city.ko : city.en),
-                      h("span", { className: checked ? "text-emerald-600 font-bold" : "text-gray-300" }, checked ? "✓" : "○")
-                    );
-                  })
-                )
-            ),
-            showMedicalBar &&
+                      h(
+                        "span",
+                        { className: selectedCategories.length === 0 ? "font-bold text-gray-900" : "text-gray-600" },
+                        lang === "ko" ? "전체" : "All Topics"
+                      ),
+                      h(
+                        "span",
+                        { className: selectedCategories.length === 0 ? "text-emerald-600 font-bold" : "text-gray-300" },
+                        selectedCategories.length === 0 ? "✓" : "○"
+                      )
+                    ),
+                    categories.map((cat) => {
+                      const checked = selectedCategories.includes(cat.id);
+                      return h(
+                        "button",
+                        {
+                          key: cat.id,
+                          onClick: () => toggleCategory(cat.id),
+                          className:
+                            "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50",
+                        },
+                        h("span", { className: checked ? "font-bold text-gray-900" : "text-gray-700" }, lang === "ko" ? cat.ko : cat.en),
+                        h("span", { className: checked ? "text-emerald-600 font-bold" : "text-gray-300" }, checked ? "✓" : "○")
+                      );
+                    })
+                  )
+              ),
+              h(
+                "div",
+                { className: "relative" },
+                h(
+                  "button",
+                  {
+                    onClick: () => setOpenDropdown(openDropdown === "city" ? null : "city"),
+                    className: `px-3 py-2.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 shadow-sm transition ${
+                      selectedCities.length > 0
+                        ? "bg-emerald-700 text-white border-emerald-700"
+                        : "bg-white text-gray-700 border-gray-200 hover:bg-gray-50"
+                    }`,
+                  },
+                  lang === "ko" ? "도시·지역" : "Cities",
+                  selectedCities.length > 0 &&
+                    h("span", { className: "bg-white text-emerald-800 text-[10px] px-1.5 py-0.2 rounded-full font-bold" }, selectedCities.length),
+                  h("span", { className: "text-[10px]" }, "▼")
+                ),
+                openDropdown === "city" &&
+                  h(
+                    "div",
+                    {
+                      className:
+                        "absolute right-0 mt-1.5 w-44 max-h-64 overflow-y-auto bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50",
+                    },
+                    h(
+                      "button",
+                      {
+                        onClick: () => setSelectedCities([]),
+                        className:
+                          "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 border-b border-gray-100",
+                      },
+                      h(
+                        "span",
+                        { className: selectedCities.length === 0 ? "font-bold text-emerald-800" : "text-gray-600" },
+                        lang === "ko" ? "전체 지역" : "All Areas"
+                      ),
+                      h(
+                        "span",
+                        { className: selectedCities.length === 0 ? "text-emerald-600 font-bold" : "text-gray-300" },
+                        selectedCities.length === 0 ? "✓" : "○"
+                      )
+                    ),
+                    cities.map((city) => {
+                      const checked = selectedCities.includes(city.id);
+                      return h(
+                        "button",
+                        {
+                          key: city.id,
+                          onClick: () => toggleCity(city.id),
+                          className:
+                            "w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50",
+                        },
+                        h("span", { className: checked ? "font-bold text-emerald-800" : "text-gray-700" }, lang === "ko" ? city.ko : city.en),
+                        h("span", { className: checked ? "text-emerald-600 font-bold" : "text-gray-300" }, checked ? "✓" : "○")
+                      );
+                    })
+                  )
+              ),
+              showMedicalBar &&
               h(
                 "div",
                 { className: "relative" },
@@ -448,8 +616,7 @@ export default function Home() {
                       );
                     })
                   )
-              )
-            ,
+              ),
             showSchoolBar &&
               h(
                 "div",
@@ -499,11 +666,21 @@ export default function Home() {
               )
           )
         ),
-        
         hasActiveFilters &&
           h(
             "div",
             { className: "flex flex-wrap items-center gap-1.5 mt-2" },
+            onlyFavorites &&
+              h(
+                "button",
+                {
+                  onClick: () => setOnlyFavorites(false),
+                  className:
+                    "inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-500 text-white text-[11px] font-semibold hover:bg-amber-600",
+                },
+                lang === "ko" ? "★ 찜한 목록만" : "★ Saved only",
+                h("span", { className: "text-amber-100 ml-0.5" }, "×")
+              ),
             selectedCategories.map((catId) => {
               const found = categories.find((c) => c.id === catId);
               return h(
@@ -563,12 +740,7 @@ export default function Home() {
             h(
               "button",
               {
-                onClick: () => {
-                  setSelectedCategories([]);
-                  setSelectedCities([]);
-                  setSelectedSpecialties([]);
-                  setSelectedSchoolLevels(["high"]);
-                },
+                onClick: resetAllFilters,
                 className: "text-[11px] text-gray-500 underline ml-1 hover:text-gray-800",
               },
               lang === "ko" ? "전체 해제" : "Clear all"
@@ -576,17 +748,33 @@ export default function Home() {
           )
       )
     ),
-
     h(
       "main",
       { className: "max-w-3xl mx-auto px-4" },
       h(
         "div",
-        { className: "flex justify-between items-center mb-3" },
+        { className: "flex justify-between items-center mb-3 gap-2" },
         h(
-          "p",
-          { className: "text-xs text-gray-500" },
-          lang === "ko" ? `총 ${filteredItems.length}곳` : `${filteredItems.length} results`
+          "div",
+          { className: "flex items-center gap-2.5" },
+          h(
+            "p",
+            { className: "text-xs text-gray-500" },
+            lang === "ko" ? `총 ${filteredItems.length}곳` : `${filteredItems.length} results`
+          ),
+          h(
+            "button",
+            {
+              onClick: () => setOnlyFavorites((prev) => !prev),
+              className: `px-2.5 py-1 rounded-full text-xs font-semibold border transition flex items-center gap-1 ${
+                onlyFavorites
+                  ? "bg-amber-500 text-white border-amber-500 shadow-sm"
+                  : "bg-white text-gray-700 border-gray-200 hover:bg-amber-50"
+              }`,
+            },
+            h("span", { className: onlyFavorites ? "text-white" : "text-amber-500" }, "★"),
+            lang === "ko" ? `찜한 목록 (${favorites.length})` : `Saved (${favorites.length})`
+          )
         ),
         h(
           "div",
@@ -613,76 +801,119 @@ export default function Home() {
           )
         )
       ),
-      h(
-        "div",
-        { className: "space-y-3" },
-        visibleItems.map((item, idx) => {
-          const metrics = lang === "ko" ? item.school_metrics : item.school_metrics_en;
-          const dMetrics = lang === "ko" ? item.dining_metrics : item.dining_metrics_en;
-          const hMetrics = lang === "ko" ? item.hospital_metrics : item.hospital_metrics_en;
-          const summary = lang === "ko" ? item.ai_summary : item.ai_summary_en;
-          const badgeText = lang === "ko" ? item.score_or_grade : item.score_or_grade_en;
-          return h(
+      filteredItems.length === 0
+        ? h(
             "div",
-            {
-              key: `${item.id}-${idx}`,
-              onClick: () => setSelectedItem(item),
-              className:
-                "bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/80 shadow-sm hover:shadow-md transition cursor-pointer flex justify-between items-start gap-3",
-            },
+            { className: "bg-white rounded-2xl border border-gray-200 p-10 text-center space-y-3" },
             h(
-              "div",
-              { className: "space-y-1" },
-              h(
-                "div",
-                { className: "flex items-center gap-1.5 text-xs text-gray-500" },
-                h("span", { className: "font-medium text-emerald-700" }, getCategoryLabel(item.category, item.category_label)),
-                h("span", null, "·"),
-                h("span", null, lang === "ko" ? item.city_ko : item.city),
-                h("span", null, "·"),
-                h("span", null, item.county)
-              ),
-              h("h2", { className: "text-lg font-bold text-gray-900" }, lang === "ko" ? item.ko_name : item.en_name),
-              h("p", { className: "text-xs text-gray-400" }, lang === "ko" ? item.en_name : item.ko_name),
-              metrics &&
-                h(
-                  "p",
-                  { className: "text-xs font-medium text-blue-700 bg-blue-50/70 inline-block px-2 py-0.5 rounded-md mt-1" },
-                  `🏫 ${metrics.cluster}`
-                ),
-              dMetrics &&
-                h(
-                  "p",
-                  { className: "text-xs font-medium text-emerald-800 bg-emerald-50/80 inline-block px-2 py-0.5 rounded-md mt-1" },
-                  `📋 ${dMetrics.history}`
-                ),
-              hMetrics &&
-                h(
-                  "p",
-                  { className: "text-xs font-medium text-purple-800 bg-purple-50/80 inline-block px-2 py-0.5 rounded-md mt-1" },
-                  `🚨 ${hMetrics.emergency}`
-                ),
-              h(
-                "p",
-                { className: "text-sm text-gray-700 pt-1 line-clamp-2" },
-                summary.one_line
-              ),
-              h(
-                "p",
-                { className: "text-[11px] text-gray-400 pt-1" },
-                lang === "ko"
-                  ? `업데이트 ${item.updated_date} · 눌러서 자세히 보기`
-                  : `Updated ${item.updated_date} · Click for details`
-              )
+              "p",
+              { className: "text-sm font-semibold text-gray-700" },
+              onlyFavorites && favorites.length === 0
+                ? lang === "ko"
+                  ? "아직 찜한 장소가 없습니다. 카드 오른쪽의 별표(☆)를 눌러 저장해 보세요."
+                  : "No saved places yet. Tap the star (☆) on any card to save it."
+                : lang === "ko"
+                ? "선택하신 조건에 맞는 결과가 없습니다."
+                : "No matching results found."
             ),
             h(
-              "span",
-              { className: `shrink-0 px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(item.status_color)}` },
-              badgeText
+              "button",
+              {
+                onClick: resetAllFilters,
+                className:
+                  "px-4 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800 transition",
+              },
+              lang === "ko" ? "전체 조건 초기화" : "Reset filters"
             )
-          );
-        })
-      ),
+          )
+        : h(
+            "div",
+            { className: "space-y-3" },
+            visibleItems.map((item, idx) => {
+              const metrics = lang === "ko" ? item.school_metrics : item.school_metrics_en;
+              const dMetrics = lang === "ko" ? item.dining_metrics : item.dining_metrics_en;
+              const hMetrics = lang === "ko" ? item.hospital_metrics : item.hospital_metrics_en;
+              const summary = lang === "ko" ? item.ai_summary : item.ai_summary_en;
+              const badgeText = lang === "ko" ? item.score_or_grade : item.score_or_grade_en;
+              const isFav = favorites.includes(item.id);
+              return h(
+                "div",
+                {
+                  key: `${item.id}-${idx}`,
+                  onClick: () => setSelectedItem(item),
+                  className:
+                    "bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/80 shadow-sm hover:shadow-md transition cursor-pointer flex justify-between items-start gap-3",
+                },
+                h(
+                  "div",
+                  { className: "space-y-1 min-w-0" },
+                  h(
+                    "div",
+                    { className: "flex items-center gap-1.5 text-xs text-gray-500" },
+                    h("span", { className: "font-medium text-emerald-700" }, getCategoryLabel(item.category, item.category_label)),
+                    h("span", null, "·"),
+                    h("span", null, lang === "ko" ? item.city_ko : item.city),
+                    h("span", null, "·"),
+                    h("span", null, item.county)
+                  ),
+                  h("h2", { className: "text-lg font-bold text-gray-900" }, lang === "ko" ? item.ko_name : item.en_name),
+                  h("p", { className: "text-xs text-gray-400" }, lang === "ko" ? item.en_name : item.ko_name),
+                  metrics &&
+                    h(
+                      "p",
+                      { className: "text-xs font-medium text-blue-700 bg-blue-50/70 inline-block px-2 py-0.5 rounded-md mt-1" },
+                      `🏫 ${metrics.cluster}`
+                    ),
+                  dMetrics &&
+                    h(
+                      "p",
+                      { className: "text-xs font-medium text-emerald-800 bg-emerald-50/80 inline-block px-2 py-0.5 rounded-md mt-1" },
+                      `📋 ${dMetrics.history}`
+                    ),
+                  hMetrics &&
+                    h(
+                      "p",
+                      { className: "text-xs font-medium text-purple-800 bg-purple-50/80 inline-block px-2 py-0.5 rounded-md mt-1" },
+                      `🚨 ${hMetrics.emergency}`
+                    ),
+                  h(
+                    "p",
+                    { className: "text-sm text-gray-700 pt-1 line-clamp-2" },
+                    summary.one_line
+                  ),
+                  h(
+                    "p",
+                    { className: "text-[11px] text-gray-400 pt-1" },
+                    lang === "ko"
+                      ? `업데이트 ${item.updated_date} · 눌러서 자세히 보기`
+                      : `Updated ${item.updated_date} · Click for details`
+                  )
+                ),
+                h(
+                  "div",
+                  { className: "flex flex-col items-end gap-2 shrink-0" },
+                  h(
+                    "span",
+                    { className: `px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(item.status_color)}` },
+                    badgeText
+                  ),
+                  h(
+                    "button",
+                    {
+                      onClick: (e) => toggleFavorite(e, item.id),
+                      "aria-label": "Toggle favorite",
+                      className: `w-8 h-8 rounded-full border flex items-center justify-center text-base transition ${
+                        isFav
+                          ? "bg-amber-50 border-amber-300 text-amber-500"
+                          : "bg-gray-50 border-gray-200 text-gray-300 hover:text-amber-400"
+                      }`,
+                    },
+                    isFav ? "★" : "☆"
+                  )
+                )
+              );
+            })
+          ),
       visibleCount < filteredItems.length &&
         h(
           "div",
@@ -718,6 +949,7 @@ export default function Home() {
         const hm = lang === "ko" ? selectedItem.hospital_metrics : selectedItem.hospital_metrics_en;
         const s = lang === "ko" ? selectedItem.ai_summary : selectedItem.ai_summary_en;
         const bText = lang === "ko" ? selectedItem.score_or_grade : selectedItem.score_or_grade_en;
+        const isModalFav = favorites.includes(selectedItem.id);
         return h(
           "div",
           {
@@ -747,9 +979,25 @@ export default function Home() {
                 h("p", { className: "text-xs text-gray-500 mt-0.5" }, selectedItem.address)
               ),
               h(
-                "span",
-                { className: `px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(selectedItem.status_color)}` },
-                bText
+                "div",
+                { className: "flex items-center gap-1.5 shrink-0" },
+                h(
+                  "span",
+                  { className: `px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(selectedItem.status_color)}` },
+                  bText
+                ),
+                h(
+                  "button",
+                  {
+                    onClick: (e) => toggleFavorite(e, selectedItem.id),
+                    className: `w-8 h-8 rounded-full border flex items-center justify-center text-base transition ${
+                      isModalFav
+                        ? "bg-amber-50 border-amber-300 text-amber-500"
+                        : "bg-gray-50 border-gray-200 text-gray-400 hover:text-amber-500"
+                    }`,
+                  },
+                  isModalFav ? "★" : "☆"
+                )
               )
             ),
             m &&
@@ -810,7 +1058,7 @@ export default function Home() {
                   h("p", { className: "font-bold text-gray-800" }, dm.repeat)
                 )
               ),
-            hm &&
+              hm &&
               h(
                 "div",
                 { className: "grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-purple-50/60 border border-purple-100 rounded-xl p-3.5 text-xs" },
@@ -853,19 +1101,35 @@ export default function Home() {
             ),
             h(
               "div",
-              { className: "flex flex-wrap justify-between items-center gap-2 pt-1" },
+              { className: "flex flex-wrap justify-between items-center gap-1.5 pt-1" },
               h(
                 "div",
-                { className: "flex flex-wrap items-center gap-2" },
+                { className: "flex flex-wrap items-center gap-1.5" },
                 h(
                   "a",
                   {
                     href: ["https://www" + ".google.com", "maps", "search", "?api=1&query=" + encodeURIComponent(selectedItem.address)].join("/"),
                     target: "_blank",
                     rel: "noopener noreferrer",
-                    className: "px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800",
+                    className: "px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap",
                   },
-                  lang === "ko" ? "📍 구글 지도 길찾기" : "📍 Google Maps"
+                  lang === "ko" ? "📍 구글 맵" : "📍 Maps"
+                ),
+                h(
+                  "button",
+                  {
+                    onClick: () => handleCopyAddress(selectedItem.address),
+                    className: "px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
+                  },
+                  lang === "ko" ? "📋 주소 복사" : "📋 Address"
+                ),
+                h(
+                  "button",
+                  {
+                    onClick: () => handleShareItem(selectedItem),
+                    className: "px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
+                  },
+                  lang === "ko" ? "🔗 공유" : "🔗 Share"
                 ),
                 selectedItem.category === "restaurant" &&
                   h(
@@ -877,16 +1141,16 @@ export default function Home() {
                           : ["https://dph" + ".georgia.gov", "environmental-health", "environmental-health-inspections"].join("/"),
                       target: "_blank",
                       rel: "noopener noreferrer",
-                      className: "px-3.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200",
+                      className: "px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
                     },
-                    lang === "ko" ? "🏛️ 보건국 공식 조회" : "🏛️ Official Health Report"
+                    lang === "ko" ? "🏛️ 보건국 조회" : "🏛️ Health Report"
                   )
               ),
               h(
                 "button",
                 {
                   onClick: () => setSelectedItem(null),
-                  className: "px-4 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800",
+                  className: "px-3 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800 whitespace-nowrap",
                 },
                 lang === "ko" ? "닫기" : "Close"
               )
@@ -896,4 +1160,3 @@ export default function Home() {
       })()
   );
 }
-
