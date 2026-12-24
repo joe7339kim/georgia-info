@@ -19,8 +19,19 @@ export default function Home() {
   const [selectedItem, setSelectedItem] = useState(null);
   const [favorites, setFavorites] = useState([]);
   const [onlyFavorites, setOnlyFavorites] = useState(false);
+  const [onlyScored, setOnlyScored] = useState(false);
   const [copiedToast, setCopiedToast] = useState("");
   const filterBarRef = useRef(null);
+  const [showScoreTip, setShowScoreTip] = useState(false);
+  const scoreTipTimerRef = useRef(null);
+
+  const triggerScoreTip = () => {
+    setShowScoreTip(true);
+    if (scoreTipTimerRef.current) clearTimeout(scoreTipTimerRef.current);
+    scoreTipTimerRef.current = setTimeout(() => {
+      setShowScoreTip(false);
+    }, 2000);
+  };  
 
   useEffect(() => {
     try {
@@ -30,21 +41,23 @@ export default function Home() {
 
     const handleScroll = () => setShowTopBtn(window.scrollY > 300);
     const handleClickOutside = (e) => {
-      if (filterBarRef.current && !filterBarRef.current.contains(e.target)) {
+      if (!e.target.closest("[data-dropdown-zone]")) {
         setOpenDropdown(null);
       }
     };
     window.addEventListener("scroll", handleScroll);
     document.addEventListener("mousedown", handleClickOutside);
+    document.addEventListener("touchstart", handleClickOutside);
     return () => {
       window.removeEventListener("scroll", handleScroll);
       document.removeEventListener("mousedown", handleClickOutside);
+      document.removeEventListener("touchstart", handleClickOutside);
     };
   }, []);
 
   useEffect(() => {
     setVisibleCount(10);
-  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, onlyFavorites]);
+  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, onlyFavorites, onlyScored]);
 
   const showToast = (msg) => {
     setCopiedToast(msg);
@@ -66,6 +79,13 @@ export default function Home() {
       );
       return next;
     });
+  };
+
+  const handleCopyAddress = (address) => {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(address);
+      showToast(lang === "ko" ? "📋 주소가 복사되었습니다." : "📋 Address copied.");
+    }
   };
 
   const handleShareItem = async (item) => {
@@ -178,6 +198,7 @@ export default function Home() {
       const next = prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id];
       if (!next.includes("hospital")) setSelectedSpecialties([]);
       if (!next.includes("school")) setSelectedSchoolLevels(["high"]);
+      if (next.length > 0 && !next.includes("restaurant")) setOnlyScored(false);
       return next;
     });
   };
@@ -207,7 +228,9 @@ export default function Home() {
     setSelectedSchoolLevels(["high"]);
     setSearchQuery("");
     setOnlyFavorites(false);
+    setOnlyScored(false);
   };
+
   const matchSchoolLevel = (item, levelIds) => {
     if (levelIds.length === 0) return true;
     const text = `${item.en_name} ${item.ko_name}`.toLowerCase();
@@ -247,9 +270,17 @@ export default function Home() {
     });
   };
 
+  const extractNumericScore = (item) => {
+    const match = String(item.score_or_grade || "").match(/(\d{2,3})/);
+    return match ? parseInt(match[1], 10) : null;
+  };
+
   const filteredItems = useMemo(() => {
     const list = rawData.filter((item) => {
       if (onlyFavorites && !favorites.includes(item.id)) return false;
+      if (onlyScored && (item.category !== "restaurant" || extractNumericScore(item) === null)) {
+        return false;
+      }
       const matchCat =
         selectedCategories.length === 0 || selectedCategories.includes(item.category);
       const matchCity =
@@ -271,12 +302,20 @@ export default function Home() {
     });
 
     return [...list].sort((a, b) => {
+      if (sortBy === "score_desc" || sortBy === "score_asc") {
+        const sa = extractNumericScore(a);
+        const sb = extractNumericScore(b);
+        if (sa === null && sb === null) return b.updated_date.localeCompare(a.updated_date);
+        if (sa === null) return 1;
+        if (sb === null) return -1;
+        return sortBy === "score_desc" ? sb - sa : sa - sb;
+      }
       if (sortBy === "recent") return b.updated_date.localeCompare(a.updated_date);
       const nameA = lang === "ko" ? a.ko_name : a.en_name;
       const nameB = lang === "ko" ? b.ko_name : b.en_name;
       return nameA.localeCompare(nameB);
     });
-  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, lang, onlyFavorites, favorites]);
+  }, [selectedCategories, selectedCities, selectedSpecialties, selectedSchoolLevels, searchQuery, sortBy, lang, onlyFavorites, onlyScored, favorites]);
 
   const visibleItems = filteredItems.slice(0, visibleCount);
 
@@ -304,13 +343,21 @@ export default function Home() {
 
   const cities = [
     { id: "Duluth", ko: "둘루스", en: "Duluth" },
-    { id: "Johns Creek", ko: "존스크릭", en: "Johns Creek" },
     { id: "Suwanee", ko: "스와니", en: "Suwanee" },
-    { id: "Sugar Hill", ko: "슈가힐", en: "Sugar Hill" },
+    { id: "Johns Creek", ko: "존스크릭", en: "Johns Creek" },
     { id: "Buford", ko: "뷰포드", en: "Buford" },
-    { id: "Braselton", ko: "브래즐턴", en: "Braselton" },
-    { id: "Cumming", ko: "커밍", en: "Cumming" },
+    { id: "Lawrenceville", ko: "로렌스빌", en: "Lawrenceville" },
+    { id: "Norcross", ko: "노크로스", en: "Norcross" },
+    { id: "Doraville", ko: "도라빌", en: "Doraville" },
+    { id: "Chamblee", ko: "챔블리", en: "Chamblee" },
     { id: "Alpharetta", ko: "알파레타", en: "Alpharetta" },
+    { id: "Cumming", ko: "커밍", en: "Cumming" },
+    { id: "Sugar Hill", ko: "슈가힐", en: "Sugar Hill" },
+    { id: "Braselton", ko: "브래즐턴", en: "Braselton" },
+    { id: "Dunwoody", ko: "던우디", en: "Dunwoody" },
+    { id: "Lilburn", ko: "릴번", en: "Lilburn" },
+    { id: "Snellville", ko: "스넬빌", en: "Snellville" },
+    { id: "Atlanta", ko: "애틀랜타", en: "Atlanta" },
   ];
 
   const specialties = [
@@ -340,6 +387,11 @@ export default function Home() {
     return h(
       "div",
       { className: "min-h-screen bg-[#F9F8F4] text-gray-900 pb-20" },
+      openDropdown &&
+      h("div", {
+        onClick: () => setOpenDropdown(null),
+        className: "fixed inset-0 z-20 bg-transparent",
+      }),
       copiedToast &&
         h(
           "div",
@@ -438,7 +490,7 @@ export default function Home() {
               { className: "flex items-center gap-2 shrink-0" },
               h(
                 "div",
-                { className: "relative" },
+                { className: "relative", "data-dropdown-zone": "true" },
                 h(
                   "button",
                   {
@@ -500,7 +552,7 @@ export default function Home() {
               ),
               h(
                 "div",
-                { className: "relative" },
+                { className: "relative", "data-dropdown-zone": "true" },
                 h(
                   "button",
                   {
@@ -560,7 +612,7 @@ export default function Home() {
               showMedicalBar &&
               h(
                 "div",
-                { className: "relative" },
+                { className: "relative", "data-dropdown-zone": "true" },
                 h(
                   "button",
                   {
@@ -620,7 +672,7 @@ export default function Home() {
             showSchoolBar &&
               h(
                 "div",
-                { className: "relative" },
+                { className: "relative", "data-dropdown-zone": "true" },
                 h(
                   "button",
                   {
@@ -753,37 +805,141 @@ export default function Home() {
       { className: "max-w-3xl mx-auto px-4" },
       h(
         "div",
-        { className: "flex justify-between items-center mb-3 gap-2" },
+        { className: "flex items-center justify-between mb-3 gap-2" },
         h(
           "div",
-          { className: "flex items-center gap-2.5" },
+          { className: "flex items-center gap-1.5 min-w-0" },
           h(
             "p",
-            { className: "text-xs text-gray-500" },
-            lang === "ko" ? `총 ${filteredItems.length}곳` : `${filteredItems.length} results`
+            { className: "text-xs text-gray-500 whitespace-nowrap" },
+            lang === "ko" ? `총 ${filteredItems.length}곳` : `${filteredItems.length}`
           ),
           h(
             "button",
             {
               onClick: () => setOnlyFavorites((prev) => !prev),
-              className: `px-2.5 py-1 rounded-full text-xs font-semibold border transition flex items-center gap-1 ${
+              className: `px-2 py-1 rounded-full text-xs font-semibold border transition flex items-center gap-1 whitespace-nowrap ${
                 onlyFavorites
                   ? "bg-amber-500 text-white border-amber-500 shadow-sm"
                   : "bg-white text-gray-700 border-gray-200 hover:bg-amber-50"
               }`,
             },
             h("span", { className: onlyFavorites ? "text-white" : "text-amber-500" }, "★"),
-            lang === "ko" ? `찜한 목록 (${favorites.length})` : `Saved (${favorites.length})`
-          )
+            lang === "ko" ? `찜 (${favorites.length})` : `Saved (${favorites.length})`
+          ),
+          (selectedCategories.length === 0 || selectedCategories.includes("restaurant")) &&
+            h(
+              "div",
+              { className: "relative inline-flex" },
+              h(
+                "button",
+                {
+                  onClick: () => setOnlyScored((prev) => !prev),
+                  onMouseEnter: triggerScoreTip,
+                  onMouseLeave: () => setShowScoreTip(false),
+                  className: `px-2 py-1 rounded-full text-xs font-semibold border transition whitespace-nowrap ${
+                    onlyScored
+                      ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
+                      : "bg-white text-gray-700 border-gray-200 hover:bg-emerald-50"
+                  }`,
+              },
+              lang === "ko"
+                ? [
+                    h("span", { key: "m", className: "sm:hidden" }, "✅ 점수 공개만"),
+                    h("span", { key: "d", className: "hidden sm:inline" }, "✅ 위생점수 공개만"),
+                  ]
+                : [
+                    h("span", { key: "m", className: "sm:hidden" }, "✅ With Score"),
+                    h("span", { key: "d", className: "hidden sm:inline" }, "✅ Scored Dining Only"),
+                  ]
+            ),
+            showScoreTip &&
+              h(
+                "div",
+                {
+                  className:
+                    "absolute left-1/2 -translate-x-1/2 bottom-full mb-1.5 px-2.5 py-1.5 rounded-lg bg-gray-900/95 text-white text-[11px] font-medium whitespace-nowrap shadow-md pointer-events-none z-50",
+                },
+                lang === "ko"
+                  ? "보건국 위생점수가 공개된 식당만 표시합니다"
+                  : "Shows only restaurants with published health scores"
+              )
+            )
         ),
+        // 모바일 전용: 정렬 드롭다운 (sm:hidden)
         h(
           "div",
-          { className: "flex items-center gap-1.5 text-xs" },
+          { className: "relative sm:hidden shrink-0", "data-dropdown-zone": "true" },
+          h(
+            "button",
+            {
+              onClick: (e) => {
+                e.stopPropagation();
+                setOpenDropdown(openDropdown === "sort" ? null : "sort");
+              },
+              className:
+                "px-2.5 py-1 rounded-lg bg-white border border-gray-200 shadow-sm text-xs font-semibold text-gray-800 flex items-center gap-1 whitespace-nowrap",
+            },
+            lang === "ko" ? "정렬: " : "Sort: ",
+            sortBy === "recent"
+              ? lang === "ko" ? "최신순" : "Recent"
+              : sortBy === "name"
+              ? lang === "ko" ? "이름순" : "Name"
+              : sortBy === "score_desc"
+              ? lang === "ko" ? "점수 높은순" : "Score High"
+              : lang === "ko" ? "점수 낮은순" : "Score Low",
+            h("span", { className: "text-[9px] text-gray-500" }, "▼")
+          ),
+          openDropdown === "sort" &&
+            h(
+              "div",
+              {
+                onClick: (e) => e.stopPropagation(),
+                className:
+                  "absolute right-0 mt-1.5 w-36 bg-white rounded-xl shadow-lg border border-gray-200 py-1 z-50",
+              },
+              [
+                { id: "recent", ko: "최신순", en: "Recent" },
+                { id: "name", ko: "이름순", en: "Name" },
+                ...(selectedCategories.length === 0 || selectedCategories.includes("restaurant")
+                  ? [
+                      { id: "score_desc", ko: "점수 높은순 ↓", en: "Score High ↓" },
+                      { id: "score_asc", ko: "점수 낮은순 ↑", en: "Score Low ↑" },
+                    ]
+                  : []),
+                ].map((opt) =>
+                  h(
+                    "button",
+                    {
+                      key: opt.id,
+                      onMouseDown: (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        setSortBy(opt.id);
+                        setOpenDropdown(null);
+                      },
+                      className:
+                        "w-full px-3 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50",
+                    },
+                    h(
+                      "span",
+                      { className: sortBy === opt.id ? "font-bold text-gray-900" : "text-gray-700" },
+                      lang === "ko" ? opt.ko : opt.en
+                    ),
+                    sortBy === opt.id && h("span", { className: "text-emerald-600 font-bold" }, "✓")
+                  )
+                )  
+            )
+        ),
+        // PC/태블릿 전용: 기존 가로 정렬 버튼 (hidden sm:flex)
+        h(
+          "div",
+          { className: "hidden sm:flex items-center gap-1 text-xs shrink-0" },
           h(
             "button",
             {
               onClick: () => setSortBy("recent"),
-              className: `px-2.5 py-1 rounded-lg transition ${
+              className: `px-2 py-1 rounded-lg transition ${
                 sortBy === "recent" ? "bg-gray-200 font-bold text-gray-900" : "text-gray-500"
               }`,
             },
@@ -793,12 +949,27 @@ export default function Home() {
             "button",
             {
               onClick: () => setSortBy("name"),
-              className: `px-2.5 py-1 rounded-lg transition ${
+              className: `px-2 py-1 rounded-lg transition ${
                 sortBy === "name" ? "bg-gray-200 font-bold text-gray-900" : "text-gray-500"
               }`,
             },
             lang === "ko" ? "이름순" : "Name"
-          )
+          ),
+          (selectedCategories.length === 0 || selectedCategories.includes("restaurant")) &&
+            h(
+              "button",
+              {
+                onClick: () => setSortBy(sortBy === "score_desc" ? "score_asc" : "score_desc"),
+                className: `px-2 py-1 rounded-lg transition ${
+                  sortBy === "score_desc" || sortBy === "score_asc"
+                    ? "bg-emerald-100 font-bold text-emerald-900"
+                    : "text-gray-500 hover:text-gray-800"
+                }`,
+              },
+              sortBy === "score_asc"
+                ? lang === "ko" ? "점수 낮은순 ↑" : "Score Low ↑"
+                : lang === "ko" ? "점수 높은순 ↓" : "Score High ↓"
+            )
         )
       ),
       filteredItems.length === 0
