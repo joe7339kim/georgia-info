@@ -42,7 +42,7 @@ export default function Image() {
               letterSpacing: "1px",
             }}
           >
-            GWINNETT · FULTON · FORSYTH · DEKALB
+            GWINNETT · FULTON · FORSYTH
           </div>
         </div>
 

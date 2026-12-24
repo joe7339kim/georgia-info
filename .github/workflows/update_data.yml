@@ -34,6 +34,7 @@ jobs:
           python parse_pasted_directory.py
           python merge_reference_to_app.py
           xvfb-run -a python fetch_dph_playwright.py
+          python clean_and_dedupe_data.py
 
       - name: 5. 변경된 데이터 자동 커밋 및 푸시
         run: |

@@ -6840,44 +6840,6 @@
     }
   },
   {
-    "id": "clinic-suwanee-drdanielchodmd",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "Dr. Daniel Cho, D.M.D.",
-    "ko_name": "다정하고 친숙한 환경으로 아이들을 편안하게~",
-    "address": "3495 Peachtree Pkwy Ste 115, Suwanee, GA 30024",
-    "score_or_grade": "한인전문의 / 한국어",
-    "score_or_grade_en": "Korean MD / Bilingual",
-    "status_color": "purple",
-    "updated_date": "2026-12-24",
-    "raw_details": "Dentistry & Orthodontics, Korean-speaking clinic in Suwanee, Gwinnett County. Phone: 678-400-7567",
-    "hospital_metrics": {
-      "emergency": "예약·외래 진료 (678-400-7567)",
-      "specialties": "치과 · 교정치과",
-      "korean_support": "한국어 원장 직접 진료 · 한국어 데스크",
-      "rating_insurance": "스와니 생활권 · 주요 사보험(PPO) 문의"
-    },
-    "hospital_metrics_en": {
-      "emergency": "Outpatient / Appt (678-400-7567)",
-      "specialties": "Dentistry & Orthodontics",
-      "korean_support": "Bilingual Korean-Speaking Doctor & Staff",
-      "rating_insurance": "Suwanee Area · Major PPO Plans Accepted"
-    },
-    "ai_summary": {
-      "one_line": "스와니 지역에서 한국어로 편안하게 진료받을 수 있는 치과 · 교정 · 임플란트 전문 클리닉입니다.",
-      "detailed_report": "• 진료 과목: 치과 · 교정 · 임플란트 (Dentistry & Orthodontics)\n• 연락처: 678-400-7567\n• 위치: 3495 Peachtree Pkwy Ste 115, Suwanee, GA 30024\n• 언어 지원: 한국어 접수 및 의사 직접 한국어 상담 가능",
-      "tip": "초진 방문 시 보유하신 미국 건강보험 카드(Insurance Card)와 신분증을 지참하시고 전화로 보험 적용 여부를 미리 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Bilingual Dentistry & Orthodontics clinic serving the Korean-American community in Suwanee.",
-      "detailed_report": "• Specialty: Dentistry & Orthodontics\n• Phone: 678-400-7567\n• Address: 3495 Peachtree Pkwy Ste 115, Suwanee, GA 30024\n• Language: Full Korean and English medical consultation available",
-      "tip": "Call ahead with your insurance card details to verify in-network coverage before your first visit."
-    }
-  },
-  {
     "id": "clinic-suwanee-drjuliechangdmd",
     "category": "hospital",
     "category_label": "병원·의료",
@@ -22760,43 +22722,6 @@
     }
   },
   {
-    "id": "rest-duluth-seorabeolkoreanrestaurant",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Seo Ra Beol Korean Restaurant",
-    "ko_name": "서라벌",
-    "address": "3040 Steve Reynolds Blvd, Duluth, GA 30096",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
-    "status_color": "green",
-    "updated_date": "September 11, 2026",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "보건국 공식 리포트 기준 (세부내역 하단 참조)",
-      "cos": "귀넷 보건국(GNR Health) 공식 검증",
-      "repeat": "자동 발굴·주간 업데이트 연동"
-    },
-    "dining_metrics_en": {
-      "history": "Routine · Latest 80 (B)",
-      "deduction": "Per GNR Health report (see details below)",
-      "cos": "GNR Public Health Verified",
-      "repeat": "Auto-discovered & synced"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 주요 업소입니다. 하단 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
-      "detailed_report": "• 업소명: 서라벌 한식당 (Seo Ra Beol Korean Restaurant)\n• 위치: 3040 Steve Reynolds Blvd, Duluth, GA 30096\n• 관할 보건국: Gwinnett, Newton & Rockdale Health (Gwinnett County)",
-      "tip": "방문 전 하단 '보건국 공식 조회' 버튼을 누르면 최신 위생점수와 감점 내역을 바로 확인할 수 있습니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Popular Korean dining in Duluth (Gwinnett County). Click Official Health Report below for the latest score.",
-      "detailed_report": "• Name: Seo Ra Beol Korean Restaurant (서라벌 한식당)\n• Address: 3040 Steve Reynolds Blvd, Duluth, GA 30096\n• Jurisdiction: GNR Health (Gwinnett County)",
-      "tip": "Click 'Official Health Report' below to check the latest inspection score and details."
-    }
-  },
-  {
     "id": "rest-duluth-jangdokdae",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -24684,43 +24609,6 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-7",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Atlanta",
-    "city_ko": "애틀랜타",
-    "county": "Fulton",
-    "en_name": "GA",
-    "ko_name": "GA",
-    "address": "236 Johns Ferry Rd. #200 Atlanta GA 30328",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "애틀랜타(Fulton) 소재 한인 의료기관 · 내과 · 가정의학",
-      "detailed_report": "• 의료기관명: GA\n• 진료 분야: 내과 · 가정의학\n• 주소: 236 Johns Ferry Rd. #200 Atlanta GA 30328",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Atlanta (Fulton County) · 내과 · 가정의학",
-      "detailed_report": "• Clinic: GA\n• Specialty: 내과 · 가정의학\n• Address: 236 Johns Ferry Rd. #200 Atlanta GA 30328",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
     "id": "ref-hospital-buford-8",
     "category": "hospital",
     "category_label": "병원·의료",
@@ -25235,80 +25123,6 @@
     "ai_summary_en": {
       "one_line": "Korean medical clinic in Duluth (Gwinnett County) · 내과 · 가정의학",
       "detailed_report": "• Clinic: 김조명 내과\n• Specialty: 내과 · 가정의학\n• Address: 3775 venture Dr. Suite H 101 Bldg H Duluth GA 30096",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-buford-24",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "100세 시대를 함께 열어갑니다",
-    "ko_name": "100세 시대를 함께 열어갑니다",
-    "address": "6185 Buford Hwy. Bldg. G Norcross GA 30071",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 내과 · 가정의학",
-      "detailed_report": "• 의료기관명: 100세 시대를 함께 열어갑니다\n• 진료 분야: 내과 · 가정의학\n• 주소: 6185 Buford Hwy. Bldg. G Norcross GA 30071",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 내과 · 가정의학",
-      "detailed_report": "• Clinic: 100세 시대를 함께 열어갑니다\n• Specialty: 내과 · 가정의학\n• Address: 6185 Buford Hwy. Bldg. G Norcross GA 30071",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-suwanee-26",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "healing one at a time",
-    "ko_name": "healing one at a time",
-    "address": "1120 Peachtree Industrial Blvd. Suit 207 Suwanee GA 30024",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 의료기관 · 내과 · 가정의학",
-      "detailed_report": "• 의료기관명: healing one at a time\n• 진료 분야: 내과 · 가정의학\n• 주소: 1120 Peachtree Industrial Blvd. Suit 207 Suwanee GA 30024",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Suwanee (Gwinnett County) · 내과 · 가정의학",
-      "detailed_report": "• Clinic: healing one at a time\n• Specialty: 내과 · 가정의학\n• Address: 1120 Peachtree Industrial Blvd. Suit 207 Suwanee GA 30024",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
@@ -26382,43 +26196,6 @@
     "ai_summary_en": {
       "one_line": "Korean medical clinic in Braselton (Gwinnett County) · 안과 · 검안과",
       "detailed_report": "• Clinic: 아이비전 안과\n• Specialty: 안과 · 검안과\n• Address: 3511 Braselton HWY #G200 Dacula GA 30019",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-buford-62",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "201 ROSA LN. FLORENCE AL 35630",
-    "ko_name": "201 ROSA LN. FLORENCE AL 35630",
-    "address": "5825 Buford Hwy. #100 Norcross GA 30071",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "안과 · 검안과",
-      "specialties": "안과 · 검안과",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "안과 · 검안과",
-      "specialties": "안과 · 검안과",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 안과 · 검안과",
-      "detailed_report": "• 의료기관명: 201 ROSA LN. FLORENCE AL 35630\n• 진료 분야: 안과 · 검안과\n• 주소: 5825 Buford Hwy. #100 Norcross GA 30071",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 안과 · 검안과",
-      "detailed_report": "• Clinic: 201 ROSA LN. FLORENCE AL 35630\n• Specialty: 안과 · 검안과\n• Address: 5825 Buford Hwy. #100 Norcross GA 30071",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
@@ -35932,43 +35709,6 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-377",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "충만치킨(둘루스)",
-    "ko_name": "충만치킨(둘루스)",
-    "address": "2180 Pleasant Hill Rd. #B18 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "치킨 · 펍 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "치킨 · 펍 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 충만치킨(둘루스)\n• 업종: 치킨 · 펍\n• 주소: 2180 Pleasant Hill Rd. #B18 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Name: 충만치킨(둘루스)\n• Category: 치킨 · 펍\n• Address: 2180 Pleasant Hill Rd. #B18 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-duluth-379",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -37704,43 +37444,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: 곰 샤브샤브(스와니)\n• Category: 한식 · 고기구이\n• Address: 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-buford-432",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "748 E Chatham St Cary NC 27511",
-    "ko_name": "748 E Chatham St Cary NC 27511",
-    "address": "5805 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 748 E Chatham St Cary NC 27511\n• 업종: 한식 · 고기구이\n• 주소: 5805 Buford Hwy. Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 748 E Chatham St Cary NC 27511\n• Category: 한식 · 고기구이\n• Address: 5805 Buford Hwy. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
