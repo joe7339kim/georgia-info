@@ -1,8 +1,8 @@
 import json
+import os
 import re
 from playwright.sync_api import sync_playwright
-import os
-# 수정 전: SAMPLE_PATH = r"C:\JOE\georgia-info\sample_data.json"
+
 SAMPLE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "sample_data.json")
 
 KO_TO_EN_HINTS = {
@@ -50,7 +50,6 @@ KO_TO_EN_HINTS = {
     "삼겹살": "BBQ", "막창": "Makchang", "곱창": "Gopchang", "치킨": "Chicken"
 }
 
-# 한글 음절 -> 로마자 음차 자동 변환기 (사전에 없는 상호명 대비)
 CHO = ["g","kk","n","d","tt","r","m","b","pp","s","ss","","j","jj","ch","k","t","p","h"]
 JUNG = ["a","ae","ya","yae","eo","e","yeo","ye","o","wa","wae","oe","yo","u","wo","we","wi","yu","eu","ui","i"]
 JONG = ["","k","k","k","n","n","n","t","l","l","l","l","l","l","l","l","m","p","p","t","t","ng","t","t","k","t","p","h"]
@@ -72,7 +71,6 @@ def romanize_korean(text):
 def get_search_terms(item):
     en = item.get("en_name", "")
     ko = item.get("ko_name", "")
-    # 괄호 안 지역명 제거 (예: "장수장 (스와니)" -> "장수장")
     ko_clean = re.sub(r"\(.*?\)", "", ko).strip()
     terms = []
 
@@ -84,34 +82,32 @@ def get_search_terms(item):
         if k in ko_clean and v not in terms:
             terms.append(v)
 
-    # 사전에 매칭되지 않은 경우 첫 단어 로마자 음차 자동 생성 추가
     if not terms and ko_clean:
         first_word = ko_clean.split()[0]
         rom = romanize_korean(first_word)
         if len(rom) >= 3:
             terms.append(rom.capitalize())
 
-    return terms[:2]  # 업소당 최대 2개 핵심 키워드만 조회해 속도 최적화
+    return terms[:2]
 
 def main():
     with open(SAMPLE_PATH, "r", encoding="utf-8") as f:
         data = json.load(f)
 
+    # 기존 점수 보유 식당 포함 전체 식당을 매주 최신 점수로 재갱신
     targets = [
         item for item in data
         if item.get("category") == "restaurant"
-        and not any(c.isdigit() for c in str(item.get("score_or_grade", "")))
     ]
-    print(f"🔍 점수 미등록 식당 {len(targets)}곳 조지아 보건부(GA DPH) 실시간 조회 시작...")
+    print(f"🔍 전체 식당 {len(targets)}곳 조지아 보건부(GA DPH) 최신 위생점수 갱신 시작...")
 
     updated = 0
     with sync_playwright() as p:
         is_ci = os.environ.get("GITHUB_ACTIONS") == "true"
-        browser = p.chromium.launch(headless=is_ci)
+        browser = p.chromium.launch(headless=False)
         context = browser.new_context(ignore_https_errors=True)
         page = context.new_page()
 
-        # 조지아주 보건부 공식 포털 1회 접속
         url = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
         page.goto(url, timeout=30000, wait_until="networkidle")
         page.wait_for_timeout(1500)
@@ -122,9 +118,9 @@ def main():
             if not terms:
                 continue
 
+            matched_in_turn = False
             for term in terms:
                 try:
-                    # 스크린샷에 확인된 정확한 검색창('Name or zip code of establishment') 선택
                     search_input = page.get_by_placeholder("Name or zip code of establishment")
                     search_input.fill("")
                     search_input.fill(term)
@@ -132,11 +128,10 @@ def main():
                     page.wait_for_timeout(2000)
 
                     body_text = page.inner_text("body")
-                    # 결과 카드 블록별로 분리하여 해당 도시(city)와 일치하는 식당의 점수만 추출
                     blocks = body_text.split("Last Inspection Score:")
                     for b_idx in range(len(blocks) - 1):
-                        header_part = blocks[b_idx][-300:]  # 점수 바로 위 상호명 및 주소 영역
-                        score_part = blocks[b_idx + 1][:120]  # 점수 및 검사일 영역
+                        header_part = blocks[b_idx][-300:]
+                        score_part = blocks[b_idx + 1][:120]
 
                         if city.lower() in header_part.lower():
                             m_score = re.search(r"^\s*(\d{2,3})", score_part)
@@ -155,9 +150,10 @@ def main():
                                         item["dining_metrics"]["history"] = f"최근 위생검사 {score}점 ({grade}등급)"
                                         item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} (Grade {grade})"
                                     updated += 1
+                                    matched_in_turn = True
                                     print(f"[{idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {score}점 ({grade}등급) [{insp_date}]")
                                     break
-                    if any(c.isdigit() for c in str(item.get("score_or_grade", ""))):
+                    if matched_in_turn:
                         break
                 except Exception as e:
                     if idx == 1:
@@ -168,7 +164,7 @@ def main():
     with open(SAMPLE_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
-    print(f"\n🎉 완료! 총 {updated}곳의 실제 보건국 위생점수가 추가로 반영되었습니다.")
+    print(f"\n🎉 완료! 총 {updated}곳의 최신 보건국 위생점수가 갱신되었습니다.")
 
 if __name__ == "__main__":
     main()

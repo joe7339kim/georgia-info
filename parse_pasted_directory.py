@@ -2,7 +2,7 @@ import csv
 import os
 import re
 
-BASE_DIR = r"C:\JOE\georgia-info"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_TXT_DIR = os.path.join(BASE_DIR, "raw_data", "raw_paste_txt")
 OUT_CSV = os.path.join(BASE_DIR, "raw_data", "korean_reference.csv")
 

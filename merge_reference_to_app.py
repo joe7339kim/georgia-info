@@ -3,7 +3,8 @@ import json
 import os
 import re
 
-BASE_DIR = r"C:\JOE\georgia-info"
+# 수정 전: BASE_DIR = r"C:\JOE\georgia-info"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 REF_CSV = os.path.join(BASE_DIR, "raw_data", "korean_reference.csv")
 SAMPLE_PATH = os.path.join(BASE_DIR, "sample_data.json")
 
