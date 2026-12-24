@@ -1101,10 +1101,10 @@ export default function Home() {
             ),
             h(
               "div",
-              { className: "flex flex-wrap justify-between items-center gap-1.5 pt-1" },
+              { className: "flex items-center justify-between gap-1.5 pt-1" },
               h(
                 "div",
-                { className: "flex flex-wrap items-center gap-1.5" },
+                { className: "flex items-center gap-1.5 min-w-0" },
                 h(
                   "a",
                   {
@@ -1119,7 +1119,7 @@ export default function Home() {
                   "button",
                   {
                     onClick: () => handleCopyAddress(selectedItem.address),
-                    className: "px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
+                    className: "hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
                   },
                   lang === "ko" ? "📋 주소 복사" : "📋 Address"
                 ),
@@ -1132,29 +1132,36 @@ export default function Home() {
                   lang === "ko" ? "🔗 공유" : "🔗 Share"
                 ),
                 selectedItem.category === "restaurant" &&
-                  h(
-                    "a",
-                    {
-                      href:
-                        selectedItem.county === "Gwinnett"
-                          ? ["https://inspections" + ".myhealthdepartment.com", "gwinnett"].join("/")
-                          : ["https://dph" + ".georgia.gov", "environmental-health", "environmental-health-inspections"].join("/"),
-                      target: "_blank",
-                      rel: "noopener noreferrer",
-                      className: "px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap",
-                    },
-                    lang === "ko" ? "🏛️ 보건국 조회" : "🏛️ Health Report"
-                  )
+                  (() => {
+                    const hasScore = /\d{2,3}/.test(String(selectedItem.score_or_grade || ""));
+                    return h(
+                      "a",
+                      {
+                        href:
+                          selectedItem.county === "Gwinnett"
+                            ? ["https://inspections" + ".myhealthdepartment.com", "gwinnett"].join("/")
+                            : ["https://dph" + ".georgia.gov", "environmental-health", "environmental-health-inspections"].join("/"),
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        className: `${
+                          hasScore ? "hidden sm:inline-flex" : "inline-flex"
+                        } items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap`,
+                      },
+                      lang === "ko" ? "🏛️ 보건국 조회" : "🏛️ Health Report"
+                    );
+                  })()
               ),
               h(
                 "button",
                 {
                   onClick: () => setSelectedItem(null),
-                  className: "px-3 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800 whitespace-nowrap",
+                  "aria-label": "Close modal",
+                  className: "shrink-0 px-2.5 sm:px-3.5 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800 whitespace-nowrap",
                 },
-                lang === "ko" ? "닫기" : "Close"
+                h("span", { className: "sm:hidden" }, "✕"),
+                h("span", { className: "hidden sm:inline" }, lang === "ko" ? "닫기" : "Close")
               )
-            )
+            )            
           )
         );
       })()
