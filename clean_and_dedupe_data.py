@@ -138,6 +138,9 @@ for r in target_items:
         k_cat, k_city, k_street, k_num, k_brand_en, k_brand_ko = k
         if cat_key != k_cat or city_key != k_city:
             continue
+        if brand_en and k_brand_en and len(brand_en) >= 3 and len(k_brand_en) >= 3:
+            if brand_en not in k_brand_en and k_brand_en not in brand_en:
+                continue
 
         # 조건 1: 같은 거리(street_key) + 상호명 유사
         same_street = bool(street_key and street_key == k_street)

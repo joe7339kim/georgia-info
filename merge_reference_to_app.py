@@ -88,6 +88,9 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
 
             ex_ko = norm_text(ex.get("ko_name", ""))
             ex_en = norm_text(ex.get("en_name", ""))
+            if kw_norm and ex_en and len(kw_norm) >= 3 and len(ex_en) >= 3:
+                if kw_norm not in ex_en and ex_en not in kw_norm:
+                    continue
             ex_snum = extract_street_num(ex.get("address", ""))
 
             # 1) 한글 상호명 일치/포함
