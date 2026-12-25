@@ -23284,7 +23284,7 @@
     "city_ko": "둘루스",
     "county": "Gwinnett",
     "en_name": "bb.q Chicken Duluth",
-    "ko_name": "낙원 떡집 둘루스 (둘루스 H마트 안)",
+    "ko_name": "비비큐 치킨 쟌스크릭",
     "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
     "score_or_grade": "84 / B",
     "score_or_grade_en": "84 / B",
@@ -25423,12 +25423,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-4",
+    "id": "ref-hospital-doraville-4",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "IMC 종합병원",
     "ko_name": "IMC 종합병원",
     "address": "5979 Buford Hwy. #B-4 Doraville GA 30340",
@@ -25449,12 +25449,12 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 내과 · 가정의학",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 내과 · 가정의학",
       "detailed_report": "• 의료기관명: IMC 종합병원\n• 진료 분야: 내과 · 가정의학\n• 주소: 5979 Buford Hwy. #B-4 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 내과 · 가정의학",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 내과 · 가정의학",
       "detailed_report": "• Clinic: IMC 종합병원\n• Specialty: 내과 · 가정의학\n• Address: 5979 Buford Hwy. #B-4 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
@@ -25497,7 +25497,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-8",
+    "id": "ref-hospital-buford-7",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -25534,12 +25534,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-9",
+    "id": "ref-hospital-doraville-8",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "조지아 종합병원(도라빌)",
     "ko_name": "조지아 종합병원(도라빌)",
     "address": "5677 Buford Hwy. #210 Doraville GA 30340",
@@ -25560,18 +25560,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 내과 · 가정의학",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 내과 · 가정의학",
       "detailed_report": "• 의료기관명: 조지아 종합병원(도라빌)\n• 진료 분야: 내과 · 가정의학\n• 주소: 5677 Buford Hwy. #210 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 내과 · 가정의학",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 내과 · 가정의학",
       "detailed_report": "• Clinic: 조지아 종합병원(도라빌)\n• Specialty: 내과 · 가정의학\n• Address: 5677 Buford Hwy. #210 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-10",
+    "id": "ref-hospital-duluth-9",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -25608,7 +25608,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-11",
+    "id": "ref-hospital-duluth-10",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -25645,7 +25645,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-12",
+    "id": "ref-hospital-lawrenceville-11",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -25682,7 +25682,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-13",
+    "id": "ref-hospital-suwanee-12",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -25719,7 +25719,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-14",
+    "id": "ref-hospital-atlanta-13",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -25756,7 +25756,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-17",
+    "id": "ref-hospital-duluth-16",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -25793,7 +25793,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-18",
+    "id": "ref-hospital-suwanee-17",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -25830,7 +25830,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-19",
+    "id": "ref-hospital-duluth-18",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -25867,7 +25867,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-20",
+    "id": "ref-hospital-suwanee-19",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -25904,7 +25904,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-21",
+    "id": "ref-hospital-suwanee-20",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -25941,7 +25941,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-22",
+    "id": "ref-hospital-duluth-21",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -25978,7 +25978,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-23",
+    "id": "ref-hospital-duluth-22",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26015,7 +26015,7 @@
     }
   },
   {
-    "id": "ref-hospital-forestpark-27",
+    "id": "ref-hospital-forestpark-24",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Forest Park",
@@ -26052,7 +26052,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-30",
+    "id": "ref-hospital-duluth-27",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26089,7 +26089,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-31",
+    "id": "ref-hospital-suwanee-28",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -26126,7 +26126,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-32",
+    "id": "ref-hospital-norcross-29",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -26163,7 +26163,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-35",
+    "id": "ref-hospital-buford-32",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -26200,7 +26200,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-36",
+    "id": "ref-hospital-norcross-33",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -26237,7 +26237,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-37",
+    "id": "ref-hospital-atlanta-34",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -26274,7 +26274,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-38",
+    "id": "ref-hospital-norcross-35",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -26311,7 +26311,7 @@
     }
   },
   {
-    "id": "ref-hospital-doraville-39",
+    "id": "ref-hospital-doraville-36",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Doraville",
@@ -26348,7 +26348,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-40",
+    "id": "ref-hospital-buford-37",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -26385,7 +26385,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-41",
+    "id": "ref-hospital-duluth-38",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26422,7 +26422,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-42",
+    "id": "ref-hospital-duluth-39",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26459,7 +26459,7 @@
     }
   },
   {
-    "id": "ref-hospital-roswell-43",
+    "id": "ref-hospital-roswell-40",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Roswell",
@@ -26496,7 +26496,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-44",
+    "id": "ref-hospital-duluth-41",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26533,7 +26533,7 @@
     }
   },
   {
-    "id": "ref-hospital-riverdale-45",
+    "id": "ref-hospital-riverdale-42",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Riverdale",
@@ -26570,7 +26570,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-47",
+    "id": "ref-hospital-atlanta-44",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -26607,12 +26607,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-48",
+    "id": "ref-hospital-doraville-45",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "유흥덕 소아과",
     "ko_name": "유흥덕 소아과",
     "address": "5150 Buford Hwy. #C-200 Doraville GA 30340",
@@ -26633,18 +26633,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 소아청소년과",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 소아청소년과",
       "detailed_report": "• 의료기관명: 유흥덕 소아과\n• 진료 분야: 소아청소년과\n• 주소: 5150 Buford Hwy. #C-200 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 소아청소년과",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 소아청소년과",
       "detailed_report": "• Clinic: 유흥덕 소아과\n• Specialty: 소아청소년과\n• Address: 5150 Buford Hwy. #C-200 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-49",
+    "id": "ref-hospital-duluth-46",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26681,7 +26681,7 @@
     }
   },
   {
-    "id": "ref-hospital-stockbridge-50",
+    "id": "ref-hospital-stockbridge-47",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Stockbridge",
@@ -26718,7 +26718,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-52",
+    "id": "ref-hospital-suwanee-49",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -26755,7 +26755,7 @@
     }
   },
   {
-    "id": "ref-hospital-tucker-53",
+    "id": "ref-hospital-tucker-50",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Tucker",
@@ -26792,7 +26792,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-54",
+    "id": "ref-hospital-suwanee-51",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -26829,7 +26829,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-55",
+    "id": "ref-hospital-suwanee-52",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -26866,7 +26866,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-56",
+    "id": "ref-hospital-duluth-53",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26903,7 +26903,7 @@
     }
   },
   {
-    "id": "ref-hospital-smyrna-58",
+    "id": "ref-hospital-smyrna-55",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Smyrna",
@@ -26940,7 +26940,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-59",
+    "id": "ref-hospital-duluth-56",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -26977,7 +26977,7 @@
     }
   },
   {
-    "id": "ref-hospital-morrow-60",
+    "id": "ref-hospital-morrow-57",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Morrow",
@@ -27014,14 +27014,14 @@
     }
   },
   {
-    "id": "ref-hospital-braselton-61",
+    "id": "ref-hospital-braselton-58",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Braselton",
     "city_ko": "브래즐턴",
     "county": "Gwinnett",
     "en_name": "아이비전 안과",
-    "ko_name": "아이비전안과",
+    "ko_name": "아이비전 안과",
     "address": "3511 Braselton HWY #G200 Dacula GA 30019",
     "score_or_grade": "한인 클리닉",
     "score_or_grade_en": "Korean Clinic",
@@ -27051,12 +27051,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-63",
+    "id": "ref-hospital-doraville-59",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "안성현 안과",
     "ko_name": "안성현 안과",
     "address": "5141 Buford Hwy. Doraville GA 30340",
@@ -27077,18 +27077,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 안과 · 검안과",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 안과 · 검안과",
       "detailed_report": "• 의료기관명: 안성현 안과\n• 진료 분야: 안과 · 검안과\n• 주소: 5141 Buford Hwy. Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 안과 · 검안과",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 안과 · 검안과",
       "detailed_report": "• Clinic: 안성현 안과\n• Specialty: 안과 · 검안과\n• Address: 5141 Buford Hwy. Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-cumming-65",
+    "id": "ref-hospital-cumming-60",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Cumming",
@@ -27125,7 +27125,7 @@
     }
   },
   {
-    "id": "ref-hospital-roswell-66",
+    "id": "ref-hospital-roswell-61",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Roswell",
@@ -27162,12 +27162,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-69",
+    "id": "ref-hospital-doraville-64",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "왕 아이클리닉",
     "ko_name": "왕 아이클리닉",
     "address": "5150 Buford Hwy NE a220 Doraville GA 30340",
@@ -27188,18 +27188,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 안과 · 검안과",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 안과 · 검안과",
       "detailed_report": "• 의료기관명: 왕 아이클리닉\n• 진료 분야: 안과 · 검안과\n• 주소: 5150 Buford Hwy NE a220 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 안과 · 검안과",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 안과 · 검안과",
       "detailed_report": "• Clinic: 왕 아이클리닉\n• Specialty: 안과 · 검안과\n• Address: 5150 Buford Hwy NE a220 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-70",
+    "id": "ref-hospital-duluth-65",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -27236,7 +27236,7 @@
     }
   },
   {
-    "id": "ref-hospital-snellville-71",
+    "id": "ref-hospital-snellville-66",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Snellville",
@@ -27273,7 +27273,7 @@
     }
   },
   {
-    "id": "ref-hospital-lilburn-72",
+    "id": "ref-hospital-lilburn-67",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lilburn",
@@ -27310,7 +27310,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-73",
+    "id": "ref-hospital-lawrenceville-68",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -27347,7 +27347,7 @@
     }
   },
   {
-    "id": "ref-hospital-eastpoint-74",
+    "id": "ref-hospital-eastpoint-69",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "East Point",
@@ -27384,7 +27384,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-75",
+    "id": "ref-hospital-atlanta-70",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -27421,7 +27421,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-76",
+    "id": "ref-hospital-lawrenceville-71",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -27458,7 +27458,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-77",
+    "id": "ref-hospital-suwanee-72",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -27495,7 +27495,7 @@
     }
   },
   {
-    "id": "ref-hospital-doraville-79",
+    "id": "ref-hospital-doraville-74",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Doraville",
@@ -27532,7 +27532,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-80",
+    "id": "ref-hospital-duluth-75",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -27569,7 +27569,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-81",
+    "id": "ref-hospital-atlanta-76",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -27606,7 +27606,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-82",
+    "id": "ref-hospital-atlanta-77",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -27643,7 +27643,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-83",
+    "id": "ref-hospital-buford-78",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -27680,7 +27680,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-84",
+    "id": "ref-hospital-suwanee-79",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -27717,7 +27717,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-85",
+    "id": "ref-hospital-suwanee-80",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -27754,7 +27754,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-86",
+    "id": "ref-hospital-duluth-81",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -27791,7 +27791,7 @@
     }
   },
   {
-    "id": "ref-hospital-peachtreecorners-87",
+    "id": "ref-hospital-peachtreecorners-82",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Peachtree Corners",
@@ -27828,7 +27828,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-88",
+    "id": "ref-hospital-duluth-83",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -27865,7 +27865,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-89",
+    "id": "ref-hospital-suwanee-84",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -27902,7 +27902,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-90",
+    "id": "ref-hospital-suwanee-85",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -27939,7 +27939,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-91",
+    "id": "ref-hospital-lawrenceville-86",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -27976,7 +27976,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-92",
+    "id": "ref-hospital-duluth-87",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28013,7 +28013,7 @@
     }
   },
   {
-    "id": "ref-hospital-dacula-93",
+    "id": "ref-hospital-dacula-88",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Dacula",
@@ -28050,7 +28050,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-95",
+    "id": "ref-hospital-suwanee-90",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -28087,7 +28087,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-96",
+    "id": "ref-hospital-norcross-91",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -28124,7 +28124,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-97",
+    "id": "ref-hospital-duluth-92",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28161,44 +28161,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-98",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Norcross",
-    "city_ko": "노크로스",
-    "county": "Gwinnett",
-    "en_name": "한인전문물리치료사가 상주하고 있습ㄴ디ㅏ.",
-    "ko_name": "한인전문물리치료사가 상주하고 있습ㄴ디ㅏ.",
-    "address": "4790 Peachtree Ind Blvd,suite 106 Norcross GA 30071",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "통증재활 · 카이로프랙틱",
-      "specialties": "통증재활 · 카이로프랙틱",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "통증재활 · 카이로프랙틱",
-      "specialties": "통증재활 · 카이로프랙틱",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "노크로스(Gwinnett) 소재 한인 의료기관 · 통증재활 · 카이로프랙틱",
-      "detailed_report": "• 의료기관명: 한인전문물리치료사가 상주하고 있습ㄴ디ㅏ.\n• 진료 분야: 통증재활 · 카이로프랙틱\n• 주소: 4790 Peachtree Ind Blvd,suite 106 Norcross GA 30071",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Norcross (Gwinnett County) · 통증재활 · 카이로프랙틱",
-      "detailed_report": "• Clinic: 한인전문물리치료사가 상주하고 있습ㄴ디ㅏ.\n• Specialty: 통증재활 · 카이로프랙틱\n• Address: 4790 Peachtree Ind Blvd,suite 106 Norcross GA 30071",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-suwanee-99",
+    "id": "ref-hospital-suwanee-93",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -28235,7 +28198,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-100",
+    "id": "ref-hospital-duluth-94",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28272,7 +28235,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-101",
+    "id": "ref-hospital-buford-95",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -28309,7 +28272,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-102",
+    "id": "ref-hospital-suwanee-96",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -28346,7 +28309,7 @@
     }
   },
   {
-    "id": "ref-hospital-chamblee-103",
+    "id": "ref-hospital-chamblee-97",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Chamblee",
@@ -28383,7 +28346,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-104",
+    "id": "ref-hospital-duluth-98",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28420,7 +28383,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-105",
+    "id": "ref-hospital-norcross-99",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -28457,7 +28420,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-106",
+    "id": "ref-hospital-johnscreek-100",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -28494,7 +28457,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-107",
+    "id": "ref-hospital-duluth-101",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28531,7 +28494,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-108",
+    "id": "ref-hospital-duluth-102",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28568,7 +28531,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-109",
+    "id": "ref-hospital-duluth-103",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28605,12 +28568,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-111",
+    "id": "ref-hospital-doraville-105",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "우리들 척추신경 및 한방의료원(도라빌)",
     "ko_name": "우리들 척추신경 및 한방의료원(도라빌)",
     "address": "5725 Buford Hwy. #105 Doraville GA 30340",
@@ -28631,18 +28594,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 한의원 · 한방치료",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 한의원 · 한방치료",
       "detailed_report": "• 의료기관명: 우리들 척추신경 및 한방의료원(도라빌)\n• 진료 분야: 한의원 · 한방치료\n• 주소: 5725 Buford Hwy. #105 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 한의원 · 한방치료",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 한의원 · 한방치료",
       "detailed_report": "• Clinic: 우리들 척추신경 및 한방의료원(도라빌)\n• Specialty: 한의원 · 한방치료\n• Address: 5725 Buford Hwy. #105 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-114",
+    "id": "ref-hospital-duluth-108",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28679,7 +28642,7 @@
     }
   },
   {
-    "id": "ref-hospital-chamblee-115",
+    "id": "ref-hospital-chamblee-109",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Chamblee",
@@ -28716,7 +28679,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-117",
+    "id": "ref-hospital-johnscreek-111",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -28753,7 +28716,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-118",
+    "id": "ref-hospital-duluth-112",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28790,7 +28753,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-119",
+    "id": "ref-hospital-suwanee-113",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -28827,7 +28790,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-120",
+    "id": "ref-hospital-duluth-114",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28864,7 +28827,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-121",
+    "id": "ref-hospital-duluth-115",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -28901,7 +28864,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-122",
+    "id": "ref-hospital-suwanee-116",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -28938,7 +28901,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-123",
+    "id": "ref-hospital-buford-117",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -28975,7 +28938,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-124",
+    "id": "ref-hospital-duluth-118",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29012,7 +28975,7 @@
     }
   },
   {
-    "id": "ref-hospital-roswell-126",
+    "id": "ref-hospital-roswell-120",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Roswell",
@@ -29049,7 +29012,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-127",
+    "id": "ref-hospital-norcross-121",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -29086,7 +29049,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-128",
+    "id": "ref-hospital-suwanee-122",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -29123,7 +29086,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-129",
+    "id": "ref-hospital-duluth-123",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29160,7 +29123,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-131",
+    "id": "ref-hospital-suwanee-125",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -29197,7 +29160,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-133",
+    "id": "ref-hospital-suwanee-127",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -29234,7 +29197,7 @@
     }
   },
   {
-    "id": "ref-hospital-morrow-135",
+    "id": "ref-hospital-morrow-129",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Morrow",
@@ -29271,7 +29234,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-136",
+    "id": "ref-hospital-duluth-130",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29308,7 +29271,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-138",
+    "id": "ref-hospital-duluth-132",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29345,7 +29308,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-139",
+    "id": "ref-hospital-duluth-133",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29382,44 +29345,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-140",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Norcross",
-    "city_ko": "노크로스",
-    "county": "Gwinnett",
-    "en_name": "교통사고 클리닉 / 통증 클리닉 / 치료마사지",
-    "ko_name": "교통사고 클리닉 / 통증 클리닉 / 치료마사지",
-    "address": "5860 JIMMY CARTER BLVD. SUITE 110 NORCROSS GA 30071",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "통증재활 · 카이로프랙틱",
-      "specialties": "통증재활 · 카이로프랙틱",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "통증재활 · 카이로프랙틱",
-      "specialties": "통증재활 · 카이로프랙틱",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "노크로스(Gwinnett) 소재 한인 의료기관 · 통증재활 · 카이로프랙틱",
-      "detailed_report": "• 의료기관명: 교통사고 클리닉 / 통증 클리닉 / 치료마사지\n• 진료 분야: 통증재활 · 카이로프랙틱\n• 주소: 5860 JIMMY CARTER BLVD. SUITE 110 NORCROSS GA 30071",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Norcross (Gwinnett County) · 통증재활 · 카이로프랙틱",
-      "detailed_report": "• Clinic: 교통사고 클리닉 / 통증 클리닉 / 치료마사지\n• Specialty: 통증재활 · 카이로프랙틱\n• Address: 5860 JIMMY CARTER BLVD. SUITE 110 NORCROSS GA 30071",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-duluth-142",
+    "id": "ref-hospital-duluth-135",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29456,7 +29382,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-146",
+    "id": "ref-hospital-norcross-139",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -29493,7 +29419,7 @@
     }
   },
   {
-    "id": "ref-hospital-roswell-147",
+    "id": "ref-hospital-roswell-140",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Roswell",
@@ -29530,7 +29456,7 @@
     }
   },
   {
-    "id": "ref-hospital-marietta-148",
+    "id": "ref-hospital-marietta-141",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Marietta",
@@ -29567,7 +29493,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-150",
+    "id": "ref-hospital-johnscreek-143",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -29604,7 +29530,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-151",
+    "id": "ref-hospital-duluth-144",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29641,7 +29567,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-153",
+    "id": "ref-hospital-lawrenceville-146",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -29678,7 +29604,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-156",
+    "id": "ref-hospital-duluth-149",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29715,7 +29641,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-157",
+    "id": "ref-hospital-duluth-150",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29752,7 +29678,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-158",
+    "id": "ref-hospital-suwanee-151",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -29789,7 +29715,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-159",
+    "id": "ref-hospital-suwanee-152",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -29826,7 +29752,7 @@
     }
   },
   {
-    "id": "ref-hospital-canton-160",
+    "id": "ref-hospital-canton-153",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Canton",
@@ -29863,7 +29789,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-161",
+    "id": "ref-hospital-duluth-154",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -29900,12 +29826,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-163",
+    "id": "ref-hospital-doraville-156",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "이동하 치과",
     "ko_name": "이동하 치과",
     "address": "5781 Buford Hwy. #103 Doraville GA 30340",
@@ -29926,23 +29852,23 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 치과 · 교정치과",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 치과 · 교정치과",
       "detailed_report": "• 의료기관명: 이동하 치과\n• 진료 분야: 치과 · 교정치과\n• 주소: 5781 Buford Hwy. #103 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 치과 · 교정치과",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 치과 · 교정치과",
       "detailed_report": "• Clinic: 이동하 치과\n• Specialty: 치과 · 교정치과\n• Address: 5781 Buford Hwy. #103 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-buford-164",
+    "id": "ref-hospital-doraville-157",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "K2 치과",
     "ko_name": "K2 치과",
     "address": "5725 Buford Hwy. NE #204 Doraville GA 30024",
@@ -29963,18 +29889,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 치과 · 교정치과",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 치과 · 교정치과",
       "detailed_report": "• 의료기관명: K2 치과\n• 진료 분야: 치과 · 교정치과\n• 주소: 5725 Buford Hwy. NE #204 Doraville GA 30024",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 치과 · 교정치과",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 치과 · 교정치과",
       "detailed_report": "• Clinic: K2 치과\n• Specialty: 치과 · 교정치과\n• Address: 5725 Buford Hwy. NE #204 Doraville GA 30024",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-165",
+    "id": "ref-hospital-duluth-158",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30011,7 +29937,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-168",
+    "id": "ref-hospital-duluth-161",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30048,7 +29974,7 @@
     }
   },
   {
-    "id": "ref-hospital-dunwoody-169",
+    "id": "ref-hospital-dunwoody-162",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Dunwoody",
@@ -30085,7 +30011,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-170",
+    "id": "ref-hospital-johnscreek-163",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -30122,7 +30048,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-171",
+    "id": "ref-hospital-lawrenceville-164",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -30159,7 +30085,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-172",
+    "id": "ref-hospital-johnscreek-165",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -30196,7 +30122,7 @@
     }
   },
   {
-    "id": "ref-hospital-lilburn-173",
+    "id": "ref-hospital-lilburn-166",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lilburn",
@@ -30233,7 +30159,7 @@
     }
   },
   {
-    "id": "ref-hospital-alpharetta-175",
+    "id": "ref-hospital-alpharetta-168",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Alpharetta",
@@ -30270,7 +30196,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-177",
+    "id": "ref-hospital-atlanta-169",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -30307,7 +30233,7 @@
     }
   },
   {
-    "id": "ref-hospital-snellville-178",
+    "id": "ref-hospital-snellville-170",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Snellville",
@@ -30344,7 +30270,7 @@
     }
   },
   {
-    "id": "ref-hospital-braselton-179",
+    "id": "ref-hospital-braselton-171",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Braselton",
@@ -30381,7 +30307,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-180",
+    "id": "ref-hospital-duluth-172",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30418,7 +30344,7 @@
     }
   },
   {
-    "id": "ref-hospital-tucker-182",
+    "id": "ref-hospital-tucker-174",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Tucker",
@@ -30455,7 +30381,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-185",
+    "id": "ref-hospital-duluth-177",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30492,7 +30418,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-187",
+    "id": "ref-hospital-duluth-179",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30529,7 +30455,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-188",
+    "id": "ref-hospital-suwanee-180",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -30566,7 +30492,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-189",
+    "id": "ref-hospital-lawrenceville-181",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -30603,7 +30529,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-190",
+    "id": "ref-hospital-lawrenceville-182",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -30640,7 +30566,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-191",
+    "id": "ref-hospital-lawrenceville-183",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -30677,7 +30603,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-192",
+    "id": "ref-hospital-duluth-184",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30714,7 +30640,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-193",
+    "id": "ref-hospital-duluth-185",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30751,7 +30677,7 @@
     }
   },
   {
-    "id": "ref-hospital-chamblee-194",
+    "id": "ref-hospital-chamblee-186",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Chamblee",
@@ -30788,7 +30714,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-195",
+    "id": "ref-hospital-atlanta-187",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -30825,7 +30751,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-196",
+    "id": "ref-hospital-duluth-188",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -30862,7 +30788,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-199",
+    "id": "ref-hospital-norcross-191",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -30899,7 +30825,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-200",
+    "id": "ref-hospital-norcross-192",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -30936,7 +30862,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-201",
+    "id": "ref-hospital-suwanee-193",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -30973,7 +30899,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-202",
+    "id": "ref-hospital-norcross-194",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -31010,7 +30936,7 @@
     }
   },
   {
-    "id": "ref-hospital-dunwoody-204",
+    "id": "ref-hospital-dunwoody-196",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Dunwoody",
@@ -31047,7 +30973,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-205",
+    "id": "ref-hospital-suwanee-197",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -31084,7 +31010,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-206",
+    "id": "ref-hospital-suwanee-198",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -31121,7 +31047,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-207",
+    "id": "ref-hospital-suwanee-199",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -31158,7 +31084,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-208",
+    "id": "ref-hospital-lawrenceville-200",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -31195,7 +31121,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-210",
+    "id": "ref-hospital-duluth-202",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31232,7 +31158,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-215",
+    "id": "ref-hospital-duluth-207",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31269,7 +31195,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-216",
+    "id": "ref-hospital-buford-208",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -31306,7 +31232,7 @@
     }
   },
   {
-    "id": "ref-hospital-suwanee-218",
+    "id": "ref-hospital-suwanee-210",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Suwanee",
@@ -31343,7 +31269,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-220",
+    "id": "ref-hospital-duluth-212",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31380,7 +31306,7 @@
     }
   },
   {
-    "id": "ref-hospital-johnscreek-222",
+    "id": "ref-hospital-johnscreek-214",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Johns Creek",
@@ -31417,7 +31343,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-223",
+    "id": "ref-hospital-duluth-215",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31454,12 +31380,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-224",
+    "id": "ref-hospital-doraville-216",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "정경모 한의원",
     "ko_name": "정경모 한의원",
     "address": "5953 Buford Hwy. #201 Doraville GA 30340",
@@ -31480,18 +31406,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 한의원 · 한방치료",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 한의원 · 한방치료",
       "detailed_report": "• 의료기관명: 정경모 한의원\n• 진료 분야: 한의원 · 한방치료\n• 주소: 5953 Buford Hwy. #201 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 한의원 · 한방치료",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 한의원 · 한방치료",
       "detailed_report": "• Clinic: 정경모 한의원\n• Specialty: 한의원 · 한방치료\n• Address: 5953 Buford Hwy. #201 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-duluth-225",
+    "id": "ref-hospital-duluth-217",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31528,7 +31454,7 @@
     }
   },
   {
-    "id": "ref-hospital-duluth-229",
+    "id": "ref-hospital-duluth-221",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Duluth",
@@ -31565,7 +31491,7 @@
     }
   },
   {
-    "id": "ref-hospital-atlanta-230",
+    "id": "ref-hospital-atlanta-222",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -31602,7 +31528,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-231",
+    "id": "ref-hospital-norcross-223",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -31639,7 +31565,7 @@
     }
   },
   {
-    "id": "ref-hospital-lawrenceville-232",
+    "id": "ref-hospital-lawrenceville-224",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Lawrenceville",
@@ -31676,7 +31602,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-233",
+    "id": "ref-hospital-norcross-225",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -31713,7 +31639,7 @@
     }
   },
   {
-    "id": "ref-hospital-norcross-237",
+    "id": "ref-hospital-norcross-229",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Norcross",
@@ -31750,12 +31676,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-238",
+    "id": "ref-hospital-doraville-230",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "김성호 한의원",
     "ko_name": "김성호 한의원",
     "address": "5269 Buford Hwy. #15 Doraville GA 30340",
@@ -31776,18 +31702,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 한의원 · 한방치료",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 한의원 · 한방치료",
       "detailed_report": "• 의료기관명: 김성호 한의원\n• 진료 분야: 한의원 · 한방치료\n• 주소: 5269 Buford Hwy. #15 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 한의원 · 한방치료",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 한의원 · 한방치료",
       "detailed_report": "• Clinic: 김성호 한의원\n• Specialty: 한의원 · 한방치료\n• Address: 5269 Buford Hwy. #15 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-doraville-239",
+    "id": "ref-hospital-doraville-231",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Doraville",
@@ -31824,12 +31750,12 @@
     }
   },
   {
-    "id": "ref-hospital-buford-240",
+    "id": "ref-hospital-doraville-232",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "김 한약방",
     "ko_name": "김 한약방",
     "address": "5280 Buford Hwy. #A-1 Doraville GA 30340",
@@ -31850,23 +31776,23 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 한의원 · 한방치료",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 한의원 · 한방치료",
       "detailed_report": "• 의료기관명: 김 한약방\n• 진료 분야: 한의원 · 한방치료\n• 주소: 5280 Buford Hwy. #A-1 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 한의원 · 한방치료",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 한의원 · 한방치료",
       "detailed_report": "• Clinic: 김 한약방\n• Specialty: 한의원 · 한방치료\n• Address: 5280 Buford Hwy. #A-1 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-buford-242",
+    "id": "ref-hospital-doraville-234",
     "category": "hospital",
     "category_label": "병원·의료",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "가람 한방의료원",
     "ko_name": "가람 한방의료원",
     "address": "5441 Buford Hwy. #202 Doraville GA 30340",
@@ -31887,18 +31813,18 @@
       "rating_insurance": "Major Insurances Accepted"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 의료기관 · 한의원 · 한방치료",
+      "one_line": "도라빌(DeKalb) 소재 한인 의료기관 · 한의원 · 한방치료",
       "detailed_report": "• 의료기관명: 가람 한방의료원\n• 진료 분야: 한의원 · 한방치료\n• 주소: 5441 Buford Hwy. #202 Doraville GA 30340",
       "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean medical clinic in Buford (Gwinnett County) · 한의원 · 한방치료",
+      "one_line": "Korean medical clinic in Doraville (DeKalb County) · 한의원 · 한방치료",
       "detailed_report": "• Clinic: 가람 한방의료원\n• Specialty: 한의원 · 한방치료\n• Address: 5441 Buford Hwy. #202 Doraville GA 30340",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
   {
-    "id": "ref-hospital-atlanta-243",
+    "id": "ref-hospital-atlanta-235",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Atlanta",
@@ -31935,7 +31861,7 @@
     }
   },
   {
-    "id": "ref-hospital-buford-244",
+    "id": "ref-hospital-buford-236",
     "category": "hospital",
     "category_label": "병원·의료",
     "city": "Buford",
@@ -31972,7 +31898,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-246",
+    "id": "ref-restaurant-duluth-238",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32009,7 +31935,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-247",
+    "id": "ref-restaurant-duluth-239",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32046,14 +31972,14 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-248",
+    "id": "ref-restaurant-norcross-240",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
     "city_ko": "노크로스",
     "county": "Gwinnett",
-    "en_name": "Sushi Buffet, Catering",
-    "ko_name": "Sushi Buffet, Catering",
+    "en_name": "Chow King Grill & Buffet",
+    "ko_name": "차우킹 그릴 앤 부페",
     "address": "2055 Beaver Ruin Rd. #G Norcross GA 30071",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
@@ -32073,17 +31999,17 @@
     },
     "ai_summary": {
       "one_line": "노크로스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: Sushi Buffet, Catering\n• 업종: 일식 · 스시\n• 주소: 2055 Beaver Ruin Rd. #G Norcross GA 30071",
+      "detailed_report": "• 업소명: 차우킹 그릴 앤 부페\n• 업종: 일식 · 스시\n• 주소: 2055 Beaver Ruin Rd. #G Norcross GA 30071",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Norcross (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: Sushi Buffet, Catering\n• Category: 일식 · 스시\n• Address: 2055 Beaver Ruin Rd. #G Norcross GA 30071",
+      "detailed_report": "• Name: Chow King Grill & Buffet\n• Category: 일식 · 스시\n• Address: 2055 Beaver Ruin Rd. #G Norcross GA 30071",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-duluth-249",
+    "id": "ref-restaurant-duluth-241",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32120,7 +32046,7 @@
     }
   },
   {
-    "id": "ref-restaurant-roswell-250",
+    "id": "ref-restaurant-roswell-242",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Roswell",
@@ -32157,7 +32083,7 @@
     }
   },
   {
-    "id": "ref-restaurant-atlanta-251",
+    "id": "ref-restaurant-atlanta-243",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -32194,7 +32120,7 @@
     }
   },
   {
-    "id": "ref-restaurant-lawrenceville-252",
+    "id": "ref-restaurant-lawrenceville-244",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -32231,7 +32157,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-253",
+    "id": "ref-restaurant-suwanee-245",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32268,7 +32194,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-254",
+    "id": "ref-restaurant-duluth-246",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32305,7 +32231,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-255",
+    "id": "ref-restaurant-suwanee-247",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32342,44 +32268,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-256",
+    "id": "ref-restaurant-doraville-248",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "돈키호테(도라빌)",
     "ko_name": "돈키호테(도라빌)",
     "address": "5805 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
+      "history": "분식 · 떡볶이 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GNR Health",
+      "history": "분식 · 떡볶이 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 분식 · 떡볶이",
       "detailed_report": "• 업소명: 돈키호테(도라빌)\n• 업종: 분식 · 떡볶이\n• 주소: 5805 Buford Hwy. Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 분식 · 떡볶이",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 분식 · 떡볶이",
       "detailed_report": "• Name: 돈키호테(도라빌)\n• Category: 분식 · 떡볶이\n• Address: 5805 Buford Hwy. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-257",
+    "id": "ref-restaurant-johnscreek-249",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -32416,7 +32342,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-259",
+    "id": "ref-restaurant-suwanee-251",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32453,7 +32379,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-261",
+    "id": "ref-restaurant-duluth-253",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32490,7 +32416,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-262",
+    "id": "ref-restaurant-suwanee-254",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32527,7 +32453,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-263",
+    "id": "ref-restaurant-suwanee-255",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32564,7 +32490,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-264",
+    "id": "ref-restaurant-duluth-256",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32601,7 +32527,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-265",
+    "id": "ref-restaurant-duluth-257",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32638,7 +32564,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-266",
+    "id": "ref-restaurant-suwanee-258",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32675,7 +32601,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-267",
+    "id": "ref-restaurant-duluth-259",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32712,7 +32638,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-268",
+    "id": "ref-restaurant-suwanee-260",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32749,7 +32675,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-269",
+    "id": "ref-restaurant-duluth-261",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32786,7 +32712,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-270",
+    "id": "ref-restaurant-duluth-262",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -32823,7 +32749,7 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-271",
+    "id": "ref-restaurant-norcross-263",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -32860,7 +32786,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-272",
+    "id": "ref-restaurant-suwanee-264",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32897,7 +32823,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-273",
+    "id": "ref-restaurant-suwanee-265",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32934,7 +32860,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-274",
+    "id": "ref-restaurant-suwanee-266",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -32971,7 +32897,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-275",
+    "id": "ref-restaurant-duluth-267",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33008,7 +32934,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-276",
+    "id": "ref-restaurant-suwanee-268",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33045,44 +32971,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-277",
+    "id": "ref-restaurant-doraville-269",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "Red & Green 스테이크 하우스",
     "ko_name": "Red & Green 스테이크 하우스",
     "address": "5979 Buford Hwy. #B-1 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "history": "한식 · 고기구이 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
+      "history": "한식 · 고기구이 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
       "detailed_report": "• 업소명: Red & Green 스테이크 하우스\n• 업종: 한식 · 고기구이\n• 주소: 5979 Buford Hwy. #B-1 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
       "detailed_report": "• Name: Red & Green 스테이크 하우스\n• Category: 한식 · 고기구이\n• Address: 5979 Buford Hwy. #B-1 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-riverdale-278",
+    "id": "ref-restaurant-riverdale-270",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",
@@ -33119,7 +33045,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-279",
+    "id": "ref-restaurant-duluth-271",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33156,7 +33082,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-280",
+    "id": "ref-restaurant-suwanee-272",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33193,7 +33119,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-281",
+    "id": "ref-restaurant-suwanee-273",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33230,7 +33156,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-282",
+    "id": "ref-restaurant-suwanee-274",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33267,7 +33193,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-283",
+    "id": "ref-restaurant-duluth-275",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33304,7 +33230,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-284",
+    "id": "ref-restaurant-duluth-276",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33341,7 +33267,7 @@
     }
   },
   {
-    "id": "ref-restaurant-mulberry-285",
+    "id": "ref-restaurant-mulberry-277",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Mulberry",
@@ -33378,7 +33304,7 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-286",
+    "id": "ref-restaurant-norcross-278",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -33415,7 +33341,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-287",
+    "id": "ref-restaurant-suwanee-279",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33452,7 +33378,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-288",
+    "id": "ref-restaurant-duluth-280",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33489,7 +33415,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-289",
+    "id": "ref-restaurant-buford-281",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -33526,7 +33452,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-290",
+    "id": "ref-restaurant-duluth-282",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33563,7 +33489,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-291",
+    "id": "ref-restaurant-buford-283",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -33600,7 +33526,7 @@
     }
   },
   {
-    "id": "ref-restaurant-gainesville-292",
+    "id": "ref-restaurant-gainesville-284",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Gainesville",
@@ -33637,7 +33563,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-293",
+    "id": "ref-restaurant-suwanee-285",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33674,7 +33600,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-294",
+    "id": "ref-restaurant-buford-286",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -33711,7 +33637,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-295",
+    "id": "ref-restaurant-duluth-287",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33748,7 +33674,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-297",
+    "id": "ref-restaurant-suwanee-289",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -33785,7 +33711,7 @@
     }
   },
   {
-    "id": "ref-restaurant-doraville-298",
+    "id": "ref-restaurant-doraville-290",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -33822,7 +33748,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-299",
+    "id": "ref-restaurant-duluth-291",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33859,7 +33785,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-300",
+    "id": "ref-restaurant-duluth-292",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33896,7 +33822,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-301",
+    "id": "ref-restaurant-duluth-293",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33933,7 +33859,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-302",
+    "id": "ref-restaurant-duluth-294",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -33970,7 +33896,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-305",
+    "id": "ref-restaurant-duluth-297",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34007,7 +33933,7 @@
     }
   },
   {
-    "id": "ref-restaurant-riverdale-306",
+    "id": "ref-restaurant-riverdale-298",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",
@@ -34044,7 +33970,7 @@
     }
   },
   {
-    "id": "ref-restaurant-gainesville-307",
+    "id": "ref-restaurant-gainesville-299",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Gainesville",
@@ -34081,7 +34007,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-308",
+    "id": "ref-restaurant-duluth-300",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34118,7 +34044,7 @@
     }
   },
   {
-    "id": "ref-restaurant-eastpoint-310",
+    "id": "ref-restaurant-eastpoint-302",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "East Point",
@@ -34155,7 +34081,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-311",
+    "id": "ref-restaurant-duluth-303",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34192,14 +34118,14 @@
     }
   },
   {
-    "id": "ref-restaurant-alpharetta-312",
+    "id": "ref-restaurant-alpharetta-304",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
     "city_ko": "알파레타",
     "county": "Fulton",
-    "en_name": "우거지 갈비탕 , 아구찜, 아구탕수육, 매운탕 등",
-    "ko_name": "우거지 갈비탕 , 아구찜, 아구탕수육, 매운탕 등",
+    "en_name": "Kiku Japanese Restaurant",
+    "ko_name": "키쿠(알파레타)",
     "address": "2725 Old Milton Pkwy. #A Alpharetta GA 30009",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
@@ -34219,17 +34145,17 @@
     },
     "ai_summary": {
       "one_line": "알파레타(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 우거지 갈비탕 , 아구찜, 아구탕수육, 매운탕 등\n• 업종: 일식 · 스시\n• 주소: 2725 Old Milton Pkwy. #A Alpharetta GA 30009",
+      "detailed_report": "• 업소명: 키쿠(알파레타)\n• 업종: 일식 · 스시\n• 주소: 2725 Old Milton Pkwy. #A Alpharetta GA 30009",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Alpharetta (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 우거지 갈비탕 , 아구찜, 아구탕수육, 매운탕 등\n• Category: 일식 · 스시\n• Address: 2725 Old Milton Pkwy. #A Alpharetta GA 30009",
+      "detailed_report": "• Name: Kiku Japanese Restaurant\n• Category: 일식 · 스시\n• Address: 2725 Old Milton Pkwy. #A Alpharetta GA 30009",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-norcross-313",
+    "id": "ref-restaurant-norcross-305",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -34266,7 +34192,7 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-318",
+    "id": "ref-restaurant-norcross-310",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -34303,7 +34229,7 @@
     }
   },
   {
-    "id": "ref-restaurant-atlanta-319",
+    "id": "ref-restaurant-atlanta-311",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -34340,7 +34266,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-321",
+    "id": "ref-restaurant-suwanee-313",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -34377,7 +34303,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-322",
+    "id": "ref-restaurant-buford-314",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -34414,7 +34340,7 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-324",
+    "id": "ref-restaurant-norcross-316",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -34451,7 +34377,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-325",
+    "id": "ref-restaurant-duluth-317",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34488,7 +34414,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-326",
+    "id": "ref-restaurant-buford-318",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -34525,7 +34451,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-327",
+    "id": "ref-restaurant-buford-319",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -34562,7 +34488,7 @@
     }
   },
   {
-    "id": "ref-restaurant-morrow-329",
+    "id": "ref-restaurant-morrow-321",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Morrow",
@@ -34599,7 +34525,7 @@
     }
   },
   {
-    "id": "ref-restaurant-marietta-330",
+    "id": "ref-restaurant-marietta-322",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -34636,7 +34562,7 @@
     }
   },
   {
-    "id": "ref-restaurant-norcross-331",
+    "id": "ref-restaurant-norcross-323",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -34673,7 +34599,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-332",
+    "id": "ref-restaurant-duluth-324",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34710,7 +34636,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-333",
+    "id": "ref-restaurant-buford-325",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -34747,7 +34673,7 @@
     }
   },
   {
-    "id": "ref-restaurant-atlanta-334",
+    "id": "ref-restaurant-atlanta-326",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -34784,7 +34710,7 @@
     }
   },
   {
-    "id": "ref-restaurant-lithonia-335",
+    "id": "ref-restaurant-lithonia-327",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lithonia",
@@ -34821,7 +34747,7 @@
     }
   },
   {
-    "id": "ref-restaurant-douglasville-336",
+    "id": "ref-restaurant-douglasville-328",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Douglasville",
@@ -34858,7 +34784,7 @@
     }
   },
   {
-    "id": "ref-restaurant-alpharetta-338",
+    "id": "ref-restaurant-alpharetta-330",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -34895,7 +34821,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-339",
+    "id": "ref-restaurant-duluth-331",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -34932,7 +34858,7 @@
     }
   },
   {
-    "id": "ref-restaurant-lawrenceville-340",
+    "id": "ref-restaurant-lawrenceville-332",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -34969,7 +34895,44 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-343",
+    "id": "ref-restaurant-doraville-333",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "강남 일식",
+    "ko_name": "강남 일식",
+    "address": "5715 Buford Hwy. #101 Doraville GA 30340",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "일식 · 스시 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "일식 · 스시 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 강남 일식\n• 업종: 일식 · 스시\n• 주소: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 일식 · 스시",
+      "detailed_report": "• Name: 강남 일식\n• Category: 일식 · 스시\n• Address: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-335",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35006,7 +34969,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-344",
+    "id": "ref-restaurant-duluth-336",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35043,7 +35006,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-345",
+    "id": "ref-restaurant-duluth-337",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35080,7 +35043,44 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-347",
+    "id": "ref-restaurant-doraville-338",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "만천홍",
+    "ko_name": "만천홍",
+    "address": "5953 Buford Hwy. #105 Doraville GA 30340",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "중식 · 중화요리 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "중식 · 중화요리 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
+      "detailed_report": "• 업소명: 만천홍\n• 업종: 중식 · 중화요리\n• 주소: 5953 Buford Hwy. #105 Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 중식 · 중화요리",
+      "detailed_report": "• Name: 만천홍\n• Category: 중식 · 중화요리\n• Address: 5953 Buford Hwy. #105 Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-339",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35117,7 +35117,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-348",
+    "id": "ref-restaurant-suwanee-340",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -35154,7 +35154,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-349",
+    "id": "ref-restaurant-duluth-341",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35191,7 +35191,7 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-350",
+    "id": "ref-restaurant-johnscreek-342",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -35228,7 +35228,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-351",
+    "id": "ref-restaurant-duluth-343",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35265,7 +35265,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-352",
+    "id": "ref-restaurant-suwanee-344",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -35302,44 +35302,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-353",
+    "id": "ref-restaurant-doraville-345",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "연경",
     "ko_name": "연경",
     "address": "5302 Buford Hwy Ste A6 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
+      "history": "중식 · 중화요리 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GNR Health",
+      "history": "중식 · 중화요리 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
       "detailed_report": "• 업소명: 연경\n• 업종: 중식 · 중화요리\n• 주소: 5302 Buford Hwy Ste A6 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 중식 · 중화요리",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 중식 · 중화요리",
       "detailed_report": "• Name: 연경\n• Category: 중식 · 중화요리\n• Address: 5302 Buford Hwy Ste A6 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-decatur-354",
+    "id": "ref-restaurant-decatur-346",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Decatur",
@@ -35376,7 +35376,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-355",
+    "id": "ref-restaurant-suwanee-347",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -35413,7 +35413,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-356",
+    "id": "ref-restaurant-duluth-348",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35450,7 +35450,7 @@
     }
   },
   {
-    "id": "ref-restaurant-douglasville-358",
+    "id": "ref-restaurant-douglasville-350",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Douglasville",
@@ -35487,7 +35487,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-359",
+    "id": "ref-restaurant-duluth-351",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35524,7 +35524,7 @@
     }
   },
   {
-    "id": "ref-restaurant-alpharetta-360",
+    "id": "ref-restaurant-alpharetta-352",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -35561,7 +35561,7 @@
     }
   },
   {
-    "id": "ref-restaurant-morrow-361",
+    "id": "ref-restaurant-morrow-353",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Morrow",
@@ -35598,7 +35598,7 @@
     }
   },
   {
-    "id": "ref-restaurant-smyrna-362",
+    "id": "ref-restaurant-smyrna-354",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Smyrna",
@@ -35635,7 +35635,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-363",
+    "id": "ref-restaurant-buford-355",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -35672,7 +35672,7 @@
     }
   },
   {
-    "id": "ref-restaurant-atlanta-364",
+    "id": "ref-restaurant-atlanta-356",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -35709,7 +35709,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-365",
+    "id": "ref-restaurant-duluth-357",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35746,7 +35746,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-366",
+    "id": "ref-restaurant-duluth-358",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35783,44 +35783,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-367",
+    "id": "ref-restaurant-doraville-359",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "비비큐 치킨 도라빌",
     "ko_name": "비비큐 치킨 도라빌",
     "address": "5805 Buford Hwy NE #2 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "history": "치킨 · 펍 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "치킨 · 펍 · GNR Health",
+      "history": "치킨 · 펍 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 치킨 · 펍",
       "detailed_report": "• 업소명: 비비큐 치킨 도라빌\n• 업종: 치킨 · 펍\n• 주소: 5805 Buford Hwy NE #2 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 치킨 · 펍",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 치킨 · 펍",
       "detailed_report": "• Name: 비비큐 치킨 도라빌\n• Category: 치킨 · 펍\n• Address: 5805 Buford Hwy NE #2 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-suwanee-368",
+    "id": "ref-restaurant-suwanee-360",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -35857,7 +35857,7 @@
     }
   },
   {
-    "id": "ref-restaurant-peachtreecorners-369",
+    "id": "ref-restaurant-peachtreecorners-361",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -35894,7 +35894,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-370",
+    "id": "ref-restaurant-duluth-362",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -35931,7 +35931,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-371",
+    "id": "ref-restaurant-suwanee-363",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -35968,44 +35968,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-375",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "\"닭을 죽인자는 미워하되 튀긴 자는 미워하지 말라\"",
-    "ko_name": "\"닭을 죽인자는 미워하되 튀긴 자는 미워하지 말라\"",
-    "address": "11300 medlock bridge Rd #350 Duluth GA 30097",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "치킨 · 펍 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "치킨 · 펍 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: \"닭을 죽인자는 미워하되 튀긴 자는 미워하지 말라\"\n• 업종: 치킨 · 펍\n• 주소: 11300 medlock bridge Rd #350 Duluth GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Name: \"닭을 죽인자는 미워하되 튀긴 자는 미워하지 말라\"\n• Category: 치킨 · 펍\n• Address: 11300 medlock bridge Rd #350 Duluth GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-suwanee-376",
+    "id": "ref-restaurant-suwanee-368",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36042,7 +36005,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-379",
+    "id": "ref-restaurant-duluth-371",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36079,7 +36042,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-380",
+    "id": "ref-restaurant-duluth-372",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36116,7 +36079,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-381",
+    "id": "ref-restaurant-duluth-373",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36153,7 +36116,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-382",
+    "id": "ref-restaurant-duluth-374",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36190,7 +36153,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-383",
+    "id": "ref-restaurant-duluth-375",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36227,7 +36190,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-385",
+    "id": "ref-restaurant-suwanee-377",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36264,7 +36227,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-386",
+    "id": "ref-restaurant-suwanee-378",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36301,7 +36264,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-387",
+    "id": "ref-restaurant-duluth-379",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36338,14 +36301,14 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-389",
+    "id": "ref-restaurant-suwanee-381",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "무제한 차돌박이,삽겹살",
-    "ko_name": "무제한 차돌박이,삽겹살",
+    "en_name": "Kangnam Bulgogi",
+    "ko_name": "강남 불고기",
     "address": "1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
@@ -36365,17 +36328,17 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 무제한 차돌박이,삽겹살\n• 업종: 한식 · 고기구이\n• 주소: 1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
+      "detailed_report": "• 업소명: 강남 불고기\n• 업종: 한식 · 고기구이\n• 주소: 1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 무제한 차돌박이,삽겹살\n• Category: 한식 · 고기구이\n• Address: 1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
+      "detailed_report": "• Name: Kangnam Bulgogi\n• Category: 한식 · 고기구이\n• Address: 1291 Old Peachtree Rd. NW #101 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-duluth-390",
+    "id": "ref-restaurant-duluth-382",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36412,7 +36375,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-393",
+    "id": "ref-restaurant-duluth-385",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36449,7 +36412,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-395",
+    "id": "ref-restaurant-duluth-387",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36486,7 +36449,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-397",
+    "id": "ref-restaurant-duluth-389",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36523,7 +36486,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-398",
+    "id": "ref-restaurant-duluth-390",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36560,7 +36523,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-399",
+    "id": "ref-restaurant-suwanee-391",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36597,44 +36560,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-400",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "마루 코리안 비비큐",
-    "ko_name": "마루 코리안 비비큐",
-    "address": "3525 Mall blvd #3 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 마루 코리안 비비큐\n• 업종: 한식 · 고기구이\n• 주소: 3525 Mall blvd #3 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 마루 코리안 비비큐\n• Category: 한식 · 고기구이\n• Address: 3525 Mall blvd #3 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-402",
+    "id": "ref-restaurant-duluth-394",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36671,7 +36597,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-404",
+    "id": "ref-restaurant-suwanee-396",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36708,14 +36634,14 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-405",
+    "id": "ref-restaurant-suwanee-397",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "매일 신선한 재료 맛깔나는 음식!",
-    "ko_name": "매일 신선한 재료 맛깔나는 음식!",
+    "en_name": "Moobongri Soondae",
+    "ko_name": "무봉리 순대국 (스와니점)",
     "address": "3255 Lawrenceville-Suwanee Rd. #1 Suwanee GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
@@ -36735,17 +36661,17 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 매일 신선한 재료 맛깔나는 음식!\n• 업종: 한식 · 고기구이\n• 주소: 3255 Lawrenceville-Suwanee Rd. #1 Suwanee GA 30024",
+      "detailed_report": "• 업소명: 무봉리 순대국 (스와니점)\n• 업종: 한식 · 고기구이\n• 주소: 3255 Lawrenceville-Suwanee Rd. #1 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 매일 신선한 재료 맛깔나는 음식!\n• Category: 한식 · 고기구이\n• Address: 3255 Lawrenceville-Suwanee Rd. #1 Suwanee GA 30024",
+      "detailed_report": "• Name: Moobongri Soondae\n• Category: 한식 · 고기구이\n• Address: 3255 Lawrenceville-Suwanee Rd. #1 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-suwanee-406",
+    "id": "ref-restaurant-suwanee-398",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36782,7 +36708,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-407",
+    "id": "ref-restaurant-suwanee-399",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36819,7 +36745,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-408",
+    "id": "ref-restaurant-duluth-400",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36856,7 +36782,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-409",
+    "id": "ref-restaurant-duluth-401",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36893,7 +36819,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-410",
+    "id": "ref-restaurant-duluth-402",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -36930,7 +36856,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-411",
+    "id": "ref-restaurant-suwanee-403",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -36967,7 +36893,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-412",
+    "id": "ref-restaurant-suwanee-404",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37004,7 +36930,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-415",
+    "id": "ref-restaurant-suwanee-407",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37041,7 +36967,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-417",
+    "id": "ref-restaurant-duluth-409",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37078,7 +37004,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-418",
+    "id": "ref-restaurant-suwanee-410",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37115,44 +37041,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-419",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "단체 예약 받습니다",
-    "ko_name": "단체 예약 받습니다",
-    "address": "2550 Pleasant Hill Rd #204 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 단체 예약 받습니다\n• 업종: 한식 · 고기구이\n• 주소: 2550 Pleasant Hill Rd #204 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 단체 예약 받습니다\n• Category: 한식 · 고기구이\n• Address: 2550 Pleasant Hill Rd #204 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-421",
+    "id": "ref-restaurant-duluth-413",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37189,7 +37078,7 @@
     }
   },
   {
-    "id": "ref-restaurant-alpharetta-422",
+    "id": "ref-restaurant-alpharetta-414",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -37226,7 +37115,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-423",
+    "id": "ref-restaurant-duluth-415",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37263,7 +37152,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-424",
+    "id": "ref-restaurant-duluth-416",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37300,7 +37189,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-425",
+    "id": "ref-restaurant-suwanee-417",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37337,7 +37226,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-426",
+    "id": "ref-restaurant-duluth-418",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37374,14 +37263,14 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-427",
+    "id": "ref-restaurant-suwanee-419",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "100% Real Wagyu",
-    "ko_name": "100% Real Wagyu",
+    "en_name": "770 BBQ",
+    "ko_name": "칠칠공 BBQ",
     "address": "80 Horizon Dr. Suite #601 Suwanee GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
@@ -37401,17 +37290,17 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 100% Real Wagyu\n• 업종: 한식 · 고기구이\n• 주소: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
+      "detailed_report": "• 업소명: 칠칠공 BBQ\n• 업종: 한식 · 고기구이\n• 주소: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 100% Real Wagyu\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
+      "detailed_report": "• Name: 770 BBQ\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-doraville-429",
+    "id": "ref-restaurant-doraville-421",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -37448,7 +37337,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-430",
+    "id": "ref-restaurant-duluth-422",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37485,7 +37374,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-431",
+    "id": "ref-restaurant-suwanee-423",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37522,7 +37411,44 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-433",
+    "id": "ref-restaurant-doraville-424",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "Haeundae Cow Ribs",
+    "ko_name": "해운대 암소갈비",
+    "address": "5805 Buford Hwy. Doraville GA 30340",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "한식 · 고기구이 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "한식 · 고기구이 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 해운대 암소갈비\n• 업종: 한식 · 고기구이\n• 주소: 5805 Buford Hwy. Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
+      "detailed_report": "• Name: Haeundae Cow Ribs\n• Category: 한식 · 고기구이\n• Address: 5805 Buford Hwy. Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-suwanee-425",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37559,7 +37485,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-434",
+    "id": "ref-restaurant-duluth-426",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37596,7 +37522,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-435",
+    "id": "ref-restaurant-duluth-427",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37633,7 +37559,44 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-437",
+    "id": "ref-restaurant-doraville-428",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "한일관",
+    "ko_name": "한일관",
+    "address": "5458 Buford Hwy. Doraville GA 30340",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "한식 · 고기구이 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "한식 · 고기구이 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 한일관\n• 업종: 한식 · 고기구이\n• 주소: 5458 Buford Hwy. Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 한일관\n• Category: 한식 · 고기구이\n• Address: 5458 Buford Hwy. Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-429",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37670,7 +37633,7 @@
     }
   },
   {
-    "id": "ref-restaurant-marietta-438",
+    "id": "ref-restaurant-marietta-430",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -37707,7 +37670,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-439",
+    "id": "ref-restaurant-duluth-431",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37744,44 +37707,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-441",
+    "id": "ref-restaurant-doraville-433",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "본가 가마솥 설렁탕",
     "ko_name": "본가 가마솥 설렁탕",
     "address": "7130 Buford Hwy. #8190 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "history": "한식 · 고기구이 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
+      "history": "한식 · 고기구이 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
       "detailed_report": "• 업소명: 본가 가마솥 설렁탕\n• 업종: 한식 · 고기구이\n• 주소: 7130 Buford Hwy. #8190 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
       "detailed_report": "• Name: 본가 가마솥 설렁탕\n• Category: 한식 · 고기구이\n• Address: 7130 Buford Hwy. #8190 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-marietta-442",
+    "id": "ref-restaurant-marietta-434",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -37818,7 +37781,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-443",
+    "id": "ref-restaurant-suwanee-435",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -37855,7 +37818,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-447",
+    "id": "ref-restaurant-duluth-439",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37892,44 +37855,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-448",
+    "id": "ref-restaurant-doraville-440",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "운암정",
     "ko_name": "운암정",
     "address": "5953 Buford Hwy. #107 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "history": "한식 · 고기구이 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
+      "history": "한식 · 고기구이 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
       "detailed_report": "• 업소명: 운암정\n• 업종: 한식 · 고기구이\n• 주소: 5953 Buford Hwy. #107 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
       "detailed_report": "• Name: 운암정\n• Category: 한식 · 고기구이\n• Address: 5953 Buford Hwy. #107 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-duluth-450",
+    "id": "ref-restaurant-duluth-442",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -37966,7 +37929,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-451",
+    "id": "ref-restaurant-suwanee-443",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -38003,7 +37966,7 @@
     }
   },
   {
-    "id": "ref-restaurant-unioncity-452",
+    "id": "ref-restaurant-unioncity-444",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Union City",
@@ -38040,7 +38003,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-453",
+    "id": "ref-restaurant-duluth-445",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38077,7 +38040,7 @@
     }
   },
   {
-    "id": "ref-restaurant-atlanta-454",
+    "id": "ref-restaurant-atlanta-446",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -38114,7 +38077,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-455",
+    "id": "ref-restaurant-duluth-447",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38151,7 +38114,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-456",
+    "id": "ref-restaurant-duluth-448",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38188,44 +38151,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-457",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "왕대포",
-    "ko_name": "왕대포",
-    "address": "3230 Steve Reynolds Blvd. #102 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 왕대포\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 3230 Steve Reynolds Blvd. #102 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: 왕대포\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3230 Steve Reynolds Blvd. #102 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-458",
+    "id": "ref-restaurant-duluth-450",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38262,7 +38188,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-460",
+    "id": "ref-restaurant-duluth-452",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38299,7 +38225,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-462",
+    "id": "ref-restaurant-duluth-454",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38336,7 +38262,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-463",
+    "id": "ref-restaurant-duluth-455",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38373,7 +38299,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-464",
+    "id": "ref-restaurant-duluth-456",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38410,7 +38336,7 @@
     }
   },
   {
-    "id": "ref-restaurant-marietta-466",
+    "id": "ref-restaurant-marietta-458",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -38447,7 +38373,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-467",
+    "id": "ref-restaurant-duluth-459",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38484,7 +38410,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-468",
+    "id": "ref-restaurant-duluth-460",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38521,7 +38447,7 @@
     }
   },
   {
-    "id": "ref-restaurant-doraville-469",
+    "id": "ref-restaurant-doraville-461",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -38558,7 +38484,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-470",
+    "id": "ref-restaurant-duluth-462",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38595,7 +38521,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-471",
+    "id": "ref-restaurant-duluth-463",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38632,7 +38558,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-472",
+    "id": "ref-restaurant-duluth-464",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38669,7 +38595,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-474",
+    "id": "ref-restaurant-suwanee-466",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -38706,7 +38632,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-476",
+    "id": "ref-restaurant-suwanee-468",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -38743,7 +38669,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-478",
+    "id": "ref-restaurant-duluth-470",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38780,7 +38706,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-479",
+    "id": "ref-restaurant-duluth-471",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38817,7 +38743,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-480",
+    "id": "ref-restaurant-buford-472",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -38854,7 +38780,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-481",
+    "id": "ref-restaurant-duluth-473",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -38891,44 +38817,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-482",
+    "id": "ref-restaurant-doraville-474",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "풍년 떡집",
     "ko_name": "풍년 떡집",
     "address": "5273 Buford Hwy., Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 풍년 떡집\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5273 Buford Hwy., Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 풍년 떡집\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5273 Buford Hwy., Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-suwanee-483",
+    "id": "ref-restaurant-suwanee-475",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -38965,7 +38891,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-484",
+    "id": "ref-restaurant-duluth-476",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39002,7 +38928,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-485",
+    "id": "ref-restaurant-suwanee-477",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -39039,7 +38965,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-486",
+    "id": "ref-restaurant-duluth-478",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39076,7 +39002,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-487",
+    "id": "ref-restaurant-duluth-479",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39113,15 +39039,52 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-488",
+    "id": "ref-restaurant-doraville-480",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "시온 떡집",
     "ko_name": "시온 떡집",
     "address": "5302 Buford Hwy. #A-1 Doraville GA 30340",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "December 2026",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 시온 떡집\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5302 Buford Hwy. #A-1 Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: 시온 떡집\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5302 Buford Hwy. #A-1 Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-481",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "낙원 떡집 둘루스 (둘루스 H마트 안)",
+    "ko_name": "낙원 떡집 둘루스 (둘루스 H마트 안)",
+    "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
@@ -39139,18 +39102,18 @@
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 시온 떡집\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5302 Buford Hwy. #A-1 Doraville GA 30340",
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 낙원 떡집 둘루스 (둘루스 H마트 안)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: 시온 떡집\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5302 Buford Hwy. #A-1 Doraville GA 30340",
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: 낙원 떡집 둘루스 (둘루스 H마트 안)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-duluth-490",
+    "id": "ref-restaurant-duluth-482",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39187,7 +39150,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-492",
+    "id": "ref-restaurant-duluth-484",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39224,7 +39187,7 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-494",
+    "id": "ref-restaurant-buford-486",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -39261,7 +39224,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-496",
+    "id": "ref-restaurant-duluth-488",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39298,118 +39261,118 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-498",
+    "id": "ref-restaurant-doraville-490",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "파리 바게뜨(도라빌)",
     "ko_name": "파리 바게뜨(도라빌)",
     "address": "5252 Buford Highway NE Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 파리 바게뜨(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5252 Buford Highway NE Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 파리 바게뜨(도라빌)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5252 Buford Highway NE Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-buford-499",
+    "id": "ref-restaurant-doraville-491",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "하얀풍차(도라빌)",
     "ko_name": "하얀풍차(도라빌)",
     "address": "5881 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 하얀풍차(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5881 Buford Hwy. Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 하얀풍차(도라빌)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5881 Buford Hwy. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-buford-500",
+    "id": "ref-restaurant-doraville-492",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "스위트 헛 (도라빌)",
     "ko_name": "스위트 헛 (도라빌)",
     "address": "5150 Buford HWY, Suite A-100 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 스위트 헛 (도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5150 Buford HWY, Suite A-100 Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 스위트 헛 (도라빌)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5150 Buford HWY, Suite A-100 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-duluth-501",
+    "id": "ref-restaurant-duluth-493",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39446,7 +39409,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-503",
+    "id": "ref-restaurant-duluth-495",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39483,7 +39446,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-505",
+    "id": "ref-restaurant-suwanee-497",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -39520,7 +39483,7 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-506",
+    "id": "ref-restaurant-johnscreek-498",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -39557,7 +39520,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-507",
+    "id": "ref-restaurant-suwanee-499",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -39594,7 +39557,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-508",
+    "id": "ref-restaurant-duluth-500",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39631,7 +39594,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-509",
+    "id": "ref-restaurant-duluth-501",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39668,7 +39631,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-510",
+    "id": "ref-restaurant-duluth-502",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39705,7 +39668,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-511",
+    "id": "ref-restaurant-duluth-503",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39742,7 +39705,7 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-512",
+    "id": "ref-restaurant-johnscreek-504",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -39779,7 +39742,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-513",
+    "id": "ref-restaurant-duluth-505",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39816,7 +39779,7 @@
     }
   },
   {
-    "id": "ref-restaurant-doraville-514",
+    "id": "ref-restaurant-doraville-506",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -39853,7 +39816,7 @@
     }
   },
   {
-    "id": "ref-restaurant-suwanee-515",
+    "id": "ref-restaurant-suwanee-507",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -39890,7 +39853,7 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-516",
+    "id": "ref-restaurant-duluth-508",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -39927,44 +39890,44 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-517",
+    "id": "ref-restaurant-doraville-509",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
     "en_name": "모짜르트 베이커리(도라빌)",
     "ko_name": "모짜르트 베이커리(도라빌)",
     "address": "5301 Buford Hwy. N.E. Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
     "status_color": "green",
     "updated_date": "December 2026",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 모짜르트 베이커리(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 5301 Buford Hwy. N.E. Doraville GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 모짜르트 베이커리(도라빌)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5301 Buford Hwy. N.E. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-518",
+    "id": "ref-restaurant-johnscreek-510",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -40001,7 +39964,7 @@
     }
   },
   {
-    "id": "ref-restaurant-riverdale-519",
+    "id": "ref-restaurant-riverdale-511",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",

@@ -6,7 +6,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 RAW_TXT_DIR = os.path.join(BASE_DIR, "raw_data", "raw_paste_txt")
 OUT_CSV = os.path.join(BASE_DIR, "raw_data", "korean_reference.csv")
 
-# 메트로 애틀랜타 주요 한인 생활권 도시 및 오타 보정 매핑
 CITY_COUNTY_MAP = {
     "duluth": ("Duluth", "Gwinnett"),
     "dulut": ("Duluth", "Gwinnett"),
@@ -49,6 +48,40 @@ CITY_COUNTY_MAP = {
     "stockbridge": ("Stockbridge", "Henry"),
     "mulberry": ("Mulberry", "Gwinnett"),
 }
+
+PHONE_RE = re.compile(r"\d{3}[-.\s=]+\d{3}[-.\s=]+\d{4}")
+ANY_ADDR_RE = re.compile(r"^\d+\s*[A-Za-z0-9\s\.,#-]+\b(?:AL|GA|NC|SC|TN|FL|VA|TX|CA|NY|NV|Georgia)\b", re.IGNORECASE)
+
+def is_invalid_name(cand: str) -> bool:
+    s = cand.strip()
+    if len(s) < 2 or len(s) > 35:
+        return True
+    # 따옴표로 시작하는 슬로건, 느낌표/물결표 광고, 문장형 어미 차단
+    if s.startswith(('"', "“", "'", "*")) or s.endswith(("!", "~", "니다.", "니다", "입니다", "하세요", "드립니다")):
+        return True
+    # 주소나 전화번호가 상호명 자리에 들어오는 것 차단
+    if PHONE_RE.search(s) or ANY_ADDR_RE.match(s):
+        return True
+    if "검색 결과" in s or s in ("ABOUT", "higoodday"):
+        return True
+    return False
+
+def extract_city_county(addr_line: str):
+    # [개선 1] 'Buford Hwy' 같은 도로명 오인식 방지를 위해 도로 접미사 앞의 Buford 제거 후 도시 검색
+    cleaned_for_city = re.sub(r"\bbuford\s+(hwy|highway|rd|road|dr|drive)\b", "", addr_line, flags=re.IGNORECASE)
+    # 1순위: 'City GA 30XXX' 끝부분에서 도시명 우선 매칭
+    m = re.search(r"([A-Za-z\s]+?)\s*,?\s*\b(?:GA|Georgia)\b\s*30\d{3}", cleaned_for_city, re.IGNORECASE)
+    if m:
+        tail = m.group(1).strip().lower()
+        for c_key, (c_en, cnty) in CITY_COUNTY_MAP.items():
+            if tail.endswith(c_key):
+                return c_en, cnty
+    # 2순위: 전체 주소 문자열 내 매칭
+    low = cleaned_for_city.lower()
+    for c_key, (c_en, cnty) in CITY_COUNTY_MAP.items():
+        if re.search(rf"\b{re.escape(c_key)}\b", low):
+            return c_en, cnty
+    return None, None
 
 def map_hospital_specialty(header_text, name_text):
     combined = f"{header_text} {name_text}".lower()
@@ -104,13 +137,12 @@ def main():
         print(f"❌ {RAW_TXT_DIR} 안에 .txt 파일이 없습니다.")
         return
 
-    # 1. 기존 korean_reference.csv 먼저 로드하여 관리자 추가/수정 데이터 영구 보존
     records = []
     seen_sigs = set()
     if os.path.exists(OUT_CSV):
         with open(OUT_CSV, "r", encoding="utf-8-sig") as f:
             reader = csv.reader(f)
-            header = next(reader, None)
+            next(reader, None)
             for row in reader:
                 if len(row) >= 6:
                     records.append(row)
@@ -151,40 +183,39 @@ def main():
             if not re.search(r"\b30\d{3}\b", line):
                 continue
 
-            matched_city = None
-            matched_county = None
-            line_lower = line.lower()
-            for c_key, (c_en, cnty) in CITY_COUNTY_MAP.items():
-                if c_key in line_lower:
-                    matched_city = c_en
-                    matched_county = cnty
-                    break
-
+            matched_city, matched_county = extract_city_county(line)
             if not matched_city:
                 continue
 
+            # [개선 2] 전화번호 경계를 기준으로 안전하게 상호명 역추적 (이전 업소 영역 침범 원천 차단)
             ko_name = ""
-            for back in range(1, 5):
-                if i - back < 0:
-                    break
-                cand = raw_lines[i - back]
-                if re.search(r"\d{3}[-.\s=]+\d{3}[-.\s=]+\d{4}", cand):
-                    continue
-                if i - back - 1 >= 0 and raw_lines[i - back - 1] == cand:
-                    ko_name = cand
-                    break
-                if len(cand) >= 2 and not cand.endswith("니다.") and not cand.endswith("입니다") and "검색 결과" not in cand:
-                    ko_name = cand
-                    if i - back - 1 >= 0 and len(raw_lines[i - back - 1]) >= 2 and len(raw_lines[i - back - 1]) <= 30:
-                        prev_line = raw_lines[i - back - 1]
-                        if not prev_line.endswith("니다.") and "검색 결과" not in prev_line and not re.search(r"\d{3}-\d{3}-\d{4}", prev_line):
-                            ko_name = prev_line
+            phone_idx = -1
+            for back in range(1, 3):
+                if i - back >= 0 and PHONE_RE.search(raw_lines[i - back]):
+                    phone_idx = i - back
                     break
 
-            if not ko_name:
-                continue
+            search_start = (phone_idx - 1) if phone_idx != -1 else (i - 1)
+            for step in range(2):  # 전화번호 바로 위 최대 2줄(상호명 + 서브키워드)까지만 탐색
+                idx = search_start - step
+                if idx < 0:
+                    break
+                cand = raw_lines[idx]
+                # 이전 업소의 주소나 전화번호를 만나면 즉시 탐색 중단
+                if ANY_ADDR_RE.match(cand) or PHONE_RE.search(cand):
+                    break
+                # 같은 상호명이 두 번 연속 적힌 경우(Higoodday 특징) 즉시 확정
+                if idx - 1 >= 0 and raw_lines[idx - 1] == cand and not is_invalid_name(cand):
+                    ko_name = cand
+                    break
+                if not is_invalid_name(cand):
+                    ko_name = cand
+                    # 한 줄 위에도 유효한 상호명이 있고 현재 줄은 서브 키워드인 경우 위 줄 선택
+                    if idx - 1 >= 0 and not is_invalid_name(raw_lines[idx - 1]):
+                        ko_name = raw_lines[idx - 1]
+                    break
 
-            if ko_name.lower() in ("i hop", "ihop", "subway"):
+            if not ko_name or ko_name.lower() in ("i hop", "ihop", "subway"):
                 continue
 
             sig = f"{file_cat}_{ko_name}_{matched_city}"
