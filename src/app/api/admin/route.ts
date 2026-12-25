@@ -62,19 +62,36 @@ function parseCsvLine(line: string): string[] {
 }
 
 async function getGithubFile(path: string, token: string) {
-  const apiUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "contents", `${path}?ref=${BRANCH}`].join("/");
-  const res = await fetch(apiUrl, {
-    headers: {
-      Authorization: `Bearer ${token}`,
-      Accept: "application/vnd.github.v3+json",
-    },
-    cache: "no-store",
-  });
-  if (!res.ok) throw new Error(`GitHub 파일 조회 실패 (${path}): ${res.status}`);
-  const data = await res.json();
-  const content = Buffer.from(data.content, "base64").toString("utf-8");
-  return { content, sha: data.sha };
-}
+    const metaUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "contents", `${path}?ref=${BRANCH}`].join("/");
+    const metaRes = await fetch(metaUrl, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/vnd.github.v3+json",
+      },
+      cache: "no-store",
+    });
+    if (!metaRes.ok) throw new Error(`GitHub 파일 메타 조회 실패 (${path}): ${metaRes.status}`);
+    const metaData = await metaRes.json();
+  
+    if (metaData.content && metaData.content.trim().length > 0) {
+      const content = Buffer.from(metaData.content, "base64").toString("utf-8");
+      return { content, sha: metaData.sha };
+    }
+  
+    const blobUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "git", "blobs", metaData.sha].join("/");
+    const blobRes = await fetch(blobUrl, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/vnd.github.v3+json",
+      },
+      cache: "no-store",
+    });
+    if (!blobRes.ok) throw new Error(`GitHub 대용량 파일(Blob) 조회 실패 (${path}): ${blobRes.status}`);
+    const blobData = await blobRes.json();
+    const content = Buffer.from(blobData.content, "base64").toString("utf-8");
+    return { content, sha: metaData.sha };
+  }
+  
 
 async function updateGithubFile(
   path: string,
