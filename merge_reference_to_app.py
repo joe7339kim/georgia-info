@@ -3,7 +3,6 @@ import json
 import os
 import re
 
-# 수정 전: BASE_DIR = r"C:\JOE\georgia-info"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 REF_CSV = os.path.join(BASE_DIR, "raw_data", "korean_reference.csv")
 SAMPLE_PATH = os.path.join(BASE_DIR, "sample_data.json")
@@ -24,20 +23,34 @@ CITY_KO_MAP = {
     "Fayetteville": "페이엣빌", "Stockbridge": "스톡브리지", "Mulberry": "멀베리"
 }
 
+CITY_WORDS_RE = re.compile(
+    r"(duluth|suwanee|johnscreek|alpharetta|cumming|buford|sugarhill|lawrenceville|norcross|atlanta|doraville|chamblee|marietta|roswell|gwinnett|fulton|forsyth)",
+    re.IGNORECASE
+)
+
 def extract_street_num(addr):
     m = re.match(r"^(\d+)", str(addr).strip())
     return m.group(1) if m else ""
 
 def norm_text(t):
-    return re.sub(r"[^a-z0-9가-힣]", "", str(t).lower())
+    s = re.sub(r"[^a-z0-9가-힣]", "", str(t).lower())
+    return CITY_WORDS_RE.sub("", s)
 
 with open(SAMPLE_PATH, "r", encoding="utf-8") as f:
     sample_data = json.load(f)
 
-# 이전 실행으로 잘못 들어간 ref- 항목이 있다면 깔끔하게 비우고 재구축
-sample_data = [item for item in sample_data if not str(item.get("id", "")).startswith("ref-")]
+# [수정 1] 이미 위생점수가 수집된 ref- 항목은 지우지 않고 보존 (점수 미수집 ref-만 재정리)
+preserved_data = []
+for item in sample_data:
+    item_id = str(item.get("id", ""))
+    score_val = str(item.get("score_or_grade", ""))
+    is_unscored_ref = item_id.startswith("ref-") and ("조회" in score_val or "클리닉" in score_val)
+    if not is_unscored_ref:
+        preserved_data.append(item)
 
-# 기존 항목 인덱싱 (카테고리 + 도시 + 번지수 + 상호명 유사도 확인용)
+sample_data = preserved_data
+
+# 기존 항목 인덱싱
 existing_items = []
 existing_ids = set()
 for item in sample_data:
@@ -53,33 +66,59 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
     for idx, row in enumerate(reader, 1):
         cat = row["category"].strip()
         ko_name = row["ko_name"].strip()
+        # [수정 2] CSV의 search_keyword(영문명) 열 함께 로드
+        kw_name = row.get("search_keyword", "").strip()
+        en_display = kw_name if kw_name else ko_name
+
         city = row["city"].strip()
         county = row["county"].strip()
         addr = row["address"].strip()
         spec = row["specialty"].strip()
         city_ko = CITY_KO_MAP.get(city, city)
         snum = extract_street_num(addr)
-        ko_norm = norm_text(ko_name)
 
-        # 같은 카테고리 & 같은 도시에서 상호명까지 유사할 때만 기존 항목 업데이트
+        ko_norm = norm_text(ko_name)
+        kw_norm = norm_text(kw_name)
+
+        # [수정 3] 한글명(ko_norm) + 영문 키워드(kw_norm) + 번지수(snum) 교차 매칭
         matched_target = None
         for ex in existing_items:
             if ex.get("category") != cat or ex.get("city", "").lower() != city.lower():
                 continue
+
             ex_ko = norm_text(ex.get("ko_name", ""))
             ex_en = norm_text(ex.get("en_name", ""))
-            if ko_norm and (ko_norm == ex_ko or ko_norm in ex_ko or ex_ko in ko_norm or (len(ko_norm) >= 3 and ko_norm in ex_en)):
+            ex_snum = extract_street_num(ex.get("address", ""))
+
+            # 1) 한글 상호명 일치/포함
+            ko_match = bool(ko_norm and (
+                ko_norm == ex_ko or
+                (len(ko_norm) >= 2 and (ko_norm in ex_ko or ex_ko in ko_norm)) or
+                (len(ko_norm) >= 3 and ko_norm in ex_en)
+            ))
+            # 2) 영문 키워드 일치/포함 (예: bbqchicken <-> bbqchickenduluth)
+            en_match = bool(kw_norm and len(kw_norm) >= 3 and (
+                kw_norm == ex_en or kw_norm in ex_en or ex_en in kw_norm
+            ))
+            # 3) 같은 번지수 + 앞 4글자 이상 유사
+            addr_name_match = bool(
+                snum and snum == ex_snum and kw_norm and ex_en and
+                len(kw_norm) >= 4 and kw_norm[:4] == ex_en[:4]
+            )
+
+            if ko_match or en_match or addr_name_match:
                 matched_target = ex
                 break
 
         if matched_target:
             matched_target["ko_name"] = ko_name
+            if kw_name and matched_target.get("en_name") == matched_target.get("ko_name"):
+                matched_target["en_name"] = kw_name
             if cat == "hospital" and "hospital_metrics" in matched_target:
                 matched_target["hospital_metrics"]["specialties"] = spec
             updated_cnt += 1
             continue
 
-        # 같은 번지수라도 상호명이 다르면 별도의 독립 업소로 모두 추가
         rid = f"ref-{cat}-{city.lower().replace(' ', '')}-{idx}"
         if rid in existing_ids:
             continue
@@ -93,7 +132,7 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
                 "city": city,
                 "city_ko": city_ko,
                 "county": county,
-                "en_name": ko_name,
+                "en_name": en_display,
                 "ko_name": ko_name,
                 "address": addr,
                 "score_or_grade": "한인 클리닉",
@@ -119,7 +158,7 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
                 },
                 "ai_summary_en": {
                     "one_line": f"Korean medical clinic in {city} ({county} County) · {spec}",
-                    "detailed_report": f"• Clinic: {ko_name}\n• Specialty: {spec}\n• Address: {addr}",
+                    "detailed_report": f"• Clinic: {en_display}\n• Specialty: {spec}\n• Address: {addr}",
                     "tip": "Call ahead to confirm office hours and insurance acceptance."
                 }
             })
@@ -132,7 +171,7 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
                 "city": city,
                 "city_ko": city_ko,
                 "county": county,
-                "en_name": ko_name,
+                "en_name": en_display,
                 "ko_name": ko_name,
                 "address": addr,
                 "score_or_grade": "귀넷 보건국 조회" if is_gwinnett else "주정부 DPH 조회",
@@ -158,7 +197,7 @@ with open(REF_CSV, "r", encoding="utf-8-sig") as f:
                 },
                 "ai_summary_en": {
                     "one_line": f"Korean dining in {city} ({county} County) · {spec}",
-                    "detailed_report": f"• Name: {ko_name}\n• Category: {spec}\n• Address: {addr}",
+                    "detailed_report": f"• Name: {en_display}\n• Category: {spec}\n• Address: {addr}",
                     "tip": "Click Official Health Report below for the latest inspection score."
                 }
             })

@@ -24498,6 +24498,820 @@
     }
   },
   {
+    "id": "ref-restaurant-johnscreek-258",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "보글보글",
+    "ko_name": "보글보글",
+    "address": "7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
+    "score_or_grade": "100점 · A등급",
+    "score_or_grade_en": "Score 100 · Grade A",
+    "status_color": "green",
+    "updated_date": "10-20-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 100 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 분식 · 떡볶이",
+      "detailed_report": "• 업소명: 보글보글\n• 업종: 분식 · 떡볶이\n• 주소: 7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 분식 · 떡볶이",
+      "detailed_report": "• Name: 보글보글\n• Category: 분식 · 떡볶이\n• Address: 7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-johnscreek-296",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "아리랑 K",
+    "ko_name": "아리랑 K",
+    "address": "7775 McGinnis Ferry Rd Johns Creek GA 30024",
+    "score_or_grade": "85점 · B등급",
+    "score_or_grade_en": "Score 85 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "06-23-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 85점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 85 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 아리랑 K\n• 업종: 일식 · 스시\n• 주소: 7775 McGinnis Ferry Rd Johns Creek GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Name: 아리랑 K\n• Category: 일식 · 스시\n• Address: 7775 McGinnis Ferry Rd Johns Creek GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-fayetteville-309",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Fayetteville",
+    "city_ko": "페이엣빌",
+    "county": "Fayette",
+    "en_name": "키쿠(훼잇빌)",
+    "ko_name": "키쿠(훼잇빌)",
+    "address": "190 Pavilion Pkwy. Fayetteville GA 30214",
+    "score_or_grade": "87점 · B등급",
+    "score_or_grade_en": "Score 87 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "06-26-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 87점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 87 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "페이엣빌(Fayette) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 키쿠(훼잇빌)\n• 업종: 일식 · 스시\n• 주소: 190 Pavilion Pkwy. Fayetteville GA 30214",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Fayetteville (Fayette County) · 일식 · 스시",
+      "detailed_report": "• Name: 키쿠(훼잇빌)\n• Category: 일식 · 스시\n• Address: 190 Pavilion Pkwy. Fayetteville GA 30214",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-alpharetta-314",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
+    "county": "Fulton",
+    "en_name": "코코스 스시",
+    "ko_name": "코코스 스시",
+    "address": "9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
+    "score_or_grade": "100점 · A등급",
+    "score_or_grade_en": "Score 100 · Grade A",
+    "status_color": "green",
+    "updated_date": "11-21-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 100 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "알파레타(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 코코스 스시\n• 업종: 일식 · 스시\n• 주소: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Alpharetta (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Name: 코코스 스시\n• Category: 일식 · 스시\n• Address: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-johnscreek-315",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "히카리(잔스크릭 H-마트 내)",
+    "ko_name": "히카리(잔스크릭 H-마트 내)",
+    "address": "10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "07-30-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 히카리(잔스크릭 H-마트 내)\n• 업종: 일식 · 스시\n• 주소: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Name: 히카리(잔스크릭 H-마트 내)\n• Category: 일식 · 스시\n• Address: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-cumming-317",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "카니 하우스(커밍)",
+    "ko_name": "카니 하우스(커밍)",
+    "address": "1770 Market Place Blvd. Cumming GA 30041",
+    "score_or_grade": "93점 · A등급",
+    "score_or_grade_en": "Score 93 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-02-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 93점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 93 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 카니 하우스(커밍)\n• 업종: 일식 · 스시\n• 주소: 1770 Market Place Blvd. Cumming GA 30041",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County) · 일식 · 스시",
+      "detailed_report": "• Name: 카니 하우스(커밍)\n• Category: 일식 · 스시\n• Address: 1770 Market Place Blvd. Cumming GA 30041",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-johnscreek-320",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "카니 하우스(잔스크릭)",
+    "ko_name": "카니 하우스(잔스크릭)",
+    "address": "10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+    "score_or_grade": "100점 · A등급",
+    "score_or_grade_en": "Score 100 · Grade A",
+    "status_color": "green",
+    "updated_date": "04-17-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 100 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 카니 하우스(잔스크릭)\n• 업종: 일식 · 스시\n• 주소: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Name: 카니 하우스(잔스크릭)\n• Category: 일식 · 스시\n• Address: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-woodstock-323",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Woodstock",
+    "city_ko": "우드스탁",
+    "county": "Cherokee",
+    "en_name": "카니 하우스(우드스탁)",
+    "ko_name": "카니 하우스(우드스탁)",
+    "address": "2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
+    "score_or_grade": "82점 · B등급",
+    "score_or_grade_en": "Score 82 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "11-06-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 82점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 82 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "우드스탁(Cherokee) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 카니 하우스(우드스탁)\n• 업종: 일식 · 스시\n• 주소: 2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Woodstock (Cherokee County) · 일식 · 스시",
+      "detailed_report": "• Name: 카니 하우스(우드스탁)\n• Category: 일식 · 스시\n• Address: 2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-atlanta-328",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
+    "county": "Fulton",
+    "en_name": "스시 키쿠(애틀란타)",
+    "ko_name": "스시 키쿠(애틀란타)",
+    "address": "2770 Lenox Rd. Atlanta GA 30324",
+    "score_or_grade": "89점 · B등급",
+    "score_or_grade_en": "Score 89 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "08-14-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 89점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 89 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 스시 키쿠(애틀란타)\n• 업종: 일식 · 스시\n• 주소: 2770 Lenox Rd. Atlanta GA 30324",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Atlanta (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Name: 스시 키쿠(애틀란타)\n• Category: 일식 · 스시\n• Address: 2770 Lenox Rd. Atlanta GA 30324",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-buford-341",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "강남 일식",
+    "ko_name": "강남 일식",
+    "address": "5715 Buford Hwy. #101 Doraville GA 30340",
+    "score_or_grade": "84점 · B등급",
+    "score_or_grade_en": "Score 84 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "02-05-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 84점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 84 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 강남 일식\n• 업종: 일식 · 스시\n• 주소: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Buford (Gwinnett County) · 일식 · 스시",
+      "detailed_report": "• Name: 강남 일식\n• Category: 일식 · 스시\n• Address: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-buford-346",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "만천홍",
+    "ko_name": "만천홍",
+    "address": "5953 Buford Hwy. #105 Doraville GA 30340",
+    "score_or_grade": "84점 · B등급",
+    "score_or_grade_en": "Score 84 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "04-09-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 84점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 84 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
+      "detailed_report": "• 업소명: 만천홍\n• 업종: 중식 · 중화요리\n• 주소: 5953 Buford Hwy. #105 Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Buford (Gwinnett County) · 중식 · 중화요리",
+      "detailed_report": "• Name: 만천홍\n• Category: 중식 · 중화요리\n• Address: 5953 Buford Hwy. #105 Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-doraville-357",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "베이징(도라빌 H-마트 내)",
+    "ko_name": "베이징(도라빌 H-마트 내)",
+    "address": "6035 Peachtree Rd. Bldg. Doraville GA 30360",
+    "score_or_grade": "94점 · A등급",
+    "score_or_grade_en": "Score 94 · Grade A",
+    "status_color": "green",
+    "updated_date": "07-23-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 94점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 94 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
+      "detailed_report": "• 업소명: 베이징(도라빌 H-마트 내)\n• 업종: 중식 · 중화요리\n• 주소: 6035 Peachtree Rd. Bldg. Doraville GA 30360",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 중식 · 중화요리",
+      "detailed_report": "• Name: 베이징(도라빌 H-마트 내)\n• Category: 중식 · 중화요리\n• Address: 6035 Peachtree Rd. Bldg. Doraville GA 30360",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-doraville-388",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "동네방네 소문난 집",
+    "ko_name": "동네방네 소문난 집",
+    "address": "3042 Oakcliff Rd. #104 Doraville GA 30024",
+    "score_or_grade": "89점 · B등급",
+    "score_or_grade_en": "Score 89 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "11-13-2025",
+    "dining_metrics": {
+      "history": "최근 위생검사 89점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 89 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 동네방네 소문난 집\n• 업종: 한식 · 고기구이\n• 주소: 3042 Oakcliff Rd. #104 Doraville GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 동네방네 소문난 집\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd. #104 Doraville GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-392",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "두부공방 둘루스",
+    "ko_name": "두부공방 둘루스",
+    "address": "2180 PLEASANT HILL RD #D DULUTH GA 30096",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 두부공방 둘루스\n• 업종: 한식 · 고기구이\n• 주소: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 두부공방 둘루스\n• Category: 한식 · 고기구이\n• Address: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-atlanta-394",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
+    "county": "Fulton",
+    "en_name": "Hexagon Kitchen",
+    "ko_name": "Hexagon Kitchen",
+    "address": "800 Forrest St NW Atlanta GA 30318",
+    "score_or_grade": "97점 · A등급",
+    "score_or_grade_en": "Score 97 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 97점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 97 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: Hexagon Kitchen\n• 업종: 한식 · 고기구이\n• 주소: 800 Forrest St NW Atlanta GA 30318",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Atlanta (Fulton County) · 한식 · 고기구이",
+      "detailed_report": "• Name: Hexagon Kitchen\n• Category: 한식 · 고기구이\n• Address: 800 Forrest St NW Atlanta GA 30318",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-buford-401",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "소공동 순두부 해밀턴",
+    "ko_name": "소공동 순두부 해밀턴",
+    "address": "2725 Hamilton Mill Rd. Buford GA 30519",
+    "score_or_grade": "96점 · A등급",
+    "score_or_grade_en": "Score 96 · Grade A",
+    "status_color": "green",
+    "updated_date": "04-02-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 96점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 96 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 소공동 순두부 해밀턴\n• 업종: 한식 · 고기구이\n• 주소: 2725 Hamilton Mill Rd. Buford GA 30519",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 소공동 순두부 해밀턴\n• Category: 한식 · 고기구이\n• Address: 2725 Hamilton Mill Rd. Buford GA 30519",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-403",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "88 순두부",
+    "ko_name": "88 순두부",
+    "address": "3675 Satellite Blvd. Ste720 Duluth GA 30096",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 88 순두부\n• 업종: 한식 · 고기구이\n• 주소: 3675 Satellite Blvd. Ste720 Duluth GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 88 순두부\n• Category: 한식 · 고기구이\n• Address: 3675 Satellite Blvd. Ste720 Duluth GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-420",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "두부마을",
+    "ko_name": "두부마을",
+    "address": "2180 Pleasant Hill Rd. Duluth GA 30096",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 두부마을\n• 업종: 한식 · 고기구이\n• 주소: 2180 Pleasant Hill Rd. Duluth GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 두부마을\n• Category: 한식 · 고기구이\n• Address: 2180 Pleasant Hill Rd. Duluth GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-428",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "토푸키친 순두부",
+    "ko_name": "토푸키친 순두부",
+    "address": "10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 토푸키친 순두부\n• 업종: 한식 · 고기구이\n• 주소: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 토푸키친 순두부\n• Category: 한식 · 고기구이\n• Address: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-buford-436",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "한일관",
+    "ko_name": "한일관",
+    "address": "5458 Buford Hwy. Doraville GA 30340",
+    "score_or_grade": "84점 · B등급",
+    "score_or_grade_en": "Score 84 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "08-28-2025",
+    "dining_metrics": {
+      "history": "최근 위생검사 84점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 84 (Grade B)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 한일관\n• 업종: 한식 · 고기구이\n• 주소: 5458 Buford Hwy. Doraville GA 30340",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 한일관\n• Category: 한식 · 고기구이\n• Address: 5458 Buford Hwy. Doraville GA 30340",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-449",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "서울 순두부",
+    "ko_name": "서울 순두부",
+    "address": "2550 Pleasant Hill Rd. #101 Duluth GA 30096",
+    "score_or_grade": "91점 · A등급",
+    "score_or_grade_en": "Score 91 · Grade A",
+    "status_color": "green",
+    "updated_date": "12-16-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 91 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 업소명: 서울 순두부\n• 업종: 한식 · 고기구이\n• 주소: 2550 Pleasant Hill Rd. #101 Duluth GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
+      "detailed_report": "• Name: 서울 순두부\n• Category: 한식 · 고기구이\n• Address: 2550 Pleasant Hill Rd. #101 Duluth GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "ref-restaurant-duluth-504",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "뚜레쥬르(둘루스 H-마트 내)",
+    "ko_name": "뚜레쥬르(둘루스 H-마트 내)",
+    "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
+    "score_or_grade": "100점 · A등급",
+    "score_or_grade_en": "Score 100 · Grade A",
+    "status_color": "green",
+    "updated_date": "06-30-2026",
+    "dining_metrics": {
+      "history": "최근 위생검사 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 100 (Grade A)",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 뚜레쥬르(둘루스 H-마트 내)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: 뚜레쥬르(둘루스 H-마트 내)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
     "id": "ref-hospital-duluth-1",
     "category": "hospital",
     "category_label": "병원·의료",
@@ -24764,7 +25578,7 @@
     "city_ko": "둘루스",
     "county": "Gwinnett",
     "en_name": "소망 병원",
-    "ko_name": "소망 병원",
+    "ko_name": "소망병원 내과",
     "address": "3840 Peachtree Ind Blvd. #100 Duluth GA 30096",
     "score_or_grade": "한인 클리닉",
     "score_or_grade_en": "Korean Clinic",
@@ -25234,43 +26048,6 @@
     "ai_summary_en": {
       "one_line": "Korean medical clinic in Forest Park (Clayton County) · 내과 · 가정의학",
       "detailed_report": "• Clinic: 김수일 내과\n• Specialty: 내과 · 가정의학\n• Address: 1019 Astor Ave. Forest Park GA 30297",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-duluth-28",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "소망병원 내과",
-    "ko_name": "소망병원 내과",
-    "address": "3840 Peachtree Ind Blvd. #100 Duluth GA 30096",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "내과 · 가정의학",
-      "specialties": "내과 · 가정의학",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 의료기관 · 내과 · 가정의학",
-      "detailed_report": "• 의료기관명: 소망병원 내과\n• 진료 분야: 내과 · 가정의학\n• 주소: 3840 Peachtree Ind Blvd. #100 Duluth GA 30096",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Duluth (Gwinnett County) · 내과 · 가정의학",
-      "detailed_report": "• Clinic: 소망병원 내과\n• Specialty: 내과 · 가정의학\n• Address: 3840 Peachtree Ind Blvd. #100 Duluth GA 30096",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
@@ -26244,7 +27021,7 @@
     "city_ko": "브래즐턴",
     "county": "Gwinnett",
     "en_name": "아이비전 안과",
-    "ko_name": "아이비전 안과",
+    "ko_name": "아이비전안과",
     "address": "3511 Braselton HWY #G200 Dacula GA 30019",
     "score_or_grade": "한인 클리닉",
     "score_or_grade_en": "Korean Clinic",
@@ -26307,43 +27084,6 @@
     "ai_summary_en": {
       "one_line": "Korean medical clinic in Buford (Gwinnett County) · 안과 · 검안과",
       "detailed_report": "• Clinic: 안성현 안과\n• Specialty: 안과 · 검안과\n• Address: 5141 Buford Hwy. Doraville GA 30340",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-braselton-64",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Braselton",
-    "city_ko": "브래즐턴",
-    "county": "Gwinnett",
-    "en_name": "아이비전안과",
-    "ko_name": "아이비전안과",
-    "address": "3511 Braselton Hwy,ste G200 dacula Georgia 30019",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "안과 · 검안과",
-      "specialties": "안과 · 검안과",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "안과 · 검안과",
-      "specialties": "안과 · 검안과",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "브래즐턴(Gwinnett) 소재 한인 의료기관 · 안과 · 검안과",
-      "detailed_report": "• 의료기관명: 아이비전안과\n• 진료 분야: 안과 · 검안과\n• 주소: 3511 Braselton Hwy,ste G200 dacula Georgia 30019",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Braselton (Gwinnett County) · 안과 · 검안과",
-      "detailed_report": "• Clinic: 아이비전안과\n• Specialty: 안과 · 검안과\n• Address: 3511 Braselton Hwy,ste G200 dacula Georgia 30019",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
@@ -30055,7 +30795,7 @@
     "city_ko": "애틀랜타",
     "county": "Fulton",
     "en_name": "팬아시안 커뮤니티센터(도와진료소)",
-    "ko_name": "팬아시안 커뮤니티센터(도와진료소)",
+    "ko_name": "팬아시안 커뮤니티센터(식품위생안전교육)",
     "address": "3510 Shallowford Rd NE Atlanta GA 30341",
     "score_or_grade": "한인 클리닉",
     "score_or_grade_en": "Korean Clinic",
@@ -30118,43 +30858,6 @@
     "ai_summary_en": {
       "one_line": "Korean medical clinic in Duluth (Gwinnett County) · 한인 클리닉",
       "detailed_report": "• Clinic: R.I.C.E\n• Specialty: 한인 클리닉\n• Address: 3400 McClure Bridge RD. F601 #A DULUTH, GA 30096",
-      "tip": "Call ahead to confirm office hours and insurance acceptance."
-    }
-  },
-  {
-    "id": "ref-hospital-atlanta-197",
-    "category": "hospital",
-    "category_label": "병원·의료",
-    "city": "Atlanta",
-    "city_ko": "애틀랜타",
-    "county": "Fulton",
-    "en_name": "팬아시안 커뮤니티센터(식품위생안전교육)",
-    "ko_name": "팬아시안 커뮤니티센터(식품위생안전교육)",
-    "address": "3510 Shallowford Rd NE Atlanta GA 30341",
-    "score_or_grade": "한인 클리닉",
-    "score_or_grade_en": "Korean Clinic",
-    "status_color": "purple",
-    "updated_date": "December 2026",
-    "hospital_metrics": {
-      "emergency": "한인 클리닉",
-      "specialties": "한인 클리닉",
-      "korean_support": "한국어 진료 및 상담 지원",
-      "rating_insurance": "주요 건강보험 취급 (방문 전 확인)"
-    },
-    "hospital_metrics_en": {
-      "emergency": "한인 클리닉",
-      "specialties": "한인 클리닉",
-      "korean_support": "Korean-speaking Staff & Doctor",
-      "rating_insurance": "Major Insurances Accepted"
-    },
-    "ai_summary": {
-      "one_line": "애틀랜타(Fulton) 소재 한인 의료기관 · 한인 클리닉",
-      "detailed_report": "• 의료기관명: 팬아시안 커뮤니티센터(식품위생안전교육)\n• 진료 분야: 한인 클리닉\n• 주소: 3510 Shallowford Rd NE Atlanta GA 30341",
-      "tip": "방문 전 전화로 진료 시간과 보유 보험 플랜 적용 여부를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean medical clinic in Atlanta (Fulton County) · 한인 클리닉",
-      "detailed_report": "• Clinic: 팬아시안 커뮤니티센터(식품위생안전교육)\n• Specialty: 한인 클리닉\n• Address: 3510 Shallowford Rd NE Atlanta GA 30341",
       "tip": "Call ahead to confirm office hours and insurance acceptance."
     }
   },
@@ -31713,43 +32416,6 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-258",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "보글보글",
-    "ko_name": "보글보글",
-    "address": "7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "분식 · 떡볶이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 보글보글\n• 업종: 분식 · 떡볶이\n• 주소: 7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: 보글보글\n• Category: 분식 · 떡볶이\n• Address: 7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-suwanee-259",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -33082,43 +33748,6 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-296",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "아리랑 K",
-    "ko_name": "아리랑 K",
-    "address": "7775 McGinnis Ferry Rd Johns Creek GA 30024",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 아리랑 K\n• 업종: 일식 · 스시\n• 주소: 7775 McGinnis Ferry Rd Johns Creek GA 30024",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 아리랑 K\n• Category: 일식 · 스시\n• Address: 7775 McGinnis Ferry Rd Johns Creek GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-suwanee-297",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -33489,43 +34118,6 @@
     }
   },
   {
-    "id": "ref-restaurant-fayetteville-309",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Fayetteville",
-    "city_ko": "페이엣빌",
-    "county": "Fayette",
-    "en_name": "키쿠(훼잇빌)",
-    "ko_name": "키쿠(훼잇빌)",
-    "address": "190 Pavilion Pkwy. Fayetteville GA 30214",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "페이엣빌(Fayette) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 키쿠(훼잇빌)\n• 업종: 일식 · 스시\n• 주소: 190 Pavilion Pkwy. Fayetteville GA 30214",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Fayetteville (Fayette County) · 일식 · 스시",
-      "detailed_report": "• Name: 키쿠(훼잇빌)\n• Category: 일식 · 스시\n• Address: 190 Pavilion Pkwy. Fayetteville GA 30214",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-eastpoint-310",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -33674,117 +34266,6 @@
     }
   },
   {
-    "id": "ref-restaurant-alpharetta-314",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Alpharetta",
-    "city_ko": "알파레타",
-    "county": "Fulton",
-    "en_name": "코코스 스시",
-    "ko_name": "코코스 스시",
-    "address": "9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "알파레타(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 코코스 스시\n• 업종: 일식 · 스시\n• 주소: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Alpharetta (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 코코스 스시\n• Category: 일식 · 스시\n• Address: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-johnscreek-315",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "히카리(잔스크릭 H-마트 내)",
-    "ko_name": "히카리(잔스크릭 H-마트 내)",
-    "address": "10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 히카리(잔스크릭 H-마트 내)\n• 업종: 일식 · 스시\n• 주소: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 히카리(잔스크릭 H-마트 내)\n• Category: 일식 · 스시\n• Address: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-cumming-317",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Cumming",
-    "city_ko": "커밍",
-    "county": "Forsyth",
-    "en_name": "카니 하우스(커밍)",
-    "ko_name": "카니 하우스(커밍)",
-    "address": "1770 Market Place Blvd. Cumming GA 30041",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "커밍(Forsyth) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 카니 하우스(커밍)\n• 업종: 일식 · 스시\n• 주소: 1770 Market Place Blvd. Cumming GA 30041",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Cumming (Forsyth County) · 일식 · 스시",
-      "detailed_report": "• Name: 카니 하우스(커밍)\n• Category: 일식 · 스시\n• Address: 1770 Market Place Blvd. Cumming GA 30041",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-norcross-318",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -33859,43 +34340,6 @@
     }
   },
   {
-    "id": "ref-restaurant-johnscreek-320",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "카니 하우스(잔스크릭)",
-    "ko_name": "카니 하우스(잔스크릭)",
-    "address": "10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 카니 하우스(잔스크릭)\n• 업종: 일식 · 스시\n• 주소: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 카니 하우스(잔스크릭)\n• Category: 일식 · 스시\n• Address: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-suwanee-321",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -33966,43 +34410,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Buford (Gwinnett County) · 일식 · 스시",
       "detailed_report": "• Name: 쇼건 (뷰포드)\n• Category: 일식 · 스시\n• Address: 3420 Buford Dr. E710 Buford GA 30519",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-woodstock-323",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Woodstock",
-    "city_ko": "우드스탁",
-    "county": "Cherokee",
-    "en_name": "카니 하우스(우드스탁)",
-    "ko_name": "카니 하우스(우드스탁)",
-    "address": "2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "우드스탁(Cherokee) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 카니 하우스(우드스탁)\n• 업종: 일식 · 스시\n• 주소: 2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Woodstock (Cherokee County) · 일식 · 스시",
-      "detailed_report": "• Name: 카니 하우스(우드스탁)\n• Category: 일식 · 스시\n• Address: 2455 Towne Lake Pkwy. #110 Woodstock GA 30189",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -34151,43 +34558,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Buford (Gwinnett County) · 일식 · 스시",
       "detailed_report": "• Name: 카니 하우스(몰 오브 조지아)\n• Category: 일식 · 스시\n• Address: 3208 Buford Dr. Buford GA 30519",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-atlanta-328",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Atlanta",
-    "city_ko": "애틀랜타",
-    "county": "Fulton",
-    "en_name": "스시 키쿠(애틀란타)",
-    "ko_name": "스시 키쿠(애틀란타)",
-    "address": "2770 Lenox Rd. Atlanta GA 30324",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 스시 키쿠(애틀란타)\n• 업종: 일식 · 스시\n• 주소: 2770 Lenox Rd. Atlanta GA 30324",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Atlanta (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: 스시 키쿠(애틀란타)\n• Category: 일식 · 스시\n• Address: 2770 Lenox Rd. Atlanta GA 30324",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -34599,43 +34969,6 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-341",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "강남 일식",
-    "ko_name": "강남 일식",
-    "address": "5715 Buford Hwy. #101 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 강남 일식\n• 업종: 일식 · 스시\n• 주소: 5715 Buford Hwy. #101 Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: 강남 일식\n• Category: 일식 · 스시\n• Address: 5715 Buford Hwy. #101 Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-duluth-343",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -34743,43 +35076,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 중식 · 중화요리",
       "detailed_report": "• Name: 이스트 펄\n• Category: 중식 · 중화요리\n• Address: 1810 Liddell Ln. Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-buford-346",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "만천홍",
-    "ko_name": "만천홍",
-    "address": "5953 Buford Hwy. #105 Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 만천홍\n• 업종: 중식 · 중화요리\n• 주소: 5953 Buford Hwy. #105 Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 중식 · 중화요리",
-      "detailed_report": "• Name: 만천홍\n• Category: 중식 · 중화요리\n• Address: 5953 Buford Hwy. #105 Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -35150,43 +35446,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 중식 · 중화요리",
       "detailed_report": "• Name: 홍콩 반점\n• Category: 중식 · 중화요리\n• Address: 3230 Steve Reynolds Blvd. #116 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-doraville-357",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "베이징(도라빌 H-마트 내)",
-    "ko_name": "베이징(도라빌 H-마트 내)",
-    "address": "6035 Peachtree Rd. Bldg. Doraville GA 30360",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "중식 · 중화요리 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 베이징(도라빌 H-마트 내)\n• 업종: 중식 · 중화요리\n• 주소: 6035 Peachtree Rd. Bldg. Doraville GA 30360",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 중식 · 중화요리",
-      "detailed_report": "• Name: 베이징(도라빌 H-마트 내)\n• Category: 중식 · 중화요리\n• Address: 6035 Peachtree Rd. Bldg. Doraville GA 30360",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -36079,43 +36338,6 @@
     }
   },
   {
-    "id": "ref-restaurant-doraville-388",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "동네방네 소문난 집",
-    "ko_name": "동네방네 소문난 집",
-    "address": "3042 Oakcliff Rd. #104 Doraville GA 30024",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 동네방네 소문난 집\n• 업종: 한식 · 고기구이\n• 주소: 3042 Oakcliff Rd. #104 Doraville GA 30024",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 동네방네 소문난 집\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd. #104 Doraville GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-suwanee-389",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -36190,43 +36412,6 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-392",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "두부공방 둘루스",
-    "ko_name": "두부공방 둘루스",
-    "address": "2180 PLEASANT HILL RD #D DULUTH GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 두부공방 둘루스\n• 업종: 한식 · 고기구이\n• 주소: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 두부공방 둘루스\n• Category: 한식 · 고기구이\n• Address: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-duluth-393",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -36260,43 +36445,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: 이씨명가\n• Category: 한식 · 고기구이\n• Address: 1960 Day Dr. #100 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-atlanta-394",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Atlanta",
-    "city_ko": "애틀랜타",
-    "county": "Fulton",
-    "en_name": "Hexagon Kitchen",
-    "ko_name": "Hexagon Kitchen",
-    "address": "800 Forrest St NW Atlanta GA 30318",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: Hexagon Kitchen\n• 업종: 한식 · 고기구이\n• 주소: 800 Forrest St NW Atlanta GA 30318",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Atlanta (Fulton County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Hexagon Kitchen\n• Category: 한식 · 고기구이\n• Address: 800 Forrest St NW Atlanta GA 30318",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -36486,43 +36634,6 @@
     }
   },
   {
-    "id": "ref-restaurant-buford-401",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "소공동 순두부 해밀턴",
-    "ko_name": "소공동 순두부 해밀턴",
-    "address": "2725 Hamilton Mill Rd. Buford GA 30519",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 소공동 순두부 해밀턴\n• 업종: 한식 · 고기구이\n• 주소: 2725 Hamilton Mill Rd. Buford GA 30519",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 소공동 순두부 해밀턴\n• Category: 한식 · 고기구이\n• Address: 2725 Hamilton Mill Rd. Buford GA 30519",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-duluth-402",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -36556,43 +36667,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: 나주면옥\n• Category: 한식 · 고기구이\n• Address: 3505 Gwinnett Pl Dr NW #101 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-403",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "88 순두부",
-    "ko_name": "88 순두부",
-    "address": "3675 Satellite Blvd. Ste720 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 88 순두부\n• 업종: 한식 · 고기구이\n• 주소: 3675 Satellite Blvd. Ste720 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 88 순두부\n• Category: 한식 · 고기구이\n• Address: 3675 Satellite Blvd. Ste720 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -37078,43 +37152,6 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-420",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "두부마을",
-    "ko_name": "두부마을",
-    "address": "2180 Pleasant Hill Rd. Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 두부마을\n• 업종: 한식 · 고기구이\n• 주소: 2180 Pleasant Hill Rd. Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 두부마을\n• Category: 한식 · 고기구이\n• Address: 2180 Pleasant Hill Rd. Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-duluth-421",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -37374,43 +37411,6 @@
     }
   },
   {
-    "id": "ref-restaurant-duluth-428",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "토푸키친 순두부",
-    "ko_name": "토푸키친 순두부",
-    "address": "10900 Medlock Bridge Rd. #402 Duluth GA 30097",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 토푸키친 순두부\n• 업종: 한식 · 고기구이\n• 주소: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 토푸키친 순두부\n• Category: 한식 · 고기구이\n• Address: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "ref-restaurant-doraville-429",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -37629,43 +37629,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: 철기시대\n• Category: 한식 · 고기구이\n• Address: 2131 Pleasant Hill Rd. #B-4 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-buford-436",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Buford",
-    "city_ko": "뷰포드",
-    "county": "Gwinnett",
-    "en_name": "한일관",
-    "ko_name": "한일관",
-    "address": "5458 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 한일관\n• 업종: 한식 · 고기구이\n• 주소: 5458 Buford Hwy. Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 한일관\n• Category: 한식 · 고기구이\n• Address: 5458 Buford Hwy. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -37962,43 +37925,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Buford (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: 운암정\n• Category: 한식 · 고기구이\n• Address: 5953 Buford Hwy. #107 Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-449",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "서울 순두부",
-    "ko_name": "서울 순두부",
-    "address": "2550 Pleasant Hill Rd. #101 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 서울 순두부\n• 업종: 한식 · 고기구이\n• 주소: 2550 Pleasant Hill Rd. #101 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 서울 순두부\n• Category: 한식 · 고기구이\n• Address: 2550 Pleasant Hill Rd. #101 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -39553,43 +39479,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: 하얀풍차(뉴코아 단지 내)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3230 Steve Reynolds Blvd. #105 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "ref-restaurant-duluth-504",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "뚜레쥬르(둘루스 H-마트 내)",
-    "ko_name": "뚜레쥬르(둘루스 H-마트 내)",
-    "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "December 2026",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 뚜레쥬르(둘루스 H-마트 내)\n• 업종: 카페 · 베이커리 · 떡집\n• 주소: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: 뚜레쥬르(둘루스 H-마트 내)\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
