@@ -104,8 +104,19 @@ def main():
         print(f"❌ {RAW_TXT_DIR} 안에 .txt 파일이 없습니다.")
         return
 
+    # 1. 기존 korean_reference.csv 먼저 로드하여 관리자 추가/수정 데이터 영구 보존
     records = []
     seen_sigs = set()
+    if os.path.exists(OUT_CSV):
+        with open(OUT_CSV, "r", encoding="utf-8-sig") as f:
+            reader = csv.reader(f)
+            header = next(reader, None)
+            for row in reader:
+                if len(row) >= 6:
+                    records.append(row)
+                    seen_sigs.add(f"{row[0]}_{row[1]}_{row[3]}")
+
+    initial_count = len(records)
 
     for fname in sorted(txt_files):
         fpath = os.path.join(RAW_TXT_DIR, fname)
@@ -128,13 +139,11 @@ def main():
             if not in_body:
                 continue
 
-            # 제외 섹션: 치과기공/마사지 및 식료품 마켓("식품/마켓")
             if file_cat == "hospital" and any(ex in current_section for ex in ["치과기공", "지압·마사지"]):
                 continue
             if file_cat == "restaurant" and "식품/마켓" in current_section:
                 continue
 
-            # 번지수로 시작하고 GA 또는 Georgia 및 30xxx 우편번호가 포함된 주소 줄만 탐지
             if not re.match(r"^\d+\s*[A-Za-z]", line):
                 continue
             if not re.search(r"\b(GA|Georgia)\b", line, re.IGNORECASE):
@@ -154,7 +163,6 @@ def main():
             if not matched_city:
                 continue
 
-            # 위쪽 줄에서 상호명 추출
             ko_name = ""
             for back in range(1, 5):
                 if i - back < 0:
@@ -176,7 +184,6 @@ def main():
             if not ko_name:
                 continue
 
-            # 비한인 일반 체인점(I Hop 등) 제외
             if ko_name.lower() in ("i hop", "ihop", "subway"):
                 continue
 
@@ -193,9 +200,10 @@ def main():
         writer.writerow(["category", "ko_name", "search_keyword", "city", "county", "address", "specialty"])
         writer.writerows(records)
 
+    added_cnt = len(records) - initial_count
     hosp_cnt = sum(1 for r in records if r[0] == "hospital")
     rest_cnt = sum(1 for r in records if r[0] == "restaurant")
-    print(f"✅ 마스터 레퍼런스 추출 완료! 병원 {hosp_cnt}곳 + 식당/카페 {rest_cnt}곳 = 총 {len(records)}곳 -> {OUT_CSV}")
+    print(f"✅ 마스터 레퍼런스 병합 완료! (기존 {initial_count}곳 보존 + 신규 {added_cnt}곳 추가 = 총 {len(records)}곳: 병원 {hosp_cnt}, 식당/카페 {rest_cnt})")
 
 if __name__ == "__main__":
     main()

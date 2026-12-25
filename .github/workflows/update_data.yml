@@ -1,21 +1,30 @@
-name: Auto Update Georgia Dining Scores
+name: Auto Update Georgia Local Info
 
 on:
   schedule:
-    # 매주 일요일 UTC 08:00 (미국 동부시간 EST 기준 새벽 3시) 자동 실행
+    # 매주 일요일 UTC 08:00 (EST 새벽 3시) 자동 실행 -> 전체 식당 최신 점수 갱신
     - cron: '0 8 * * 0'
-  # GitHub 웹사이트에서 [Run workflow] 버튼으로 언제든 수동 즉시 실행 가능
   workflow_dispatch:
+    inputs:
+      crawl_mode:
+        description: '위생점수 조회 범위 선택'
+        required: true
+        default: '--week'
+        type: choice
+        options:
+          - --week
+          - --today
+          - --only-new
+          - all
 
 permissions:
   contents: write
 
 jobs:
-  update-scores:
+  update-data:
     runs-on: ubuntu-latest
-
     steps:
-      - name: 1. 저장소 코드 체크아웃
+      - name: 1. 저장소 체크아웃
         uses: actions/checkout@v4
 
       - name: 2. Python 환경 설정
@@ -23,7 +32,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 3. Playwright 및 크롬 브라우저 설치
+      - name: 3. Playwright 및 필수 패키지 설치
         run: |
           pip install playwright
           playwright install chromium
@@ -33,8 +42,13 @@ jobs:
         run: |
           python parse_pasted_directory.py
           python merge_reference_to_app.py
-          xvfb-run -a python fetch_dph_playwright.py
+          if [ "${{ github.event.inputs.crawl_mode }}" = "" ] || [ "${{ github.event.inputs.crawl_mode }}" = "all" ]; then
+            xvfb-run -a python fetch_dph_playwright.py
+          else
+            xvfb-run -a python fetch_dph_playwright.py ${{ github.event.inputs.crawl_mode }}
+          fi
           python clean_and_dedupe_data.py
+
 
       - name: 5. 변경된 데이터 자동 커밋 및 푸시
         run: |
@@ -42,5 +56,3 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add sample_data.json raw_data/korean_reference.csv
           git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update directory and dining scores" && git push)
-
-
