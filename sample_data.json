@@ -35052,18 +35052,18 @@
     "en_name": "만천홍",
     "ko_name": "만천홍",
     "address": "5953 Buford Hwy. #105 Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "December 2026",
+    "score_or_grade": "84점 · B등급",
+    "score_or_grade_en": "Score 84 · Grade B",
+    "status_color": "yellow",
+    "updated_date": "04-09-2026",
     "dining_metrics": {
-      "history": "중식 · 중화요리 · 조지아 DPH 관할",
+      "history": "최근 위생검사 84점 (B등급)",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GA DPH",
+      "history": "Latest Inspection: 84 (Grade B)",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
