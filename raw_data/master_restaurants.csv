@@ -1,8 +1,7 @@
 ﻿ko_name,en_name,search_keyword,city,county,address,specialty,phone
-Super Hibachi Buffet,Super Hibachi Buffet,Super Hibachi Buffet,Duluth,Gwinnett,1630 Pleasant Hill Rd. Ste 300 Duluth GA 30096,뷔페 · 그릴,770-806-8888
+슈퍼 히바치 부페,Super Hibachi Buffet,SUPER HIBACHI BUFFET,Duluth,Gwinnett,1630 Pleasant Hill Rd. Ste 300 Duluth GA 30096,뷔페 · 그릴,770-806-8888
 오라 오라 스시 뷔페,Ora Ora,Ora Ora,Duluth,Gwinnett,2227 Duluth Hwy.#101 Duluth GA 30097,일식 · 스시,678-242-8377
 차우킹 그릴 앤 부페,Chow King Grill & Buffet,Chow King,Norcross,Gwinnett,2055 Beaver Ruin Rd. #G Norcross GA 30071,뷔페 · 그릴,763-377-9462
-슈퍼 그랜드 부페,SUPER HIBACHI BUFFET,SUPER HIBACHI BUFFET,Duluth,Gwinnett,1630 Pleasant Hill Rd. Duluth GA 30096,뷔페 · 그릴,770-923-6660
 도쿄베이 일식 부페,Tokyo Bay,Tokyo Bay,Roswell,Fulton,925 Holcomb Bridge Rd. Roswell GA 30076,일식 · 스시,678-352-9937
 그랜드 부페,Grand Buffet,Grand Buffet,Atlanta,Fulton,2773 Clairmont Rd. Atlanta GA 30329,뷔페 · 그릴,404-633-8648
 히바치 그릴 & 뷔페,Hibachi,Hibachi Grill,Lawrenceville,Gwinnett,419 Pike Blvd. Lawrenceville GA 30046,뷔페 · 그릴,678-985-3888
@@ -10,12 +9,12 @@ Super Hibachi Buffet,Super Hibachi Buffet,Super Hibachi Buffet,Duluth,Gwinnett,1
 비비면 둘루스,Bibimyeon,Bibim,Duluth,Gwinnett,2180 Pleasant Hill Rd Duluth GA 30096,분식 · 떡볶이,470-223-3537
 포에트리 분식,Poetry,Poetry,Suwanee,Gwinnett,45 Old Peachtree Rd. NW Suwanee GA 30024,분식 · 떡볶이,678-765-0095
 돈키호테(도라빌),Don Quixote,Don Quixote,Doraville,DeKalb,5805 Buford Hwy. Doraville GA 30340,분식 · 떡볶이,770-457-1113
-죠스 떡볶이,Jaws,Jaws Topokki,Johns Creek,Fulton,10820 Abbotts Bridge Rd #130 Johns Creek GA 30097,분식 · 떡볶이,678-819-7111
+죠스 떡볶이,Jaws,Jaws Topokki,Johns Creek,Fulton,"10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",분식 · 떡볶이,(470) 889-2015
 보글보글,Bogle,Bogle,Johns Creek,Fulton,7775 McGinnis Ferry Rd. Suite 105 Johns Creek GA 30024,분식 · 떡볶이,470-719-9757
 피노키오 분식(스와니 아씨마트 내),Pinocchio,Pinocchio,Suwanee,Gwinnett,1291 Old Peachtree Rd. #B-6 Suwanee GA 30024,분식 · 떡볶이,404-542-6208
 단무지,Dan Moo Ji,Dan Moo Ji,Duluth,Gwinnett,3230 Steve Reynolds Blvd. #214 Duluth GA 30096,분식 · 떡볶이,770-814-2310
 타이거 K 컵밥,Tiger K,Tiger K,Duluth,Gwinnett,3675 Satellite Blvd. Ste750 Duluth GA 30096,분식 · 떡볶이,678-580-5284
-테이스트 오브 민,TASTE OF MIN,TASTE OF MIN,Duluth,Gwinnett,3360 Satellite Blvd #B-1 Duluth GA 30096,한식 · 분식,470-395-0990
+테이스트 오브 민,TASTE OF MIN,TASTE OF MIN,Duluth,Gwinnett,3360 Satellite Blvd #B-1 Duluth GA 30096,한식 · 분식,
 만두아저씨(스와니 H-Mart 내),Mandu,Mandu,Suwanee,Gwinnett,2700 Lawrenceville Suwanee Rd. N.E. Suwanee GA 30024,분식 · 떡볶이,678-907-2345
 국가대표 떡볶이 (스와니),Kukga,Kukga,Suwanee,Gwinnett,1291 Old Peachtree Rd. Suwanee GA 30024,분식 · 떡볶이,678-373-3617
 파라곤 골프 연습장 푸드코트,Paragon,Paragon,Duluth,Gwinnett,4470 Satellite Blvd Duluth GA 30096,분식 · 떡볶이,678-629-3365
@@ -86,7 +85,7 @@ Saka - E,Saka - E,Saka - E,Duluth,Gwinnett,2400 Satellite Rd. #101 Duluth GA 300
 스시 매니아,Sushi Mania,Sushi Mania,Atlanta,Fulton,3855 Peachtree Rd. N.E. Atlanta GA 30319,일식 · 스시,404-364-0098
 카니 하우스(잔스크릭),Kani House,Kani House,Johns Creek,Fulton,10820 Abbotts Bridge Rd. Johns Creek GA 30097,일식 · 스시,770-495-7989
 와사비 & 스시(스와니 아씨마트 내),Wasabi,Wasabi,Suwanee,Gwinnett,1291 Old Peachtree Rd. #B-5 Suwanee GA 30024,일식 · 스시,678-417-1303
-쇼건 (뷰포드),Shogun,Shogun,Buford,Gwinnett,3420 Buford Dr. E710 Buford GA 30519,일식 · 스시,770-580-5188
+쇼건 스테이크 하우스 - 뷰포드,Shogun,Shogun,Buford,Gwinnett,"3420 Buford Dr ste e710, Buford, GA 30519",일식 · 스시,770-580-5188
 카니 하우스(우드스탁),Kani House,Kani House,Woodstock,Cherokee,2455 Towne Lake Pkwy. #110 Woodstock GA 30189,일식 · 스시,770-592-5264
 아오미,Aomi,Aomi,Norcross,Gwinnett,5145 Peachtree Pkwy. #470 Norcross GA 30092,일식 · 스시,770-840-8710
 스시 카시,Sushi Kashi,Sushi Kashi,Johns Creek,Fulton,9775 Medlock Bridge Rd. Duluth GA 30097,일식 · 스시,770-623-0566
@@ -105,7 +104,6 @@ Saka - E,Saka - E,Saka - E,Duluth,Gwinnett,2400 Satellite Rd. #101 Duluth GA 300
 모모야(더글러스 빌),Momoya,Momoya,Douglasville,Douglas,7061 Arbor Pkwy. Douglasville GA 30135,일식 · 스시,770-497-2299
 감빠이(잔스크릭),Kampai,Kampai,Johns Creek,Fulton,9700 Medlock Bridge Rd. #194 Johns Creek GA 30097,일식 · 스시,678-417-0086
 랍스터 하우스 스시 & 히바치,Hibachi,Lobster House,Alpharetta,Fulton,10890 Haynes Bridge Rd. Alpharetta GA 30022,일식 · 스시,770-475-0333
-도시 스시,Doshi Sushi,Doshi Sushi,Duluth,Gwinnett,3473 Old Norcross Rd. #308 Duluth GA 30096,일식 · 스시,770-495-9997
 기린 하우스,Kirin,Kirin,Lawrenceville,Gwinnett,1064 Old Peachtree Rd. N.W. #101 Lawrenceville GA 30043,일식 · 스시,770-995-5885
 강남 일식,Kang Nam,Kang Nam,Doraville,DeKalb,5715 Buford Hwy. #101 Doraville GA 30340,일식 · 스시,770-455-3464
 중국집,Zoong Guk Jib,ZOONG GUK JIB,Duluth,Gwinnett,3585 Peachtree Ind. Blvd. Duluth GA 30096,중식 · 중화요리,770-837-0252
@@ -153,7 +151,7 @@ K 팩토리,K Factory,K Factory,Duluth,Gwinnett,3885 Venture Dr. Duluth GA 30096
 동네방네 소문난 집,Dongne,Dongne,Doraville,DeKalb,3042 Oakcliff Rd. #104 Doraville GA 30024,한식 · 고기구이,770-458-1552
 강남 불고기,Kangnam Bulgogi,Kangnam,Suwanee,Gwinnett,1291 Old Peachtree Rd. NW #101 Suwanee GA 30024,한식 · 고기구이,678-404-7727
 9292(구이구이) 샤브 뷔페,9292,9292,Duluth,Gwinnett,3780 OLD NORCROSS RD. STE 110 DULUTH GA 30096,뷔페 · 그릴,470-448-4514
-강호동 678,678,678,Duluth,Gwinnett,3880 Satellite Blvd Duluth GA 30096,한식 · 고기구이,678-417-6780
+강호동 678,678,678,Duluth,Gwinnett,3880 Satellite Blvd Duluth GA 30096,한식 · 고기구이,(678) 417-6780
 두부공방 둘루스,DUBU GONG BANG,DUBU GONG BANG,Duluth,Gwinnett,2180 PLEASANT HILL RD #D DULUTH GA 30096,한식 · 고기구이,470-299-5776
 이씨명가,Yi Si Cuisine,Yi Si Cuisine,Duluth,Gwinnett,1960 Day Dr NW Ste 100, Duluth, GA 30096
 Hexagon Kitchen,Hexagon Kitchen,Hexagon Kitchen,Atlanta,Fulton,800 Forrest St NW Atlanta GA 30318,한식 · 고기구이,470-666-2998
@@ -280,7 +278,7 @@ JS 키친,JS Kitchen,JS Kitchen,Duluth,Gwinnett,3492 Satellite Blvd. #130 Duluth
 하얀풍차(뉴코아 단지 내),White Windmill,White Windmill,Duluth,Gwinnett,3230 Steve Reynolds Blvd. #105 Duluth GA 30096,카페 · 베이커리 · 떡집,770-622-1181
 뚜레쥬르(둘루스 H-마트 내),Tous Les Jours,Tous Les Jours,Duluth,Gwinnett,2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096,카페 · 베이커리 · 떡집,678-587-5101
 헨젤과 그레텔,Hansel,Hansel,Suwanee,Gwinnett,1291 Old Peachtree Rd. #405&406 Suwanee GA 30024,카페 · 베이커리 · 떡집,770-667-7884
-빈센트 베이커리(잔스크릭),Vincent,Vincent,Johns Creek,Fulton,10900 Medlock Bridge Rd. #106 Johns Creek GA 30097,카페 · 베이커리 · 떡집,770-361-2134
+빈센트 베이커리-Johns Creek,Vincent,Vincent,Johns Creek,Fulton,10900 Medlock Bridge Rd. #106 Johns Creek GA 30097,카페 · 베이커리 · 떡집,770-361-2134
 빈센트 베이커리 카페 스와니 (5호점),Vincent,Vincent,Suwanee,Gwinnett,3131 Lawrenceville Suwanee Rd. # B-3 Suwanee GA 30024,카페 · 베이커리 · 떡집,678-521-9503
 스위트 헛 (둘루스),Sweet Hut,Sweet Hut,Duluth,Gwinnett,"2180 Pleasant Hill Blvd, Suite 18 Duluth GA 30096",카페 · 베이커리 · 떡집,470-545-0762
 파리 바게뜨(둘루스),Paris Baguette,Paris Baguette,Duluth,Gwinnett,"3492 Satellite Blvd #100, Duluth GA 30096",카페 · 베이커리 · 떡집,470-767-8695
@@ -300,11 +298,10 @@ JS 키친,JS Kitchen,JS Kitchen,Duluth,Gwinnett,3492 Satellite Blvd. #130 Duluth
 공간 (GONGGAN),Gonggan,GONGGAN,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Bldg A1 Suite 109 & 110, Duluth, GA 30096",한식 · 주점,
 K 맘스 키친,K Mom's Kitchen,K MOM'S KITCHEN,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Suite F-140, Duluth, GA 30096",한식 · 도시락,
 핏파이어 BBQ,Pitfire BBQ,PITFIRE BBQ,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Suite 234-235, Duluth, GA 30096",한식 · 바베큐,
-라면 갤러리,Ramyun Gallery,RAMYUN GALLERY,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Suite E-233, Duluth, GA 30096",분식 · 라면,
+라면갤러리 둘루스,Ramyun Gallery,RAMYUN GALLERY,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Ste E233, Duluth, GA 30096",분식 · 라면,(678) 336-9334
 씽 포차,Ssing Pocha,SSING POCHA,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Suite D-228, Duluth, GA 30096",한식 · 포차,
 투하스 카페,Twoha's Cafe,TWOHA'S CAFE,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Suite 231, Duluth, GA 30096",카페 · 디저트,
 조지아 스파랜드 식당,Georgia Spa Land & Sauna,Georgia Spa Land,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW Bldg C, Duluth, GA 30096",한식 · 스파내식당,
-제이드 누들 하우스,Jade Noodle House,JADE NOODLE HOUSE,Duluth,Gwinnett,"2550 Pleasant Hill Rd Suite 408, Duluth, GA 30096",중식 · 면요리,
 청춘쌀핫도그 (둘루스),Ssong's Hotdog,SSONGS HOTDOG,Duluth,Gwinnett,"2550 Pleasant Hill Rd Suite 300C, Duluth, GA 30096",분식 · 간식,
 라이프 수프 (스와니),Life Soup,LIFE SOUP,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 401, Suwanee, GA 30024",한식 · 국밥,
 라이브 가라오케,Live Karaoke,LIVE KARAOKE,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 121, Suwanee, GA 30024",주점 · 가라오케,
@@ -312,7 +309,6 @@ K 맘스 키친,K Mom's Kitchen,K MOM'S KITCHEN,Duluth,Gwinnett,"2645 N Berkeley
 놀리 소주 박스,Noli Soju Box,NOLI SOJU BOX,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Unit 226 & 227, Suwanee, GA 30024",한식 · 주점,
 더 비빔밥 & BBQ,The Bibimbab and BBQ,THE BIBIMBAB,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 300, Suwanee, GA 30024",한식 · 비빔밥,
 와바 2 (스와니),Waba 2,WABA 2,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 109, Suwanee, GA 30024",일식 · 덮밥,
-중국집 (스와니),Zoong Guk Jib Suwanee,ZOONG GUK JIB,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 103, Suwanee, GA 30024",중식,
 아싸 테크 가라오케,Assa Tech Karaoke,ASSA TECH KARAOKE,Duluth,Gwinnett,"3230 Steve Reynolds Blvd #117, Duluth, GA 30096",주점 · 가라오케,
 브레드 뮤지엄,Bread Museum,BREAD MUSEUM,Duluth,Gwinnett,"3473 Old Norcross Rd Suite 306, Duluth, GA 30096",제과점 · 카페,
 단지 (DANJI),Danji,DANJI,Buford,Gwinnett,"3350 Buford Dr Suite A-160, Buford, GA 30519",한식,
@@ -320,3 +316,68 @@ K 맘스 키친,K Mom's Kitchen,K MOM'S KITCHEN,Duluth,Gwinnett,"2645 N Berkeley
 컨펙션 베이커리 & 카페 (스와니점),Confection Artisan Bakery,Confection Artisan,Suwanee,Gwinnett,"80 Horizon Dr Ste 502, Suwanee, GA 30024",제과점 · 카페,
 컨펙션 베이커리 & 카페 (둘루스점),Confection Artisan Bakery,Confection Artisan,Duluth,Gwinnett,"3330 Satellite Blvd NW #2, Duluth, GA 30096",제과점 · 카페,
 충만치킨(스와니),CM Chicken Suwanee,CM Chicken,Suwanee,Gwinnett,"80 Horizon Dr Suite 103 & 104, Suwanee, GA 30024",치킨 · 호프,
+케이팟 코리안 바베큐 & 핫팟,KPot Korean BBQ & Hot Pot,KPot,Atlanta,Fulton,"1715 Howell Mill Rd NW, Atlanta, GA 30318",한식 · 고기구이/샤브,(404) 343-0819
+엄마 키친,Umma Kitchen,Umma Kitchen,Atlanta,Fulton,"931 Monroe Dr NE, Atlanta, GA 30308",한식 · 일반,(404) 875-0800
+충만치킨 & 쏭스핫도그 (미드타운),CM Chicken & Ssong's Hotdogs,CM Chicken,Atlanta,Fulton,"525 10th St NW, Atlanta, GA 30318",한식 · 치킨/분식,
+ATL 곰 바베큐,ATL Gom BBQ,ATL Gom,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW, Suwanee, GA 30024",한식 · 고기구이,
+제이스 미니 핫팟,J's Mini Hot Pot,Mini Hot Pot,Duluth,Gwinnett,"2174 Pleasant Hill Rd, Duluth, GA 30096",중식 · 훠궈/핫팟,(678) 417-8888
+파리바게트 (뷰포드점),Paris Baguette,Paris Baguette,Buford,Gwinnett,"2925 Buford Dr, Buford, GA 30519",제과 · 베이커리 카페,(470) 266-2084
+스릴 코리안 스테이크 & 바,Thrill Korean Steak and Bar,Thrill,Buford,Gwinnett,"2925 Buford Dr, Buford, GA 30519",한식 · 고기구이,(470) 238-3656
+크레이브 코리안 그릴,Krave Korean Grill,Krave,Atlanta,Fulton,"1170 Collier Rd NW, Atlanta, GA 30318",한식 · 퓨전,(404) 228-0840
+딘스 윙 & K-키친,Dean's Wings & K-Kitchen,Dean's Wings,Peachtree Corners,Gwinnett,"4015 Holcomb Bridge Rd, Peachtree Corners, GA 30092",한식 · 치킨,(770) 687-2367
+비비큐 치킨 & 펍 (미드타운),bb.q Chicken & Pub,bb q,Atlanta,Fulton,"903 Peachtree St NE, Atlanta, GA 30309",한식 · 치킨,(706) 518-2486
+아리 코리안 바베큐,Ari Korean BBQ,Ari Korean,Johns Creek,Fulton,"9700 Medlock Bridge Rd, Johns Creek, GA 30097",한식 · 고기구이,(770) 802-8800
+숯골 가이즈 코리안 BBQ,Charkor Guys,Charkor,Duluth,Gwinnett,"3675 Satellite Blvd Suite 1030, Duluth, GA 30096",한식 · 고기구이,(678) 336-9142
+에이징 카츠,Aging Katsu,Aging Katsu,Suwanee,Gwinnett,"2820 Lawrenceville Suwanee Rd, Suwanee, GA 30024",일식 · 돈카츠,
+투쌈,Two Ssam,Two Ssam,Suwanee,Gwinnett,"2820 Lawrenceville Suwanee Rd, Suwanee, GA 30024",한식 · 보쌈/한식,
+비비큐 치킨 (스와니),bb.q Chicken,bb q,Suwanee,Gwinnett,"2820 Lawrenceville Suwanee Rd, Suwanee, GA 30024",한식 · 치킨,
+큐 코리안 스테이크하우스,Q Korean Steakhouse,Q Korean,Cumming,Forsyth,"872 Buford Hwy, Cumming, GA 30041",한식 · 고기구이,
+차르 코리안 바베큐,Char Korean Bar & Grill,Char,Atlanta,Fulton,"299 North Highland Ave NE, Atlanta, GA 30307",한식 · 고기구이,
+에어룸 마켓 바베큐,Heirloom Market BBQ,Heirloom Market,Atlanta,Fulton,"2243 Akers Mill Rd SE, Atlanta, GA 30339",한식 · 퓨전 바베큐,(770) 612-2502
+한국 타케리아,Hankook Taqueria,Hankook,Atlanta,Fulton,"1341 Collier Rd NW, Atlanta, GA 30318",한식 · 퓨전,(404) 352-8881
+BQ 윙스,BQ Wings,BQ Wings,Duluth,Gwinnett,"3631 Peachtree Industrial Blvd, Duluth, GA 30096",한식 · 치킨,(770) 497-0088
+노 아이디어 버거 조인트,No Idea Burger Joint,No Idea Burger Joint,Norcross,Gwinnett,"1560 Indian Trail Lilburn Rd NW Ste. 103, Norcross, GA 30093",한식 · 일반,770-403-2790
+우마이도,Umaido-Suwanee,Umaido,Suwanee,Gwinnett,"2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",일식 · 스시/돈카츠,(678) 318-8568
+스시카페,SUSHI Cafe,SUSHI Cafe,Duluth,Gwinnett,"3294 Peachtree Industrial Blvd #1005, Duluth, GA 30096",제과 · 베이커리 카페,(470) 539-4062
+서울가든 BBQ,Seoul Korean BBQ,Seoul Korean BBQ,Duluth,Gwinnett,"3490 Gwinnett Pl Dr NW, Duluth, GA 30096",한식 · 고기구이,(678) 691-8389
+진주가든,Pearls Garden,Pearls Garden,Suwanee,Gwinnett,"45 Satellite Blvd NW, Suwanee, GA 30024",한식 · 일반,(678) 714-3311
+미스 고기 BBQ,Miss Gogi Korean BBQ Restaurant,Miss Gogi Korean BBQ Restaurant,Doraville,DeKalb,"6035 Peachtree Rd Ste C115, Doraville, GA 30360",한식 · 고기구이,(770) 220-3003
+국시,Kuksi,Kuksi,Suwanee,Gwinnett,"2790 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",한식 · 분식/면요리,(470) 266-1556
+어촌횟집 Fishing Village Sushi Restaurant,KPL Fish Market Restaurant,KPL Fish Market Restaurant,Duluth,Gwinnett,"3751 Satellite Blvd #400, Duluth, GA 30096",일식 · 스시/돈카츠,(470) 395-8848
+김치 레드,Kimchi Red,Kimchi Red,Alpharetta,Fulton,"3630 Old Milton Pkwy #110, Alpharetta, GA 30005",한식 · 일반,(470) 336-7222
+족과의 동침 - 스와니,Jok Ga A Dong Chim-Suwanee,Jok Ga A Dong Chim,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW ste 202, Suwanee, GA 30024",한식 · 일반,(470) 294-1228
+짬뽕지존,Jjamppong Jijon,Jjamppong Jijon,Duluth,Gwinnett,"2550 Pleasant Hill Rd #410, Duluth, GA 30096",중식 · 요리,(470) 246-5957
+철기시대 – 뷰포드,Iron Age Korean Steakhouse-Buford,Iron Age Korean Steakhouse,Buford,Gwinnett,"3480 Financial Center Way ste m1030, Buford, GA 30519",한식 · 고기구이,(678) 541-5055
+철기시대 - 알파레타,Iron Age Korean Steakhouse-Alpharetta,Iron Age Korean Steakhouse,Alpharetta,Fulton,"6710 Town Square #110, Alpharetta, GA 30005",한식 · 고기구이,(770) 558-8833
+H&W 스테이크 하우스,H&W Steakhouse,H&W Steakhouse,Norcross,Gwinnett,"5242 Peachtree Pkwy, Norcross, GA 30092",한식 · 고기구이,(470) 682-4600
+하루 K Food,Harue Kfood,Harue Kfood,Atlanta,Fulton,"6035 Peachtree Rd ste c 102, Atlanta, GA 30360",한식 · 일반,(770) 680-5680
+한신포차,Hanshin Pocha USA,Hanshin Pocha USA,Duluth,Gwinnett,"3515 Mall Blvd NW, Duluth, GA 30096",한식 · 일반,(770) 363-2121
+광장,Gwangjang Food Hall (Inside Boxete Kitchen),Gwangjang Food Hall (Inside Boxete Kitchen),Suwanee,Gwinnett,"1300 Peachtree Industrial Blvd suite 2110, Suwanee, GA 30024",한식 · 일반,(678) 981-4746
+큰바다 횟집,Great Sea Sushi House,Great Sea Sushi House,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW #400b, Suwanee, GA 30024",일식 · 스시/돈카츠,(678) 349-2405
+불타는 곱창 - 스와니,GOP CHANG ON FIRE – Suwanee,GOP CHANG ON FIRE – Suwanee,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW #205, Suwanee, GA 30024",한식 · 고기구이,(770) 622-6467
+곰 샤브샤브 - 쟌스 크릭,Gom Shabu Shabu – Johns Creek,Gom Shabu Shabu – Johns Creek,Johns Creek,Fulton,"10900 Medlock Bridge Rd #306, Johns Creek, GA 30097",한식 · 일반,(678) 691-1783
+플라잉 롤,Flying Roll,Flying Roll,Duluth,Gwinnett,"3312 Peachtree Industrial Blvd, Duluth, GA 30096",한식 · 일반,(770) 299-1222
+엔조-스와니,Enzo Sushi & Steak-Suwanee,Enzo Sushi & Steak,Suwanee,Gwinnett,"3630 Peachtree Pkwy #602, Suwanee, GA 30024",일식 · 스시/돈카츠,(470) 336-7802
+돈수백,Don Soo Baek,Don Soo Baek,Duluth,Gwinnett,"3473 Old Norcross Rd, Duluth, GA 30096",한식 · 일반,(770) 622-7780
+써클 스시,Circle Sushi,Circle Sushi,Roswell,Fulton,"8725 Roswell Rd, Atlanta, GA 30350",일식 · 스시/돈카츠,(770) 998-7880
+청기와 BBQ,Chung Ki Wa Korean BBQ,Chung Ki Wa Korean BBQ,Duluth,Gwinnett,"2255 Pleasant Hill Rd, Duluth, GA 30096",한식 · 고기구이,(470) 395-0990
+충만치킨 - Norcross,Choong Man Chicken – Norcross,Choong Man Chicken – Norcross,Norcross,Gwinnett,"5270 Peachtree Pkwy #115, Norcross, GA 30092",한식 · 치킨,(770) 676-0306
+왕서방,Chef Wong Chinese Restaurant,Chef Wong Chinese Restaurant,Duluth,Gwinnett,"3525 Mall Blvd NW #1a, Duluth, GA 30096",중식 · 요리,(770) 558-4555
+방방카츠하우스,Bang Bang Katsu House,Bang Bang Katsu House,Alpharetta,Fulton,"5250 Windward Pkwy suite 111, Alpharetta, GA 30004",일식 · 스시/돈카츠,(770)686-3348
+올 댓 코리안 BBQ,All That Korean BBQ,All That Korean BBQ,Suwanee,Gwinnett,"2850 Lawrenceville-Suwanee Rd ste g1, Suwanee, GA 30024",한식 · 고기구이,(470) 589-1308
+99 K 치킨 & 피자 - 둘루스,99K Chicken & Pizza-Duluth,99K Chicken & Pizza,Duluth,Gwinnett,"10820 Abbotts Bridge Rd #350, Duluth, GA 30097",한식 · 치킨,(770) 824-8583
+99 K 치킨 & 피자 - 스와니,99k Chicken and Pizza-Suwanee,99k Chicken and Pizza,Suwanee,Gwinnett,"3255 Lawrenceville-Suwanee Rd ste o, Suwanee, GA 30024",한식 · 치킨,(470) 900-6366
+985 코리안 BBQ,985 Korean BBQ Restaurant,985 Korean BBQ Restaurant,Buford,Gwinnett,"4020 Buford Dr, Buford, GA 30518",한식 · 고기구이,(770) 877-1874
+홍대 코리아,Hong Dae Korea,Hong Dae Korea,Lawrenceville,Gwinnett,"5900 Sugarloaf Pkwy Space# R2A, Lawrenceville, GA 30043",한식 · 일반,(470) 359-5106
+누리 일식 한식 레스토랑,Nuri Japanese and Korean Restaurant,Nuri Japanese and Korean Restaurant,Lawrenceville,Gwinnett,"3375 Sugarloaf Pkwy Ste 102, Lawrenceville, GA 30044",한식 · 일반,(470) 359-7903
+불고기,Bull Gogi,Bull Gogi,Peachtree Corners,Gwinnett,"5500 Spalding Dr, Peachtree Corners, GA 30092",한식 · 고기구이,(678) 691-5884
+김치레드 존스크릭,KIMCHI RED Johns Creek,KIMCHI RED Johns Creek,Johns Creek,Fulton,"3651 Peachtree Pkwy Suite D, Suwanee, GA 30024",한식 · 일반,(678) 404-8858
+대발이네,DAEBAL HOUSE,DAEBAL HOUSE,Duluth,Gwinnett,"2863 Peachtree Industrial Blvd Suite J, Duluth, GA 30097",한식 · 일반,(678) 981-0084
+본촌 알파레타,Bonchon Alpharetta,Bonchon Alpharetta,Alpharetta,Fulton,"4055 Old Milton Pkwy Suite 12, Alpharetta, GA 30005",한식 · 일반,(470) 247-2910
+장수장 코리안 BBQ,Jang Su Jang Korean BBQ,Jang Su Jang Korean BBQ,Alpharetta,Fulton,"35 Milton Ave C, Alpharetta, GA 30009",한식 · 고기구이,(678) 694-8786
+단무지 존스크릭,DanMooJi Johns Creek,DanMooJi Johns Creek,Johns Creek,Fulton,"8020 McGinnis Ferry Rd Suite #103, Suwanee, GA 30024",한식 · 일반,(678) 404-5857
+라면갤러리 수와니,Ramyun Gallery Suwanee,Ramyun Gallery Suwanee,Suwanee,Gwinnett,"2850 Lawrenceville-Suwanee Rd D, Suwanee, GA 30024",한식 · 일반,(678) 288-9288
+케이팟 로렌스빌,KPOT Korean BBQ & Hot Pot Lawrenceville,KPOT Korean BBQ & Hot Pot Lawrenceville,Lawrenceville,Gwinnett,"830 Lawrenceville-Suwanee Rd, Lawrenceville, GA 30043",한식 · 고기구이,(678) 373-3958
+미트 120 코리안 BBQ,Meat 120 Korean BBQ,Meat 120 Korean BBQ,Dacula,Gwinnett,"2463 Hamilton Mill Pkwy STE 300, Dacula, GA 30019",한식 · 고기구이,(678) 926-3464
+비비라,BIBIRA,BIBIRA,Buford,Gwinnett,"2033 Buford Hwy NE Suite #108, Buford, GA 30518",한식 · 일반,(470) 915-1226
+쌈장 코리안 BBQ,SSAMJANG Korean BBQ,SSAMJANG Korean BBQ,Atlanta,Fulton,"2860 Cumberland Mall Ste 1109, Atlanta, GA 30339",한식 · 고기구이,6787301370
