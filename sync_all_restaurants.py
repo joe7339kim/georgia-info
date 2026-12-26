@@ -236,12 +236,18 @@ def crawl_gwinnett(page, targets, restaurants):
         if not matched:
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
+
 def crawl_state_ga(page, targets, restaurants):
     if not targets:
         return 0
     url = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
     page.goto(url, timeout=30000, wait_until="networkidle")
-    page.wait_for_timeout(2500)
+    page.wait_for_timeout(3000)
+
+    # 1) 초기 진입 시 403 방화벽 차단 즉시 감지 및 중단 가드
+    if "403 Forbidden" in page.inner_text("body"):
+        print("🛑 [GA DPH] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 GA DPH 조회를 즉시 중단합니다.")
+        return 0
 
     count = 0
     for idx, item in enumerate(targets, 1):
@@ -250,13 +256,24 @@ def crawl_state_ga(page, targets, restaurants):
         matched = False
 
         try:
+            body_before = page.inner_text("body")
+            if "403 Forbidden" in body_before:
+                print(f"🛑 [GA {idx}/{len(targets)}] 조회 중 403 차단 감지 -> 즉시 중단합니다.")
+                break
+
             inp = page.get_by_placeholder("Name or zip code of establishment")
             inp.fill("")
             inp.fill(kw)
             inp.press("Enter")
-            page.wait_for_timeout(random.randint(3500, 5500))
+            # 2) 요청 간격을 5.5~8.5초로 상향하여 WAF 방화벽 트리거 방지
+            page.wait_for_timeout(random.randint(5500, 8500))
 
-            blocks = page.inner_text("body").split("Last Inspection Score:")
+            body_after = page.inner_text("body")
+            if "403 Forbidden" in body_after:
+                print(f"🛑 [GA {idx}/{len(targets)}] 검색 직후 403 차단 감지 -> 즉시 중단합니다.")
+                break
+
+            blocks = body_after.split("Last Inspection Score:")
             for b_idx in range(len(blocks) - 1):
                 header_part = blocks[b_idx][-350:]
                 score_part = blocks[b_idx + 1][:150]
