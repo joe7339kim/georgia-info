@@ -33,6 +33,23 @@ export default function DetailModal({
   const bText = isKo ? item.score_or_grade : item.score_or_grade_en;
   const hasScore = /\d{2,3}/.test(String(item.score_or_grade || ""));
 
+  // 점수 미확보 식당일 경우 detailed_report 내 '검사 일자' 관련 줄 숨김 처리
+  const cleanDetailedReport = React.useMemo(() => {
+    if (!s?.detailed_report) return "";
+    if (item.category !== "restaurant" || hasScore) return s.detailed_report;
+
+    return s.detailed_report
+      .split("\n")
+      .filter(
+        (line: string) =>
+          !/검사\s*일자|최근\s*검사일|Inspection\s*Date|Last\s*Inspected/i.test(
+            line
+          )
+      )
+      .join("\n")
+      .trim();
+  }, [s?.detailed_report, item.category, hasScore]);
+
   return (
     <div
       onClick={onClose}
@@ -107,8 +124,8 @@ export default function DetailModal({
           </div>
         )}
 
-        {/* 식당 위생 지표 */}
-        {dm && (
+        {/* 식당 위생 지표: 점수 확보 시에만 상세 4칸 및 검사 이력 노출 */}
+        {dm && hasScore && (
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-emerald-50/60 border border-emerald-100 rounded-xl p-3.5 text-xs">
             <div className="bg-white p-2.5 rounded-lg border border-emerald-100/80">
               <p className="text-gray-400 font-medium mb-0.5">
@@ -134,6 +151,17 @@ export default function DetailModal({
               </p>
               <p className="font-bold text-gray-800">{dm.repeat}</p>
             </div>
+          </div>
+        )}
+
+        {/* 식당 위생점수 미확보 안내 (검사 일자 숨김 처리) */}
+        {item.category === "restaurant" && !hasScore && (
+          <div className="bg-gray-50 border border-gray-200/80 rounded-xl p-3.5 text-xs text-gray-600 flex items-center justify-between gap-2">
+            <span>
+              {isKo
+                ? "ℹ️ 공식 위생점수 데이터가 아직 연동되지 않은 업소입니다. 하단 '보건국 조회'에서 직접 확인하실 수 있습니다."
+                : "ℹ️ Official health inspection score is not yet linked. Check directly via 'Health Report' below."}
+            </span>
           </div>
         )}
         {/* 병원·의료 지표 */}
@@ -180,7 +208,7 @@ export default function DetailModal({
                 {isKo ? "✏️ 정보 수정·제보" : "✏️ Suggest Edit"}
               </button>
             </div>
-            <p className="leading-relaxed">{s.detailed_report}</p>
+            <p className="leading-relaxed">{cleanDetailedReport}</p>
             {s.tip && (
               <p className="pt-2 text-xs text-emerald-900 bg-emerald-50/90 p-3 rounded-lg leading-relaxed">
                 {isKo ? `💡 지역·정착 팁: ${s.tip}` : `💡 Local Tip: ${s.tip}`}
@@ -193,21 +221,21 @@ export default function DetailModal({
         <div className="flex items-center justify-between gap-1.5 pt-1">
           <div className="flex items-center gap-1.5 min-w-0">
             <a
-                href={[
-                  "https://www" + ".google.com",
-                  "maps",
-                  "search",
-                  "?api=1&query=" +
-                    encodeURIComponent(
-                      `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
-                    ),
-                ].join("/")}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap"
-              >
-                {isKo ? "📍 구글 맵" : "📍 Maps"}
-              </a>
+              href={[
+                "https://www" + ".google.com",
+                "maps",
+                "search",
+                "?api=1&query=" +
+                  encodeURIComponent(
+                    `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+                  ),
+              ].join("/")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap"
+            >
+              {isKo ? "📍 구글 맵" : "📍 Maps"}
+            </a>
             <button
               onClick={() => onCopyAddress(item.address)}
               className="hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap"

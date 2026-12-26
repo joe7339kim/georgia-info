@@ -1,0 +1,124 @@
+﻿county,city,en_name,address,phone,cuisine,amenity
+Forsyth,Cumming,Carrabba's Italian Grill,"420 Peachtree Parkway, Cumming, GA 30041",+1-770-292-9104,italian,restaurant
+Forsyth,Cumming,DQ Grill & Chill,"103 Atlanta Road, Cumming, GA 30040",+1 770-887-3240,ice_cream;burger;chicken,fast_food
+Forsyth,Cumming,Dumpling Master,"1532 Market Place Boulevard, Cumming, GA",,,restaurant
+Forsyth,Cumming,Izumi Asian Bistro Cumming,"1510 Market Place Boulevard, Cumming, GA 30041",+1-470-253-8818,japanese;chinese,restaurant
+Forsyth,Cumming,Moe's Southwest Grill,"2320 Atlanta Highway, Cumming, GA 30040",+1 770-292-9660,mexican,fast_food
+Forsyth,Cumming,Pure Pho & Grill,"410 Peachtree Pkway, Cumming, GA 30041",+1-678-607-8888,vietnamese,restaurant
+Forsyth,Cumming,Rick Tanner’s Grille & Bar,"5810 Bond Street, Cumming, GA 30040",,gastropub,restaurant
+Forsyth,Cumming,Rooster's Cafe,"216 Atlanta Road, Cumming, GA 30040",+1-770-889-6890,american,restaurant
+Forsyth,Cumming,Taco Mac,"2275 Market Place Boulevard, Cumming, GA 30041",+1 678-679-1050,burger;american;wings,restaurant
+Forsyth,Cumming,Tacos & Tequilas Mexican Grill,"2155 Market Place Boulevard, Cumming, GA 30041",,,restaurant
+Forsyth,Cumming,Ted's Montana Grill,"410 Peachtree Parkway, Cumming, GA 30041",+1-678-947-3530,american,restaurant
+Forsyth,Cumming,The Ridge,"1035 Turner Road, Cumming, GA 30041",,steak_house;seafood,restaurant
+Forsyth,Cumming,"Vendetti’s Pizza, Pasta, and Grill","5456 Bethelview Road, Cumming, GA 30040",,pizza,restaurant
+Fulton,Alpharetta,Benihana,"2365 Mansell Road, Alpharetta, GA 30022",,japanese;teppanyaki;steak,restaurant
+Fulton,Alpharetta,Buffalo Wild Wings,"2375 Mansell Road, Alpharetta, GA 30022",,wings,restaurant
+Fulton,Alpharetta,Cafe Efendi,"488 North Main Street, Alpharetta, GA 30009",+1-770-360-8014,,restaurant
+Fulton,Alpharetta,Cattle Shed Wine & Steak Bar,"6290 Halcyon Way, Alpharetta, GA 30005",,,restaurant
+Fulton,Alpharetta,Chick'nCone,"5215 Windward Parkway, Alpharetta, GA 30004",,chicken,restaurant
+Fulton,Alpharetta,DQ Grill & Chill,"5615 Commerce Boulevard, Alpharetta, GA 30004-3988",+1 470-268-5362,ice_cream;burger,fast_food
+Fulton,Alpharetta,Five Daughters Bakery,"200 Avalon Boulevard, Alpharetta, GA 30009",+1-770-652-2878,,bakery
+Fulton,Alpharetta,Great Harvest Bakery Cafe,"1545 McFarland Parkway, Alpharetta, GA 30005-1790",+16782092229,,bakery
+Fulton,Alpharetta,Hokkaido Ramen House,"1525 McFarland Parkway, Alpharetta, GA 30005",+16787302888,ramen,restaurant
+Fulton,Alpharetta,JINYA Ramen Bar,"401 South Broad Street, Alpharetta, GA 30009",,ramen,restaurant
+Fulton,Alpharetta,Little Alley Steak,"102 South Main Street, Alpharetta, GA 30009",,steak_house,restaurant
+Fulton,Alpharetta,Moctezuma Mexican Grill,"13020 Morris Road, Alpharetta, GA 30004",+1-470-235-3819,mexican,restaurant
+Fulton,Alpharetta,Moe's Southwest Grill,"5620 Commerce Boulevard, Alpharetta, GA 30004",+1 770-521-6637,mexican,fast_food
+Fulton,Alpharetta,P.F. Chang's,"7925 North Point Parkway, Alpharetta, GA 30022",,asian,restaurant
+Fulton,Alpharetta,Poke Fresh,"5530 Windward Parkway, Alpharetta, GA 30004",,asian,fast_food
+Fulton,Alpharetta,Reveille Cafe,"9925 Haynes Bridge Road, Alpharetta, GA 30022",+1-770-360-0970,american;breakfast,restaurant
+Fulton,Alpharetta,Slope's BBQ of Alpharetta,"5865 Gateway Dr, Alpharetta, GA 30004",,barbecue,restaurant
+Fulton,Alpharetta,Steak 'n Shake,"2355 North Point Court, Alpharetta, GA 30022",+1-770-751-1101,burger,fast_food
+Fulton,Alpharetta,Sushi Sumo,"3005 Old Alabama Road, Alpharetta, GA 30022",+1-770-752-8488,sushi,restaurant
+Fulton,Alpharetta,Swan Cafe,"8400 Holcomb Bridge Road, Alpharetta, GA 30022",+1-678-353-6256,,cafe
+Fulton,Alpharetta,Taziki's Mediterranean Cafe,"5306 Windward Parkway, Alpharetta, GA 30004",,mediterranean,fast_food
+Fulton,Alpharetta,The Nest Cafe,"58 Canton Street, Alpharetta, GA 30009",,coffee_shop,cafe
+Fulton,Johns Creek,Tiger Sugar,"10820 Abbotts Bridge Road, Johns Creek, GA 30097",+1-678-620-3030,bubble_tea,cafe
+Fulton,Roswell,4 Season Wings,"1580 Holcomb Bridge Road, Roswell, GA 30076",+1-678-534-5018,wings,restaurant
+Fulton,Roswell,Asian Kitchen,"2300 Holcomb Bridge Road, Roswell, GA 30076",+1-770-587-5680,asian,restaurant
+Fulton,Roswell,Brookwood Grill,"940 Warsaw Road, Roswell, GA 30076",,american,restaurant
+Fulton,Roswell,Fresco Cantina Grille,"10779 Alpharetta Hwy, Roswell, GA 30076",+1-470-395-6990,mexican,restaurant
+Fulton,Roswell,Grand Stand Tavern,"2100 Steeplechase Lane, Roswell, GA 30076",+1-770-992-2310,american;steak;fish,restaurant
+Fulton,Roswell,JP Sushi,"1530 Old Alabama Road, Roswell, GA 30076",+1-770-645-2460,sushi,restaurant
+Fulton,Roswell,La Parranda Mariscos And Grill,"1085 Holcomb Bridge Road, Roswell, GA 30076",+1-770-873-3867,mexican,restaurant
+Fulton,Roswell,Moe's Southwest Grill,"2354 Holcomb Bridge Road, Roswell, GA 30076",+1 770-594-8050,mexican,fast_food
+Fulton,Roswell,Poke Life,"10800 Alpharetta Highway, Roswell, GA 30076",+1-678-878-3868,,restaurant
+Fulton,Roswell,Stoney River,"10524 Alpharetta Highway, Roswell, GA 30076",+1-678-461-7900,steak_house,restaurant
+Fulton,Roswell,Tin Drum Asian Kitchen,"10800 Alpharetta Highway, Roswell, GA 30076",+1-770-641-5082,asian,restaurant
+Gwinnett,Buford,Asia Grill and Buffet,"3843 Buford Drive North East, Buford, GA 30519",+1-678-482-8182,asian;buffet;hibachi,restaurant
+Gwinnett,Buford,Bonefish Grill,"3420 Buford Drive, Buford, GA 30519",,seafood,restaurant
+Gwinnett,Buford,Bravo Mexican Grill,"2033 Buford Highway North East, Buford, GA 30518",,,restaurant
+Gwinnett,Buford,DQ Grill & Chill,"2295 Gainesville Highway, Buford, GA 30518",+1 770-945-4643,ice_cream;burger,fast_food
+Gwinnett,Buford,J Buffalo Wings,"3350 Buford Drive, Buford, GA 30519",,chicken,fast_food
+Gwinnett,Buford,P.F. Chang's,"3333 Buford Drive, Buford, GA 30519",,asian,restaurant
+Gwinnett,Buford,Pickle and Social Gwinnett,"2925 Buford Drive, Buford, GA 30519",+1-470-655-7321,burger;american;chicken;sandwich;fish;dessert;salad,restaurant
+Gwinnett,Buford,Praise the Lard BBQ,"1350 Buford Highway North East, Buford, GA 30518",,,restaurant
+Gwinnett,Buford,Raising Cane's,"3300 Buford Drive, Buford, GA 30519",+1-770-871-2171,chicken,fast_food
+Gwinnett,Buford,Romano's Macaroni Grill,"3207 Buford Drive, Buford, GA 30519",,italian,restaurant
+Gwinnett,Buford,Saigon Cafe,"3380 Buford Drive, Buford, GA 30519",,vietnamese,restaurant
+Gwinnett,Buford,Santa Lucia Steakhouse,"3185 Woodward Crossing Boulevard, Buford, GA 30519",+1 770 614-9933,steak_house,restaurant
+Gwinnett,Buford,Steak 'n Shake,"3370 Buford Drive, Buford, GA 30519",+1 678-804-4331,burger,fast_food
+Gwinnett,Buford,Sushi Niko Niko,"3260 Buford Drive, Buford, GA 30519",+1-770-614-3442,sushi,restaurant
+Gwinnett,Buford,Tacos & Tequilas Mexican Grill,"3480 Financial Center Way, Buford, GA 30519",,mexican,restaurant
+Gwinnett,Buford,Texas Roadhouse,"3710 Buford Drive, Buford, GA 30519",,steak_house,restaurant
+Gwinnett,Dacula,DQ Grill & Chill,"2674 Winder Highway, Dacula, GA 30019",+1 770-995-9296,ice_cream;burger,fast_food
+Gwinnett,Dacula,Friends Bar & Grill,"752 Dacula Road, Dacula, GA 30019",,american,restaurant
+Gwinnett,Dacula,Taki,"525 Dacula Road, Dacula, GA 30019",+1-678-518-5888,japanese;sushi,restaurant
+Gwinnett,Duluth,678 Korean BBQ,"3880 Satellite Boulevard, Duluth, GA 30096",+1-678-417-6780,korean,restaurant
+Gwinnett,Duluth,9292 Shabu,"3780 Old Norcross Road, Duluth, GA",,hotpot,restaurant
+Gwinnett,Duluth,Carrabba's Italian Grill,"2030 Sugarloaf Circle, Duluth, GA 30097",+1-770-497-4959,italian,restaurant
+Gwinnett,Duluth,DQ Grill & Chill,"3202 Budford Highway, Duluth, GA 30096-3547",+1 770-476-7613,ice_cream;burger,fast_food
+Gwinnett,Duluth,Dreamland BBQ,"3540 W. Lawrenceville Street, Duluth, GA 30096",+1-770-366-7427,barbecue,restaurant
+Gwinnett,Duluth,Duluth Rexall Pharmacy & Duluth Rexall Grill,"3165 Buford Highway, Duluth, GA 30096",+1-770-623-8569,,restaurant
+Gwinnett,Duluth,Forest Cafe,"3780 Old Norcross Road, Duluth, GA",,,cafe
+Gwinnett,Duluth,Hibachi Buffet,"1825 Liddell Lane, Duluth, GA 30096",+1-770-279-0606,chinese;asian;sushi,restaurant
+Gwinnett,Duluth,Kyuramen,"3780 Old Norcross Road, Duluth, GA",,ramen,restaurant
+Gwinnett,Duluth,Moe's Southwest Grill,"3455 Peachtree Industrial, Duluth, GA 30096",+1 770-497-1355,mexican,fast_food
+Gwinnett,Duluth,Naju Myunok,"3505 Gwinnett Place Drive Northwest, Duluth, GA 30096",+1-470-709-4892,korean,restaurant
+Gwinnett,Duluth,TBaar,"3780 Old Norcross Road, Duluth, GA",,bubble_tea,cafe
+Gwinnett,Duluth,Taco Mac,"3543 Peachtree Industrial Boulevard, Duluth, GA 30096",+1-678-387-3403,bar_and_grill,restaurant
+Gwinnett,Duluth,Tea Drip,"3675 Satellite Boulevard, Duluth, GA 30096",+1-770-837-0493,bubble_tea,cafe
+Gwinnett,Duluth,VeGreen Vegan Fusion Restaurant,"3780 Old Norcross Road, Duluth, GA 30096",+1-770-495-8820,asian,restaurant
+Gwinnett,Duluth,Wingstop,"2570 Pleasant Hill Road, Duluth, GA 30096",+1 470-375-5706,wings,fast_food
+Gwinnett,Duluth,WowBooza,"1630 Pleasant Hill Road, Duluth, GA 30096",+1-770-701-4215,coffee_shop;mediterranean;arab;ice_cream;dessert,restaurant
+Gwinnett,Lawrenceville,Aroma Cafe,"198 Gwinnett Drive, Lawrenceville, GA",,,cafe
+Gwinnett,Lawrenceville,Băozi Asian Street Food,"248 East Crogan Street, Lawrenceville, GA 30046",,asian,restaurant
+Gwinnett,Lawrenceville,DQ Grill & Chill,"611 East Crogan Street, Lawrenceville, GA 30046-4950",+1 770-963-2202,ice_cream;burger,fast_food
+Gwinnett,Lawrenceville,Eagles Landing Cafe & Grill,"3001 River Drive Southwest, Lawrenceville, GA 30044",,,restaurant
+Gwinnett,Lawrenceville,El Real Mexican Grill,"1475 Buford Drive, Lawrenceville, GA 30043",+1-678-682-8291,mexican,restaurant
+Gwinnett,Lawrenceville,Foggy Bottom Barbeque,"202 West Crogan Street, Lawrenceville, GA 30046",+1-678-878-3251,barbecue,restaurant
+Gwinnett,Lawrenceville,La Citadelle Bakery,"248 East Crogan Street, Lawrenceville, GA 30046",,,bakery
+Gwinnett,Lawrenceville,Ovations Caribbean Grill,"2100 Riverside Parkway, Lawrenceville, GA 30043",,,restaurant
+Gwinnett,Lawrenceville,Papi's Cuban & Caribbean Grill,"911 Duluth Highway, Lawrenceville, GA 30043",,,restaurant
+Gwinnett,Lawrenceville,Pearl's Tea,"30 South Clayton Street, Lawrenceville, GA 30046",,bubble_tea,cafe
+Gwinnett,Lawrenceville,Samurai Blue Japanese Grill,"2160 Riverside Parkway, Lawrenceville, GA 30043",,japanese,restaurant
+Gwinnett,Lawrenceville,SportsBar Line & Grill,"2100 Riverside Parkway, Lawrenceville, GA 30043",,,restaurant
+Gwinnett,Lawrenceville,Tacos & Tequilas Mexican Grill,"1180 Scenic Highway, Lawrenceville, GA 30045",+1-404-400-3659,mexican,restaurant
+Gwinnett,Lawrenceville,Taka Takas Cafe ATL,"106 Sugarloaf Parkway, Lawrenceville, GA 30044",+1-678-615-7005,,restaurant
+Gwinnett,Lawrenceville,Tea Lam's Corner,"162 East Crogan Street, Lawrenceville, GA 30046",,bubble_tea;thai,cafe
+Gwinnett,Lawrenceville,WingFi,"1490 Buford Drive, Lawrenceville, GA 30043",+1-678-242-8170,wings,fast_food
+Gwinnett,Lawrenceville,Wings n' Grill,"1475 Buford Drive, Lawrenceville, GA 30043",+1-678-243-5008,wings,fast_food
+Gwinnett,Lilburn,DQ Grill & Chill,"3063 Five Forks Trickum Road, Lilburn, GA 30047-1806",+1 770-736-1855,ice_cream;burger;chicken,fast_food
+Gwinnett,Lilburn,K Wings Cafe,"646 Indian Trail-Lilburn Rd NW, Lilburn, GA 30047",+1-770-931-2355,wings,restaurant
+Gwinnett,Lilburn,Moe's Southwest Grill,"4051 Highway 78, Lilburn, GA 30047",+1 678-344-3910,mexican,fast_food
+Gwinnett,Lilburn,Shayona Cafe,"460 Rockbridge Road, Lilburn, GA 30047",+1-678-906-2277,indian,restaurant
+Gwinnett,Norcross,DQ Grill & Chill,"4890 Peachtree Industrial Boulevard, Norcross, GA 30071-1548",+1 678-969-0732,ice_cream;burger;chicken,fast_food
+Gwinnett,Norcross,Frontera Mex Mex Grill,"4606 Jimmy Carter Boulevard, Norcross, GA 30092",+1 770 493 8341,mexican,restaurant
+Gwinnett,Norcross,Moe's Southwest Grill,"4880 Peachtree Corners Circle, Norcross, GA 30092",+1 470-280-6637,mexican,fast_food
+Gwinnett,Norcross,Pho Viet Number One,"4650 Jimmy Carter Boulevard, Norcross, GA",,vietnamese;thai;asian,restaurant
+Gwinnett,Norcross,Wingstop,"5247 Jimmy Carter Boulevard, Norcross, GA 30093",+1 470-299-9464,wings,fast_food
+Gwinnett,Peachtree Corners,Cue Barbecue,"5260 Peachtree Industrial Boulevard, Peachtree Corners, GA 30071",,barbecue,restaurant
+Gwinnett,Peachtree Corners,Firebirds Wood Fired Grill,"5215 Town Center Boulevard, Peachtree Corners, GA 30092",+1-770-225-4662,american;steak;seafood,restaurant
+Gwinnett,Peachtree Corners,Sushi Mito,"6470 Spalding Drive, Peachtree Corners, GA 30092",,japanese,restaurant
+Gwinnett,Snellville,City Barbeque,"1466 Scenic Highway, Snellville, GA 30078",,barbecue,restaurant
+Gwinnett,Snellville,Moe's Southwest Grill,"1850 Highway 124, Snellville, GA",+1 770-979-4820,mexican,fast_food
+Gwinnett,Snellville,Wingstop,"2050 Scenic Highway, Snellville, GA 30078",+1 770-864-1106,wings,fast_food
+Gwinnett,Sugar Hill,Frontera Mex-Mex Grill,"5865 Nelson Brogdon Boulevard, Sugar Hill, GA 30518",,,restaurant
+Gwinnett,Sugar Hill,Spice Wing,"5965 Cumming Highway North East, Sugar Hill, GA 30518",+1-678-999-7112,chicken;wings,fast_food
+Gwinnett,Suwanee,Gong Cha,"1299 Old Peachtree Road Northwest, Suwanee, GA 30024",,bubble_tea,cafe
+Gwinnett,Suwanee,Hacienda Bar and Grill,"1500 Peachtree Industrial Boulevard, Suwanee, GA 30024",,mexican,restaurant
+Gwinnett,Suwanee,Sushi Nami,"4369 Suwanee Dam Road, Suwanee, GA 30024",+1 470-323-4093,sushi,restaurant
+Gwinnett,Suwanee,Sushi Yuka: Roll & Pho,"1197 Old Peachtree Road Northwest, Suwanee, GA 30024",,sushi,restaurant
+Gwinnett,Suwanee,Suwanee Chicken & Pizza,"1291 Old Peachtree Road Northwest, Suwanee, GA 30024",,korean,restaurant
+Gwinnett,Suwanee,Tanner's Original Rotisserie Grill,"525 Peachtree Industrial Boulevard, Suwanee, GA 30024",,,restaurant

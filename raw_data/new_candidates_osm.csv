@@ -1,0 +1,97 @@
+﻿match_reason,en_name,city,address,phone,cuisine,amenity
+cuisine=korean,KPot Korean BBQ & Hot Pot,,1715 Howell Mill Road Northwest GA 30318,+1-404-343-0819,korean,restaurant
+cuisine=korean,Umma Kitchen,,931 Monroe Drive Northeast GA,+1-404-875-0800,korean,restaurant
+keyword_match,Q Korean BBQ Revolving Sushi,,GA,,indian,restaurant
+keyword_match,Kyoto Hibachi and Sushi,,4763 Atlanta Highway GA,+1-770-554-8288,japanese,restaurant
+keyword_match,Iron Age Korean Steakhouse,,GA,,,restaurant
+keyword_match,Shoya Izakaya,Doraville,6035 Peachtree Road Doraville GA 30360,+1 770-457-5555,japanese,restaurant
+cuisine=korean,Il Mee Korean Restaurant,Marietta,1000 Cobb Parkway North Marietta GA 30062,+1-770-426-4929,korean,restaurant
+keyword_match,Fugu Express Teriyaki & Sushi,Marietta,2900 Delk Road Southeast Marietta GA 30067,+1-770-372-3993,sushi,restaurant
+keyword_match,Hikaru Ramen,Marietta,2014 Powers Ferry Road Southeast Marietta GA 30339,+1-678-888-2070,japanese,restaurant
+cuisine=korean,CM Chicken & Ssong's Hotdogs,Atlanta,525 10th Street Northwest Atlanta GA 30318,,korean;chicken,restaurant
+keyword_match,Boru Ramen Noodle & Poke,Marietta,154 Roswell Street Southeast Marietta GA 30060,+1-770-627-3312,ramen;poke,restaurant
+keyword_match,JINYA Ramen Bar,Atlanta,3714 Roswell Road Atlanta GA 30342,,ramen,restaurant
+cuisine=korean,Dish,,Buford Highway Northeast GA,,korean,restaurant
+cuisine=korean,Blossom Tree,,GA,,korean,fast_food
+keyword_match,Boba Mocha,,GA,,,cafe
+keyword_match,Hokkaido Ramen House,,3465 Braselton Highway GA 30019,+1-678-469-3995,sushi,restaurant
+cuisine=korean,Yakitori Jinbei,Smyrna,2421 Cobb Parkway South Smyrna GA 30080,+1 770 818 9215,japanese;korean,restaurant
+keyword_match,Poke Burri,,925 Battery Avenue Southeast GA,,asian,restaurant
+keyword_match,Lifting Noodles Ramen,,925 Battery Avenue Southeast GA,,asian,restaurant
+keyword_match,UFO Hibachi Express,,GA,,japanese,restaurant
+keyword_match,Mr. Hibachi,,GA,,asian,restaurant
+keyword_match,Pokeworks,Atlanta,2980 Cobb Parkway South Atlanta GA 30339,+1-404-807-5721,poke,restaurant
+cuisine=korean,Bite of Korea,,GA,,korean,restaurant
+keyword_match,Hibachi Express,,GA,,,restaurant
+keyword_match,Extreme Teriyaki,,GA,,japanese,restaurant
+cuisine=korean,ATL Gom BBQ,Suwanee,1291 Old Peachtree Road Northwest Suwanee GA 30024,,korean,restaurant
+cuisine=korean,Suwanee Chicken & Pizza,Suwanee,1291 Old Peachtree Road Northwest Suwanee GA 30024,,korean,restaurant
+keyword_match,Poke Fresh,Alpharetta,5530 Windward Parkway Alpharetta GA 30004,,asian,fast_food
+keyword_match,Poke Life,Roswell,10800 Alpharetta Highway Roswell GA 30076,+1-678-878-3868,,restaurant
+cuisine=korean,Miss Gogi Korean BBQ,Doraville,6035 Peachtree Road Doraville GA 30360,+1 770 220 3003,asian;korean,restaurant
+keyword_match,Everyday Hibachi & Wings,,GA,,hibachi;wings,restaurant
+cuisine=korean,D92 Korean BBQ,Decatur,225 East Trinity Place Decatur GA 30030,+1-678-973-2454,korean;barbecue,restaurant
+cuisine=korean,J's Mini Hot Pot,,2174 Pleasant Hill Road GA,+1 678-417-8888,asian;korean,restaurant
+cuisine=korean,HQ BBQ & Hot Pot,,GA,,korean,restaurant
+keyword_match,Okiboru Tsukemen & Ramen,Atlanta,2277 Peachtree Road Northeast Atlanta GA 30309,+1-404-941-7469,japanese,restaurant
+cuisine=korean,Sun And Moon Cafe,,3555 Gwinnett Place Drive Northwest GA,+1 678-417-6755,korean,restaurant
+keyword_match,Fumi Hibachi and Sushi,,3550 Mall Boulevard Northwest GA,+1 770-495-8898,japanese;sushi;hibachi,restaurant
+cuisine=korean,9292 Korean BBQ #2,,3500 Gwinnett Place Drive Northwest GA,,korean,restaurant
+cuisine=korean,Jeonjoo Kitchen,,GA,,korean,restaurant
+cuisine=korean,Tofu Village Korean BBQ,,700 Sandy Plains Road Northeast GA,+1 770-426-7757,korean,restaurant
+cuisine=korean,Topokki,,GA,,korean,restaurant
+keyword_match,Paris Baguette,,2925 Buford Drive GA,+1 470-266-2084,,bakery
+cuisine=korean,Thrill,,2925 Buford Drive GA,+1 470-238-3656,korean,restaurant
+keyword_match,Kumo Hibachi Sushi,,2595 Sandy Plains Road Northeast GA,+1 770-575-2822,sushi;japanese,restaurant
+cuisine=korean,Ssamjang,,GA,,korean,restaurant
+keyword_match,Silverlake Ramen,,1080 Peachtree Street Northeast GA,+1 404-390-3362,ramen;american;oriental,restaurant
+keyword_match,Katana Sushi & Hibachi,,4400 Roswell Road GA 30062,+1-678-426-8093,asian;sushi;hibachi,restaurant
+cuisine=korean,Fitlife Foods,Atlanta,3655 Roswell Rd NE Atlanta GA 30342,+1 470 524-1408,italian;chinese;burger;regional;chicken;mexican;american;korean;breakfast;mediterranean,restaurant
+cuisine=korean,Daejanggum,,GA,,korean,restaurant
+cuisine=korean,Pelicana Chicken,,GA,,korean;chicken,restaurant
+cuisine=korean,Oh K-dog & Egg Toast,,GA,,korean,restaurant
+cuisine=korean,Beijing House,,GA,,korean,restaurant
+keyword_match,Tous les Jours,,GA,,,bakery
+cuisine=korean,T1 Bento & Grill,,GA,,korean,restaurant
+cuisine=korean,Yaki Yaki,,GA,,korean,restaurant
+keyword_match,Hibachi Buffet,,GA,,,restaurant
+cuisine=korean,Yumbii @Moores Mill,,GA,,mexican;tacos;korean;fusion,restaurant
+cuisine=korean,Krave Korean Grill,,1170 Collier Road Northwest GA,+1 404-228-0840,korean,restaurant
+cuisine=korean,Dean's Wings & K-Kitchen,,4015 Holcomb Bridge Road GA,+1-770-687-2367,wings;korean,fast_food
+keyword_match,Icgiban Grill Hibachi & Sushi,,GA,,asian,restaurant
+keyword_match,Hey Boba Tea & Snacks,,GA,,bubble_tea,cafe
+keyword_match,E Ramen +,,1110 West Peachtree Street Northwest GA,+1-404-913-4142,ramen,restaurant
+keyword_match,Bao Bun Hibachi,,1715 Howell Mill Road Northwest GA,+1-404-351-5502,taiwanese,restaurant
+cuisine=korean,E.M. Bop Korean BBQ,Duluth,2442 Pleasant Hill Road Duluth GA 30096,,korean;barbecue,restaurant
+cuisine=korean,KBBQ Spot,,3000 Windy Hill Road Southeast GA,+1-678-938-7354,korean,restaurant
+keyword_match,Hibachiman,Atlanta,4715 South Atlanta Road Atlanta GA 30339,,japanese,restaurant
+cuisine=korean,bb.q Chicken & Pub,,903 Peachtree Street Northeast GA,+1-706-518-2486,korean;chicken,fast_food
+cuisine=korean,Vegreen 2 Go,,GA,,korean,restaurant
+keyword_match,LanZhou Ramen,,GA,,ramen,restaurant
+keyword_match,Poke Ramen,,GA,,ramen,restaurant
+cuisine=korean,Ari Korean BBQ,,9700 Medlock Bridge Road GA,+1-770-802-8800,korean,restaurant
+cuisine=korean,BULLGOGI,Decatur,2140 North Decatur Road Decatur GA 30033,+1-470-305-7522,korean,restaurant
+keyword_match,Chong Qing Hot Pot,,GA,,chinese,restaurant
+cuisine=korean,Charkor Guys,Duluth,3675 Satellite Boulevard Duluth GA,,korean;barbecue,restaurant
+keyword_match,Kyuramen,Duluth,3780 Old Norcross Road Duluth GA,,ramen,restaurant
+keyword_match,9292 Shabu,Duluth,3780 Old Norcross Road Duluth GA,,hotpot,restaurant
+cuisine=korean,KPOP BBQ AND BAR,Canton,2241 Cumming Highway Canton GA 30115,+16784935965,korean,restaurant
+keyword_match,Wai's Gong Fu Tea House,,1385 English Street Northwest GA,+1-470-698-3172,tea,cafe
+keyword_match,Enzo Izakaya,Avondale Estates,6 Olive Street Avondale Estates GA 30002,+1-404-855-5340,japanese,restaurant
+cuisine=korean,Sambong NaengMyun,,2820 Lawrenceville Suwanee Road GA,+1 470-266-1870,korean,restaurant
+keyword_match,Aging Katsu,,2820 Lawrenceville Suwanee Road GA,,japanese,restaurant
+cuisine=korean,Korean All That BBQ,,2820 Lawrenceville Suwanee Road GA,,korean,restaurant
+cuisine=korean,Two Ssam,,2820 Lawrenceville Suwanee Road GA,,korean,restaurant
+cuisine=korean,Cow Wow,,2820 Lawrenceville Suwanee Road GA,,korean,restaurant
+cuisine=korean,bb.q Chicken,,2820 Lawrenceville Suwanee Road GA,,korean;chicken,restaurant
+cuisine=korean,Ramyun Gallery,,GA,,korean,restaurant
+cuisine=korean,Gopchang Salon,,2820 Lawrenceville Suwanee Road GA,+1 678-765-7922,korean,restaurant
+cuisine=korean,Thrill Korean Steak And Bar,,GA,,korean,restaurant
+cuisine=korean,Cupbop,,GA,,korean,restaurant
+cuisine=korean,Q Korean Steakhouse,Cumming,872 Buford Highway Cumming GA 30041,,korean,restaurant
+cuisine=korean,Naju Myunok,Duluth,3505 Gwinnett Place Drive Northwest Duluth GA 30096,+1-470-709-4892,korean,restaurant
+cuisine=korean,678 Korean BBQ,Duluth,3880 Satellite Boulevard Duluth GA 30096,+1-678-417-6780,korean,restaurant
+cuisine=korean,Char,Atlanta,299 North Highland Avenue Northeast Atlanta GA 30307,,korean,restaurant
+cuisine=korean,Heirloom Market BBQ,Atlanta,2243 Akers Mill Road Southeast Atlanta GA 30339,+1-770-612-2502,barbecue;korean,restaurant
+cuisine=korean,Hankook Taqueria,Atlanta,1341 Collier Road Northwest Atlanta GA 30318,+1-404-352-8881,mexican;korean,restaurant
+cuisine=korean,BQ Wings,Duluth,3631 Peachtree Industrial Boulevard Duluth GA 30096,+1-770-497-0088,korean;wings,restaurant
