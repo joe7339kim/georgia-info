@@ -193,15 +193,21 @@ export default function DetailModal({
         <div className="flex items-center justify-between gap-1.5 pt-1">
           <div className="flex items-center gap-1.5 min-w-0">
             <a
-              href={
-                ["https://www" + ".google.com", "maps", "search", "?api=1&query=" + encodeURIComponent(item.address)].join("/")
-              }
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap"
-            >
-              {isKo ? "📍 구글 맵" : "📍 Maps"}
-            </a>
+                href={[
+                  "https://www" + ".google.com",
+                  "maps",
+                  "search",
+                  "?api=1&query=" +
+                    encodeURIComponent(
+                      `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+                    ),
+                ].join("/")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap"
+              >
+                {isKo ? "📍 구글 맵" : "📍 Maps"}
+              </a>
             <button
               onClick={() => onCopyAddress(item.address)}
               className="hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap"

@@ -20,6 +20,20 @@ export default function ItemCard({ item, lang, isFav, onSelect, onToggleFavorite
   const badgeText = isKo ? item.score_or_grade : item.score_or_grade_en;
   const dateLabel = item.category === "restaurant" ? (isKo ? "검사일" : "Inspected") : (isKo ? "업데이트" : "Updated");
 
+  const mapQuery = encodeURIComponent(
+    `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+  );
+
+  const mapTooltip = isKo ? "구글 지도에서 보기" : "View on Google Maps";
+
+  const favTooltip = isFav
+    ? isKo
+      ? "즐겨찾기 해제"
+      : "Remove saved"
+    : isKo
+    ? "즐겨찾기 추가"
+    : "Save";
+
   return (
     <div
       onClick={() => onSelect(item)}
@@ -74,17 +88,54 @@ export default function ItemCard({ item, lang, isFav, onSelect, onToggleFavorite
         <span className={`px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(item.status_color)}`}>
           {badgeText}
         </span>
-        <button
-          onClick={(e) => onToggleFavorite(e, item.id)}
-          aria-label="Toggle favorite"
-          className={`w-8 h-8 rounded-full border flex items-center justify-center text-base transition ${
-            isFav
-              ? "bg-amber-50 border-amber-300 text-amber-500"
-              : "bg-gray-50 border-gray-200 text-gray-300 hover:text-amber-400"
-          }`}
-        >
-          {isFav ? "★" : "☆"}
-        </button>
+
+        <div className="flex items-center gap-1.5">
+          <div className="relative group">
+            <a
+              href={
+                ["https://www" + ".google.com", "maps", "search", "?api=1&query=" + mapQuery].join("/")
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              aria-label={mapTooltip}
+              className="w-8 h-8 rounded-full border border-gray-200 bg-gray-50 text-gray-500 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-700 flex items-center justify-center transition"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="w-3.5 h-3.5"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </a>
+            <span className="pointer-events-none absolute bottom-full right-0 mb-1.5 px-2 py-1 rounded-md bg-gray-900/95 text-white text-[11px] font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150 shadow-sm z-20">
+              {mapTooltip}
+            </span>
+          </div>
+
+          <div className="relative group">
+            <button
+              onClick={(e) => onToggleFavorite(e, item.id)}
+              aria-label={favTooltip}
+              className={`w-8 h-8 rounded-full border flex items-center justify-center text-base transition ${
+                isFav
+                  ? "bg-amber-50 border-amber-300 text-amber-500"
+                  : "bg-gray-50 border-gray-200 text-gray-300 hover:text-amber-400"
+              }`}
+            >
+              {isFav ? "★" : "☆"}
+            </button>
+            <span className="pointer-events-none absolute bottom-full right-0 mb-1.5 px-2 py-1 rounded-md bg-gray-900/95 text-white text-[11px] font-medium whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-150 shadow-sm z-20">
+              {favTooltip}
+            </span>
+          </div>
+        </div>
       </div>
     </div>
   );

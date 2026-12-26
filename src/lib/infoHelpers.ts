@@ -115,12 +115,16 @@ export const CATEGORIES = [
   export function buildShareText(item: any, lang: string): string {
     const isKo = lang === "ko";
     const siteUrl = "https://georgia-info.vercel.app";
+    const mapQuery = encodeURIComponent(
+      `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+    );
     const mapUrl = [
       "https://www" + ".google.com",
       "maps",
       "search",
-      "?api=1&query=" + encodeURIComponent(item.address),
+      "?api=1&query=" + mapQuery,
     ].join("/");
+  
     const catEmoji = item.category === "restaurant" ? "🍽️" : item.category === "school" ? "🏫" : "🏥";
     const catName = getCategoryLabel(item.category, item.category_label, lang);
     const cityName = isKo ? item.city_ko : item.city;
