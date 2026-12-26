@@ -10868,37 +10868,38 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Hajun",
+    "en_name": "Hajuns Farm Restaurant",
     "ko_name": "하준농원",
-    "search_keyword": "Hajun",
+    "search_keyword": "Hajuns Farm",
     "phone": "706-983-9546",
     "address": "80 Horizon Dr. #101-102 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-06-12",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 하준농원\n• 업종: 한식 · 고기구이\n• 전화번호: 706-983-9546\n• 등록 주소: 80 Horizon Dr. #101-102 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-06-12\n• 업종: 한식\n• 전화번호: 706-983-9546\n• 등록 주소: 80 Horizon Dr. #101-102 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Hajun\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr. #101-102 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-06-12\n• Category: 한식\n• Address: 80 Horizon Dr. #101-102 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "HAJUNS FARM RESTAURANT | 80 Horizon Dr Suite 101 Suwanee, GA 30024 | June 12, 2026 | 96 A"
   },
   {
     "id": "dph-rest-suwanee-278",
@@ -10909,35 +10910,36 @@
     "county": "Gwinnett",
     "en_name": "770 BBQ",
     "ko_name": "칠칠공 BBQ",
-    "search_keyword": "770",
+    "search_keyword": "770 BBQ",
     "phone": "770-271-7703",
     "address": "80 Horizon Dr. Suite #601 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "90 / A",
+    "score_or_grade_en": "90 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-08",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 90점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 90 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 칠칠공 BBQ\n• 업종: 한식 · 고기구이\n• 전화번호: 770-271-7703\n• 등록 주소: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 90 / A\n• 검사 일자: 2026-12-08\n• 업종: 한식\n• 전화번호: 770-271-7703\n• 등록 주소: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 770 BBQ\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 90 / A\n• Inspection Date: 2026-12-08\n• Category: 한식\n• Address: 80 Horizon Dr. Suite #601 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "770 BBQ | 80 Horizon Dr Suite 601 Suwanee, GA 30024 | December 8, 2026 | 90 A"
   },
   {
     "id": "dph-rest-suwanee-279",
@@ -12573,38 +12575,39 @@
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "Confections Bakery & Cafe - Johns Creek",
+    "county": "Forsyth",
+    "en_name": "Confection Artisan Bakery",
     "ko_name": "컨펙션 베이커리 & 카페 (존스크릭점)",
-    "search_keyword": "Confections",
-    "phone": "",
-    "address": "8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "search_keyword": "Confection",
+    "phone": "716-228-7514",
+    "address": "8020 McGinnis Ferry Rd Ste 109, 110, Suwanee, GA 30024",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12-24",
+    "updated_date": "2026-02-06",
     "dining_metrics": {
-      "history": "제과점 · 카페 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Forsyth 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Bakery & Cafe · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Forsyth Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 제과점 · 카페",
-      "detailed_report": "• 업소명: 컨펙션 베이커리 & 카페 (존스크릭점)\n• 업종: 제과점 · 카페\n• 등록 주소: 8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
+      "one_line": "스와니(Forsyth) 소재 한인 업소 · 제과점 · 카페",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-02-06\n• 업종: 제과점 · 카페\n• 전화번호: 716-228-7514\n• 등록 주소: 8020 McGinnis Ferry Rd Ste 109, 110, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean bakery & cafe in Suwanee (Gwinnett County) · Bakery & Cafe",
-      "detailed_report": "• Name: Confections Bakery & Cafe - Johns Creek\n• Category: Bakery & Cafe\n• Address: 8020 McGinnis Ferry Rd Ste 110, Suwanee, GA 30024",
+      "one_line": "Korean bakery & cafe in Suwanee (Forsyth County) · Bakery & Cafe",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-02-06\n• Category: Bakery & Cafe\n• Address: 8020 McGinnis Ferry Rd Ste 109, 110, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CONFECTION ARTISAN BAKERY | 8020 MCGINNIS FERRY RD STE 109,110 SUWANEE, GA 30024 | FSP-058-000441 | Score: 96 | Last Inspection Date: 02-06-2026"
   },
   {
     "id": "dph-rest-suwanee-321",
@@ -12613,37 +12616,38 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Confections Bakery & Cafe - Suwanee",
+    "en_name": "Confection Artisan Bakery",
     "ko_name": "컨펙션 베이커리 & 카페 (스와니점)",
-    "search_keyword": "Confections",
+    "search_keyword": "Confection Artisan",
     "phone": "",
     "address": "80 Horizon Dr Ste 502, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12-24",
+    "score_or_grade": "81 / B",
+    "score_or_grade_en": "81 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-06-25",
     "dining_metrics": {
-      "history": "제과점 · 카페 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 81점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Bakery & Cafe · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 81 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 제과점 · 카페",
-      "detailed_report": "• 업소명: 컨펙션 베이커리 & 카페 (스와니점)\n• 업종: 제과점 · 카페\n• 등록 주소: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
+      "detailed_report": "• 최신 검사 점수: 81 / B\n• 검사 일자: 2026-06-25\n• 업종: 제과점\n• 등록 주소: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean bakery & cafe in Suwanee (Gwinnett County) · Bakery & Cafe",
-      "detailed_report": "• Name: Confections Bakery & Cafe - Suwanee\n• Category: Bakery & Cafe\n• Address: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
+      "detailed_report": "• Latest Score: 81 / B\n• Inspection Date: 2026-06-25\n• Category: 제과점\n• Address: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CONFECTION ARTISAN BAKERY | 80 Horizon Dr Suite 501 & 502 Suwanee, GA 30024 | June 25, 2026 | 81 B"
   },
   {
     "id": "dph-rest-duluth-322",
@@ -12684,5 +12688,45 @@
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "raw_details": "CONFECTION ARTISAN BAKERY | 3330 Satellite Blvd Suite 2 Duluth, GA 30096 | June 8, 2026 | 93 A"
+  },
+  {
+    "id": "dph-rest-suwanee-323",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "CM Chicken Suwanee",
+    "ko_name": "충만치킨(스와니)",
+    "search_keyword": "CM Chicken",
+    "phone": "",
+    "address": "80 Horizon Dr Suite 103 & 104, Suwanee, GA 30024",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
+    "status_color": "green",
+    "updated_date": "2026-10-27",
+    "raw_details": "CM CHICKEN | 80 Horizon Dr Suite 103 & 104 Suwanee, GA 30024 | October 27, 2026 | 100 A",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 호프",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-10-27\n• 업종: 치킨 · 호프\n• 등록 주소: 80 Horizon Dr Suite 103 & 104, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · Chicken",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-10-27\n• Category: Chicken\n• Address: 80 Horizon Dr Suite 103 & 104, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
   }
 ]
