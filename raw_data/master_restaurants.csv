@@ -42,7 +42,7 @@ Red & Green 스테이크 하우스,Red & Green 스테이크 하우스,,Doraville
 Beast Kitchen & Food Truck,Beast Kitchen & Food Truck,Beast Kitchen & Food Truck,Duluth,Gwinnett,3194 Buford Hwy. Duluth GA 30096,한식 · 고기구이,678-227-9273
 진 월남국수 & 스시,진 월남국수 & 스시,,Suwanee,Gwinnett,2790 Lawrenceville Suwanee Rd. #185 Suwanee GA 30024,일식 · 스시,470-589-1016
 포 하우스(2호점),Pho House,Pho House,Suwanee,Gwinnett,3131 Lawrenceville- Suwanee Rd. # B-4 Suwanee GA 30024,월남국수 · 아시안,470-266-1299
-유카 스시 & 포,Yuka,Yuka,Suwanee,Gwinnett,1197 Old Peachtree Rd. Suwanee GA 30024,일식 · 스시,678-475-1113
+스시 유카,Sushi Yuka: Roll & Pho,Yuka,Suwanee,Gwinnett,1197 Old Peachtree Rd. Suwanee GA 30024,일식 · 스시,678-475-1113
 포 하우스 (1호점),Pho House,Pho House,Duluth,Gwinnett,3606 Satellite Blvd. Duluth GA 30096,월남국수 · 아시안,470-448-4556
 왓 더 포,What The Pho,What The Pho,Duluth,Gwinnett,2442 Pleasant Hill Rd. #3A Duluth GA 30096,월남국수 · 아시안,770-814-9396
 Atl Sushi Pho,Atl Sushi Pho,Atl Sushi Pho,Mulberry,Gwinnett,1152 Auburn Rd. Suite 201 Mulberry GA 30019,월남국수 · 아시안,678-587-5436
@@ -264,7 +264,7 @@ Cafe Flat,Cafe Flat,Cafe Flat,Duluth,Gwinnett,2227 Duluth Hwy.#109 Duluth GA 300
 시온 떡집,Zion,Zion,Doraville,DeKalb,5302 Buford Hwy. #A-1 Doraville GA 30340,카페 · 베이커리 · 떡집,770-458-4117
 낙원 떡집 둘루스 (둘루스 H마트 안),Nakwon,Nakwon,Duluth,Gwinnett,2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096,카페 · 베이커리 · 떡집,770-476-9303
 JS 키친,JS Kitchen,JS Kitchen,Duluth,Gwinnett,3492 Satellite Blvd. #130 Duluth GA 30096,반찬 · 캐더링,470-268-8435
-반찬집,Banchan,Banchan,Duluth,Gwinnett,3230 Steve Reynolds Blvd. #104 Duluth GA 30096,반찬 · 캐더링,678-656-9138
+더 반찬,The Banchan,Banchan,Duluth,Gwinnett,3230 Steve Reynolds Blvd. #104 Duluth GA 30096,반찬 · 캐더링,678-656-9138
 더 파티(메가마트 건너편),The Party,The Party,Duluth,Gwinnett,3370 Venture Pkwy. Duluth GA 30096,반찬 · 캐더링,770-696-1401
 엄마 찬스,Eomma Chans Catering,Eomma Chans,Suwanee,Gwinnett,1291 Old Peachtree Rd. NW. #400B Suwanee GA 30024,반찬 · 캐더링,678-226-1001
 진고개잔치집(도라빌),Jingogae,Jingogae,Doraville,DeKalb,6067 Buford Hwy. N. #B-1 Atlanta GA 30340,반찬 · 캐더링,770-368-8222
@@ -306,7 +306,7 @@ K 맘스 키친,K Mom's Kitchen,K MOM'S KITCHEN,Duluth,Gwinnett,"2645 N Berkeley
 라이프 수프 (스와니),Life Soup,LIFE SOUP,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 401, Suwanee, GA 30024",한식 · 국밥,
 라이브 가라오케,Live Karaoke,LIVE KARAOKE,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 121, Suwanee, GA 30024",주점 · 가라오케,
 만홍 (스와니),Man Hong,MAN HONG,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite B2, Suwanee, GA 30024",중식,
-놀리 소주 박스,Noli Soju Box,NOLI SOJU BOX,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Unit 226 & 227, Suwanee, GA 30024",한식 · 주점,
+소주박스,Soju Box,NOLI SOJU BOX,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Unit 226 & 227, Suwanee, GA 30024",한식 · 주점,(678) 629-3127
 더 비빔밥 & BBQ,The Bibimbab and BBQ,THE BIBIMBAB,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 300, Suwanee, GA 30024",한식 · 비빔밥,
 와바 2 (스와니),Waba 2,WABA 2,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW Suite 109, Suwanee, GA 30024",일식 · 덮밥,
 아싸 테크 가라오케,Assa Tech Karaoke,ASSA TECH KARAOKE,Duluth,Gwinnett,"3230 Steve Reynolds Blvd #117, Duluth, GA 30096",주점 · 가라오케,
@@ -385,7 +385,6 @@ H&W 스테이크 하우스,H&W Steakhouse,H&W Steakhouse,Norcross,Gwinnett,"5242
 티 드립 (둘루스),Tea Drip,Tea Drip,Duluth,Gwinnett,"3675 Satellite Blvd, Duluth, GA 30096",카페 · 보바/디저트,(770) 837-0493
 티바 (둘루스),TBaar,TBaar,Duluth,Gwinnett,"3780 Old Norcross Rd, Duluth, GA 30096",카페 · 보바/주스,
 스시 나미 (스와니),Sushi Nami,Sushi Nami,Suwanee,Gwinnett,"4369 Suwanee Dam Rd, Suwanee, GA 30024",일식 · 스시,(470) 323-4093
-스시 유카,Sushi Yuka: Roll & Pho,Sushi Yuka,Suwanee,Gwinnett,"1197 Old Peachtree Rd NW, Suwanee, GA 30024",일식 · 스시/롤,
 공차 (스와니),Gong Cha,Gong Cha,Suwanee,Gwinnett,"1299 Old Peachtree Rd NW, Suwanee, GA 30024",카페 · 보바/티,
 타이거 슈가 (존스크릭),Tiger Sugar,Tiger Sugar,Johns Creek,Fulton,"10820 Abbotts Bridge Rd, Johns Creek, GA 30097",카페 · 보바/디저트,(678) 620-3030
 스시 스모 (알파레타),Sushi Sumo,Sushi Sumo,Alpharetta,Fulton,"3005 Old Alabama Rd, Alpharetta, GA 30022",일식 · 스시,(770) 752-8488
@@ -400,3 +399,56 @@ H&W 스테이크 하우스,H&W Steakhouse,H&W Steakhouse,Norcross,Gwinnett,"5242
 시온 일식스시,Zion Sushi Bar,Zion Sushi,Duluth,Gwinnett,"2340 Pleasant Hill Rd, Duluth, GA 30096",일식 · 스시,
 도라빌 H마트 한식코너,H-Mart Doraville Korean Kitchen,H-Mart,Doraville,DeKalb,"6035 Peachtree Rd Bldg B, Doraville, GA 30360",한식 · 일반,
 도라빌 H마트 일식스시,H-Mart Doraville Sushi,H-Mart,Doraville,DeKalb,"6035 Peachtree Rd Bldg B, Doraville, GA 30360",일식 · 스시,
+주주 시푸드 & 퓨전,JuJu Seafood and Fusion,JuJu,Duluth,Gwinnett,"2590 Peachtree Industrial Blvd, Duluth, GA 30097",한식 · 해산물/퓨전,(470) 294-1131
+유미 카츠,Yumee Katsu,Yumee Katsu,Duluth,Gwinnett,"3473 Old Norcross Rd, Duluth, GA 30096",일식 · 돈카츠,
+대발이네 2호점,Daebal House 2,Daebal,Duluth,Gwinnett,"2550 Pleasant Hill Rd, Duluth, GA 30096",한식 · 주점/구이,(470) 249-1236
+더 크림 카페,The Cream,The Cream,Duluth,Gwinnett,"3455 Duluth Hwy, Duluth, GA 30096",카페 · 베이커리 · 떡집,(470) 755-6545
+강스테이블,Kang's Table,Kang's Table,Duluth,Gwinnett,"3312 Peachtree Industrial Blvd, Duluth, GA 30096",한식 · 해산물,
+취하고 포차,Chui Ha Go Pocha,Chui Ha Go,Duluth,Gwinnett,"3230 Steve Reynolds Blvd, Duluth, GA 30096",한식 · 포차/주점,(678) 395-4762
+광주국수,Gwangju Noodles,Gwangju,Duluth,Gwinnett,"3675 Satellite Blvd NW, Duluth, GA 30096",한식 · 분식/면요리,(470) 292-3347
+교동짬뽕,Gyodong,Gyodong,Duluth,Gwinnett,"2570 Pleasant Hill Rd, Duluth, GA 30096",중식 · 중화요리,
+리누 아시안 퓨전,Rinoo,Rinoo,Duluth,Gwinnett,"3455 Peachtree Industrial Blvd, Duluth, GA 30096",월남국수 · 아시안,(678) 242-8363
+정스키친,Jungs Kitchen,Jungs Kitchen,Duluth,Gwinnett,"3555 Gwinnett Pl Dr NW, Duluth, GA 30096",한식 · 일반,(470) 522-4803
+하나 한식당,Hana,Hana,Duluth,Gwinnett,"1160 Old Peachtree Rd NW, Duluth, GA 30097",한식 · 일반,(470) 395-5970
+수라 코리안 비스트로,Sura Korean Bistro,Sura,Duluth,Gwinnett,"2106 Pleasant Hill Rd, Duluth, GA 30096",한식 · 일반,
+진미가든,Jin Mi Garden,Jin Mi,Duluth,Gwinnett,"2863 Peachtree Industrial Blvd, Duluth, GA 30097",한식 · 일반,(770) 418-9579
+배고픈 소 코리안 BBQ,Hungry Cow Korean BBQ House,Hungry Cow,Duluth,Gwinnett,"1590 Pleasant Hill Rd, Duluth, GA 30096",한식 · 고기구이,(470) 395-8147
+포차 55,Pocha 55,Pocha 55,Duluth,Gwinnett,"2550 Pleasant Hill Rd, Duluth, GA 30096",한식 · 포차/주점,(470) 860-1005
+황소고집,Hwangso Gozip,Hwangso,Duluth,Gwinnett,"2180 Merchants Way, Duluth, GA 30096",한식 · 고기구이,
+카페 K 라면,Cafe K Ramyun,Cafe K,Duluth,Gwinnett,"2131 Pleasant Hill Rd, Duluth, GA 30096",분식 · 떡볶이,(943) 240-7918
+시선 이자카야,Sea Sun Izakaya,Sea Sun,Duluth,Gwinnett,"2400 Satellite Blvd NW, Duluth, GA 30096",일식 · 이자카야,(678) 395-3079
+도토화 캐더링 하우스,To To Wha Catering House,To To Wha,Duluth,Gwinnett,"2645 N Berkeley Lake Rd, Duluth, GA 30096",반찬 · 캐더링,
+만두 핫팟,Man Doo Hot Pot,Man Doo,Duluth,Gwinnett,"2550 Pleasant Hill Rd, Duluth, GA 30096",한식 · 전골/샤브,(770) 476-8599
+마산아구찜,Masan Ahgujjim,Masan,Duluth,Gwinnett,"2550 Pleasant Hill Rd, Duluth, GA 30096",한식 · 해산물/찜,
+K 라멘 카페,k Ramen Cafe,Ramen Cafe,Berkeley Lake,Gwinnett,"2400 Satellite Blvd, Berkeley Lake, GA 30096",분식 · 면요리,(470) 807-4282
+골목대장,Golmok Daejang,Golmok,Duluth,Gwinnett,"2605 Pleasant Hill Rd Suite 600A, Duluth, GA 30096",한식 · 포차/주점,(470) 459-5953
+심플리 김치,Simply Kimchi,Simply Kimchi,Duluth,Gwinnett,"4319 Abbotts Bridge Rd, Duluth, GA 30097",반찬 · 캐더링,(770) 356-9652
+굿윈 티 하우스,Goodwin Tea House & More,Goodwin,Duluth,Gwinnett,"3455 Peachtree Industrial Blvd, Duluth, GA 30096",카페 · 베이커리 · 떡집,(470) 294-1171
+스노우플레이크 티 하우스,Snowflake Tea House,Snowflake,Duluth,Gwinnett,"2180 Pleasant Hill Rd, Duluth, GA 30096",카페 · 베이커리 · 떡집,(678) 475-1560
+서울설렁탕 (스와니),Seoul Seolleongtang,Seoul Seolleongtang,Suwanee,Gwinnett,"1197 Old Peachtree Rd NW, Suwanee, GA 30024",한식 · 국밥/탕,(770) 701-4848
+요기 한식·치킨,Yogi,Yogi,Suwanee,Gwinnett,"80 Horizon Dr, Suwanee, GA 30024",치킨 · 펍,(678) 926-3019
+또래오래 치킨 (스와니 H마트),ToreOre Chicken and Joy,ToreOre,Suwanee,Gwinnett,"2700 Lawrenceville Suwanee Rd NE, Suwanee, GA 30024",치킨 · 펍,(770) 932-9517
+카페 믹스,Cafe Mixx,Cafe Mixx,Suwanee,Gwinnett,"2925 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,(470) 326-5788
+푸드투고,Food 2 Go,Food 2 Go,Suwanee,Gwinnett,"1052 Peachtree Industrial Blvd, Suwanee, GA 30024",치킨 · 펍,(678) 714-9696
+토담,Todam,Todam,Suwanee,Gwinnett,"3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",한식 · 일반,(470) 589-1904
+BA 부처 & 그릴 코리안 BBQ,BA Butcher & Grill Korean BBQ,BA Butcher,Suwanee,Gwinnett,"2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",한식 · 고기구이,(678) 926-3617
+모아 K 치킨,Moa K Chicken,Moa K,Suwanee,Gwinnett,"2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",치킨 · 펍,(470) 222-1443
+더 포크스 카페,The Forks USA,The Forks,Suwanee,Gwinnett,"80 Horizon Dr, Suwanee, GA 30024",카페 · 베이커리 · 떡집,(678) 804-9567
+파파스 덤플링,Papa's Dumpling,Papa's Dumpling,Johns Creek,Fulton,"11030 Medlock Bridge Rd, Johns Creek, GA 30097",중식 · 만두/요리,(470) 657-5188
+비비큐 & 라이스 (존스크릭),BBQ + Rice,BBQ + Rice,Johns Creek,Fulton,"9775 Medlock Bridge Rd, Johns Creek, GA 30097",한식 · 퓨전,(678) 579-5251
+포케락 아시안 그릴 (존스크릭),Poke Rock Atlanta Bowl & Grill,Poke Rock,Johns Creek,Fulton,"10990 State Bridge Rd, Johns Creek, GA 30022",월남국수 · 아시안,(678) 549-7564
+미가 한식당 (존스크릭 H마트),Miga,Miga,Johns Creek,Fulton,"10820 Abbotts Bridge Rd, Johns Creek, GA 30097",한식 · 일반,(678) 805-8414
+스시 매니아,Sushi Mania,Sushi Mania,Alpharetta,Fulton,"3719 Old Alabama Rd, Alpharetta, GA 30022",일식 · 스시,(678) 502-7452
+하트 앤 서울 카페,Heart and Seoul Cafe,Heart and Seoul,Roswell,Fulton,"161 Norcross St, Roswell, GA 30075",카페 · 베이커리 · 떡집,(678) 526-4933
+블라썸 트리,Blossom Tree,Blossom Tree,Atlanta,Fulton,"64 Peachtree St NW, Atlanta, GA 30303",한식 · 퓨전,(404) 223-7500
+페리카나 치킨 (미드타운),Pelicana Chicken,Pelicana,Atlanta,Fulton,"420 14th St NW, Atlanta, GA 30318",치킨 · 펍,(404) 464-5968
+파크 27 코리안 BBQ & 바,Park 27 Korean BBQ and Bar,Park 27,Atlanta,Fulton,"275 Baker St, Atlanta, GA 30313",한식 · 고기구이,(404) 390-3009
+가자 코리안 바,Gaja Korean Bar,Gaja,Atlanta,Fulton,"491 Flat Shoals Ave SE, Atlanta, GA 30316",한식 · 포차/주점,(404) 835-2126
+인크레드볼 코리안 그릴 (로렌스빌),Incredbowl Korean Grill,Incredbowl,Lawrenceville,Gwinnett,"4955 Sugarloaf Pkwy, Lawrenceville, GA 30044",한식 · 퓨전,(470) 617-4062
+인크레드볼 코리안 그릴 (뷰포드),Incredbowl Korean Grill,Incredbowl,Buford,Gwinnett,"3350 Buford Dr, Buford, GA 30519",한식 · 퓨전,(470) 525-5711
+BHC 치킨 (뷰포드),BHC Chicken,BHC Chicken,Buford,Gwinnett,"2925 Buford Dr, Buford, GA 30519",치킨 · 펍,(770) 789-9900
+오케이 핫도그 (몰 오브 조지아),Oh K-Dog Mall of Georgia,Oh K-Dog,Buford,Gwinnett,"3333 Buford Dr, Buford, GA 30519",분식 · 떡볶이,(678) 926-3067
+김치 레드 (피치트리코너스),Kimchi Red,Kimchi Red,Peachtree Corners,Gwinnett,"5145 Peachtree Pkwy NW, Peachtree Corners, GA 30092",치킨 · 펍,(470) 966-5447
+비비큐 치킨 (노크로스),bb.q Chicken Norcross,bb q,Norcross,Gwinnett,"6110 Oakbrook Pkwy, Norcross, GA 30093",치킨 · 펍,(678) 336-9966
+컵밥 (커밍),Cupbop,Cupbop,Cumming,Forsyth,"908 Buford Hwy, Cumming, GA 30041",한식 · 퓨전,(678) 379-6572
+K 바이츠 (커밍),K Bites,K Bites,Cumming,Forsyth,"1595 Peachtree Pkwy, Cumming, GA 30041",한식 · 퓨전,(470) 265-4708
