@@ -1,0 +1,379 @@
+import csv
+from datetime import datetime
+import json
+import os
+import random
+import re
+import sys
+from playwright.sync_api import sync_playwright
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MASTER_CSV = os.path.join(BASE_DIR, "raw_data", "master_restaurants.csv")
+DATA_DIR = os.path.join(BASE_DIR, "data")
+OUT_REST_JSON = os.path.join(DATA_DIR, "restaurants.json")
+
+CITY_KO_MAP = {
+    "Duluth": "둘루스", "Suwanee": "스와니", "Johns Creek": "존스크릭",
+    "Alpharetta": "알파레타", "Cumming": "커밍", "Buford": "뷰포드",
+    "Sugar Hill": "슈가힐", "Lawrenceville": "로렌스빌", "Norcross": "노크로스",
+    "Peachtree Corners": "피치트리코너스", "Doraville": "도라빌", "Chamblee": "챔블리",
+    "Atlanta": "애틀랜타", "Dunwoody": "던우디", "Roswell": "로즈웰",
+    "Marietta": "마리에타", "Smyrna": "스머나", "Canton": "캔턴",
+    "Woodstock": "우드스탁", "Gainesville": "게인스빌", "Braselton": "브래즐턴",
+    "Dacula": "다큘라", "Lilburn": "릴번", "Snellville": "스넬빌",
+    "Tucker": "터커", "Decatur": "디케이터", "Stone Mountain": "스톤마운틴",
+    "Lithonia": "리소니아", "Morrow": "모로우", "Riverdale": "리버데일",
+    "Forest Park": "포레스트파크", "East Point": "이스트포인트",
+    "Union City": "유니온시티", "Douglasville": "더글러스빌",
+    "Fayetteville": "페이엣빌", "Stockbridge": "스톡브리지", "Mulberry": "멀베리",
+    "Columbus": "콜럼버스", "Savannah": "사바나", "Augusta": "어거스타",
+    "Macon": "메이컨", "Warner Robins": "워너로빈스", "Hinesville": "하인즈빌",
+    "LaGrange": "라그레인지", "Dalton": "달튼", "Dawsonville": "도슨빌",
+    "Martinez": "마르티네즈", "West Point": "웨스트포인트",
+}
+
+GENERIC_WORDS = {
+    "korean", "restaurant", "bbq", "bar", "grill", "house", "cafe", "bakery",
+    "chicken", "tofu", "the", "and", "inc", "llc", "of", "in", "at",
+    "hibachi", "chinese", "sushi", "buffet", "food", "kitchen",
+    "suwanee", "duluth", "buford", "johns", "creek", "alpharetta", "doraville", "atlanta"
+}
+
+def extract_num(addr):
+    m = re.match(r"^\s*(\d+)", str(addr))
+    return m.group(1) if m else ""
+
+def get_core_tokens(name):
+    words = re.findall(r"[a-z0-9]+", str(name).lower())
+    return [w for w in words if len(w) >= 2 and w not in GENERIC_WORDS]
+
+def to_iso_date(date_str):
+    s = str(date_str).strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        return s
+    m_num = re.match(r"^(\d{1,2})-(\d{1,2})-(\d{4})$", s)
+    if m_num:
+        return f"{m_num.group(3)}-{int(m_num.group(1)):02d}-{int(m_num.group(2)):02d}"
+    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(s, fmt).strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+    return "2026-12"
+
+def is_verified_match(block_text, city, street_num, search_kw):
+    b_low = block_text.lower()
+    if city.lower() not in b_low:
+        return False
+    if not street_num or not re.search(rf"\b{re.escape(street_num)}\b", b_low):
+        return False
+    tokens = get_core_tokens(search_kw)
+    if not tokens:
+        return False
+														
+    stems = [t[:-1] if len(t) >= 5 and t.endswith("s") else t for t in tokens]
+    b_compact = re.sub(r"[^a-z0-9]", "", b_low)
+    kw_compact = "".join(stems)
+    word_match = all(re.search(rf"\b{re.escape(st)}", b_low) for st in stems)
+    compact_match = len(kw_compact) >= 4 and (kw_compact in b_compact)
+    return word_match or compact_match
+
+def apply_score_update(item, score, grade, insp_date, raw_text):
+    insp_date = to_iso_date(insp_date)
+    item["score_or_grade"] = f"{score} / {grade}"
+    item["score_or_grade_en"] = f"{score} / {grade}"
+    item["status_color"] = "green" if score >= 90 else ("yellow" if score >= 80 else "red")
+    item["updated_date"] = insp_date
+    item["raw_details"] = raw_text.strip()
+
+    spec = item["dining_metrics"]["history"].split("·")[0].strip()
+    item["dining_metrics"]["history"] = f"정기점검 · 최신 {score}점 ({grade}등급)"
+    item["dining_metrics"]["deduction"] = f"{item['county']} 보건국 공식 검증"
+    item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} ({grade})"
+    item["dining_metrics_en"]["deduction"] = f"Verified by {item['county']} Health Dept"
+
+    phone_line = f"• 전화번호: {item['phone']}\n" if item.get("phone") else ""
+    item["ai_summary"]["detailed_report"] = (
+        f"• 최신 검사 점수: {score} / {grade}\n"
+        f"• 검사 일자: {insp_date}\n"
+        f"• 업종: {spec}\n"
+        f"{phone_line}"
+        f"• 등록 주소: {item['address']}"
+    )
+    item["ai_summary_en"]["detailed_report"] = (
+        f"• Latest Score: {score} / {grade}\n"
+        f"• Inspection Date: {insp_date}\n"
+        f"• Category: {spec}\n"
+        f"• Address: {item['address']}"
+    )
+
+def load_or_sync_restaurants():
+    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
+        rows = list(csv.DictReader(f))
+
+    existing_map = {}
+    if os.path.exists(OUT_REST_JSON):
+        with open(OUT_REST_JSON, "r", encoding="utf-8") as f:
+            for old in json.load(f):
+                key = (old.get("ko_name", "").strip(), extract_num(old.get("address", "")))
+                existing_map[key] = old
+
+    restaurants = []
+    for idx, row in enumerate(rows, 1):
+        ko_name = row["ko_name"].strip()
+        en_name = row["en_name"].strip()
+        kw = row["search_keyword"].strip()
+        city = row["city"].strip()
+        county = row["county"].strip()
+        addr = row["address"].strip()
+        spec = row["specialty"].strip()
+        phone = row.get("phone", "").strip()
+        regulator = row.get("regulator", "").strip().upper()
+        city_ko = CITY_KO_MAP.get(city, city)
+        is_gwinnett = (county.lower() == "gwinnett")
+        is_gda = (regulator == "GDA")
+
+        prev = existing_map.get((ko_name, extract_num(addr)))
+        if prev and "/" in str(prev.get("score_or_grade", "")):
+            prev["id"] = f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}"
+            prev["search_keyword"] = kw
+            prev["phone"] = phone
+            restaurants.append(prev)
+            continue
+
+        detail_lines = [f"• 업소명: {ko_name}", f"• 업종: {spec}"]
+        if phone:
+            detail_lines.append(f"• 전화번호: {phone}")
+        detail_lines.append(f"• 등록 주소: {addr}")
+
+        if is_gda:
+            badge_ko = "농무부 GDA 관할"
+            badge_en = "GA Dept. of Agriculture"
+            badge_color = "blue"
+            hist_ko = f"{spec} · 조지아 농무부(GDA) 식품안전국 관할"
+            hist_en = f"{spec} · Regulated by GA Dept. of Agriculture"
+            ded_ko = "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소"
+            ded_en = "Retail food establishment licensed under GDA"
+            tip_ko = "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+            tip_en = "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+        else:
+            badge_ko = "귀넷 보건국 조회" if is_gwinnett else "주정부 DPH 조회"
+            badge_en = "Gwinnett Health" if is_gwinnett else "GA DPH"
+            badge_color = "green"
+            hist_ko = f"{spec} · {'귀넷 보건국 관할' if is_gwinnett else '조지아 DPH 관할'}"
+            hist_en = f"{spec} · {'GNR Health' if is_gwinnett else 'GA DPH'}"
+            ded_ko = "하단 보건국 공식 조회 링크 확인"
+            ded_en = "Check official health report below"
+            tip_ko = "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+            tip_en = "Click Official Health Report below for the latest inspection score."
+
+        restaurants.append({
+            "id": f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}",
+            "category": "restaurant",
+            "category_label": "식당 위생",
+            "city": city,
+            "city_ko": city_ko,
+            "county": county,
+            "en_name": en_name,
+            "ko_name": ko_name,
+            "search_keyword": kw,
+            "phone": phone,
+            "address": addr,
+            "score_or_grade": badge_ko,
+            "score_or_grade_en": badge_en,
+            "status_color": badge_color,
+            "updated_date": "2026-12",
+            "dining_metrics": {
+                "history": hist_ko,
+                "deduction": ded_ko,
+                "cos": "해당 없음",
+                "repeat": "해당 없음",
+            },
+            "dining_metrics_en": {
+                "history": hist_en,
+                "deduction": ded_en,
+                "cos": "N/A",
+                "repeat": "N/A",
+            },
+            "ai_summary": {
+                "one_line": f"{city_ko}({county}) 소재 한인 업소 · {spec}",
+                "detailed_report": "\n".join(detail_lines),
+                "tip": tip_ko,
+            },
+            "ai_summary_en": {
+                "one_line": f"Korean dining in {city} ({county} County) · {spec}",
+                "detailed_report": f"• Name: {en_name}\n• Category: {spec}\n• Address: {addr}",
+                "tip": tip_en,
+            },
+        })
+    return restaurants
+def crawl_gwinnett(page, targets, restaurants):
+    if not targets:
+        return 0
+    url = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
+    page.goto(url, timeout=30000, wait_until="networkidle")
+    page.wait_for_timeout(3000)
+
+    count = 0
+    for idx, item in enumerate(targets, 1):
+        city, snum = item["city"], extract_num(item["address"])
+        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(item["search_keyword"])).strip()
+        matched = False
+
+        for attempt in range(2):
+            try:
+                if "403 Forbidden" in page.inner_text("body"):
+                    print(f"⏸️ [GNR {idx}/{len(targets)}] 403 일시 제한 감지 -> 60초 대기 후 복구...")
+                    page.wait_for_timeout(60000)
+                    page.goto(url, timeout=30000, wait_until="networkidle")
+                    page.wait_for_timeout(3000)
+
+                inp = page.get_by_placeholder("Search...").first
+                inp.fill("")
+                inp.fill(kw)
+                page.get_by_role("button", name="Search").first.click()
+                page.wait_for_timeout(random.randint(4500, 7500))
+
+                body_text = page.inner_text("body")
+                if "403 Forbidden" in body_text:
+                    continue
+
+                cards = body_text.split("View Inspection")
+                for card in cards[:-1]:
+                    chunk = card[-450:]
+                    if is_verified_match(chunk, city, snum, kw):
+                        m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
+                        if m and 50 <= int(m.group(2)) <= 100:
+                            apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk)
+                            count += 1
+                            matched = True
+                            with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
+                                json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                            print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}]")
+                            break
+                break
+            except Exception as e:
+                print(f"⚠️ [GNR {idx}/{len(targets)}] 일시 지연 재시도: {e}")
+                page.wait_for_timeout(5000)
+
+        if not matched:
+            print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
+    return count
+
+def crawl_state_ga(page, targets, restaurants):
+    if not targets:
+        return 0
+    url = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
+    page.goto(url, timeout=30000, wait_until="networkidle")
+    page.wait_for_timeout(3000)
+
+																			   
+    if "403 Forbidden" in page.inner_text("body"):
+        print("🛑 [GA DPH] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 GA DPH 조회를 즉시 중단합니다.")
+        return 0
+
+    count = 0
+    for idx, item in enumerate(targets, 1):
+        city, snum = item["city"], extract_num(item["address"])
+        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(item["search_keyword"])).strip()
+        matched = False
+
+        try:
+            body_before = page.inner_text("body")
+            if "403 Forbidden" in body_before:
+                print(f"🛑 [GA {idx}/{len(targets)}] 조회 중 403 차단 감지 -> 즉시 중단합니다.")
+                break
+
+            inp = page.get_by_placeholder("Name or zip code of establishment")
+            inp.fill("")
+            inp.fill(kw)
+            inp.press("Enter")
+																						   
+            page.wait_for_timeout(random.randint(5500, 8500))
+
+            body_after = page.inner_text("body")
+            if "403 Forbidden" in body_after:
+                print(f"🛑 [GA {idx}/{len(targets)}] 검색 직후 403 차단 감지 -> 즉시 중단합니다.")
+                break
+
+            blocks = body_after.split("Last Inspection Score:")
+            for b_idx in range(len(blocks) - 1):
+                header_part = blocks[b_idx][-350:]
+                score_part = blocks[b_idx + 1][:150]
+                if is_verified_match(header_part, city, snum, kw):
+                    ms = re.search(r"^\s*(\d{2,3})", score_part)
+                    if ms and 50 <= int(ms.group(1)) <= 100:
+                        sc = int(ms.group(1))
+                        gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
+                        md = re.search(r"Last Inspection Date:\s*([\d-]+)", score_part)
+                        dt = md.group(1) if md else "2026"
+                        apply_score_update(item, sc, gr, dt, header_part + " | " + score_part)
+                        count += 1
+                        matched = True
+                        with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
+                            json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                        print(f"[GA {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}]")
+                        break
+        except Exception as e:
+            print(f"⚠️ [GA {idx}/{len(targets)}] 조회 참고: {e}")
+
+        if not matched:
+            print(f"[GA {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
+    return count
+
+def main():
+    only_new = "--only-new" in sys.argv
+    sync_only = "--sync-only" in sys.argv
+    limit = 0
+    offset = 0
+    for arg in sys.argv:
+        if arg.startswith("--limit="):
+            limit = int(arg.split("=")[1])
+        if arg.startswith("--offset="):
+            offset = int(arg.split("=")[1])
+
+    os.makedirs(DATA_DIR, exist_ok=True)
+    restaurants = load_or_sync_restaurants()
+
+    with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
+        json.dump(restaurants, f, ensure_ascii=False, indent=2)
+
+    gda_count = sum(1 for r in restaurants if "GDA" in str(r.get("score_or_grade", "")))
+    total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
+
+    if sync_only:
+        print(f"✅ 동기화 완료! (총 {len(restaurants)}곳 / 점수 확보: {total_scored}곳 / 농무부 GDA 지정: {gda_count}곳)")
+        return
+
+    valid = [
+        r for r in restaurants
+        if r.get("search_keyword") and get_core_tokens(r["search_keyword"])
+        and "GDA" not in str(r.get("score_or_grade", ""))
+        and (not only_new or "조회" in str(r.get("score_or_grade", "")))
+    ]
+																				  
+    if offset > 0:
+        valid = valid[offset:]
+    if limit > 0:
+        valid = valid[:limit]
+
+    gnr_targets = [r for r in valid if r.get("county", "").lower() == "gwinnett"]
+    ga_targets = [r for r in valid if r.get("county", "").lower() != "gwinnett"]
+
+    print(f"🚀 통합 안전 크롤링 시작 (귀넷 GNR: {len(gnr_targets)}곳 / 주정부 GA: {len(ga_targets)}곳 / GDA 제외: {gda_count}곳)")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            ignore_https_errors=True,
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
+        c1 = crawl_gwinnett(page, gnr_targets, restaurants)
+        c2 = crawl_state_ga(page, ga_targets, restaurants)
+        browser.close()
+
+    total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
+    print(f"\n🎉 통합 갱신 완료! (GNR: {c1}곳, GA: {c2}곳 / 전체 점수 공개 식당: {total_scored}곳 / GDA 지정: {gda_count}곳)")
+
+if __name__ == "__main__":
+    main()

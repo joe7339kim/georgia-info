@@ -42,3 +42,13 @@ next-env.d.ts
 
 *.txt
 *.bak
+
+# 로컬 백업, 임시 코드 및 파이썬 캐시
+/backup/
+/tmp_codes/
+__pycache__/
+*.xlsx
+
+# raw_data 폴더 내 대용량 원본은 제외하되, 자동 업데이트용 마스터 CSV만 허용
+/raw_data/*
+!/raw_data/master_restaurants.csv

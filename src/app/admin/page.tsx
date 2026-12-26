@@ -2,13 +2,14 @@
 
 import React, { useState, useMemo } from "react";
 import { allInfoData as rawData } from "../../../data";
+import CandidateReviewTab from "../../components/CandidateReviewTab";
 
 export default function AdminPage() {
   const [password, setPassword] = useState("");
   const [authenticated, setAuthenticated] = useState(false);
   const [authLoading, setAuthLoading] = useState(false);
 
-  const [tab, setTab] = useState<"add" | "manage" | "crawl">("add");
+  const [tab, setTab] = useState<"add" | "manage" | "crawl" | "review">("add");
   const [statusMsg, setStatusMsg] = useState("");
   const [errorMsg, setErrorMsg] = useState("");
   const [submitting, setSubmitting] = useState(false);
@@ -204,7 +205,7 @@ export default function AdminPage() {
 
   return (
     <div className="min-h-screen bg-[#F9F8F4] text-gray-900 pb-16">
-      <div className="max-w-2xl mx-auto pt-8 px-4 space-y-5">
+      <div className={`${tab === "review" ? "max-w-5xl" : "max-w-2xl"} mx-auto pt-8 px-4 space-y-5`}>
         <div className="flex items-center justify-between">
           <div>
             <p className="text-xs font-bold tracking-widest text-emerald-700">ADMIN CONSOLE</p>
@@ -218,7 +219,7 @@ export default function AdminPage() {
           </a>
         </div>
 
-        <div className="grid grid-cols-3 gap-2 bg-white p-1.5 rounded-2xl border border-gray-200 shadow-sm">
+        <div className="grid grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border border-gray-200 shadow-sm">
           <button
             onClick={() => {
               setTab("add");
@@ -255,6 +256,18 @@ export default function AdminPage() {
           >
             🔄 위생점수 수집
           </button>
+          <button
+            onClick={() => {
+              setTab("review");
+              setStatusMsg("");
+              setErrorMsg("");
+            }}
+            className={`py-2 rounded-xl text-xs font-bold transition ${
+              tab === "review" ? "bg-emerald-700 text-white" : "text-gray-600 hover:bg-gray-50"
+            }`}
+          >
+            🔍 후보 검수
+          </button>          
         </div>
 
         {statusMsg && (
@@ -529,6 +542,9 @@ export default function AdminPage() {
             </button>
           </div>
         )}
+        {tab === "review" && (
+          <CandidateReviewTab onStatus={setStatusMsg} onError={setErrorMsg} />
+        )}        
       </div>
     </div>
   );

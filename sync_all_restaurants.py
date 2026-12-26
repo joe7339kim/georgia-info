@@ -61,8 +61,24 @@ def to_iso_date(date_str):
             pass
     return "2026-12"
 
-def is_verified_match(block_text, city, street_num, search_kw):
+def is_verified_match(block_text, city, street_num, search_kw, exact_name=""):
     b_low = block_text.lower()
+    b_compact = re.sub(r"[^a-z0-9]", "", b_low)
+
+    # 1) 검수 UI에서 확정된 공식 등록명(health_exact_name)이 있는 경우 최우선 1:1 확정 매칭
+    if exact_name:
+        ex_low = exact_name.strip().lower()
+        ex_compact = re.sub(r"[^a-z0-9]", "", ex_low)
+        name_ok = (ex_low in b_low) or (len(ex_compact) >= 4 and ex_compact in b_compact)
+        if not name_ok:
+            return False
+        if street_num and re.search(rf"\b{re.escape(street_num)}\b", b_low):
+            return True
+        if city and city.lower() in b_low:
+            return True
+        return False
+
+    # 2) 기존 자동 키워드 매칭 (exact_name 미지정 업소)
     if city.lower() not in b_low:
         return False
     if not street_num or not re.search(rf"\b{re.escape(street_num)}\b", b_low):
@@ -70,16 +86,14 @@ def is_verified_match(block_text, city, street_num, search_kw):
     tokens = get_core_tokens(search_kw)
     if not tokens:
         return False
-    # 단수/복수형(끝자리 s) 유연 비교 지원
     stems = [t[:-1] if len(t) >= 5 and t.endswith("s") else t for t in tokens]
-    b_compact = re.sub(r"[^a-z0-9]", "", b_low)
     kw_compact = "".join(stems)
     word_match = all(re.search(rf"\b{re.escape(st)}", b_low) for st in stems)
     compact_match = len(kw_compact) >= 4 and (kw_compact in b_compact)
     return word_match or compact_match
 
 def apply_score_update(item, score, grade, insp_date, raw_text):
-    insp_date = to_iso_date(insp_date)  # ◀ YYYY-MM-DD 포맷 자동 통일
+    insp_date = to_iso_date(insp_date)
     item["score_or_grade"] = f"{score} / {grade}"
     item["score_or_grade_en"] = f"{score} / {grade}"
     item["status_color"] = "green" if score >= 90 else ("yellow" if score >= 80 else "red")
@@ -128,13 +142,19 @@ def load_or_sync_restaurants():
         addr = row["address"].strip()
         spec = row["specialty"].strip()
         phone = row.get("phone", "").strip()
+        regulator = row.get("regulator", "").strip().upper()
+        if regulator == "DELETE":
+            continue
+        exact_name = row.get("health_exact_name", "").strip()
         city_ko = CITY_KO_MAP.get(city, city)
         is_gwinnett = (county.lower() == "gwinnett")
+        is_gda = (regulator == "GDA")
 
         prev = existing_map.get((ko_name, extract_num(addr)))
         if prev and "/" in str(prev.get("score_or_grade", "")):
             prev["id"] = f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}"
             prev["search_keyword"] = kw
+            prev["health_exact_name"] = exact_name
             prev["phone"] = phone
             restaurants.append(prev)
             continue
@@ -143,6 +163,27 @@ def load_or_sync_restaurants():
         if phone:
             detail_lines.append(f"• 전화번호: {phone}")
         detail_lines.append(f"• 등록 주소: {addr}")
+
+        if is_gda:
+            badge_ko = "농무부 GDA 관할"
+            badge_en = "GA Dept. of Agriculture"
+            badge_color = "blue"
+            hist_ko = f"{spec} · 조지아 농무부(GDA) 식품안전국 관할"
+            hist_en = f"{spec} · Regulated by GA Dept. of Agriculture"
+            ded_ko = "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소"
+            ded_en = "Retail food establishment licensed under GDA"
+            tip_ko = "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+            tip_en = "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+        else:
+            badge_ko = "귀넷 보건국 조회" if is_gwinnett else "주정부 DPH 조회"
+            badge_en = "Gwinnett Health" if is_gwinnett else "GA DPH"
+            badge_color = "green"
+            hist_ko = f"{spec} · {'귀넷 보건국 관할' if is_gwinnett else '조지아 DPH 관할'}"
+            hist_en = f"{spec} · {'GNR Health' if is_gwinnett else 'GA DPH'}"
+            ded_ko = "하단 보건국 공식 조회 링크 확인"
+            ded_en = "Check official health report below"
+            tip_ko = "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+            tip_en = "Click Official Health Report below for the latest inspection score."
 
         restaurants.append({
             "id": f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}",
@@ -154,33 +195,34 @@ def load_or_sync_restaurants():
             "en_name": en_name,
             "ko_name": ko_name,
             "search_keyword": kw,
+            "health_exact_name": exact_name,
             "phone": phone,
             "address": addr,
-            "score_or_grade": "귀넷 보건국 조회" if is_gwinnett else "주정부 DPH 조회",
-            "score_or_grade_en": "Gwinnett Health" if is_gwinnett else "GA DPH",
-            "status_color": "green",
+            "score_or_grade": badge_ko,
+            "score_or_grade_en": badge_en,
+            "status_color": badge_color,
             "updated_date": "2026-12",
             "dining_metrics": {
-                "history": f"{spec} · {'귀넷 보건국 관할' if is_gwinnett else '조지아 DPH 관할'}",
-                "deduction": "하단 보건국 공식 조회 링크 확인",
+                "history": hist_ko,
+                "deduction": ded_ko,
                 "cos": "해당 없음",
                 "repeat": "해당 없음",
             },
             "dining_metrics_en": {
-                "history": f"{spec} · {'GNR Health' if is_gwinnett else 'GA DPH'}",
-                "deduction": "Check official health report below",
+                "history": hist_en,
+                "deduction": ded_en,
                 "cos": "N/A",
                 "repeat": "N/A",
             },
             "ai_summary": {
                 "one_line": f"{city_ko}({county}) 소재 한인 업소 · {spec}",
                 "detailed_report": "\n".join(detail_lines),
-                "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
+                "tip": tip_ko,
             },
             "ai_summary_en": {
                 "one_line": f"Korean dining in {city} ({county} County) · {spec}",
                 "detailed_report": f"• Name: {en_name}\n• Category: {spec}\n• Address: {addr}",
-                "tip": "Click Official Health Report below for the latest inspection score.",
+                "tip": tip_en,
             },
         })
     return restaurants
@@ -194,7 +236,9 @@ def crawl_gwinnett(page, targets, restaurants):
     count = 0
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
-        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(item["search_keyword"])).strip()
+        exact_name = str(item.get("health_exact_name", "")).strip()
+        raw_query = exact_name if exact_name else str(item["search_keyword"])
+        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
 
         for attempt in range(2):
@@ -218,7 +262,7 @@ def crawl_gwinnett(page, targets, restaurants):
                 cards = body_text.split("View Inspection")
                 for card in cards[:-1]:
                     chunk = card[-450:]
-                    if is_verified_match(chunk, city, snum, kw):
+                    if is_verified_match(chunk, city, snum, kw, exact_name=exact_name):
                         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
                         if m and 50 <= int(m.group(2)) <= 100:
                             apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk)
@@ -244,7 +288,7 @@ def crawl_state_ga(page, targets, restaurants):
     page.goto(url, timeout=30000, wait_until="networkidle")
     page.wait_for_timeout(3000)
 
-    # 1) 초기 진입 시 403 방화벽 차단 즉시 감지 및 중단 가드
+																			   
     if "403 Forbidden" in page.inner_text("body"):
         print("🛑 [GA DPH] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 GA DPH 조회를 즉시 중단합니다.")
         return 0
@@ -252,7 +296,9 @@ def crawl_state_ga(page, targets, restaurants):
     count = 0
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
-        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(item["search_keyword"])).strip()
+        exact_name = str(item.get("health_exact_name", "")).strip()
+        raw_query = exact_name if exact_name else str(item["search_keyword"])
+        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
 
         try:
@@ -265,7 +311,7 @@ def crawl_state_ga(page, targets, restaurants):
             inp.fill("")
             inp.fill(kw)
             inp.press("Enter")
-            # 2) 요청 간격을 5.5~8.5초로 상향하여 WAF 방화벽 트리거 방지
+																						   
             page.wait_for_timeout(random.randint(5500, 8500))
 
             body_after = page.inner_text("body")
@@ -277,7 +323,7 @@ def crawl_state_ga(page, targets, restaurants):
             for b_idx in range(len(blocks) - 1):
                 header_part = blocks[b_idx][-350:]
                 score_part = blocks[b_idx + 1][:150]
-                if is_verified_match(header_part, city, snum, kw):
+                if is_verified_match(header_part, city, snum, kw, exact_name=exact_name):
                     ms = re.search(r"^\s*(\d{2,3})", score_part)
                     if ms and 50 <= int(ms.group(1)) <= 100:
                         sc = int(ms.group(1))
@@ -300,6 +346,8 @@ def crawl_state_ga(page, targets, restaurants):
 
 def main():
     only_new = "--only-new" in sys.argv
+    only_exact = "--only-exact" in sys.argv
+    sync_only = "--sync-only" in sys.argv
     limit = 0
     offset = 0
     for arg in sys.argv:
@@ -314,12 +362,22 @@ def main():
     with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
         json.dump(restaurants, f, ensure_ascii=False, indent=2)
 
+    gda_count = sum(1 for r in restaurants if "GDA" in str(r.get("score_or_grade", "")))
+    total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
+
+    if sync_only:
+        print(f"✅ 동기화 완료! (총 {len(restaurants)}곳 / 점수 확보: {total_scored}곳 / 농무부 GDA 지정: {gda_count}곳)")
+        return
+
     valid = [
         r for r in restaurants
-        if r.get("search_keyword") and get_core_tokens(r["search_keyword"])
+        if (r.get("health_exact_name") or (r.get("search_keyword") and get_core_tokens(r["search_keyword"])))
+        and "GDA" not in str(r.get("score_or_grade", ""))
         and (not only_new or "조회" in str(r.get("score_or_grade", "")))
     ]
-    # ▼ 바로 이 위치(valid 생성 직후)에 자르기 코드를 두세요!
+
+    if only_exact:
+        valid = [r for r in valid if r.get("health_exact_name")]																				  
     if offset > 0:
         valid = valid[offset:]
     if limit > 0:
@@ -328,7 +386,7 @@ def main():
     gnr_targets = [r for r in valid if r.get("county", "").lower() == "gwinnett"]
     ga_targets = [r for r in valid if r.get("county", "").lower() != "gwinnett"]
 
-    print(f"🚀 통합 안전 크롤링 시작 (귀넷 GNR: {len(gnr_targets)}곳 / 주정부 GA: {len(ga_targets)}곳)")
+    print(f"🚀 통합 안전 크롤링 시작 (귀넷 GNR: {len(gnr_targets)}곳 / 주정부 GA: {len(ga_targets)}곳 / GDA 제외: {gda_count}곳)")
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -341,7 +399,7 @@ def main():
         browser.close()
 
     total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
-    print(f"\n🎉 통합 갱신 완료! (GNR: {c1}곳, GA: {c2}곳 / 전체 점수 공개 식당: {total_scored}곳)")
+    print(f"\n🎉 통합 갱신 완료! (GNR: {c1}곳, GA: {c2}곳 / 전체 점수 공개 식당: {total_scored}곳 / GDA 지정: {gda_count}곳)")
 
 if __name__ == "__main__":
     main()
