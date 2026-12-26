@@ -62,36 +62,35 @@ function parseCsvLine(line: string): string[] {
 }
 
 async function getGithubFile(path: string, token: string) {
-    const metaUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "contents", `${path}?ref=${BRANCH}`].join("/");
-    const metaRes = await fetch(metaUrl, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.v3+json",
-      },
-      cache: "no-store",
-    });
-    if (!metaRes.ok) throw new Error(`GitHub 파일 메타 조회 실패 (${path}): ${metaRes.status}`);
-    const metaData = await metaRes.json();
-  
-    if (metaData.content && metaData.content.trim().length > 0) {
-      const content = Buffer.from(metaData.content, "base64").toString("utf-8");
-      return { content, sha: metaData.sha };
-    }
-  
-    const blobUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "git", "blobs", metaData.sha].join("/");
-    const blobRes = await fetch(blobUrl, {
-      headers: {
-        Authorization: `Bearer ${token}`,
-        Accept: "application/vnd.github.v3+json",
-      },
-      cache: "no-store",
-    });
-    if (!blobRes.ok) throw new Error(`GitHub 대용량 파일(Blob) 조회 실패 (${path}): ${blobRes.status}`);
-    const blobData = await blobRes.json();
-    const content = Buffer.from(blobData.content, "base64").toString("utf-8");
+  const metaUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "contents", `${path}?ref=${BRANCH}`].join("/");
+  const metaRes = await fetch(metaUrl, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: "application/vnd.github.v3+json",
+    },
+    cache: "no-store",
+  });
+  if (!metaRes.ok) throw new Error(`GitHub 파일 메타 조회 실패 (${path}): ${metaRes.status}`);
+  const metaData = await metaRes.json();
+
+  if (metaData.content && metaData.content.trim().length > 0) {
+    const content = Buffer.from(metaData.content, "base64").toString("utf-8");
     return { content, sha: metaData.sha };
   }
-  
+
+  const blobUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "git", "blobs", metaData.sha].join("/");
+  const blobRes = await fetch(blobUrl, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: "application/vnd.github.v3+json",
+    },
+    cache: "no-store",
+  });
+  if (!blobRes.ok) throw new Error(`GitHub 대용량 파일(Blob) 조회 실패 (${path}): ${blobRes.status}`);
+  const blobData = await blobRes.json();
+  const content = Buffer.from(blobData.content, "base64").toString("utf-8");
+  return { content, sha: metaData.sha };
+}
 
 async function updateGithubFile(
   path: string,
@@ -120,7 +119,6 @@ async function updateGithubFile(
     throw new Error(`GitHub 커밋 실패 (${path}): ${err}`);
   }
 }
-
 export async function POST(req: Request) {
   try {
     const body = await req.json();
@@ -168,30 +166,21 @@ export async function POST(req: Request) {
         message: `GitHub Actions 위생점수 수집(${mode})이 시작되었습니다. 약 1~2분 후 반영됩니다.`,
       });
     }
-    const csvFile = await getGithubFile("raw_data/korean_reference.csv", ghToken);
-    const jsonFile = await getGithubFile("sample_data.json", ghToken);
 
-    const csvLines = csvFile.content.replace(/\r\n/g, "\n").split("\n").filter((l) => l.trim() !== "");
-    const header = csvLines[0];
-    let csvRows = csvLines.slice(1).map((line) => {
-      const cols = parseCsvLine(line);
-      return {
-        category: cols[0] || "",
-        ko_name: cols[1] || "",
-        search_keyword: cols[2] || "",
-        city: cols[3] || "",
-        county: cols[4] || "",
-        address: cols[5] || "",
-        specialty: cols[6] || "",
-      };
-    });
-
-    const jsonData = JSON.parse(jsonFile.content);
     const todayStr = new Date().toLocaleDateString("en-US", {
       month: "long",
       day: "2-digit",
       year: "numeric",
     });
+
+    const isRestaurant =
+      action === "add"
+        ? payload?.category === "restaurant"
+        : String(payload?.id || "").includes("rest");
+
+    const targetJsonPath = isRestaurant ? "data/restaurants.json" : "data/hospitals.json";
+    const jsonFile = await getGithubFile(targetJsonPath, ghToken);
+    const jsonData = JSON.parse(jsonFile.content);
 
     let commitMsg = "admin: update data via web console";
 
@@ -201,19 +190,9 @@ export async function POST(req: Request) {
       const finalCounty = county || defaultCounty;
       const finalEn = en_name || ko_name;
       const finalSpec =
-        specialty || (category === "restaurant" ? "한식 · 음식점" : "한인 클리닉");
+        specialty || (category === "restaurant" ? "한식 · 고기구이" : "한인 클리닉");
 
-      csvRows.push({
-        category,
-        ko_name,
-        search_keyword: finalEn,
-        city,
-        county: finalCounty,
-        address,
-        specialty: finalSpec,
-      });
-
-      const slug = `${category === "restaurant" ? "rest" : "hosp"}-${city
+      const slug = `${category === "restaurant" ? "dph-rest" : "hosp"}-${city
         .toLowerCase()
         .replace(/[^a-z0-9]/g, "")}-${finalEn.toLowerCase().replace(/[^a-z0-9]/g, "")}`;
 
@@ -228,32 +207,33 @@ export async function POST(req: Request) {
               county: finalCounty,
               en_name: finalEn,
               ko_name,
+              search_keyword: finalEn,
               address,
-              score_or_grade: "DPH 조회",
-              score_or_grade_en: "Check DPH",
-              status_color: "gray",
+              score_or_grade: finalCounty === "Gwinnett" ? "귀넷 보건국 조회" : "주정부 DPH 조회",
+              score_or_grade_en: finalCounty === "Gwinnett" ? "Gwinnett Health" : "GA DPH",
+              status_color: "green",
               updated_date: todayStr,
               dining_metrics: {
-                history: "신규 등록 · 위생점수 연동 대기",
-                deduction: "보건국 공식 리포트 기준",
-                cos: "주간 자동 업데이트 연동",
-                repeat: "관리자 웹 등록 완료",
+                history: `${finalSpec} · ${finalCounty === "Gwinnett" ? "귀넷 보건국 관할" : "조지아 DPH 관할"}`,
+                deduction: "하단 보건국 공식 조회 링크 확인",
+                cos: "해당 없음",
+                repeat: "해당 없음",
               },
               dining_metrics_en: {
-                history: "Newly added · Pending DPH sync",
-                deduction: "Per official health report",
-                cos: "Weekly auto-sync enabled",
-                repeat: "Verified via admin",
+                history: `${finalSpec} · ${finalCounty === "Gwinnett" ? "GNR Health" : "GA DPH"}`,
+                deduction: "Check official health report below",
+                cos: "N/A",
+                repeat: "N/A",
               },
               ai_summary: {
-                one_line: `${city_ko}(${finalCounty}) 소재 한인 업소입니다. 하단 보건국 조회 버튼으로 최신 위생점수를 확인하세요.`,
-                detailed_report: `• 업소명: ${ko_name} (${finalEn})\n• 분류: ${finalSpec}\n• 등록 주소: ${address}`,
-                tip: "주간 자동 업데이트 또는 관리자 즉시 수집 실행 시 최신 위생점수가 자동 연동됩니다.",
+                one_line: `${city_ko}(${finalCounty}) 소재 한인 업소 · ${finalSpec}`,
+                detailed_report: `• 업소명: ${ko_name}\n• 업종: ${finalSpec}\n• 등록 주소: ${address}`,
+                tip: "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요.",
               },
               ai_summary_en: {
-                one_line: `Korean dining venue in ${city} (${finalCounty} County). Click Health Report below for inspection records.`,
-                detailed_report: `• Name: ${finalEn} (${ko_name})\n• Category: ${finalSpec}\n• Address: ${address}`,
-                tip: "Official inspection scores sync automatically during updates.",
+                one_line: `Korean dining in ${city} (${finalCounty} County) · ${finalSpec}`,
+                detailed_report: `• Name: ${finalEn}\n• Category: ${finalSpec}\n• Address: ${address}`,
+                tip: "Click Official Health Report below for the latest inspection score.",
               },
             }
           : {
@@ -296,6 +276,28 @@ export async function POST(req: Request) {
 
       jsonData.unshift(newItem);
       commitMsg = `admin: add ${ko_name} (${finalEn})`;
+
+      if (isRestaurant) {
+        const masterFile = await getGithubFile("raw_data/master_restaurants.csv", ghToken);
+        const cleanMaster = masterFile.content.replace(/^\uFEFF/, "").trimEnd();
+        const newCsvLine = [
+          escapeCsvCell(ko_name),
+          escapeCsvCell(finalEn),
+          escapeCsvCell(finalEn),
+          escapeCsvCell(city),
+          escapeCsvCell(finalCounty),
+          escapeCsvCell(address),
+          escapeCsvCell(finalSpec),
+          "",
+        ].join(",");
+        await updateGithubFile(
+          "raw_data/master_restaurants.csv",
+          `${cleanMaster}\n${newCsvLine}\n`,
+          masterFile.sha,
+          commitMsg,
+          ghToken
+        );
+      }
     } else if (action === "edit") {
       const { id, old_ko, old_en, ko_name, en_name, address, score_or_grade } = payload;
       const target = jsonData.find((x: any) => x.id === id);
@@ -313,43 +315,56 @@ export async function POST(req: Request) {
         const sc = parseInt(scoreMatch[1], 10);
         target.status_color = sc >= 90 ? "green" : sc >= 80 ? "yellow" : "red";
       }
-
-      for (const r of csvRows) {
-        if (r.ko_name === old_ko || r.search_keyword === old_en) {
-          r.ko_name = ko_name;
-          r.search_keyword = en_name;
-          r.address = address;
-        }
-      }
       commitMsg = `admin: update ${ko_name}`;
+
+      if (isRestaurant) {
+        const masterFile = await getGithubFile("raw_data/master_restaurants.csv", ghToken);
+        const lines = masterFile.content.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").split("\n").filter(Boolean);
+        const header = lines[0];
+        const updatedLines = lines.slice(1).map((line) => {
+          const cols = parseCsvLine(line);
+          if (cols[0] === old_ko || cols[1] === old_en) {
+            cols[0] = ko_name;
+            cols[1] = en_name;
+            cols[2] = en_name;
+            cols[5] = address;
+          }
+          return cols.map(escapeCsvCell).join(",");
+        });
+        await updateGithubFile(
+          "raw_data/master_restaurants.csv",
+          [header, ...updatedLines].join("\n") + "\n",
+          masterFile.sha,
+          commitMsg,
+          ghToken
+        );
+      }
     } else if (action === "delete") {
       const { id, old_ko, old_en } = payload;
       const idx = jsonData.findIndex((x: any) => x.id === id);
       if (idx !== -1) jsonData.splice(idx, 1);
-
-      csvRows = csvRows.filter((r) => r.ko_name !== old_ko && r.search_keyword !== old_en);
       commitMsg = `admin: remove ${old_ko}`;
+
+      if (isRestaurant) {
+        const masterFile = await getGithubFile("raw_data/master_restaurants.csv", ghToken);
+        const lines = masterFile.content.replace(/^\uFEFF/, "").replace(/\r\n/g, "\n").split("\n").filter(Boolean);
+        const header = lines[0];
+        const filteredLines = lines.slice(1).filter((line) => {
+          const cols = parseCsvLine(line);
+          return cols[0] !== old_ko && cols[1] !== old_en;
+        });
+        await updateGithubFile(
+          "raw_data/master_restaurants.csv",
+          [header, ...filteredLines].join("\n") + "\n",
+          masterFile.sha,
+          commitMsg,
+          ghToken
+        );
+      }
     }
 
-    const newCsvContent =
-      [
-        header,
-        ...csvRows.map((r) =>
-          [
-            escapeCsvCell(r.category),
-            escapeCsvCell(r.ko_name),
-            escapeCsvCell(r.search_keyword),
-            escapeCsvCell(r.city),
-            escapeCsvCell(r.county),
-            escapeCsvCell(r.address),
-            escapeCsvCell(r.specialty),
-          ].join(",")
-        ),
-      ].join("\n") + "\n";
-
-    await updateGithubFile("raw_data/korean_reference.csv", newCsvContent, csvFile.sha, commitMsg, ghToken);
     await updateGithubFile(
-      "sample_data.json",
+      targetJsonPath,
       JSON.stringify(jsonData, null, 2),
       jsonFile.sha,
       commitMsg,

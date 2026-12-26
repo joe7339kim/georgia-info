@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
-import rawData from "../../../sample_data.json";
+import { allInfoData as rawData } from "../../../data";
 
 export default function AdminPage() {
   const [password, setPassword] = useState("");

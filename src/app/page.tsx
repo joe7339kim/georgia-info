@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useMemo, useEffect, useRef } from "react";
-import rawData from "../../sample_data.json";
+import { allInfoData as rawData } from '../../data';
 import {
   CATEGORIES,
   CITIES,
