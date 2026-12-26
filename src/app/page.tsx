@@ -207,6 +207,61 @@ export default function Home() {
     };
   }, []);
 
+  const mainCityIds = useMemo(
+    () => new Set(CITIES.filter((c) => c.id !== "OTHER_OUTSIDE").map((c) => c.id)),
+    []
+  );
+
+  // 👇 도시·지역 드롭다운용 실시간 건수 계산
+  const cityCounts = useMemo(() => {
+    const counts: Record<string, number> = { ALL: 0, OTHER_OUTSIDE: 0 };
+    const q = searchQuery.toLowerCase().trim();
+
+    for (const item of rawData as any[]) {
+      if (onlyFavorites && !favorites.includes(item.id)) continue;
+      if (onlyScored && (item.category !== "restaurant" || extractNumericScore(item) === null)) {
+        continue;
+      }
+      if (selectedCategories.length > 0 && !selectedCategories.includes(item.category)) {
+        continue;
+      }
+      if (item.category === "hospital" && !matchMedicalSpecialty(item, selectedSpecialties)) {
+        continue;
+      }
+      if (item.category === "school" && !matchSchoolLevel(item, selectedSchoolLevels)) {
+        continue;
+      }
+      if (
+        q &&
+        !item.ko_name.toLowerCase().includes(q) &&
+        !item.en_name.toLowerCase().includes(q) &&
+        !item.city_ko.toLowerCase().includes(q) &&
+        !item.city.toLowerCase().includes(q) &&
+        !(item.raw_details && item.raw_details.toLowerCase().includes(q)) &&
+        !(item.school_metrics && item.school_metrics.cluster.toLowerCase().includes(q))
+      ) {
+        continue;
+      }
+
+      counts.ALL++;
+      if (mainCityIds.has(item.city)) {
+        counts[item.city] = (counts[item.city] || 0) + 1;
+      } else {
+        counts.OTHER_OUTSIDE++;
+      }
+    }
+    return counts;
+  }, [
+    selectedCategories,
+    selectedSpecialties,
+    selectedSchoolLevels,
+    searchQuery,
+    onlyFavorites,
+    onlyScored,
+    favorites,
+    mainCityIds,
+  ]);
+
   const filteredItems = useMemo(() => {
     const list = (rawData as any[]).filter((item) => {
       if (onlyFavorites && !favorites.includes(item.id)) return false;
@@ -216,7 +271,9 @@ export default function Home() {
       const matchCat =
         selectedCategories.length === 0 || selectedCategories.includes(item.category);
       const matchCity =
-        selectedCities.length === 0 || selectedCities.includes(item.city);
+        selectedCities.length === 0 ||
+        selectedCities.includes(item.city) ||
+        (selectedCities.includes("OTHER_OUTSIDE") && !mainCityIds.has(item.city));
       const matchSpec =
         item.category !== "hospital" || matchMedicalSpecialty(item, selectedSpecialties);
       const matchLevel =
@@ -262,6 +319,7 @@ export default function Home() {
     onlyFavorites,
     onlyScored,
     favorites,
+    mainCityIds,
   ]);
 
   const visibleItems = filteredItems.slice(0, visibleCount);
@@ -451,7 +509,7 @@ export default function Home() {
                 </button>
 
                 {openDropdown === "city" && (
-                  <div className="absolute right-0 mt-1.5 w-44 max-h-64 overflow-y-auto bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50">
+                  <div className="absolute right-0 mt-1.5 w-52 max-h-64 overflow-y-auto bg-white rounded-xl shadow-lg border border-gray-200 py-1.5 z-50">
                     <button
                       onClick={() => setSelectedCities([])}
                       className="w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 border-b border-gray-100"
@@ -463,7 +521,10 @@ export default function Home() {
                             : "text-gray-600"
                         }
                       >
-                        {isKo ? "전체 지역" : "All Areas"}
+                        {isKo ? "전체 지역" : "All Areas"}{" "}
+                        <span className="text-[11px] font-normal text-gray-400">
+                          ({cityCounts.ALL || 0})
+                        </span>
                       </span>
                       <span
                         className={
@@ -477,16 +538,28 @@ export default function Home() {
                     </button>
                     {CITIES.map((city) => {
                       const checked = selectedCities.includes(city.id);
+                      const count = cityCounts[city.id] || 0;
                       return (
                         <button
                           key={city.id}
                           onClick={() => toggleCity(city.id)}
-                          className="w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50"
+                          className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-gray-50 ${
+                            city.id === "OTHER_OUTSIDE" ? "border-t border-gray-100 mt-1 pt-2" : ""
+                          }`}
                         >
                           <span
-                            className={checked ? "font-bold text-emerald-800" : "text-gray-700"}
+                            className={
+                              checked
+                                ? "font-bold text-emerald-800"
+                                : count === 0
+                                ? "text-gray-400"
+                                : "text-gray-700"
+                            }
                           >
-                            {isKo ? city.ko : city.en}
+                            {isKo ? city.ko : city.en}{" "}
+                            <span className="text-[11px] font-normal text-gray-400">
+                              ({count})
+                            </span>
                           </span>
                           <span className={checked ? "text-emerald-600 font-bold" : "text-gray-300"}>
                             {checked ? "✓" : "○"}

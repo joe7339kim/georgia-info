@@ -11,16 +11,19 @@ export const CATEGORIES = [
     { id: "Buford", ko: "뷰포드", en: "Buford" },
     { id: "Lawrenceville", ko: "로렌스빌", en: "Lawrenceville" },
     { id: "Norcross", ko: "노크로스", en: "Norcross" },
+    { id: "Peachtree Corners", ko: "피치트리코너스", en: "Peachtree Corners" },
     { id: "Doraville", ko: "도라빌", en: "Doraville" },
     { id: "Chamblee", ko: "챔블리", en: "Chamblee" },
     { id: "Alpharetta", ko: "알파레타", en: "Alpharetta" },
     { id: "Cumming", ko: "커밍", en: "Cumming" },
     { id: "Sugar Hill", ko: "슈가힐", en: "Sugar Hill" },
     { id: "Braselton", ko: "브래즐턴", en: "Braselton" },
+    { id: "Dacula", ko: "다큘라", en: "Dacula" },
     { id: "Dunwoody", ko: "던우디", en: "Dunwoody" },
     { id: "Lilburn", ko: "릴번", en: "Lilburn" },
     { id: "Snellville", ko: "스넬빌", en: "Snellville" },
     { id: "Atlanta", ko: "애틀랜타", en: "Atlanta" },
+    { id: "OTHER_OUTSIDE", ko: "기타 외곽 지역", en: "Other Areas" },
   ];
   
   export const POPULAR_CITIES = CITIES.slice(0, 8);

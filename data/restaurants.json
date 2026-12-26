@@ -9698,17 +9698,17 @@
     }
   },
   {
-    "id": "dph-rest-duluth-247",
+    "id": "dph-rest-suwanee-247",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
+    "city": "Suwanee",
+    "city_ko": "스와니",
     "county": "Gwinnett",
     "en_name": "Arte",
-    "ko_name": "아르테 3",
-    "search_keyword": "Arte",
-    "phone": "770-622-3903",
-    "address": "3705 Old Norcross Rd. Duluth GA 30096",
+    "ko_name": "아르테",
+    "search_keyword": "ARTE",
+    "phone": "(770) 623-5200",
+    "address": "1291 Old Peachtree Rd NW Suite 210, Suwanee, GA 30024",
     "score_or_grade": "81 / B",
     "score_or_grade_en": "81 / B",
     "status_color": "yellow",
@@ -9726,13 +9726,13 @@
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 아르테 3\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-622-3903\n• 등록 주소: 3705 Old Norcross Rd. Duluth GA 30096",
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 최신 검사 점수: 81 / B\n• 검사 일자: 2026-12-18\n• 업종: 카페\n• 전화번호: (770) 623-5200\n• 등록 주소: 1291 Old Peachtree Rd NW Suite 210, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Arte\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3705 Old Norcross Rd. Duluth GA 30096",
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Latest Score: 81 / B\n• Inspection Date: 2026-12-18\n• Category: 카페\n• Address: 1291 Old Peachtree Rd NW Suite 210, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "raw_details": "ARTE | 1291 Old Peachtree Rd NW Suite 210 Suwanee, GA 30024 | December 18, 2026 | 81 B"
