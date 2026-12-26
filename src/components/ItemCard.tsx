@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { getBadgeStyle, getCategoryLabel } from "../lib/infoHelpers";
+import { getBadgeStyle, getCategoryLabel, extractNumericScore } from "../lib/infoHelpers";
 
 interface ItemCardProps {
   item: any;
@@ -78,7 +78,11 @@ export default function ItemCard({ item, lang, isFav, onSelect, onToggleFavorite
         )}
 
         <p className="text-[11px] text-gray-400 pt-1">
-          {isKo
+          {item.category === "restaurant" && extractNumericScore(item) === null
+            ? isKo
+              ? "눌러서 자세히 보기"
+              : "Click for details"
+            : isKo
             ? `${dateLabel} ${item.updated_date} · 눌러서 자세히 보기`
             : `${dateLabel} ${item.updated_date} · Click for details`}
         </p>

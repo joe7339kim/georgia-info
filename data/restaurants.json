@@ -17805,5 +17805,1370 @@
       "detailed_report": "• Name: K Bites\n• Category: 한식 · 퓨전\n• Address: 1595 Peachtree Pkwy, Cumming, GA 30041",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
+  },
+  {
+    "id": "dph-rest-duluth-454",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Cafe 104",
+    "ko_name": "카페 104",
+    "search_keyword": "Cafe 104",
+    "phone": "(470) 395-9142",
+    "address": "3705 Old Norcross Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페 104\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 395-9142\n• 등록 주소: 3705 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cafe 104\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3705 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-455",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Kafeiin",
+    "ko_name": "카페인",
+    "search_keyword": "Kafeiin",
+    "phone": "",
+    "address": "3865 Venture Dr, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페인\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 3865 Venture Dr, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Kafeiin\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3865 Venture Dr, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-456",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Georgia French Bakery & Cafe",
+    "ko_name": "조지아 프렌치 베이커리 & 카페",
+    "search_keyword": "Georgia French",
+    "phone": "(770) 622-2682",
+    "address": "3512 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 조지아 프렌치 베이커리 & 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 622-2682\n• 등록 주소: 3512 Satellite Blvd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Georgia French Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3512 Satellite Blvd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-457",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Forest Cafe",
+    "ko_name": "포레스트 카페",
+    "search_keyword": "Forest Cafe",
+    "phone": "(678) 614-0797",
+    "address": "3780 Old Norcross Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 포레스트 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 614-0797\n• 등록 주소: 3780 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Forest Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3780 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-458",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Cafe Soon",
+    "ko_name": "카페 순",
+    "search_keyword": "Cafe Soon",
+    "phone": "(678) 779-4470",
+    "address": "3300 Peachtree Industrial Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페 순\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 779-4470\n• 등록 주소: 3300 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cafe Soon\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3300 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-459",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Fluffy Fluffy Dessert Cafe",
+    "ko_name": "플러피 플러피 디저트 카페",
+    "search_keyword": "Fluffy Fluffy",
+    "phone": "(470) 657-6259",
+    "address": "2180 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 플러피 플러피 디저트 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 657-6259\n• 등록 주소: 2180 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Fluffy Fluffy Dessert Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2180 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-460",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Lemon Sweets Bakery & Cafe",
+    "ko_name": "레몬 스위츠 베이커리 & 카페",
+    "search_keyword": "Lemon Sweets",
+    "phone": "(470) 429-7889",
+    "address": "3531 Peachtree Industrial Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 레몬 스위츠 베이커리 & 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 429-7889\n• 등록 주소: 3531 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Lemon Sweets Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3531 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-461",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Gold Bunny Donut",
+    "ko_name": "골드 버니 도넛",
+    "search_keyword": "Gold Bunny",
+    "phone": "(470) 292-3066",
+    "address": "2131 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 골드 버니 도넛\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 292-3066\n• 등록 주소: 2131 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Gold Bunny Donut\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2131 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-462",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Art's Bakery & Cafe",
+    "ko_name": "아트 베이커리 & 카페",
+    "search_keyword": "Art's Bakery",
+    "phone": "(770) 446-5656",
+    "address": "4500 Satellite Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 아트 베이커리 & 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 446-5656\n• 등록 주소: 4500 Satellite Blvd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Art's Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 4500 Satellite Blvd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-463",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Basquia Bakery",
+    "ko_name": "바스키아 베이커리",
+    "search_keyword": "Basquia",
+    "phone": "",
+    "address": "2106 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 바스키아 베이커리\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 2106 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Basquia Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2106 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-464",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "For Good Tea",
+    "ko_name": "포 굿 티",
+    "search_keyword": "For Good Tea",
+    "phone": "",
+    "address": "2180 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 포 굿 티\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 2180 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: For Good Tea\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2180 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-465",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Noir Atelier",
+    "ko_name": "누아르 아틀리에",
+    "search_keyword": "Noir Atelier",
+    "phone": "(470) 269-9969",
+    "address": "2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 누아르 아틀리에\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 269-9969\n• 등록 주소: 2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Noir Atelier\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-johnscreek-466",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Busan Fish Cake Bakery",
+    "ko_name": "부산어묵 베이커리 (존스크릭)",
+    "search_keyword": "Busan Fish Cake",
+    "phone": "",
+    "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "분식 · 떡볶이 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "분식 · 떡볶이 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 분식 · 떡볶이",
+      "detailed_report": "• 업소명: 부산어묵 베이커리 (존스크릭)\n• 업종: 분식 · 떡볶이\n• 등록 주소: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 분식 · 떡볶이",
+      "detailed_report": "• Name: Busan Fish Cake Bakery\n• Category: 분식 · 떡볶이\n• Address: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-467",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cafe Foam",
+    "ko_name": "카페 폼",
+    "search_keyword": "Cafe Foam",
+    "phone": "",
+    "address": "7788 McGinnis Ferry Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페 폼\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cafe Foam\n• Category: 카페 · 베이커리 · 떡집\n• Address: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-468",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "E Bubble Cafe",
+    "ko_name": "이 버블 카페",
+    "search_keyword": "E Bubble",
+    "phone": "(470) 595-2545",
+    "address": "2855 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 이 버블 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 595-2545\n• 등록 주소: 2855 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: E Bubble Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2855 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-469",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cafe SeeSaw",
+    "ko_name": "카페 시소",
+    "search_keyword": "SeeSaw",
+    "phone": "(678) 288-9121",
+    "address": "2870 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페 시소\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 288-9121\n• 등록 주소: 2870 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cafe SeeSaw\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2870 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-470",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Breadville Bakery",
+    "ko_name": "브레드빌 베이커리",
+    "search_keyword": "Breadville",
+    "phone": "(470) 595-9432",
+    "address": "2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 브레드빌 베이커리\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 595-9432\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Breadville Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-471",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Awake Coffee",
+    "ko_name": "어웨이크 커피",
+    "search_keyword": "Awake Coffee",
+    "phone": "(470) 621-5614",
+    "address": "3265 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 어웨이크 커피\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 621-5614\n• 등록 주소: 3265 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Awake Coffee\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3265 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-472",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Tada Coffee & Dessert",
+    "ko_name": "타다 커피 & 디저트",
+    "search_keyword": "Tada Coffee",
+    "phone": "(470) 589-1285",
+    "address": "3463 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 타다 커피 & 디저트\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 589-1285\n• 등록 주소: 3463 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Tada Coffee & Dessert\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3463 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-473",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cafe Ko z",
+    "ko_name": "카페 코지",
+    "search_keyword": "Cafe Ko z",
+    "phone": "",
+    "address": "1500 Peachtree Industrial Blvd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 카페 코지\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 1500 Peachtree Industrial Blvd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cafe Ko z\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1500 Peachtree Industrial Blvd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-474",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Dotori Bakery & Cafe",
+    "ko_name": "도토리 베이커리 & 카페",
+    "search_keyword": "Dotori",
+    "phone": "(470) 786-9660",
+    "address": "2615 Peachtree Pkwy, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 도토리 베이커리 & 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 786-9660\n• 등록 주소: 2615 Peachtree Pkwy, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Dotori Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2615 Peachtree Pkwy, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-475",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Soon's Bakery",
+    "ko_name": "순스 베이커리",
+    "search_keyword": "Soon's Bakery",
+    "phone": "(678) 541-5110",
+    "address": "2855 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 순스 베이커리\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 541-5110\n• 등록 주소: 2855 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Soon's Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2855 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-476",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Cake House Crown",
+    "ko_name": "케이크 하우스 크라운",
+    "search_keyword": "Cake House Crown",
+    "phone": "(770) 932-0088",
+    "address": "3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 케이크 하우스 크라운\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 932-0088\n• 등록 주소: 3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Cake House Crown\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-peachtreecorners-477",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Peachtree Corners",
+    "city_ko": "피치트리코너스",
+    "county": "Gwinnett",
+    "en_name": "Hansel & Gretel Bakery Cafe",
+    "ko_name": "헨젤과 그레텔 (피치트리코너스)",
+    "search_keyword": "Hansel",
+    "phone": "",
+    "address": "6135 Peachtree Pkwy, Peachtree Corners, GA 30092",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "피치트리코너스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 헨젤과 그레텔 (피치트리코너스)\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 6135 Peachtree Pkwy, Peachtree Corners, GA 30092",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Peachtree Corners (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Hansel & Gretel Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 6135 Peachtree Pkwy, Peachtree Corners, GA 30092",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-atlanta-478",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
+    "county": "Fulton",
+    "en_name": "White Windmill Bakery & Cafe",
+    "ko_name": "하얀풍차 베이커리 (미드타운)",
+    "search_keyword": "White Windmill",
+    "phone": "(770) 209-2557",
+    "address": "1331 Spring St NW, Atlanta, GA 30309",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 하얀풍차 베이커리 (미드타운)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 209-2557\n• 등록 주소: 1331 Spring St NW, Atlanta, GA 30309",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Atlanta (Fulton County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: White Windmill Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1331 Spring St NW, Atlanta, GA 30309",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-johnscreek-479",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Hansel & Gretel Bakery Cafe",
+    "ko_name": "헨젤과 그레텔 (존스크릭 H마트)",
+    "search_keyword": "Hansel",
+    "phone": "(770) 497-9000",
+    "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 헨젤과 그레텔 (존스크릭 H마트)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 497-9000\n• 등록 주소: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Hansel & Gretel Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-480",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Hansel & Gretel Bakery Cafe",
+    "ko_name": "헨젤과 그레텔 (둘루스 피치트리)",
+    "search_keyword": "Hansel",
+    "phone": "(678) 957-3003",
+    "address": "3585 Peachtree Industrial Blvd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 헨젤과 그레텔 (둘루스 피치트리)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 957-3003\n• 등록 주소: 3585 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Hansel & Gretel Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3585 Peachtree Industrial Blvd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-atlanta-481",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
+    "county": "Fulton",
+    "en_name": "Hansel and Gretel",
+    "ko_name": "헨젤과 그레텔 (조지아텍)",
+    "search_keyword": "Hansel",
+    "phone": "(404) 797-7422",
+    "address": "130 Luckie St NW, Atlanta, GA 30303",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 헨젤과 그레텔 (조지아텍)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (404) 797-7422\n• 등록 주소: 130 Luckie St NW, Atlanta, GA 30303",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Atlanta (Fulton County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Hansel and Gretel\n• Category: 카페 · 베이커리 · 떡집\n• Address: 130 Luckie St NW, Atlanta, GA 30303",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-buford-482",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Buford",
+    "city_ko": "뷰포드",
+    "county": "Gwinnett",
+    "en_name": "Tous Les Jours",
+    "ko_name": "뚜레쥬르 (뷰포드점)",
+    "search_keyword": "Tous Les Jours",
+    "phone": "(470) 915-5573",
+    "address": "2725 Hamilton Mill Rd, Buford, GA 30519",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 뚜레쥬르 (뷰포드점)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 915-5573\n• 등록 주소: 2725 Hamilton Mill Rd, Buford, GA 30519",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Buford (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Tous Les Jours\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2725 Hamilton Mill Rd, Buford, GA 30519",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-suwanee-483",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Gwinnett",
+    "en_name": "Tous Les Jours",
+    "ko_name": "뚜레쥬르 (스와니 H마트)",
+    "search_keyword": "Tous Les Jours",
+    "phone": "(678) 546-1526",
+    "address": "2700 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 뚜레쥬르 (스와니 H마트)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 546-1526\n• 등록 주소: 2700 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Tous Les Jours\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2700 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-484",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "Mozart Bakery",
+    "ko_name": "모짜르트 베이커리 (둘루스 H마트)",
+    "search_keyword": "Mozart",
+    "phone": "(770) 623-4258",
+    "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 업소명: 모짜르트 베이커리 (둘루스 H마트)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 623-4258\n• 등록 주소: 2550 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Name: Mozart Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-doraville-485",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Doraville",
+    "city_ko": "도라빌",
+    "county": "DeKalb",
+    "en_name": "Pelicana Chicken",
+    "ko_name": "페리카나 치킨 (도라빌 H마트)",
+    "search_keyword": "Pelicana",
+    "phone": "(770) 905-7590",
+    "address": "6035 Peachtree Rd, Doraville, GA 30360",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "치킨 · 펍 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "치킨 · 펍 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 치킨 · 펍",
+      "detailed_report": "• 업소명: 페리카나 치킨 (도라빌 H마트)\n• 업종: 치킨 · 펍\n• 전화번호: (770) 905-7590\n• 등록 주소: 6035 Peachtree Rd, Doraville, GA 30360",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Doraville (DeKalb County) · 치킨 · 펍",
+      "detailed_report": "• Name: Pelicana Chicken\n• Category: 치킨 · 펍\n• Address: 6035 Peachtree Rd, Doraville, GA 30360",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-atlanta-486",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
+    "county": "DeKalb",
+    "en_name": "Pelicana Chicken",
+    "ko_name": "페리카나 치킨 (에모리)",
+    "search_keyword": "Pelicana",
+    "phone": "(404) 549-2109",
+    "address": "1540 Avenue Pl B260, Atlanta, GA 30329",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "치킨 · 펍 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "치킨 · 펍 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "애틀랜타(DeKalb) 소재 한인 업소 · 치킨 · 펍",
+      "detailed_report": "• 업소명: 페리카나 치킨 (에모리)\n• 업종: 치킨 · 펍\n• 전화번호: (404) 549-2109\n• 등록 주소: 1540 Avenue Pl B260, Atlanta, GA 30329",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Atlanta (DeKalb County) · 치킨 · 펍",
+      "detailed_report": "• Name: Pelicana Chicken\n• Category: 치킨 · 펍\n• Address: 1540 Avenue Pl B260, Atlanta, GA 30329",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-cumming-487",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Cumming",
+    "city_ko": "커밍",
+    "county": "Forsyth",
+    "en_name": "bb.q Chicken Cumming",
+    "ko_name": "비비큐 치킨 (커밍)",
+    "search_keyword": "bb q",
+    "phone": "(770) 789-5423",
+    "address": "2095 Market Place Blvd, Cumming, GA 30041",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "치킨 · 펍 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "치킨 · 펍 · GA DPH",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "커밍(Forsyth) 소재 한인 업소 · 치킨 · 펍",
+      "detailed_report": "• 업소명: 비비큐 치킨 (커밍)\n• 업종: 치킨 · 펍\n• 전화번호: (770) 789-5423\n• 등록 주소: 2095 Market Place Blvd, Cumming, GA 30041",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Cumming (Forsyth County) · 치킨 · 펍",
+      "detailed_report": "• Name: bb.q Chicken Cumming\n• Category: 치킨 · 펍\n• Address: 2095 Market Place Blvd, Cumming, GA 30041",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
+  },
+  {
+    "id": "dph-rest-duluth-488",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Duluth",
+    "city_ko": "둘루스",
+    "county": "Gwinnett",
+    "en_name": "BBQ Chicken & Beer",
+    "ko_name": "비비큐 치킨 (둘루스 올드노크로스)",
+    "search_keyword": "bb q",
+    "phone": "(678) 417-6464",
+    "address": "3473 Old Norcross Rd, Duluth, GA 30096",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
+    "updated_date": "2026-12",
+    "dining_metrics": {
+      "history": "치킨 · 펍 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "치킨 · 펍 · GNR Health",
+      "deduction": "Check official health report below",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
+      "detailed_report": "• 업소명: 비비큐 치킨 (둘루스 올드노크로스)\n• 업종: 치킨 · 펍\n• 전화번호: (678) 417-6464\n• 등록 주소: 3473 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 치킨 · 펍",
+      "detailed_report": "• Name: BBQ Chicken & Beer\n• Category: 치킨 · 펍\n• Address: 3473 Old Norcross Rd, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    }
   }
 ]
