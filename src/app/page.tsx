@@ -228,7 +228,11 @@ export default function Home() {
       if (item.category === "hospital" && !matchMedicalSpecialty(item, selectedSpecialties)) {
         continue;
       }
-      if (item.category === "school" && !matchSchoolLevel(item, selectedSchoolLevels)) {
+      if (
+        selectedCategories.includes("school") &&
+        item.category === "school" &&
+        !matchSchoolLevel(item, selectedSchoolLevels)
+      ) {
         continue;
       }
       if (
@@ -277,7 +281,9 @@ export default function Home() {
       const matchSpec =
         item.category !== "hospital" || matchMedicalSpecialty(item, selectedSpecialties);
       const matchLevel =
-        item.category !== "school" || matchSchoolLevel(item, selectedSchoolLevels);
+        !selectedCategories.includes("school") ||
+        item.category !== "school" ||
+        matchSchoolLevel(item, selectedSchoolLevels);
       const q = searchQuery.toLowerCase().trim();
       const matchSearch =
         !q ||
