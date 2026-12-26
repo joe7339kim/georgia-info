@@ -1,4 +1,5 @@
 import csv
+from datetime import datetime
 import json
 import os
 import random
@@ -46,6 +47,20 @@ def get_core_tokens(name):
     words = re.findall(r"[a-z0-9]+", str(name).lower())
     return [w for w in words if len(w) >= 2 and w not in GENERIC_WORDS]
 
+def to_iso_date(date_str):
+    s = str(date_str).strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+        return s
+    m_num = re.match(r"^(\d{1,2})-(\d{1,2})-(\d{4})$", s)
+    if m_num:
+        return f"{m_num.group(3)}-{int(m_num.group(1)):02d}-{int(m_num.group(2)):02d}"
+    for fmt in ("%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(s, fmt).strftime("%Y-%m-%d")
+        except ValueError:
+            pass
+    return "2026-12"
+
 def is_verified_match(block_text, city, street_num, search_kw):
     b_low = block_text.lower()
     if city.lower() not in b_low:
@@ -55,13 +70,16 @@ def is_verified_match(block_text, city, street_num, search_kw):
     tokens = get_core_tokens(search_kw)
     if not tokens:
         return False
+    # 단수/복수형(끝자리 s) 유연 비교 지원
+    stems = [t[:-1] if len(t) >= 5 and t.endswith("s") else t for t in tokens]
     b_compact = re.sub(r"[^a-z0-9]", "", b_low)
-    kw_compact = "".join(tokens)
-    word_match = all(re.search(rf"\b{re.escape(t)}", b_low) for t in tokens)
+    kw_compact = "".join(stems)
+    word_match = all(re.search(rf"\b{re.escape(st)}", b_low) for st in stems)
     compact_match = len(kw_compact) >= 4 and (kw_compact in b_compact)
     return word_match or compact_match
 
 def apply_score_update(item, score, grade, insp_date, raw_text):
+    insp_date = to_iso_date(insp_date)  # ◀ YYYY-MM-DD 포맷 자동 통일
     item["score_or_grade"] = f"{score} / {grade}"
     item["score_or_grade_en"] = f"{score} / {grade}"
     item["status_color"] = "green" if score >= 90 else ("yellow" if score >= 80 else "red")
@@ -141,7 +159,7 @@ def load_or_sync_restaurants():
             "score_or_grade": "귀넷 보건국 조회" if is_gwinnett else "주정부 DPH 조회",
             "score_or_grade_en": "Gwinnett Health" if is_gwinnett else "GA DPH",
             "status_color": "green",
-            "updated_date": "December 2026",
+            "updated_date": "2026-12",
             "dining_metrics": {
                 "history": f"{spec} · {'귀넷 보건국 관할' if is_gwinnett else '조지아 DPH 관할'}",
                 "deduction": "하단 보건국 공식 조회 링크 확인",
