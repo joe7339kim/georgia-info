@@ -82,7 +82,7 @@ export default function AdminPage() {
   const [editScore, setEditScore] = useState("");
 
   // 3. 원격 크롤러 실행 모드
-  const [crawlMode, setCrawlMode] = useState("--week");
+  const [crawlMode, setCrawlMode] = useState("scored-others");
 
   const cities = [
     "Duluth", "Suwanee", "Johns Creek", "Buford", "Lawrenceville",
@@ -582,10 +582,11 @@ export default function AdminPage() {
             </div>
             <div className="space-y-2">
               {[
-                { id: "--week", title: "이번 주(최근 7일) 등록·수정 식당만 조회 (추천 · 약 30초)" },
-                { id: "--today", title: "오늘 등록·수정 식당만 조회 (초고속 · 약 20초)" },
-                { id: "--only-new", title: "점수 미등록(DPH 조회) 식당 전체 조회" },
-                { id: "all", title: "전체 336개 식당 일괄 갱신 (약 5~8분 소요)" },
+                { id: "scored-others", title: "기타 카운티(풀턴·포사이스 등) 확정 업소 갱신 (22곳 · 약 3~4분)" },
+                { id: "scored-gwinnett", title: "귀넷 카운티(GNR) 확정 업소 갱신 (120곳 · 약 12~16분)" },
+                { id: "scored-all", title: "전체 확정 업소(점수 확보) 갱신 (142곳 · 약 15~20분)" },
+                { id: "only-new", title: "점수 미확보(보건국 조회) 식당 조회 (약 35분+ · 차단 주의)" },
+                { id: "sync-only", title: "크롤링 없이 CSV ↔ JSON 동기화만 실행 (즉시 완료)" },
               ].map((m) => (
                 <label
                   key={m.id}

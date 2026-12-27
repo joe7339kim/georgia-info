@@ -2,27 +2,40 @@ name: Auto Update Georgia Local Info
 
 on:
   schedule:
-    # 매주 일요일 UTC 08:00 (EST 새벽 3시) 자동 실행 -> 전체 식당 최신 점수 갱신
+    # 매주 일요일 UTC 08:00 (EST 새벽 3시 / EDT 새벽 4시) -> 귀넷 카운티 확정 업소 갱신
     - cron: '0 8 * * 0'
+    # 매주 수요일 UTC 08:00 (EST 새벽 3시 / EDT 새벽 4시) -> 기타 카운티(풀턴·포사이스 등) 확정 업소 갱신
+    - cron: '0 8 * * 3'
   workflow_dispatch:
     inputs:
       crawl_mode:
         description: '위생점수 조회 범위 선택'
         required: true
-        default: '--week'
+        default: 'scored-others'
         type: choice
         options:
-          - --week
-          - --today
-          - --only-new
-          - all
+          - scored-gwinnett
+          - scored-others
+          - scored-all
+          - only-new
+          - sync-only
+      limit:
+        description: '테스트용 최대 조회 건수 (비워두면 전체 실행, 예: 3)'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-restaurants
+  cancel-in-progress: false
+
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - name: 1. 저장소 체크아웃
         uses: actions/checkout@v4
@@ -32,27 +45,74 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 3. Playwright 및 필수 패키지 설치
+      - name: 3. Playwright 및 Chromium 설치
+        if: ${{ github.event.inputs.crawl_mode != 'sync-only' }}
         run: |
           pip install playwright
           playwright install chromium
           playwright install-deps chromium
 
-      - name: 4. 레퍼런스 병합 및 조지아 보건부(GA DPH) 최신 위생점수 수집 실행
+      - name: 4. 조지아 보건국(GNR / GA DPH) 위생점수 갱신 실행
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          CRON_EXPR: ${{ github.event.schedule }}
+          CRAWL_MODE: ${{ github.event.inputs.crawl_mode }}
+          LIMIT: ${{ github.event.inputs.limit }}
         run: |
-          python parse_pasted_directory.py
-          python merge_reference_to_app.py
-          if [ "${{ github.event.inputs.crawl_mode }}" = "" ] || [ "${{ github.event.inputs.crawl_mode }}" = "all" ]; then
-            xvfb-run -a python fetch_dph_playwright.py
+          EXTRA_ARGS=""
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            if [ "$CRON_EXPR" = "0 8 * * 0" ]; then
+              MODE="scored-gwinnett"
+            elif [ "$CRON_EXPR" = "0 8 * * 3" ]; then
+              MODE="scored-others"
+            else
+              MODE="scored-others"
+            fi
           else
-            xvfb-run -a python fetch_dph_playwright.py ${{ github.event.inputs.crawl_mode }}
+            MODE="$CRAWL_MODE"
+            if [ -n "$LIMIT" ]; then
+              case "$LIMIT" in
+                ''|*[!0-9]*)
+                  echo "limit은 양의 정수여야 합니다: $LIMIT"
+                  exit 1
+                  ;;
+              esac
+              EXTRA_ARGS="--limit=$LIMIT"
+            fi
           fi
-          python clean_and_dedupe_data.py
 
+          echo "실행 모드: $MODE ${EXTRA_ARGS:+(옵션: $EXTRA_ARGS)}"
+          case "$MODE" in
+            scored-gwinnett)
+              python sync_all_restaurants.py --only-scored --county=Gwinnett $EXTRA_ARGS
+              ;;
+            scored-others)
+              python sync_all_restaurants.py --only-scored --county=others $EXTRA_ARGS
+              ;;
+            scored-all)
+              python sync_all_restaurants.py --only-scored $EXTRA_ARGS
+              ;;
+            only-new)
+              python sync_all_restaurants.py --only-new $EXTRA_ARGS
+              ;;
+            sync-only)
+              python sync_all_restaurants.py --sync-only
+              ;;
+            *)
+              echo "알 수 없는 crawl_mode: $MODE"
+              exit 1
+              ;;
+          esac
 
       - name: 5. 변경된 데이터 자동 커밋 및 푸시
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add sample_data.json raw_data/korean_reference.csv
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update directory and dining scores" && git push)
+          git add data/restaurants.json
+          if git diff --staged --quiet; then
+            echo "변경된 위생점수 데이터가 없습니다."
+          else
+            git commit -m "Auto-update restaurant health scores"
+            git pull --rebase
+            git push
+          fi

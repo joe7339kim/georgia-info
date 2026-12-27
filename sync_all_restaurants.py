@@ -233,21 +233,33 @@ def crawl_gwinnett(page, targets, restaurants):
     page.goto(url, timeout=30000, wait_until="networkidle")
     page.wait_for_timeout(3000)
 
+    if "403 Forbidden" in page.inner_text("body"):
+        print("🛑 [GNR] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 귀넷 조회를 즉시 중단합니다.")
+        return 0
+
     count = 0
+    consecutive_403 = 0
+    max_consecutive_403 = 3
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
         exact_name = str(item.get("health_exact_name", "")).strip()
         raw_query = exact_name if exact_name else str(item["search_keyword"])
         kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
+        hit_403 = False
 
         for attempt in range(2):
             try:
                 if "403 Forbidden" in page.inner_text("body"):
+                    hit_403 = True
+                    if consecutive_403 + 1 >= max_consecutive_403:
+                        break
                     print(f"⏸️ [GNR {idx}/{len(targets)}] 403 일시 제한 감지 -> 60초 대기 후 복구...")
                     page.wait_for_timeout(60000)
                     page.goto(url, timeout=30000, wait_until="networkidle")
                     page.wait_for_timeout(3000)
+                    if "403 Forbidden" in page.inner_text("body"):
+                        continue
 
                 inp = page.get_by_placeholder("Search...").first
                 inp.fill("")
@@ -257,8 +269,11 @@ def crawl_gwinnett(page, targets, restaurants):
 
                 body_text = page.inner_text("body")
                 if "403 Forbidden" in body_text:
+                    hit_403 = True
                     continue
 
+                hit_403 = False
+                consecutive_403 = 0
                 cards = body_text.split("View Inspection")
                 for card in cards[:-1]:
                     chunk = card[-450:]
@@ -276,6 +291,14 @@ def crawl_gwinnett(page, targets, restaurants):
             except Exception as e:
                 print(f"⚠️ [GNR {idx}/{len(targets)}] 일시 지연 재시도: {e}")
                 page.wait_for_timeout(5000)
+
+        if hit_403:
+            consecutive_403 += 1
+            print(f"🛑 [GNR {idx}/{len(targets)}] 연속 403 감지 ({consecutive_403}/{max_consecutive_403})")
+            if consecutive_403 >= max_consecutive_403:
+                print(f"🛑 [GNR] 연속 {max_consecutive_403}회 403 차단이 감지되어 귀넷 조회를 안전하게 중단합니다.")
+                break
+            continue
 
         if not matched:
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
@@ -347,7 +370,9 @@ def crawl_state_ga(page, targets, restaurants):
 def main():
     only_new = "--only-new" in sys.argv
     only_exact = "--only-exact" in sys.argv
+    only_scored = "--only-scored" in sys.argv
     sync_only = "--sync-only" in sys.argv
+    county_filter = ""
     limit = 0
     offset = 0
     for arg in sys.argv:
@@ -355,6 +380,8 @@ def main():
             limit = int(arg.split("=")[1])
         if arg.startswith("--offset="):
             offset = int(arg.split("=")[1])
+        if arg.startswith("--county="):
+            county_filter = arg.split("=", 1)[1].strip().lower()
 
     os.makedirs(DATA_DIR, exist_ok=True)
     restaurants = load_or_sync_restaurants()
@@ -376,8 +403,15 @@ def main():
         and (not only_new or "조회" in str(r.get("score_or_grade", "")))
     ]
 
+    if only_scored:
+        valid = [r for r in valid if "/" in str(r.get("score_or_grade", ""))]
     if only_exact:
-        valid = [r for r in valid if r.get("health_exact_name")]																				  
+        valid = [r for r in valid if r.get("health_exact_name")]
+    if county_filter:
+        if county_filter == "others":
+            valid = [r for r in valid if r.get("county", "").strip().lower() != "gwinnett"]
+        else:
+            valid = [r for r in valid if r.get("county", "").strip().lower() == county_filter]
     if offset > 0:
         valid = valid[offset:]
     if limit > 0:

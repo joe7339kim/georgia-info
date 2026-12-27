@@ -143,7 +143,20 @@ export async function POST(req: Request) {
     }
 
     if (action === "trigger_crawl") {
-      const mode = payload?.mode || "--week";
+      const allowedModes = [
+        "scored-gwinnett",
+        "scored-others",
+        "scored-all",
+        "only-new",
+        "sync-only",
+      ];
+      const mode = payload?.mode || "scored-others";
+      if (!allowedModes.includes(mode)) {
+        return NextResponse.json(
+          { error: `지원하지 않는 실행 모드입니다: ${mode}` },
+          { status: 400 }
+        );
+      }
       const wfUrl = ["https://api" + ".github.com", "repos", OWNER, REPO, "actions", "workflows", "update_data.yml", "dispatches"].join("/");
       const wfRes = await fetch(wfUrl, {
         method: "POST",
@@ -163,7 +176,7 @@ export async function POST(req: Request) {
       }
       return NextResponse.json({
         ok: true,
-        message: `GitHub Actions 위생점수 수집(${mode})이 시작되었습니다. 약 1~2분 후 반영됩니다.`,
+        message: `GitHub Actions 위생점수 수집(${mode})이 시작되었습니다. 완료 후 자동 커밋·배포됩니다.`,
       });
     }
 
