@@ -94,32 +94,47 @@ def is_verified_match(block_text, city, street_num, search_kw, exact_name=""):
 
 def apply_score_update(item, score, grade, insp_date, raw_text):
     insp_date = to_iso_date(insp_date)
-    item["score_or_grade"] = f"{score} / {grade}"
-    item["score_or_grade_en"] = f"{score} / {grade}"
+    new_score_str = f"{score} / {grade}"
+    if (
+        str(item.get("score_or_grade", "")).strip() == new_score_str
+        and str(item.get("updated_date", "")).strip() == insp_date
+    ):
+        return False
+
+    item["score_or_grade"] = new_score_str
+    item["score_or_grade_en"] = new_score_str
     item["status_color"] = "green" if score >= 90 else ("yellow" if score >= 80 else "red")
     item["updated_date"] = insp_date
     item["raw_details"] = raw_text.strip()
 
-    spec = item["dining_metrics"]["history"].split("·")[0].strip()
+    one_line = item.get("ai_summary", {}).get("one_line", "")
+    if "·" in one_line:
+        spec = one_line.split("·", 1)[1].strip()
+    else:
+        hist_spec = item["dining_metrics"]["history"].split("·")[0].strip()
+        spec = "" if hist_spec == "정기점검" else hist_spec
     item["dining_metrics"]["history"] = f"정기점검 · 최신 {score}점 ({grade}등급)"
     item["dining_metrics"]["deduction"] = f"{item['county']} 보건국 공식 검증"
     item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} ({grade})"
     item["dining_metrics_en"]["deduction"] = f"Verified by {item['county']} Health Dept"
 
     phone_line = f"• 전화번호: {item['phone']}\n" if item.get("phone") else ""
+    spec_line_ko = f"• 업종: {spec}\n" if spec else ""
+    spec_line_en = f"• Category: {spec}\n" if spec else ""
     item["ai_summary"]["detailed_report"] = (
         f"• 최신 검사 점수: {score} / {grade}\n"
         f"• 검사 일자: {insp_date}\n"
-        f"• 업종: {spec}\n"
+        f"{spec_line_ko}"
         f"{phone_line}"
         f"• 등록 주소: {item['address']}"
     )
     item["ai_summary_en"]["detailed_report"] = (
         f"• Latest Score: {score} / {grade}\n"
         f"• Inspection Date: {insp_date}\n"
-        f"• Category: {spec}\n"
+        f"{spec_line_en}"
         f"• Address: {item['address']}"
     )
+    return True
 
 def load_or_sync_restaurants():
     with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
@@ -280,12 +295,15 @@ def crawl_gwinnett(page, targets, restaurants):
                     if is_verified_match(chunk, city, snum, kw, exact_name=exact_name):
                         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
                         if m and 50 <= int(m.group(2)) <= 100:
-                            apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk)
-                            count += 1
+                            changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk)
                             matched = True
-                            with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
-                                json.dump(restaurants, f, ensure_ascii=False, indent=2)
-                            print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}]")
+                            if changed:
+                                count += 1
+                                with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
+                                    json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                                print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
+                            else:
+                                print(f"[GNR {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (변동 없음)")
                             break
                 break
             except Exception as e:
@@ -353,12 +371,15 @@ def crawl_state_ga(page, targets, restaurants):
                         gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
                         md = re.search(r"Last Inspection Date:\s*([\d-]+)", score_part)
                         dt = md.group(1) if md else "2026"
-                        apply_score_update(item, sc, gr, dt, header_part + " | " + score_part)
-                        count += 1
+                        changed = apply_score_update(item, sc, gr, dt, header_part + " | " + score_part)
                         matched = True
-                        with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
-                            json.dump(restaurants, f, ensure_ascii=False, indent=2)
-                        print(f"[GA {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}]")
+                        if changed:
+                            count += 1
+                            with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
+                                json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                            print(f"[GA {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}] (갱신)")
+                        else:
+                            print(f"[GA {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}] (변동 없음)")
                         break
         except Exception as e:
             print(f"⚠️ [GA {idx}/{len(targets)}] 조회 참고: {e}")
