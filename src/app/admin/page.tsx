@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import { allInfoData as rawData } from "../../../data";
 import CandidateReviewTab from "../../components/CandidateReviewTab";
 
@@ -13,6 +13,56 @@ export default function AdminPage() {
   const [statusMsg, setStatusMsg] = useState("");
   const [errorMsg, setErrorMsg] = useState("");
   const [submitting, setSubmitting] = useState(false);
+  const [statusFading, setStatusFading] = useState(false);
+
+  const [exportingExcel, setExportingExcel] = useState(false);
+
+  const handleExportExcel = async () => {
+    setExportingExcel(true);
+    setStatusMsg("");
+    setErrorMsg("");
+    try {
+      const res = await fetch("/api/admin/export-excel");
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        setErrorMsg(errData.error || "엑셀 다운로드 중 오류가 발생했습니다.");
+        return;
+      }
+      const blob = await res.blob();
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      const today = new Date().toISOString().slice(0, 10);
+      a.href = url;
+      a.download = `georgia_restaurants_${today}.xlsx`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      window.URL.revokeObjectURL(url);
+      setStatusMsg("최신 식당 데이터 엑셀 리포트 다운로드가 완료되었습니다.");
+    } catch {
+      setErrorMsg("엑셀 다운로드 요청 중 네트워크 오류가 발생했습니다.");
+    } finally {
+      setExportingExcel(false);
+    }
+  };  
+
+  useEffect(() => {
+    if (!statusMsg) {
+      setStatusFading(false);
+      return;
+    }
+    setStatusFading(false);
+    const fadeTimer = setTimeout(() => setStatusFading(true), 2500);
+    const clearTimer = setTimeout(() => {
+      setStatusMsg("");
+      setStatusFading(false);
+    }, 3000);
+  
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(clearTimer);
+    };
+  }, [statusMsg]);
 
   // 1. 신규 등록 폼 상태
   const [category, setCategory] = useState("restaurant");
@@ -211,12 +261,22 @@ export default function AdminPage() {
             <p className="text-xs font-bold tracking-widest text-emerald-700">ADMIN CONSOLE</p>
             <h1 className="text-2xl font-extrabold text-gray-900">데이터 관리 대시보드</h1>
           </div>
-          <a
-            href="/"
-            className="px-3 py-1.5 rounded-xl bg-white border border-gray-200 text-xs font-semibold text-gray-700 hover:bg-gray-50"
-          >
-            메인 보기 ↗
-          </a>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={handleExportExcel}
+              disabled={exportingExcel}
+              className="px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-800 hover:bg-emerald-100 disabled:opacity-50 transition"
+            >
+              {exportingExcel ? "⏳ 엑셀 생성 중..." : "📊 엑셀 다운로드"}
+            </button>          
+            <a
+              href="/"
+              className="px-3 py-1.5 rounded-xl bg-white border border-gray-200 text-xs font-semibold text-gray-700 hover:bg-gray-50"
+            >
+              메인 보기 ↗
+            </a>
+          </div>
         </div>
 
         <div className="grid grid-cols-4 gap-2 bg-white p-1.5 rounded-2xl border border-gray-200 shadow-sm">
@@ -271,8 +331,20 @@ export default function AdminPage() {
         </div>
 
         {statusMsg && (
-          <div className="bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-2xl p-3.5 text-xs font-semibold">
-            ✅ {statusMsg}
+          <div
+            className={`bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-2xl p-3.5 text-xs font-semibold flex items-center justify-between transition-opacity duration-500 ${
+              statusFading ? "opacity-0" : "opacity-100"
+            }`}
+          >
+            <span>✅ {statusMsg}</span>
+            <button
+              type="button"
+              onClick={() => setStatusMsg("")}
+              className="text-emerald-700 hover:text-emerald-950 ml-3 font-bold"
+              title="닫기"
+            >
+              ✕
+            </button>
           </div>
         )}
         {errorMsg && (

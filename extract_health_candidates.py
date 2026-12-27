@@ -101,6 +101,7 @@ def parse_gnr_cards(body_text, city, street_num, target_tokens, query_tag):
             continue
 
         prefix = chunk[:m.start()].strip()
+        prefix = re.split(r"Inspections List\s*", prefix, flags=re.IGNORECASE)[-1].strip()
         conf, reasons = score_candidate(chunk, city, street_num, target_tokens)
         if conf < 40:
             continue
@@ -121,7 +122,15 @@ def parse_ga_blocks(body_text, city, street_num, target_tokens, query_tag):
     results = []
     blocks = body_text.split("Last Inspection Score:")
     for i in range(len(blocks) - 1):
-        header = " ".join(blocks[i][-320:].split())
+        raw_prev = " ".join(blocks[i][-650:].split())
+        after_prev = re.split(
+            r"(?:Last Inspection Date:\s*[\d-]+|For More Information Call:\s*\(\d{3}\)\s*\d{3}-\d{4}\s*(?:ext\.?)?|Permit Type:\s*select an option\s*Food Service\s*Tourist Accommodation\s*Swimming Pool)",
+            raw_prev,
+            flags=re.IGNORECASE,
+        )[-1].strip()
+        header = re.split(r"(?:Phone Number:|Permit Number:)", after_prev, flags=re.IGNORECASE)[0].strip()
+        if len(re.sub(r"[^A-Za-z0-9]", "", header)) < 2:
+            continue
         tail = " ".join(blocks[i + 1][:160].split())
         ms = re.search(r"^\s*(\d{2,3})", tail)
         if not ms:
@@ -139,7 +148,7 @@ def parse_ga_blocks(body_text, city, street_num, target_tokens, query_tag):
             continue
 
         results.append({
-            "raw_header": header[-140:],
+            "raw_header": header[-180:],
             "score": sc,
             "grade": gr,
             "inspection_date": dt,
@@ -167,7 +176,7 @@ def load_unscored_targets(existing_groups, refresh=False):
             exact = row.get("health_exact_name", "").strip()
             num, _ = extract_street_parts(addr)
 
-            if reg == "GDA" or exact:
+            if reg in ("GDA", "DELETE") or exact:
                 continue
             if (ko, num) in scored_keys:
                 continue
@@ -215,7 +224,7 @@ def search_gnr_candidates(page, targets, existing_groups):
             try:
                 if "403 Forbidden" in page.inner_text("body"):
                     print(f"🛑 [GNR {idx}/{len(targets)}] 403 차단 감지 -> 안전 중단합니다.")
-                    return
+                    sys.exit(43)
 
                 inp = page.get_by_placeholder("Search...").first
                 inp.wait_for(state="visible", timeout=10000)
@@ -227,7 +236,7 @@ def search_gnr_candidates(page, targets, existing_groups):
                 body = page.inner_text("body")
                 if "403 Forbidden" in body:
                     print(f"🛑 [GNR {idx}/{len(targets)}] 검색 직후 403 차단 감지 -> 안전 중단합니다.")
-                    return
+                    sys.exit(43)
 
                 found = parse_gnr_cards(body, city, num, tokens, f"{q_type}:{q_val}")
                 for c in found:
@@ -235,7 +244,7 @@ def search_gnr_candidates(page, targets, existing_groups):
                     if sig not in dedup_cands or c["confidence"] > dedup_cands[sig]["confidence"]:
                         dedup_cands[sig] = c
 
-                if any(c["confidence"] >= 80 for c in dedup_cands.values()):
+                if any(c["confidence"] >= 90 for c in dedup_cands.values()):
                     break
             except Exception as e:
                 print(f"⚠️ [GNR {idx}/{len(targets)}] 쿼리({q_val}) 지연 -> 페이지 새로고침 복구 중...")
@@ -274,7 +283,7 @@ def search_ga_candidates(page, targets, existing_groups):
 
     if "403 Forbidden" in page.inner_text("body"):
         print("🛑 [GA DPH] 403 차단 감지 -> 안전 중단합니다.")
-        return
+        sys.exit(43)
 
     for idx, row in enumerate(targets, 1):
         ko = row["ko_name"].strip()
@@ -288,7 +297,7 @@ def search_ga_candidates(page, targets, existing_groups):
             try:
                 if "403 Forbidden" in page.inner_text("body"):
                     print(f"🛑 [GA {idx}/{len(targets)}] 403 차단 감지 -> 안전 중단합니다.")
-                    return
+                    sys.exit(43)
 
                 inp = page.get_by_placeholder("Name or zip code of establishment")
                 inp.wait_for(state="visible", timeout=10000)
@@ -300,7 +309,7 @@ def search_ga_candidates(page, targets, existing_groups):
                 body = page.inner_text("body")
                 if "403 Forbidden" in body:
                     print(f"🛑 [GA {idx}/{len(targets)}] 검색 직후 403 차단 감지 -> 안전 중단합니다.")
-                    return
+                    sys.exit(43)
 
                 found = parse_ga_blocks(body, city, num, tokens, f"{q_type}:{q_val}")
                 for c in found:
@@ -308,7 +317,7 @@ def search_ga_candidates(page, targets, existing_groups):
                     if sig not in dedup_cands or c["confidence"] > dedup_cands[sig]["confidence"]:
                         dedup_cands[sig] = c
 
-                if any(c["confidence"] >= 80 for c in dedup_cands.values()):
+                if any(c["confidence"] >= 90 for c in dedup_cands.values()):
                     break
             except Exception as e:
                 print(f"⚠️ [GA {idx}/{len(targets)}] 쿼리({q_val}) 지연 -> 페이지 새로고침 복구 중...")

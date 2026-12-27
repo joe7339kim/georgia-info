@@ -36,15 +36,31 @@ function extractNum(addr: string): string {
 
 function cleanRegisteredName(rawHeader: string): string {
   let s = String(rawHeader || "");
+
+  // 1) GNR/GA 상단 UI 잔여 문구 제거 ("r Grade A B C U Inspections List ..." 순서 포함)
   s = s.replace(
-    /^.*?(Inspections List|Any Letter Grade\s*A\s*B\s*C\s*U)\s*/i,
+    /^.*?(?:(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*)?(?:Inspections List|Current Inspections)\s*/i,
     ""
   );
+  s = s.replace(/^.*?(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*/i, "");
+
+  // 2) 일반 도로 접미사 + 국도/주도(US-29, GA-120, SR-141, Hwy 78) 기준 주소 절단
   s = s.replace(
-    /\s+\d{1,6}\s+[A-Za-z0-9\s.#-]+(?:Rd|Road|St|Street|Blvd|Ave|Hwy|Pkwy|Dr|Ln|Way|Cir|Ct|Pl)\b.*$/i,
+    /\s+(?:\d{1,6}\s+)+[A-Za-z0-9\s.#-]*?(?:Rd|Road|St|Street|Blvd|Boulevard|Ave|Avenue|Hwy|Highway|Pkwy|Parkway|Dr|Drive|Ln|Lane|Way|Cir|Circle|Ct|Court|Pl|Place|Ter|Terrace|Trl|Trail|Loop|Sq|Square|Xing|Crossing|Commons|Plaza|(?:US|GA|SR|I)[-\s]?\d+)\b.*$/i,
     ""
   );
-  return s.replace(/^[|\-:\s]+|[|\-:\s]+$/g, "");
+
+  // 3) 도로 접미사가 생략된 주소(예: "1234 Peachtree Industrial Duluth, GA 30096") 최후 방어선 절단
+  s = s.replace(
+    /\s+(?:\d{1,6}\s+)[A-Za-z0-9\s.#-]+,\s*GA\s*\d{5}.*$/i,
+    ""
+  );
+
+  // 4) 윗줄 전화번호 잔여 숫자 제거 (예: "04) 508-7900 ")
+  s = s.replace(/^(?:\(?\d{1,3}\)\s*)?\d{3}-\d{4}\s+/g, "");
+
+  // 5) 앞뒤 특수기호 및 공백 정리
+  return s.replace(/^[|\-:\s.]+|[|\-:\s]+$/g, "").trim();
 }
 
 function parseCsvLine(line: string): string[] {
@@ -98,13 +114,20 @@ export async function GET() {
   if (process.env.NODE_ENV !== "development") {
     return NextResponse.json({ error: "로컬 개발 환경에서만 사용할 수 있습니다." }, { status: 403 });
   }
-  if (!fs.existsSync(CAND_JSON)) {
-    return NextResponse.json({ items: [], stats: { total: 0, reviewed: 0 } });
+
+  const candGroups: Record<string, any> = fs.existsSync(CAND_JSON)
+    ? JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"))
+    : {};
+
+  const candByRowIndex = new Map<number, { key: string; grp: any }>();
+  for (const [k, v] of Object.entries(candGroups)) {
+    if (v && typeof v.row_index === "number") {
+      candByRowIndex.set(v.row_index, { key: k, grp: v });
+    }
   }
 
-  const candGroups = JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"));
   const scoredByKey = new Map<string, string>();
-  const usedSnippets: Array<{ ko: string; raw: string }> = [];
+  const usedSnippets: Array<{ ko: string; num: string; raw: string }> = [];
 
   if (fs.existsSync(REST_JSON)) {
     const restList = JSON.parse(fs.readFileSync(REST_JSON, "utf-8"));
@@ -115,18 +138,16 @@ export async function GET() {
       if (sc.includes("/")) {
         scoredByKey.set(`${ko}|${num}`, sc);
         const rawDet = String(item.raw_details || "").toUpperCase();
-        if (rawDet) usedSnippets.push({ ko, raw: rawDet });
+        if (rawDet) usedSnippets.push({ ko, num, raw: rawDet });
       }
     }
   }
 
   const { rows: masterRows } = readMasterCsv();
   const sameAddrMap = new Map<string, any[]>();
-  const masterByIndex = new Map<number, Record<string, string>>();
 
   masterRows.forEach((r, idx) => {
     const rowIndex = idx + 1;
-    masterByIndex.set(rowIndex, r);
     const ko = r.ko_name || "";
     const city = r.city || "";
     const num = extractNum(r.address || "");
@@ -146,58 +167,72 @@ export async function GET() {
 
   const items: any[] = [];
   let reviewedCount = 0;
-  const sortedEntries = Object.entries(candGroups).sort(
-    (a: any, b: any) => (a[1].row_index || 0) - (b[1].row_index || 0)
-  );
 
-  for (const [key, grp] of sortedEntries as [string, any][]) {
-    const rowIndex = grp.row_index;
-    const mRow = masterByIndex.get(rowIndex) || {};
-    const curCity = mRow.city || grp.city || "";
-    const curAddr = mRow.address || grp.address || "";
+  masterRows.forEach((mRow, idx) => {
+    const rowIndex = idx + 1;
+    const ko = mRow.ko_name || "";
+    const curCity = mRow.city || "";
+    const curAddr = mRow.address || "";
     const num = extractNum(curAddr);
+
+    const appliedScore = scoredByKey.get(`${ko}|${num}`) || "";
+    const foundCand = candByRowIndex.get(rowIndex);
+
+    if (appliedScore && !foundCand) {
+      return;
+    }
+
+    const key = foundCand ? foundCand.key : `${String(rowIndex).padStart(3, "0")}_${ko}`;
+    const grp = foundCand ? foundCand.grp : null;
 
     const siblings = (sameAddrMap.get(`${curCity.toLowerCase()}|${num}`) || []).filter(
       (s) => s.row_index !== rowIndex
     );
 
-    const enrichedCandidates = (grp.candidates || []).map((c: any) => {
-      const suggestedName = cleanRegisteredName(c.raw_header || "");
-      let alreadyUsedBy = "";
-      if (suggestedName.length >= 4) {
-        const up = suggestedName.toUpperCase();
-        const found = usedSnippets.find(
-          (u) => u.ko !== (mRow.ko_name || grp.ko_name) && u.raw.includes(up)
-        );
-        if (found) alreadyUsedBy = found.ko;
-      }
-      return { ...c, suggested_name: suggestedName, already_used_by: alreadyUsedBy };
-    });
+    const enrichedCandidates = (grp?.candidates || [])
+      .map((c: any) => {
+        const cleanRawHeader = String(c.raw_header || "")
+          .replace(/^.*?(?:(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*)?(?:Inspections List|Current Inspections)\s*/i, "")
+          .replace(/^.*?(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*/i, "")
+          .trim();
+        const suggestedName = cleanRegisteredName(cleanRawHeader);
+        let alreadyUsedBy = "";
+        if (suggestedName.length >= 4 && num) {
+          const up = suggestedName.toUpperCase();
+          const found = usedSnippets.find(
+            (u) => u.ko !== ko && u.num === num && u.raw.includes(up)
+          );
+          if (found) alreadyUsedBy = found.ko;
+        }
+        return { ...c, raw_header: cleanRawHeader, suggested_name: suggestedName, already_used_by: alreadyUsedBy };
+      })
+      .filter((c: any) => c.suggested_name.replace(/[^A-Za-z0-9]/g, "").length >= 2);
 
     const savedExact = (mRow.health_exact_name || "").trim();
     const savedReg = (mRow.regulator || "").trim().toUpperCase();
-    const isDone = Boolean(savedExact || savedReg === "GDA" || savedReg === "DELETE" || grp.reviewed);
+    const isDone = Boolean(
+      appliedScore || savedExact || savedReg === "GDA" || savedReg === "DELETE" || grp?.reviewed
+    );
     if (isDone) reviewedCount++;
 
-    const appliedScore = scoredByKey.get(`${mRow.ko_name || grp.ko_name}|${num}`) || "";
-    
     items.push({
       key,
       row_index: rowIndex,
-      orig_ko_name: grp.ko_name || "",
-      orig_en_name: grp.en_name || "",
-      orig_city: grp.city || "",
-      orig_county: grp.county || "",
-      orig_address: grp.address || "",
-      orig_specialty: grp.specialty || "",
-      orig_phone: grp.phone || "",
-      ko_name: mRow.ko_name || grp.ko_name || "",
-      en_name: mRow.en_name || grp.en_name || "",
+      searched: Boolean(grp),
+      orig_ko_name: grp?.ko_name || ko,
+      orig_en_name: grp?.en_name || mRow.en_name || "",
+      orig_city: grp?.city || curCity,
+      orig_county: grp?.county || mRow.county || "",
+      orig_address: grp?.address || curAddr,
+      orig_specialty: grp?.specialty || mRow.specialty || "",
+      orig_phone: grp?.phone ?? mRow.phone ?? "",
+      ko_name: ko,
+      en_name: mRow.en_name || "",
       city: curCity,
-      county: mRow.county || grp.county || "",
+      county: mRow.county || "",
       address: curAddr,
-      specialty: mRow.specialty || grp.specialty || "",
-      phone: mRow.phone ?? grp.phone ?? "",
+      specialty: mRow.specialty || "",
+      phone: mRow.phone || "",
       siblings,
       candidates: enrichedCandidates,
       saved_exact_name: savedExact,
@@ -205,7 +240,7 @@ export async function GET() {
       applied_score: appliedScore,
       reviewed: isDone,
     });
-  }
+  });
 
   return NextResponse.json({
     items,
@@ -221,14 +256,77 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
 
+    // 폐업/제외(DELETE) 지정된 행을 마스터 CSV에서 영구 삭제하고 JSON 즉시 동기화
+    if (body.mode === "purge_deleted") {
+      const { headers, rows } = readMasterCsv();
+      const toDelete = rows.filter((r) => (r.regulator || "").trim().toUpperCase() === "DELETE");
+
+      if (toDelete.length === 0) {
+        return NextResponse.json({ error: "영구 삭제할 폐업/제외(DELETE) 항목이 없습니다." }, { status: 400 });
+      }
+
+      fs.copyFileSync(MASTER_CSV, BAK_CSV);
+
+      const keptRows = rows.filter((r) => (r.regulator || "").trim().toUpperCase() !== "DELETE");
+      const outLines = [headers.map(escapeCsvCell).join(",")];
+      keptRows.forEach((r) => {
+        outLines.push(headers.map((h) => escapeCsvCell(r[h] || "")).join(","));
+      });
+
+      fs.writeFileSync(TMP_CSV, "\uFEFF" + outLines.join("\n") + "\n", "utf-8");
+      fs.renameSync(TMP_CSV, MASTER_CSV);
+
+      // 삭제 후 밀린 row_index를 새 마스터 CSV 기준으로 자동 재정렬 (기존 검색 후보 100% 보존)
+      if (fs.existsSync(CAND_JSON)) {
+        const oldCands: Record<string, any> = JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"));
+        const newIndexByKey = new Map<string, number>();
+        keptRows.forEach((r, idx) => {
+          newIndexByKey.set(`${(r.ko_name || "").trim()}|${(r.address || "").trim()}`, idx + 1);
+        });
+
+        const updatedCands: Record<string, any> = {};
+        for (const grp of Object.values(oldCands)) {
+          if (!grp) continue;
+          const lookupKey = `${String(grp.ko_name || "").trim()}|${String(grp.address || "").trim()}`;
+          const newIdx = newIndexByKey.get(lookupKey);
+          if (newIdx) {
+            const newKey = `${String(newIdx).padStart(3, "0")}_${grp.ko_name}`;
+            updatedCands[newKey] = { ...grp, row_index: newIdx };
+          }
+        }
+        fs.writeFileSync(CAND_JSON, JSON.stringify(updatedCands, null, 2), "utf-8");
+      }
+
+      execFileSync("python", [path.join(ROOT_DIR, "sync_all_restaurants.py"), "--sync-only"], {
+        cwd: ROOT_DIR,
+        timeout: 30000,
+      });
+
+      return NextResponse.json({
+        ok: true,
+        deleted: toDelete.length,
+        message: `폐업/제외(DELETE) ${toDelete.length}곳을 마스터 CSV 및 실서비스 JSON에서 영구 정리했습니다. (백업: master_restaurants.csv.bak)`,
+      });
+    }
+
     // 단일 업소 새 주소 기준 후보 재검색 액션
     if (body.mode === "research") {
       const rowIndex = Number(body.row_index);
       const scriptPath = path.join(ROOT_DIR, "refresh_single_candidate.py");
-      execFileSync("python", [scriptPath, String(rowIndex)], {
-        cwd: ROOT_DIR,
-        timeout: 60000,
-      });
+      try {
+        execFileSync("python", [scriptPath, String(rowIndex)], {
+          cwd: ROOT_DIR,
+          timeout: 60000,
+        });
+      } catch (err: any) {
+        if (err?.status === 43) {
+          return NextResponse.json(
+            { error: "🛑 보건국 서버에서 일시적인 접근 제한(403 Forbidden)이 감지되었습니다. 1~2분 후 다시 시도해 주세요." },
+            { status: 429 }
+          );
+        }
+        throw err;
+      }
       return NextResponse.json({
         ok: true,
         message: `#${rowIndex} 업소의 새 주소 기준으로 보건국 후보를 재검색했습니다.`,

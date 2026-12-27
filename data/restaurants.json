@@ -204,47 +204,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-006",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Lawrenceville",
-    "city_ko": "로렌스빌",
-    "county": "Gwinnett",
-    "en_name": "Hibachi",
-    "ko_name": "히바치 그릴 & 뷔페",
-    "search_keyword": "Hibachi Grill",
-    "health_exact_name": "",
-    "phone": "678-985-3888",
-    "address": "419 Pike Blvd. Lawrenceville GA 30046",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "뷔페 · 그릴 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "뷔페 · 그릴 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "로렌스빌(Gwinnett) 소재 한인 업소 · 뷔페 · 그릴",
-      "detailed_report": "• 업소명: 히바치 그릴 & 뷔페\n• 업종: 뷔페 · 그릴\n• 전화번호: 678-985-3888\n• 등록 주소: 419 Pike Blvd. Lawrenceville GA 30046",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Lawrenceville (Gwinnett County) · 뷔페 · 그릴",
-      "detailed_report": "• Name: Hibachi\n• Category: 뷔페 · 그릴\n• Address: 419 Pike Blvd. Lawrenceville GA 30046",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-suwanee-007",
+    "id": "dph-rest-suwanee-006",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -285,7 +245,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-008",
+    "id": "dph-rest-duluth-007",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -326,15 +286,15 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-009",
+    "id": "dph-rest-suwanee-008",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Poetry",
+    "en_name": "Poetree Cafe",
     "ko_name": "포에트리 분식",
-    "search_keyword": "Poetry",
+    "search_keyword": "Poetree Cafe",
     "health_exact_name": "",
     "phone": "678-765-0095",
     "address": "45 Old Peachtree Rd. NW Suwanee GA 30024",
@@ -361,52 +321,12 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Poetry\n• Category: 분식 · 떡볶이\n• Address: 45 Old Peachtree Rd. NW Suwanee GA 30024",
+      "detailed_report": "• Name: Poetree Cafe\n• Category: 분식 · 떡볶이\n• Address: 45 Old Peachtree Rd. NW Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "dph-rest-doraville-010",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "Don Quixote",
-    "ko_name": "돈키호테(도라빌)",
-    "search_keyword": "Don Quixote",
-    "health_exact_name": "",
-    "phone": "770-457-1113",
-    "address": "5805 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "분식 · 떡볶이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 돈키호테(도라빌)\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-457-1113\n• 등록 주소: 5805 Buford Hwy. Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Don Quixote\n• Category: 분식 · 떡볶이\n• Address: 5805 Buford Hwy. Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-johnscreek-011",
+    "id": "dph-rest-johnscreek-009",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -415,38 +335,39 @@
     "en_name": "Jaws",
     "ko_name": "죠스 떡볶이",
     "search_keyword": "Jaws Topokki",
-    "health_exact_name": "",
+    "health_exact_name": "JAWS",
     "phone": "(470) 889-2015",
     "address": "10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-08",
     "dining_metrics": {
-      "history": "분식 · 떡볶이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "Fulton 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Verified by Fulton Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 죠스 떡볶이\n• 업종: 분식 · 떡볶이\n• 전화번호: (470) 889-2015\n• 등록 주소: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-12-08\n• 업종: 분식\n• 전화번호: (470) 889-2015\n• 등록 주소: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Jaws\n• Category: 분식 · 떡볶이\n• Address: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-12-08\n• Category: 분식\n• Address: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "JAWS 10820 ABBOTTS BRIDGE RD STE 130 DULUTH, GA 30097 | 100 Last Inspection Date: 12-08-2026 For More Information Call: (770) 520-7500 ext. KOKIRI CAFE INC.@ SUPER H MART 10820 ABBOTTS BRIDGE STE F JOHNS CREEK, GA 3"
   },
   {
-    "id": "dph-rest-johnscreek-012",
+    "id": "dph-rest-johnscreek-010",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -487,7 +408,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-013",
+    "id": "dph-rest-suwanee-011",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -527,7 +448,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-014",
+    "id": "dph-rest-duluth-012",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -568,7 +489,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-015",
+    "id": "dph-rest-duluth-013",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -609,7 +530,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-016",
+    "id": "dph-rest-duluth-014",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -650,18 +571,18 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-017",
+    "id": "dph-rest-suwanee-015",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Mandu",
+    "en_name": "Mandoo",
     "ko_name": "만두아저씨(스와니 H-Mart 내)",
-    "search_keyword": "Mandu",
+    "search_keyword": "Mandoo",
     "health_exact_name": "",
     "phone": "678-907-2345",
-    "address": "2700 Lawrenceville Suwanee Rd. N.E. Suwanee GA 30024",
+    "address": "2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
@@ -680,17 +601,17 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 만두아저씨(스와니 H-Mart 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville Suwanee Rd. N.E. Suwanee GA 30024",
+      "detailed_report": "• 업소명: 만두아저씨(스와니 H-Mart 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Mandu\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville Suwanee Rd. N.E. Suwanee GA 30024",
+      "detailed_report": "• Name: Mandoo\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
-    "id": "dph-rest-suwanee-018",
+    "id": "dph-rest-suwanee-016",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -731,47 +652,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-019",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Paragon",
-    "ko_name": "파라곤 골프 연습장 푸드코트",
-    "search_keyword": "Paragon",
-    "health_exact_name": "",
-    "phone": "678-629-3365",
-    "address": "4470 Satellite Blvd Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 파라곤 골프 연습장 푸드코트\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-629-3365\n• 등록 주소: 4470 Satellite Blvd Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Paragon\n• Category: 분식 · 떡볶이\n• Address: 4470 Satellite Blvd Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-duluth-020",
+    "id": "dph-rest-duluth-017",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -812,7 +693,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-021",
+    "id": "dph-rest-duluth-018",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -853,7 +734,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-022",
+    "id": "dph-rest-suwanee-019",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -893,7 +774,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-023",
+    "id": "dph-rest-duluth-020",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -933,7 +814,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-024",
+    "id": "dph-rest-duluth-021",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -974,7 +855,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-norcross-025",
+    "id": "dph-rest-norcross-022",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -1014,7 +895,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-026",
+    "id": "dph-rest-suwanee-023",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1054,7 +935,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-027",
+    "id": "dph-rest-columbus-024",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -1094,7 +975,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-028",
+    "id": "dph-rest-columbus-025",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -1134,7 +1015,7 @@
     }
   },
   {
-    "id": "dph-rest-savannah-029",
+    "id": "dph-rest-savannah-026",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Savannah",
@@ -1174,7 +1055,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-030",
+    "id": "dph-rest-suwanee-027",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1215,7 +1096,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-savannah-031",
+    "id": "dph-rest-savannah-028",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Savannah",
@@ -1255,7 +1136,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-032",
+    "id": "dph-rest-duluth-029",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -1295,7 +1176,7 @@
     }
   },
   {
-    "id": "dph-rest-augusta-033",
+    "id": "dph-rest-augusta-030",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Augusta",
@@ -1335,7 +1216,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-034",
+    "id": "dph-rest-duluth-031",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -1376,7 +1257,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-035",
+    "id": "dph-rest-suwanee-032",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1416,7 +1297,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-036",
+    "id": "dph-rest-columbus-033",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -1456,7 +1337,7 @@
     }
   },
   {
-    "id": "dph-rest-savannah-037",
+    "id": "dph-rest-savannah-034",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Savannah",
@@ -1496,7 +1377,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-038",
+    "id": "dph-rest-doraville-035",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -1536,7 +1417,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-039",
+    "id": "dph-rest-columbus-036",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -1576,7 +1457,7 @@
     }
   },
   {
-    "id": "dph-rest-savannah-040",
+    "id": "dph-rest-savannah-037",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Savannah",
@@ -1616,7 +1497,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-041",
+    "id": "dph-rest-duluth-038",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -1656,7 +1537,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-042",
+    "id": "dph-rest-suwanee-039",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1696,7 +1577,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-043",
+    "id": "dph-rest-suwanee-040",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1737,7 +1618,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-044",
+    "id": "dph-rest-suwanee-041",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1778,7 +1659,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-045",
+    "id": "dph-rest-duluth-042",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -1818,7 +1699,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-046",
+    "id": "dph-rest-duluth-043",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -1858,7 +1739,7 @@
     }
   },
   {
-    "id": "dph-rest-mulberry-047",
+    "id": "dph-rest-mulberry-044",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Mulberry",
@@ -1898,7 +1779,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-048",
+    "id": "dph-rest-norcross-045",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -1938,7 +1819,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-049",
+    "id": "dph-rest-suwanee-046",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -1978,7 +1859,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-050",
+    "id": "dph-rest-duluth-047",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2018,7 +1899,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-051",
+    "id": "dph-rest-buford-048",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -2059,7 +1940,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-052",
+    "id": "dph-rest-duluth-049",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2099,7 +1980,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-053",
+    "id": "dph-rest-doraville-050",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -2139,7 +2020,7 @@
     }
   },
   {
-    "id": "dph-rest-gainesville-054",
+    "id": "dph-rest-gainesville-051",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Gainesville",
@@ -2179,7 +2060,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-055",
+    "id": "dph-rest-suwanee-052",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -2220,7 +2101,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-056",
+    "id": "dph-rest-buford-053",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -2261,7 +2142,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-057",
+    "id": "dph-rest-duluth-054",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2302,7 +2183,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-058",
+    "id": "dph-rest-johnscreek-055",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -2343,7 +2224,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-059",
+    "id": "dph-rest-johnscreek-056",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -2383,7 +2264,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-060",
+    "id": "dph-rest-doraville-057",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -2423,7 +2304,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-061",
+    "id": "dph-rest-duluth-058",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2464,7 +2345,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-062",
+    "id": "dph-rest-duluth-059",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2505,7 +2386,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-063",
+    "id": "dph-rest-duluth-060",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2545,7 +2426,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-064",
+    "id": "dph-rest-johnscreek-061",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -2586,7 +2467,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-065",
+    "id": "dph-rest-duluth-062",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2627,7 +2508,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-066",
+    "id": "dph-rest-duluth-063",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2667,7 +2548,7 @@
     }
   },
   {
-    "id": "dph-rest-riverdale-067",
+    "id": "dph-rest-riverdale-064",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",
@@ -2707,7 +2588,7 @@
     }
   },
   {
-    "id": "dph-rest-dunwoody-068",
+    "id": "dph-rest-dunwoody-065",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Dunwoody",
@@ -2747,7 +2628,7 @@
     }
   },
   {
-    "id": "dph-rest-gainesville-069",
+    "id": "dph-rest-gainesville-066",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Gainesville",
@@ -2787,7 +2668,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-070",
+    "id": "dph-rest-duluth-067",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2828,7 +2709,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-fayetteville-071",
+    "id": "dph-rest-fayetteville-068",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Fayetteville",
@@ -2869,7 +2750,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-martinez-072",
+    "id": "dph-rest-martinez-069",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Martinez",
@@ -2909,7 +2790,7 @@
     }
   },
   {
-    "id": "dph-rest-eastpoint-073",
+    "id": "dph-rest-eastpoint-070",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "East Point",
@@ -2949,7 +2830,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-074",
+    "id": "dph-rest-duluth-071",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -2989,7 +2870,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-075",
+    "id": "dph-rest-alpharetta-072",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -3029,7 +2910,7 @@
     }
   },
   {
-    "id": "dph-rest-macon-076",
+    "id": "dph-rest-macon-073",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Macon",
@@ -3069,7 +2950,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-077",
+    "id": "dph-rest-norcross-074",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -3109,7 +2990,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-078",
+    "id": "dph-rest-johnscreek-075",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -3149,7 +3030,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-079",
+    "id": "dph-rest-columbus-076",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -3189,7 +3070,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-080",
+    "id": "dph-rest-johnscreek-077",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -3230,7 +3111,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-081",
+    "id": "dph-rest-duluth-078",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -3271,7 +3152,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-cumming-082",
+    "id": "dph-rest-cumming-079",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Cumming",
@@ -3312,7 +3193,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-norcross-083",
+    "id": "dph-rest-norcross-080",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -3352,7 +3233,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-084",
+    "id": "dph-rest-atlanta-081",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -3392,7 +3273,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-085",
+    "id": "dph-rest-johnscreek-082",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -3433,7 +3314,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-086",
+    "id": "dph-rest-suwanee-083",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -3474,7 +3355,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-087",
+    "id": "dph-rest-buford-084",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -3514,7 +3395,7 @@
     }
   },
   {
-    "id": "dph-rest-woodstock-088",
+    "id": "dph-rest-woodstock-085",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Woodstock",
@@ -3555,7 +3436,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-norcross-089",
+    "id": "dph-rest-norcross-086",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -3595,7 +3476,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-090",
+    "id": "dph-rest-johnscreek-087",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -3636,7 +3517,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-091",
+    "id": "dph-rest-buford-088",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -3677,7 +3558,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-atlanta-092",
+    "id": "dph-rest-atlanta-089",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -3717,7 +3598,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-093",
+    "id": "dph-rest-atlanta-090",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -3758,7 +3639,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-morrow-094",
+    "id": "dph-rest-morrow-091",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Morrow",
@@ -3798,7 +3679,7 @@
     }
   },
   {
-    "id": "dph-rest-dalton-095",
+    "id": "dph-rest-dalton-092",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Dalton",
@@ -3838,7 +3719,7 @@
     }
   },
   {
-    "id": "dph-rest-marietta-096",
+    "id": "dph-rest-marietta-093",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -3878,7 +3759,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-097",
+    "id": "dph-rest-norcross-094",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -3918,7 +3799,7 @@
     }
   },
   {
-    "id": "dph-rest-dawsonville-098",
+    "id": "dph-rest-dawsonville-095",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Dawsonville",
@@ -3958,7 +3839,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-099",
+    "id": "dph-rest-duluth-096",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -3999,7 +3880,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-100",
+    "id": "dph-rest-buford-097",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -4040,7 +3921,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-atlanta-101",
+    "id": "dph-rest-atlanta-098",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -4080,7 +3961,7 @@
     }
   },
   {
-    "id": "dph-rest-lithonia-102",
+    "id": "dph-rest-lithonia-099",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lithonia",
@@ -4120,7 +4001,7 @@
     }
   },
   {
-    "id": "dph-rest-douglasville-103",
+    "id": "dph-rest-douglasville-100",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Douglasville",
@@ -4160,7 +4041,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-104",
+    "id": "dph-rest-johnscreek-101",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -4200,7 +4081,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-105",
+    "id": "dph-rest-alpharetta-102",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -4240,7 +4121,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-106",
+    "id": "dph-rest-lawrenceville-103",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -4281,7 +4162,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-107",
+    "id": "dph-rest-doraville-104",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -4321,7 +4202,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-108",
+    "id": "dph-rest-duluth-105",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4362,7 +4243,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-109",
+    "id": "dph-rest-duluth-106",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4403,7 +4284,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-110",
+    "id": "dph-rest-duluth-107",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4444,7 +4325,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-111",
+    "id": "dph-rest-duluth-108",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4485,7 +4366,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-112",
+    "id": "dph-rest-doraville-109",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -4526,7 +4407,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-113",
+    "id": "dph-rest-duluth-110",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4567,7 +4448,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-114",
+    "id": "dph-rest-suwanee-111",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -4607,7 +4488,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-115",
+    "id": "dph-rest-duluth-112",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4648,7 +4529,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-116",
+    "id": "dph-rest-johnscreek-113",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -4688,7 +4569,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-117",
+    "id": "dph-rest-duluth-114",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4728,7 +4609,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-118",
+    "id": "dph-rest-suwanee-115",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -4768,7 +4649,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-119",
+    "id": "dph-rest-doraville-116",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -4808,7 +4689,7 @@
     }
   },
   {
-    "id": "dph-rest-decatur-120",
+    "id": "dph-rest-decatur-117",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Decatur",
@@ -4848,7 +4729,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-121",
+    "id": "dph-rest-suwanee-118",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -4888,7 +4769,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-122",
+    "id": "dph-rest-duluth-119",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -4929,7 +4810,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-123",
+    "id": "dph-rest-doraville-120",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -4970,7 +4851,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-douglasville-124",
+    "id": "dph-rest-douglasville-121",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Douglasville",
@@ -5010,7 +4891,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-125",
+    "id": "dph-rest-duluth-122",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5051,7 +4932,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-126",
+    "id": "dph-rest-johnscreek-123",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -5091,7 +4972,7 @@
     }
   },
   {
-    "id": "dph-rest-smyrna-127",
+    "id": "dph-rest-smyrna-124",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Smyrna",
@@ -5131,7 +5012,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-128",
+    "id": "dph-rest-buford-125",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -5172,7 +5053,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-129",
+    "id": "dph-rest-duluth-126",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5212,7 +5093,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-130",
+    "id": "dph-rest-duluth-127",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5253,7 +5134,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-131",
+    "id": "dph-rest-doraville-128",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -5293,7 +5174,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-132",
+    "id": "dph-rest-suwanee-129",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -5334,7 +5215,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-peachtreecorners-133",
+    "id": "dph-rest-peachtreecorners-130",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -5375,7 +5256,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-134",
+    "id": "dph-rest-suwanee-131",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -5415,7 +5296,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-135",
+    "id": "dph-rest-buford-132",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -5456,7 +5337,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-136",
+    "id": "dph-rest-duluth-133",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5497,7 +5378,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-137",
+    "id": "dph-rest-johnscreek-134",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -5537,7 +5418,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-138",
+    "id": "dph-rest-johnscreek-135",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -5577,7 +5458,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-139",
+    "id": "dph-rest-suwanee-136",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -5618,7 +5499,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-140",
+    "id": "dph-rest-duluth-137",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5659,7 +5540,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-141",
+    "id": "dph-rest-duluth-138",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5699,7 +5580,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-142",
+    "id": "dph-rest-duluth-139",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5740,7 +5621,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-143",
+    "id": "dph-rest-duluth-140",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5780,7 +5661,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-144",
+    "id": "dph-rest-duluth-141",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5821,7 +5702,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-145",
+    "id": "dph-rest-duluth-142",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5862,7 +5743,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-146",
+    "id": "dph-rest-duluth-143",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -5903,7 +5784,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-147",
+    "id": "dph-rest-suwanee-144",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -5944,7 +5825,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-148",
+    "id": "dph-rest-suwanee-145",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -5984,7 +5865,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-149",
+    "id": "dph-rest-duluth-146",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6024,7 +5905,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-150",
+    "id": "dph-rest-doraville-147",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -6065,7 +5946,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-151",
+    "id": "dph-rest-suwanee-148",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6105,7 +5986,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-152",
+    "id": "dph-rest-duluth-149",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6146,7 +6027,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-153",
+    "id": "dph-rest-duluth-150",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6187,7 +6068,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-154",
+    "id": "dph-rest-duluth-151",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6228,7 +6109,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-155",
+    "id": "dph-rest-duluth-152",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6268,7 +6149,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-156",
+    "id": "dph-rest-atlanta-153",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -6309,7 +6190,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-157",
+    "id": "dph-rest-duluth-154",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6350,7 +6231,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-158",
+    "id": "dph-rest-duluth-155",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6391,7 +6272,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-159",
+    "id": "dph-rest-duluth-156",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6432,7 +6313,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-160",
+    "id": "dph-rest-duluth-157",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6473,7 +6354,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-161",
+    "id": "dph-rest-suwanee-158",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6514,7 +6395,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-162",
+    "id": "dph-rest-duluth-159",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6554,7 +6435,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-163",
+    "id": "dph-rest-duluth-160",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6595,7 +6476,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-164",
+    "id": "dph-rest-duluth-161",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6636,7 +6517,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-johnscreek-165",
+    "id": "dph-rest-johnscreek-162",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -6676,7 +6557,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-166",
+    "id": "dph-rest-suwanee-163",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6717,7 +6598,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-167",
+    "id": "dph-rest-suwanee-164",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6758,7 +6639,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-168",
+    "id": "dph-rest-suwanee-165",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6798,7 +6679,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-169",
+    "id": "dph-rest-duluth-166",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6838,7 +6719,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-170",
+    "id": "dph-rest-duluth-167",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6879,7 +6760,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-171",
+    "id": "dph-rest-duluth-168",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -6920,7 +6801,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-172",
+    "id": "dph-rest-suwanee-169",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -6960,7 +6841,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-173",
+    "id": "dph-rest-suwanee-170",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7000,7 +6881,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-174",
+    "id": "dph-rest-suwanee-171",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7041,7 +6922,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-175",
+    "id": "dph-rest-suwanee-172",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7081,7 +6962,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-176",
+    "id": "dph-rest-suwanee-173",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7121,7 +7002,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-177",
+    "id": "dph-rest-suwanee-174",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7161,7 +7042,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-178",
+    "id": "dph-rest-duluth-175",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7202,7 +7083,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-179",
+    "id": "dph-rest-suwanee-176",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7243,7 +7124,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-180",
+    "id": "dph-rest-duluth-177",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7284,7 +7165,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-181",
+    "id": "dph-rest-duluth-178",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7325,7 +7206,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-alpharetta-182",
+    "id": "dph-rest-alpharetta-179",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -7365,7 +7246,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-183",
+    "id": "dph-rest-duluth-180",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7406,7 +7287,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-184",
+    "id": "dph-rest-suwanee-181",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7447,7 +7328,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-185",
+    "id": "dph-rest-duluth-182",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7487,7 +7368,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-186",
+    "id": "dph-rest-suwanee-183",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7528,7 +7409,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-lagrange-187",
+    "id": "dph-rest-lagrange-184",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "LaGrange",
@@ -7568,7 +7449,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-188",
+    "id": "dph-rest-johnscreek-185",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -7608,7 +7489,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-189",
+    "id": "dph-rest-doraville-186",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -7648,7 +7529,7 @@
     }
   },
   {
-    "id": "dph-rest-lagrange-190",
+    "id": "dph-rest-lagrange-187",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "LaGrange",
@@ -7688,7 +7569,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-191",
+    "id": "dph-rest-duluth-188",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -7728,7 +7609,7 @@
     }
   },
   {
-    "id": "dph-rest-westpoint-192",
+    "id": "dph-rest-westpoint-189",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "West Point",
@@ -7768,7 +7649,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-193",
+    "id": "dph-rest-suwanee-190",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -7808,7 +7689,7 @@
     }
   },
   {
-    "id": "dph-rest-westpoint-194",
+    "id": "dph-rest-westpoint-191",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "West Point",
@@ -7848,7 +7729,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-195",
+    "id": "dph-rest-columbus-192",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -7888,7 +7769,7 @@
     }
   },
   {
-    "id": "dph-rest-augusta-196",
+    "id": "dph-rest-augusta-193",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Augusta",
@@ -7928,7 +7809,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-197",
+    "id": "dph-rest-doraville-194",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -7968,7 +7849,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-198",
+    "id": "dph-rest-suwanee-195",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -8008,7 +7889,7 @@
     }
   },
   {
-    "id": "dph-rest-hinesville-199",
+    "id": "dph-rest-hinesville-196",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Hinesville",
@@ -8048,7 +7929,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-200",
+    "id": "dph-rest-duluth-197",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8088,7 +7969,7 @@
     }
   },
   {
-    "id": "dph-rest-warnerrobins-201",
+    "id": "dph-rest-warnerrobins-198",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Warner Robins",
@@ -8129,7 +8010,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-columbus-202",
+    "id": "dph-rest-columbus-199",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -8169,7 +8050,7 @@
     }
   },
   {
-    "id": "dph-rest-martinez-203",
+    "id": "dph-rest-martinez-200",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Martinez",
@@ -8209,7 +8090,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-204",
+    "id": "dph-rest-duluth-201",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8250,7 +8131,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-columbus-205",
+    "id": "dph-rest-columbus-202",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -8290,7 +8171,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-206",
+    "id": "dph-rest-doraville-203",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -8330,7 +8211,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-207",
+    "id": "dph-rest-duluth-204",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8370,7 +8251,7 @@
     }
   },
   {
-    "id": "dph-rest-marietta-208",
+    "id": "dph-rest-marietta-205",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -8411,7 +8292,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-209",
+    "id": "dph-rest-duluth-206",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8452,7 +8333,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-210",
+    "id": "dph-rest-duluth-207",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8493,7 +8374,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-211",
+    "id": "dph-rest-doraville-208",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -8533,7 +8414,7 @@
     }
   },
   {
-    "id": "dph-rest-marietta-212",
+    "id": "dph-rest-marietta-209",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -8573,7 +8454,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-213",
+    "id": "dph-rest-suwanee-210",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -8614,7 +8495,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-214",
+    "id": "dph-rest-duluth-211",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8655,7 +8536,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-215",
+    "id": "dph-rest-duluth-212",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8696,7 +8577,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-216",
+    "id": "dph-rest-suwanee-213",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -8737,7 +8618,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-217",
+    "id": "dph-rest-duluth-214",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8777,7 +8658,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-218",
+    "id": "dph-rest-doraville-215",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -8817,7 +8698,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-219",
+    "id": "dph-rest-doraville-216",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -8857,7 +8738,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-220",
+    "id": "dph-rest-duluth-217",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8898,7 +8779,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-221",
+    "id": "dph-rest-duluth-218",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -8939,7 +8820,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-222",
+    "id": "dph-rest-suwanee-219",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -8980,7 +8861,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-unioncity-223",
+    "id": "dph-rest-unioncity-220",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Union City",
@@ -9020,7 +8901,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-224",
+    "id": "dph-rest-duluth-221",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9061,7 +8942,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-columbus-225",
+    "id": "dph-rest-columbus-222",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -9102,7 +8983,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-chamblee-226",
+    "id": "dph-rest-chamblee-223",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Chamblee",
@@ -9142,7 +9023,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-227",
+    "id": "dph-rest-duluth-224",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9183,7 +9064,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-228",
+    "id": "dph-rest-duluth-225",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9223,7 +9104,7 @@
     }
   },
   {
-    "id": "dph-rest-savannah-229",
+    "id": "dph-rest-savannah-226",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Savannah",
@@ -9263,7 +9144,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-230",
+    "id": "dph-rest-duluth-227",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9303,7 +9184,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-231",
+    "id": "dph-rest-duluth-228",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9343,7 +9224,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-232",
+    "id": "dph-rest-duluth-229",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9383,7 +9264,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-233",
+    "id": "dph-rest-duluth-230",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9423,7 +9304,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-234",
+    "id": "dph-rest-duluth-231",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9464,7 +9345,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-hinesville-235",
+    "id": "dph-rest-hinesville-232",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Hinesville",
@@ -9504,7 +9385,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-236",
+    "id": "dph-rest-duluth-233",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9544,7 +9425,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-237",
+    "id": "dph-rest-duluth-234",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9585,7 +9466,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-columbus-238",
+    "id": "dph-rest-columbus-235",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -9625,7 +9506,7 @@
     }
   },
   {
-    "id": "dph-rest-columbus-239",
+    "id": "dph-rest-columbus-236",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Columbus",
@@ -9665,7 +9546,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-240",
+    "id": "dph-rest-duluth-237",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9705,7 +9586,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-241",
+    "id": "dph-rest-duluth-238",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9745,7 +9626,7 @@
     }
   },
   {
-    "id": "dph-rest-marietta-242",
+    "id": "dph-rest-marietta-239",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Marietta",
@@ -9785,7 +9666,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-243",
+    "id": "dph-rest-duluth-240",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9825,7 +9706,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-244",
+    "id": "dph-rest-duluth-241",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9865,7 +9746,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-245",
+    "id": "dph-rest-doraville-242",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -9905,7 +9786,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-246",
+    "id": "dph-rest-duluth-243",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -9945,7 +9826,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-247",
+    "id": "dph-rest-suwanee-244",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -9986,7 +9867,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-248",
+    "id": "dph-rest-duluth-245",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10027,7 +9908,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-249",
+    "id": "dph-rest-suwanee-246",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10067,7 +9948,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-250",
+    "id": "dph-rest-duluth-247",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10108,7 +9989,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-251",
+    "id": "dph-rest-suwanee-248",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10148,7 +10029,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-252",
+    "id": "dph-rest-suwanee-249",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10189,7 +10070,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-253",
+    "id": "dph-rest-duluth-250",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10230,7 +10111,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-254",
+    "id": "dph-rest-duluth-251",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10270,7 +10151,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-255",
+    "id": "dph-rest-buford-252",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -10311,7 +10192,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-256",
+    "id": "dph-rest-duluth-253",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10351,7 +10232,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-257",
+    "id": "dph-rest-doraville-254",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -10391,7 +10272,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-258",
+    "id": "dph-rest-suwanee-255",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10431,7 +10312,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-259",
+    "id": "dph-rest-duluth-256",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10471,7 +10352,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-260",
+    "id": "dph-rest-suwanee-257",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10511,7 +10392,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-261",
+    "id": "dph-rest-duluth-258",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10552,7 +10433,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-262",
+    "id": "dph-rest-duluth-259",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10592,7 +10473,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-263",
+    "id": "dph-rest-doraville-260",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -10632,7 +10513,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-264",
+    "id": "dph-rest-duluth-261",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10672,7 +10553,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-265",
+    "id": "dph-rest-duluth-262",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10713,7 +10594,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-266",
+    "id": "dph-rest-duluth-263",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10753,7 +10634,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-267",
+    "id": "dph-rest-duluth-264",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10793,7 +10674,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-268",
+    "id": "dph-rest-suwanee-265",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -10834,7 +10715,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-doraville-269",
+    "id": "dph-rest-doraville-266",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -10874,7 +10755,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-270",
+    "id": "dph-rest-duluth-267",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10915,7 +10796,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-271",
+    "id": "dph-rest-duluth-268",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -10955,7 +10836,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-272",
+    "id": "dph-rest-doraville-269",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -10995,7 +10876,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-273",
+    "id": "dph-rest-doraville-270",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -11035,7 +10916,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-274",
+    "id": "dph-rest-doraville-271",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -11076,7 +10957,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-275",
+    "id": "dph-rest-duluth-272",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11116,7 +10997,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-276",
+    "id": "dph-rest-duluth-273",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11156,7 +11037,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-277",
+    "id": "dph-rest-duluth-274",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11196,7 +11077,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-278",
+    "id": "dph-rest-duluth-275",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11236,7 +11117,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-279",
+    "id": "dph-rest-suwanee-276",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -11276,7 +11157,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-280",
+    "id": "dph-rest-johnscreek-277",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -11316,7 +11197,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-281",
+    "id": "dph-rest-suwanee-278",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -11356,7 +11237,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-282",
+    "id": "dph-rest-duluth-279",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11397,7 +11278,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-283",
+    "id": "dph-rest-duluth-280",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11437,7 +11318,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-284",
+    "id": "dph-rest-duluth-281",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11477,7 +11358,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-285",
+    "id": "dph-rest-duluth-282",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11517,7 +11398,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-286",
+    "id": "dph-rest-johnscreek-283",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -11557,7 +11438,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-287",
+    "id": "dph-rest-duluth-284",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11597,7 +11478,7 @@
     }
   },
   {
-    "id": "dph-rest-chamblee-288",
+    "id": "dph-rest-chamblee-285",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Chamblee",
@@ -11637,7 +11518,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-289",
+    "id": "dph-rest-suwanee-286",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -11677,7 +11558,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-290",
+    "id": "dph-rest-duluth-287",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -11717,7 +11598,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-291",
+    "id": "dph-rest-doraville-288",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -11757,7 +11638,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-292",
+    "id": "dph-rest-johnscreek-289",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -11797,7 +11678,7 @@
     }
   },
   {
-    "id": "dph-rest-riverdale-293",
+    "id": "dph-rest-riverdale-290",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",
@@ -11837,7 +11718,7 @@
     }
   },
   {
-    "id": "dph-rest-peachtreecorners-294",
+    "id": "dph-rest-peachtreecorners-291",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -11878,7 +11759,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-295",
+    "id": "dph-rest-suwanee-292",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -11919,7 +11800,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-296",
+    "id": "dph-rest-buford-293",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -11960,7 +11841,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-297",
+    "id": "dph-rest-duluth-294",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12001,7 +11882,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-298",
+    "id": "dph-rest-duluth-295",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12042,7 +11923,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-299",
+    "id": "dph-rest-duluth-296",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12083,7 +11964,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-300",
+    "id": "dph-rest-duluth-297",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12124,7 +12005,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-301",
+    "id": "dph-rest-duluth-298",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12165,7 +12046,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-302",
+    "id": "dph-rest-duluth-299",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12206,7 +12087,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-303",
+    "id": "dph-rest-duluth-300",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12247,7 +12128,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-304",
+    "id": "dph-rest-duluth-301",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12288,7 +12169,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-305",
+    "id": "dph-rest-suwanee-302",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12329,7 +12210,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-306",
+    "id": "dph-rest-suwanee-303",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12370,7 +12251,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-307",
+    "id": "dph-rest-suwanee-304",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12411,7 +12292,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-308",
+    "id": "dph-rest-suwanee-305",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12452,7 +12333,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-309",
+    "id": "dph-rest-suwanee-306",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12493,7 +12374,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-310",
+    "id": "dph-rest-suwanee-307",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12534,7 +12415,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-311",
+    "id": "dph-rest-duluth-308",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12575,7 +12456,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-312",
+    "id": "dph-rest-duluth-309",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12616,7 +12497,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-buford-313",
+    "id": "dph-rest-buford-310",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -12657,7 +12538,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-314",
+    "id": "dph-rest-suwanee-311",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12698,7 +12579,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-315",
+    "id": "dph-rest-suwanee-312",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12739,7 +12620,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-duluth-316",
+    "id": "dph-rest-duluth-313",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -12780,7 +12661,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-suwanee-317",
+    "id": "dph-rest-suwanee-314",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12821,7 +12702,7 @@
     "health_exact_name": ""
   },
   {
-    "id": "dph-rest-atlanta-318",
+    "id": "dph-rest-atlanta-315",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -12861,7 +12742,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-319",
+    "id": "dph-rest-atlanta-316",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -12901,7 +12782,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-320",
+    "id": "dph-rest-atlanta-317",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -12941,7 +12822,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-321",
+    "id": "dph-rest-suwanee-318",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -12981,7 +12862,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-322",
+    "id": "dph-rest-duluth-319",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13021,7 +12902,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-323",
+    "id": "dph-rest-buford-320",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -13061,7 +12942,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-324",
+    "id": "dph-rest-buford-321",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -13101,7 +12982,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-325",
+    "id": "dph-rest-atlanta-322",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -13141,7 +13022,7 @@
     }
   },
   {
-    "id": "dph-rest-peachtreecorners-326",
+    "id": "dph-rest-peachtreecorners-323",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -13181,7 +13062,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-327",
+    "id": "dph-rest-atlanta-324",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -13221,7 +13102,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-328",
+    "id": "dph-rest-johnscreek-325",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -13261,7 +13142,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-329",
+    "id": "dph-rest-duluth-326",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13301,7 +13182,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-330",
+    "id": "dph-rest-suwanee-327",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13341,7 +13222,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-331",
+    "id": "dph-rest-suwanee-328",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13381,7 +13262,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-332",
+    "id": "dph-rest-suwanee-329",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13421,7 +13302,7 @@
     }
   },
   {
-    "id": "dph-rest-cumming-333",
+    "id": "dph-rest-cumming-330",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Cumming",
@@ -13461,7 +13342,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-334",
+    "id": "dph-rest-atlanta-331",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -13501,7 +13382,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-335",
+    "id": "dph-rest-atlanta-332",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -13541,7 +13422,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-336",
+    "id": "dph-rest-atlanta-333",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -13581,7 +13462,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-337",
+    "id": "dph-rest-duluth-334",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13621,7 +13502,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-338",
+    "id": "dph-rest-norcross-335",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -13661,7 +13542,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-339",
+    "id": "dph-rest-suwanee-336",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13701,7 +13582,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-340",
+    "id": "dph-rest-duluth-337",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13741,7 +13622,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-341",
+    "id": "dph-rest-duluth-338",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13781,7 +13662,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-342",
+    "id": "dph-rest-suwanee-339",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13821,7 +13702,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-343",
+    "id": "dph-rest-doraville-340",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -13861,7 +13742,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-344",
+    "id": "dph-rest-suwanee-341",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -13901,7 +13782,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-345",
+    "id": "dph-rest-duluth-342",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -13941,7 +13822,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-346",
+    "id": "dph-rest-alpharetta-343",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -13981,7 +13862,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-347",
+    "id": "dph-rest-suwanee-344",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14021,7 +13902,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-348",
+    "id": "dph-rest-duluth-345",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14061,7 +13942,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-349",
+    "id": "dph-rest-buford-346",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -14101,7 +13982,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-350",
+    "id": "dph-rest-alpharetta-347",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -14141,7 +14022,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-351",
+    "id": "dph-rest-norcross-348",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -14181,7 +14062,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-352",
+    "id": "dph-rest-atlanta-349",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -14221,7 +14102,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-353",
+    "id": "dph-rest-duluth-350",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14261,7 +14142,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-354",
+    "id": "dph-rest-suwanee-351",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14301,7 +14182,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-355",
+    "id": "dph-rest-suwanee-352",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14341,7 +14222,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-356",
+    "id": "dph-rest-suwanee-353",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14381,7 +14262,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-357",
+    "id": "dph-rest-johnscreek-354",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -14421,7 +14302,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-358",
+    "id": "dph-rest-duluth-355",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14461,7 +14342,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-359",
+    "id": "dph-rest-suwanee-356",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14501,7 +14382,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-360",
+    "id": "dph-rest-duluth-357",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14541,7 +14422,7 @@
     }
   },
   {
-    "id": "dph-rest-roswell-361",
+    "id": "dph-rest-roswell-358",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Roswell",
@@ -14581,7 +14462,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-362",
+    "id": "dph-rest-duluth-359",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14621,7 +14502,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-363",
+    "id": "dph-rest-norcross-360",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -14661,7 +14542,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-364",
+    "id": "dph-rest-duluth-361",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14701,7 +14582,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-365",
+    "id": "dph-rest-alpharetta-362",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -14741,7 +14622,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-366",
+    "id": "dph-rest-suwanee-363",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14781,7 +14662,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-367",
+    "id": "dph-rest-duluth-364",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -14821,7 +14702,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-368",
+    "id": "dph-rest-suwanee-365",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -14861,7 +14742,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-369",
+    "id": "dph-rest-buford-366",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -14901,7 +14782,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-370",
+    "id": "dph-rest-lawrenceville-367",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -14941,7 +14822,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-371",
+    "id": "dph-rest-lawrenceville-368",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -14981,7 +14862,7 @@
     }
   },
   {
-    "id": "dph-rest-peachtreecorners-372",
+    "id": "dph-rest-peachtreecorners-369",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -15021,7 +14902,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-373",
+    "id": "dph-rest-johnscreek-370",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -15061,7 +14942,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-374",
+    "id": "dph-rest-duluth-371",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15101,7 +14982,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-375",
+    "id": "dph-rest-alpharetta-372",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -15141,7 +15022,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-376",
+    "id": "dph-rest-alpharetta-373",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -15181,7 +15062,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-377",
+    "id": "dph-rest-johnscreek-374",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -15221,7 +15102,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-378",
+    "id": "dph-rest-suwanee-375",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15261,7 +15142,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-379",
+    "id": "dph-rest-lawrenceville-376",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -15301,7 +15182,7 @@
     }
   },
   {
-    "id": "dph-rest-dacula-380",
+    "id": "dph-rest-dacula-377",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Dacula",
@@ -15341,7 +15222,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-381",
+    "id": "dph-rest-buford-378",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -15381,7 +15262,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-382",
+    "id": "dph-rest-atlanta-379",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -15421,7 +15302,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-383",
+    "id": "dph-rest-duluth-380",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15461,7 +15342,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-384",
+    "id": "dph-rest-duluth-381",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15501,7 +15382,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-385",
+    "id": "dph-rest-duluth-382",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15541,7 +15422,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-386",
+    "id": "dph-rest-suwanee-383",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15581,7 +15462,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-387",
+    "id": "dph-rest-suwanee-384",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15621,7 +15502,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-388",
+    "id": "dph-rest-johnscreek-385",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -15661,7 +15542,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-389",
+    "id": "dph-rest-alpharetta-386",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -15701,7 +15582,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-390",
+    "id": "dph-rest-suwanee-387",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15741,7 +15622,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-391",
+    "id": "dph-rest-suwanee-388",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15781,7 +15662,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-392",
+    "id": "dph-rest-suwanee-389",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15821,7 +15702,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-393",
+    "id": "dph-rest-suwanee-390",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -15861,7 +15742,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-394",
+    "id": "dph-rest-duluth-391",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15901,7 +15782,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-395",
+    "id": "dph-rest-duluth-392",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15941,7 +15822,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-396",
+    "id": "dph-rest-duluth-393",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -15981,7 +15862,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-397",
+    "id": "dph-rest-duluth-394",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16021,7 +15902,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-398",
+    "id": "dph-rest-duluth-395",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16061,7 +15942,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-399",
+    "id": "dph-rest-doraville-396",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -16101,7 +15982,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-400",
+    "id": "dph-rest-doraville-397",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -16141,7 +16022,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-401",
+    "id": "dph-rest-duluth-398",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16181,7 +16062,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-402",
+    "id": "dph-rest-duluth-399",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16221,7 +16102,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-403",
+    "id": "dph-rest-duluth-400",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16261,7 +16142,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-404",
+    "id": "dph-rest-duluth-401",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16301,7 +16182,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-405",
+    "id": "dph-rest-duluth-402",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16341,7 +16222,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-406",
+    "id": "dph-rest-duluth-403",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16381,7 +16262,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-407",
+    "id": "dph-rest-duluth-404",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16421,7 +16302,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-408",
+    "id": "dph-rest-duluth-405",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16461,7 +16342,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-409",
+    "id": "dph-rest-duluth-406",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16501,7 +16382,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-410",
+    "id": "dph-rest-duluth-407",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16541,7 +16422,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-411",
+    "id": "dph-rest-duluth-408",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16581,7 +16462,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-412",
+    "id": "dph-rest-duluth-409",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16621,7 +16502,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-413",
+    "id": "dph-rest-duluth-410",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16661,7 +16542,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-414",
+    "id": "dph-rest-duluth-411",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16701,7 +16582,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-415",
+    "id": "dph-rest-duluth-412",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16741,7 +16622,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-416",
+    "id": "dph-rest-duluth-413",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16781,7 +16662,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-417",
+    "id": "dph-rest-duluth-414",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16821,7 +16702,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-418",
+    "id": "dph-rest-duluth-415",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16861,7 +16742,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-419",
+    "id": "dph-rest-duluth-416",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16901,7 +16782,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-420",
+    "id": "dph-rest-duluth-417",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16941,7 +16822,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-421",
+    "id": "dph-rest-duluth-418",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -16981,7 +16862,7 @@
     }
   },
   {
-    "id": "dph-rest-berkeleylake-422",
+    "id": "dph-rest-berkeleylake-419",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Berkeley Lake",
@@ -17021,7 +16902,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-423",
+    "id": "dph-rest-duluth-420",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -17061,7 +16942,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-424",
+    "id": "dph-rest-duluth-421",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -17101,7 +16982,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-425",
+    "id": "dph-rest-duluth-422",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -17141,7 +17022,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-426",
+    "id": "dph-rest-duluth-423",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -17181,7 +17062,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-427",
+    "id": "dph-rest-suwanee-424",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17221,7 +17102,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-428",
+    "id": "dph-rest-suwanee-425",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17261,7 +17142,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-429",
+    "id": "dph-rest-suwanee-426",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17301,7 +17182,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-430",
+    "id": "dph-rest-suwanee-427",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17341,7 +17222,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-431",
+    "id": "dph-rest-suwanee-428",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17381,7 +17262,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-432",
+    "id": "dph-rest-suwanee-429",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17421,7 +17302,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-433",
+    "id": "dph-rest-suwanee-430",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17461,7 +17342,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-434",
+    "id": "dph-rest-suwanee-431",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17501,7 +17382,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-435",
+    "id": "dph-rest-suwanee-432",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -17541,7 +17422,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-436",
+    "id": "dph-rest-johnscreek-433",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -17581,7 +17462,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-437",
+    "id": "dph-rest-johnscreek-434",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -17621,7 +17502,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-438",
+    "id": "dph-rest-johnscreek-435",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -17661,7 +17542,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-439",
+    "id": "dph-rest-johnscreek-436",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -17701,7 +17582,7 @@
     }
   },
   {
-    "id": "dph-rest-alpharetta-440",
+    "id": "dph-rest-alpharetta-437",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Alpharetta",
@@ -17741,7 +17622,7 @@
     }
   },
   {
-    "id": "dph-rest-roswell-441",
+    "id": "dph-rest-roswell-438",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Roswell",
@@ -17781,7 +17662,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-442",
+    "id": "dph-rest-atlanta-439",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -17821,7 +17702,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-443",
+    "id": "dph-rest-atlanta-440",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -17861,7 +17742,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-444",
+    "id": "dph-rest-atlanta-441",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -17901,7 +17782,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-445",
+    "id": "dph-rest-atlanta-442",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -17941,7 +17822,7 @@
     }
   },
   {
-    "id": "dph-rest-lawrenceville-446",
+    "id": "dph-rest-lawrenceville-443",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Lawrenceville",
@@ -17981,7 +17862,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-447",
+    "id": "dph-rest-buford-444",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -18021,7 +17902,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-448",
+    "id": "dph-rest-buford-445",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -18061,7 +17942,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-449",
+    "id": "dph-rest-buford-446",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -18101,7 +17982,7 @@
     }
   },
   {
-    "id": "dph-rest-peachtreecorners-450",
+    "id": "dph-rest-peachtreecorners-447",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -18141,7 +18022,7 @@
     }
   },
   {
-    "id": "dph-rest-norcross-451",
+    "id": "dph-rest-norcross-448",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Norcross",
@@ -18181,7 +18062,7 @@
     }
   },
   {
-    "id": "dph-rest-cumming-452",
+    "id": "dph-rest-cumming-449",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Cumming",
@@ -18221,7 +18102,7 @@
     }
   },
   {
-    "id": "dph-rest-cumming-453",
+    "id": "dph-rest-cumming-450",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Cumming",
@@ -18261,7 +18142,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-454",
+    "id": "dph-rest-duluth-451",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18301,7 +18182,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-455",
+    "id": "dph-rest-duluth-452",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18341,7 +18222,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-456",
+    "id": "dph-rest-duluth-453",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18381,7 +18262,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-457",
+    "id": "dph-rest-duluth-454",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18421,7 +18302,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-458",
+    "id": "dph-rest-duluth-455",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18461,7 +18342,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-459",
+    "id": "dph-rest-duluth-456",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18501,7 +18382,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-460",
+    "id": "dph-rest-duluth-457",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18541,7 +18422,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-461",
+    "id": "dph-rest-duluth-458",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18581,7 +18462,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-462",
+    "id": "dph-rest-duluth-459",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18621,7 +18502,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-463",
+    "id": "dph-rest-duluth-460",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18661,7 +18542,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-464",
+    "id": "dph-rest-duluth-461",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18701,7 +18582,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-465",
+    "id": "dph-rest-duluth-462",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -18741,7 +18622,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-466",
+    "id": "dph-rest-johnscreek-463",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -18781,7 +18662,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-467",
+    "id": "dph-rest-suwanee-464",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -18821,7 +18702,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-468",
+    "id": "dph-rest-suwanee-465",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -18861,7 +18742,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-469",
+    "id": "dph-rest-suwanee-466",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -18901,7 +18782,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-470",
+    "id": "dph-rest-suwanee-467",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -18941,7 +18822,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-471",
+    "id": "dph-rest-suwanee-468",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -18981,7 +18862,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-472",
+    "id": "dph-rest-suwanee-469",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19021,7 +18902,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-473",
+    "id": "dph-rest-suwanee-470",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19061,7 +18942,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-474",
+    "id": "dph-rest-suwanee-471",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19101,7 +18982,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-475",
+    "id": "dph-rest-suwanee-472",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19141,7 +19022,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-476",
+    "id": "dph-rest-suwanee-473",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19181,7 +19062,7 @@
     }
   },
   {
-    "id": "dph-rest-peachtreecorners-477",
+    "id": "dph-rest-peachtreecorners-474",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Peachtree Corners",
@@ -19221,7 +19102,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-478",
+    "id": "dph-rest-atlanta-475",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -19261,7 +19142,7 @@
     }
   },
   {
-    "id": "dph-rest-johnscreek-479",
+    "id": "dph-rest-johnscreek-476",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Johns Creek",
@@ -19301,7 +19182,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-480",
+    "id": "dph-rest-duluth-477",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -19341,7 +19222,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-481",
+    "id": "dph-rest-atlanta-478",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -19381,7 +19262,7 @@
     }
   },
   {
-    "id": "dph-rest-buford-482",
+    "id": "dph-rest-buford-479",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Buford",
@@ -19421,7 +19302,7 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-483",
+    "id": "dph-rest-suwanee-480",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Suwanee",
@@ -19461,7 +19342,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-484",
+    "id": "dph-rest-duluth-481",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
@@ -19501,7 +19382,7 @@
     }
   },
   {
-    "id": "dph-rest-doraville-485",
+    "id": "dph-rest-doraville-482",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Doraville",
@@ -19541,7 +19422,7 @@
     }
   },
   {
-    "id": "dph-rest-atlanta-486",
+    "id": "dph-rest-atlanta-483",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Atlanta",
@@ -19581,7 +19462,7 @@
     }
   },
   {
-    "id": "dph-rest-cumming-487",
+    "id": "dph-rest-cumming-484",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Cumming",
@@ -19621,7 +19502,7 @@
     }
   },
   {
-    "id": "dph-rest-duluth-488",
+    "id": "dph-rest-duluth-485",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Duluth",
