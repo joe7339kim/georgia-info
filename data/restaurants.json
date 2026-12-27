@@ -112,15 +112,15 @@
     },
     "ai_summary": {
       "one_line": "스머나(Cobb) 소재 한인 업소 · 뷔페 · 그릴",
-      "detailed_report": "• 최신 검사 점수: 92 / A\n• 검사 일자: 2026-08-20\n• 업종: 뷔페\n• 전화번호: 470-308-3333\n• 등록 주소: 2400 Cobb Pkwy SE, Smyrna, GA 30080",
+      "detailed_report": "• 최신 검사 점수: 92 / A\n• 검사 일자: 2026-08-20\n• 업종: 정기점검\n• 전화번호: 470-308-3333\n• 등록 주소: 2400 Cobb Pkwy SE, Smyrna, GA 30080",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Smyrna (Cobb County) · 뷔페 · 그릴",
-      "detailed_report": "• Latest Score: 92 / A\n• Inspection Date: 2026-08-20\n• Category: 뷔페\n• Address: 2400 Cobb Pkwy SE, Smyrna, GA 30080",
+      "detailed_report": "• Latest Score: 92 / A\n• Inspection Date: 2026-08-20\n• Category: 정기점검\n• Address: 2400 Cobb Pkwy SE, Smyrna, GA 30080",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "GA 30080-3012 Phone Number: (470) 308-3333 Permit Type: Food Service Permit Number: FSP-033-002912 | 92 Last Inspection Date: 08-20-2026 For More Information Call: (770) 435-7815 ADDISON ON COBBLESTONE 2400 COBBLESTONE BLVD FAYETTEVILLE, GA 30215 Phone Number:"
+    "raw_details": "97\nLast Inspection Date: 12-11-2026\nFor More Information Call: (478) 749-0121\nCHOW KING GRILL & BUFFET\n2400 COBB PKWY SE SMYRNA, GA 30080-3012\nPhone Number: (470) 308-3333\nPermit Type: Food Service\nPermit Number: FSP-033-002912\n |  92\nLast Inspection Date: 08-20-2026\nFor More Information Call: (770) 435-7815\nOLD TYME GRILL & BUFFET\n8465 TARA BLVD JONESBORO, GA 30236\nPhone Number"
   },
   {
     "id": "dph-rest-roswell-004",
@@ -160,7 +160,7 @@
       "detailed_report": "• Latest Score: 87 / B\n• Inspection Date: 2026-07-06\n• Category: 정기점검\n• Address: 925 Holcomb Bridge Rd. Roswell GA 30076",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "WEBSTER\nWHEELER\nWHITE\nWHITFIELD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nTOKYO BAY\n925 HOLCOMB BRIDGE RD ROSWELL, GA 30076\nPhone Number:\nPermit Type: Food Service\nPermit Number: FSP-060-008548 | Last Inspection Score:87\nLast Inspection Date: 07-06-2026\nFor More Information Call: (770) 520-7500 ext.\nPOWERED BY TYLER TECHNOLOGIES, INC.",
+    "raw_details": "WEBSTER\nWHEELER\nWHITE\nWHITFIELD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nTOKYO BAY\n925 HOLCOMB BRIDGE RD ROSWELL, GA 30076\nPhone Number:\nPermit Type: Food Service\nPermit Number: FSP-060-008548\n |  87\nLast Inspection Date: 07-06-2026\nFor More Information Call: (770) 520-7500 ext.\nPOWERED BY TYLER TECHNOLOGIES, INC.",
     "health_exact_name": ""
   },
   {
@@ -356,15 +356,15 @@
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-12-08\n• 업종: 분식\n• 전화번호: (470) 889-2015\n• 등록 주소: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-12-08\n• 업종: 정기점검\n• 전화번호: (470) 889-2015\n• 등록 주소: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 분식 · 떡볶이",
-      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-12-08\n• Category: 분식\n• Address: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-12-08\n• Category: 정기점검\n• Address: 10820 Abbotts Bridge Rd #130, Johns Creek, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "JAWS 10820 ABBOTTS BRIDGE RD STE 130 DULUTH, GA 30097 | 100 Last Inspection Date: 12-08-2026 For More Information Call: (770) 520-7500 ext. KOKIRI CAFE INC.@ SUPER H MART 10820 ABBOTTS BRIDGE STE F JOHNS CREEK, GA 3"
+    "raw_details": "TE\nWHITFIELD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nJAWS\n10820 ABBOTTS BRIDGE RD STE 130 DULUTH, GA 30097\nPhone Number: (678) 819-7111\nPermit Type: Food Service\nPermit Number: FSP-060-011006\n |  100\nLast Inspection Date: 12-08-2026\nFor More Information Call: (770) 520-7500 ext.\nPOWERED BY TYLER TECHNOLOGIES, INC."
   },
   {
     "id": "dph-rest-johnscreek-010",
