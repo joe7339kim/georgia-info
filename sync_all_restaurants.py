@@ -11,6 +11,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 MASTER_CSV = os.path.join(BASE_DIR, "raw_data", "master_restaurants.csv")
 DATA_DIR = os.path.join(BASE_DIR, "data")
 OUT_REST_JSON = os.path.join(DATA_DIR, "restaurants.json")
+OUT_HISTORY_JSON = os.path.join(DATA_DIR, "inspection_history.json")
+MAX_HISTORY_PER_ITEM = 10
 
 CITY_KO_MAP = {
     "Duluth": "둘루스", "Suwanee": "스와니", "Johns Creek": "존스크릭",
@@ -92,7 +94,47 @@ def is_verified_match(block_text, city, street_num, search_kw, exact_name=""):
     compact_match = len(kw_compact) >= 4 and (kw_compact in b_compact)
     return word_match or compact_match
 
-def apply_score_update(item, score, grade, insp_date, raw_text):
+def load_inspection_history():
+    if not os.path.exists(OUT_HISTORY_JSON):
+        return {}
+    try:
+        with open(OUT_HISTORY_JSON, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+def save_inspection_history(history):
+    with open(OUT_HISTORY_JSON, "w", encoding="utf-8") as f:
+        json.dump(history, f, ensure_ascii=False, indent=2)
+
+def parse_score_grade(score_str):
+    m = re.match(r"^\s*(\d{2,3})\s*/\s*([ABCU])\s*$", str(score_str or ""))
+    if not m:
+        return None, None
+    return int(m.group(1)), m.group(2)
+
+def record_score_history(history, item_id, score, grade, insp_date, violations=None):
+    if history is None or not item_id:
+        return []
+    entries = list(history.get(item_id, []))
+    # 동일 날짜+점수 중복 방지
+    for existing in entries:
+        if existing.get("date") == insp_date and existing.get("score") == score:
+            if violations and not existing.get("violations"):
+                existing["violations"] = violations
+            history[item_id] = entries
+            return entries
+
+    new_entry = {"date": insp_date, "score": score, "grade": grade}
+    if violations:
+        new_entry["violations"] = violations
+    entries.append(new_entry)
+    entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
+    history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
+    return history[item_id]
+
+def apply_score_update(item, score, grade, insp_date, raw_text, history=None, violations=None):
     insp_date = to_iso_date(insp_date)
     new_score_str = f"{score} / {grade}"
     if (
@@ -100,6 +142,39 @@ def apply_score_update(item, score, grade, insp_date, raw_text):
         and str(item.get("updated_date", "")).strip() == insp_date
     ):
         return False
+
+    # 기존 점수·날짜가 있으면 prev_* 및 이력에 보존
+    old_score, old_grade = parse_score_grade(item.get("score_or_grade", ""))
+    old_date = str(item.get("updated_date", "")).strip()
+    if old_score is not None:
+        if history is not None:
+            record_score_history(history, item.get("id"), old_score, old_grade or "A", old_date or insp_date)
+        if old_score != score or old_date != insp_date:
+            item["prev_score"] = old_score
+            item["prev_date"] = old_date
+
+    entries = record_score_history(history, item.get("id"), score, grade, insp_date, violations=violations)
+    diff = None
+    if len(entries) >= 2 and isinstance(entries[1].get("score"), int):
+        diff = score - entries[1]["score"]
+    elif item.get("prev_score") is not None:
+        try:
+            diff = score - int(item["prev_score"])
+        except Exception:
+            diff = None
+
+    if diff is None:
+        trend_ko = ""
+        trend_en = ""
+    elif diff > 0:
+        trend_ko = f" · 직전 대비 ▲+{diff}점"
+        trend_en = f" · ▲+{diff} vs prev"
+    elif diff < 0:
+        trend_ko = f" · 직전 대비 ▼{diff}점"
+        trend_en = f" · ▼{diff} vs prev"
+    else:
+        trend_ko = " · 변동 없음"
+        trend_en = " · No change"
 
     item["score_or_grade"] = new_score_str
     item["score_or_grade_en"] = new_score_str
@@ -113,10 +188,14 @@ def apply_score_update(item, score, grade, insp_date, raw_text):
     else:
         hist_spec = item["dining_metrics"]["history"].split("·")[0].strip()
         spec = "" if hist_spec == "정기점검" else hist_spec
-    item["dining_metrics"]["history"] = f"정기점검 · 최신 {score}점 ({grade}등급)"
-    item["dining_metrics"]["deduction"] = f"{item['county']} 보건국 공식 검증"
-    item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} ({grade})"
-    item["dining_metrics_en"]["deduction"] = f"Verified by {item['county']} Health Dept"
+    item["dining_metrics"]["history"] = f"정기점검 · 최신 {score}점 ({grade}등급){trend_ko}"
+    if violations:
+        item["dining_metrics"]["deduction"] = " / ".join(violations[:3])
+        item["dining_metrics_en"]["deduction"] = " / ".join(violations[:3])
+    else:
+        item["dining_metrics"]["deduction"] = f"{item['county']} 보건국 공식 검증"
+        item["dining_metrics_en"]["deduction"] = f"Verified by {item['county']} Health Dept"
+    item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} ({grade}){trend_en}"
 
     phone_line = f"• 전화번호: {item['phone']}\n" if item.get("phone") else ""
     spec_line_ko = f"• 업종: {spec}\n" if spec else ""
@@ -241,7 +320,7 @@ def load_or_sync_restaurants():
             },
         })
     return restaurants
-def crawl_gwinnett(page, targets, restaurants):
+def crawl_gwinnett(page, targets, restaurants, history=None):
     if not targets:
         return 0
     url = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
@@ -295,12 +374,14 @@ def crawl_gwinnett(page, targets, restaurants):
                     if is_verified_match(chunk, city, snum, kw, exact_name=exact_name):
                         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
                         if m and 50 <= int(m.group(2)) <= 100:
-                            changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk)
+                            changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk, history=history)
                             matched = True
                             if changed:
                                 count += 1
                                 with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
                                     json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                                if history is not None:
+                                    save_inspection_history(history)
                                 print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
                             else:
                                 print(f"[GNR {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (변동 없음)")
@@ -322,7 +403,7 @@ def crawl_gwinnett(page, targets, restaurants):
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
 
-def crawl_state_ga(page, targets, restaurants):
+def crawl_state_ga(page, targets, restaurants, history=None):
     if not targets:
         return 0
     url = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
@@ -371,12 +452,14 @@ def crawl_state_ga(page, targets, restaurants):
                         gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
                         md = re.search(r"Last Inspection Date:\s*([\d-]+)", score_part)
                         dt = md.group(1) if md else "2026"
-                        changed = apply_score_update(item, sc, gr, dt, header_part + " | " + score_part)
+                        changed = apply_score_update(item, sc, gr, dt, header_part + " | " + score_part, history=history)
                         matched = True
                         if changed:
                             count += 1
                             with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
                                 json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                            if history is not None:
+                                save_inspection_history(history)
                             print(f"[GA {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}] (갱신)")
                         else:
                             print(f"[GA {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}] (변동 없음)")
@@ -442,6 +525,7 @@ def main():
     ga_targets = [r for r in valid if r.get("county", "").lower() != "gwinnett"]
 
     print(f"🚀 통합 안전 크롤링 시작 (귀넷 GNR: {len(gnr_targets)}곳 / 주정부 GA: {len(ga_targets)}곳 / GDA 제외: {gda_count}곳)")
+    history = load_inspection_history()
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -449,8 +533,8 @@ def main():
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
         )
         page = context.new_page()
-        c1 = crawl_gwinnett(page, gnr_targets, restaurants)
-        c2 = crawl_state_ga(page, ga_targets, restaurants)
+        c1 = crawl_gwinnett(page, gnr_targets, restaurants, history=history)
+        c2 = crawl_state_ga(page, ga_targets, restaurants, history=history)
         browser.close()
 
     total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))

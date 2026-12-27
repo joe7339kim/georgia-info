@@ -2,6 +2,16 @@
 
 import React from "react";
 import { getBadgeStyle, getCategoryLabel } from "../lib/infoHelpers";
+import { inspectionHistory } from "../../data";
+
+type HistoryEntry = {
+  date: string;
+  score: number;
+  grade: string;
+  violations?: string[];
+};
+
+const historyMap = inspectionHistory as Record<string, HistoryEntry[]>;
 
 interface DetailModalProps {
   item: any;
@@ -153,6 +163,77 @@ export default function DetailModal({
             </div>
           </div>
         )}
+
+        {/* 식당 위생점수 변동 추이 */}
+        {item.category === "restaurant" && hasScore && (() => {
+          const entries = historyMap[item.id] || [];
+          if (entries.length === 0) return null;
+          return (
+            <div className="bg-white border border-gray-200/80 rounded-xl p-3.5 text-xs space-y-2">
+              <div className="flex items-center justify-between">
+                <p className="font-bold text-gray-800">
+                  {isKo ? "📈 위생점수 변동 추이" : "📈 Inspection Score History"}
+                </p>
+                <span className="text-[11px] text-gray-400">
+                  {isKo ? `총 ${entries.length}회 기록` : `${entries.length} record${entries.length > 1 ? "s" : ""}`}
+                </span>
+              </div>
+              <div className="space-y-1.5">
+                {entries.slice(0, 5).map((entry, idx) => {
+                  const prev = entries[idx + 1];
+                  const diff = prev ? entry.score - prev.score : null;
+                  return (
+                    <div
+                      key={`${entry.date}-${entry.score}-${idx}`}
+                      className="flex flex-col gap-1 bg-gray-50/80 border border-gray-100 rounded-lg px-2.5 py-2"
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-gray-500 font-medium">{entry.date}</span>
+                        <div className="flex items-center gap-1.5">
+                          <span className="font-bold text-gray-900">
+                            {entry.score} / {entry.grade}
+                          </span>
+                          {diff !== null && (
+                            <span
+                              className={`text-[11px] font-bold ${
+                                diff > 0
+                                  ? "text-emerald-600"
+                                  : diff < 0
+                                  ? "text-rose-600"
+                                  : "text-gray-400"
+                              }`}
+                            >
+                              {diff > 0 ? `▲ +${diff}` : diff < 0 ? `▼ ${diff}` : "―"}
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                      {entry.violations && entry.violations.length > 0 && (
+                        <div className="flex flex-wrap gap-1 pt-0.5">
+                          {entry.violations.map((v, vIdx) => (
+                            <span
+                              key={vIdx}
+                              className="px-1.5 py-0.5 rounded bg-amber-50 border border-amber-200/80 text-amber-800 text-[10px] font-medium"
+                            >
+                              {v}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+              {entries.length === 1 && (
+                <p className="text-[11px] text-gray-400">
+                  {isKo
+                    ? "다음 정기 검사에서 점수가 변동되면 이전 기록과 비교해 추이가 자동 표시됩니다."
+                    : "Score trends will appear automatically once a newer inspection is recorded."}
+                </p>
+              )}
+            </div>
+          );
+        })()}
 
         {/* 식당 위생점수 미확보 안내 (검사 일자 숨김 처리) */}
         {item.category === "restaurant" && !hasScore && (

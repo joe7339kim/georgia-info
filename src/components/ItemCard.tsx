@@ -19,6 +19,12 @@ export default function ItemCard({ item, lang, isFav, onSelect, onToggleFavorite
   const summary = isKo ? item.ai_summary : item.ai_summary_en;
   const badgeText = isKo ? item.score_or_grade : item.score_or_grade_en;
   const dateLabel = item.category === "restaurant" ? (isKo ? "검사일" : "Inspected") : (isKo ? "업데이트" : "Updated");
+  const currentScore = item.category === "restaurant" ? extractNumericScore(item) : null;
+  const prevScore =
+    item.category === "restaurant" && typeof item.prev_score === "number"
+      ? item.prev_score
+      : null;
+  const scoreDiff = currentScore !== null && prevScore !== null ? currentScore - prevScore : null;
 
   const mapQuery = encodeURIComponent(
     `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
@@ -92,6 +98,17 @@ export default function ItemCard({ item, lang, isFav, onSelect, onToggleFavorite
         <span className={`px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(item.status_color)}`}>
           {badgeText}
         </span>
+        {scoreDiff !== null && scoreDiff !== 0 && (
+          <span
+            className={`px-2 py-0.5 rounded-full text-[11px] font-bold border ${
+              scoreDiff > 0
+                ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                : "bg-rose-50 text-rose-700 border-rose-200"
+            }`}
+          >
+            {scoreDiff > 0 ? `▲ +${scoreDiff}` : `▼ ${scoreDiff}`}
+          </span>
+        )}
 
         <div className="flex items-center gap-1.5">
           <div className="relative group">
