@@ -672,11 +672,21 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                           확정: {it.saved_exact_name}
                         </span>
                       )}
-                      {it.saved_permit_number && (
-                        <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-bold">
-                          Permit: {it.saved_permit_number}
-                        </span>
-                      )}
+                      {it.saved_permit_number && (() => {
+                        const [pNum, pExp] = String(it.saved_permit_number).split("|");
+                        return (
+                          <>
+                            <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-bold">
+                              Permit: {pNum}
+                            </span>
+                            {pExp && (
+                              <span className="px-2 py-0.5 rounded bg-teal-100 text-teal-800 text-[11px] font-bold">
+                                만료: {pExp}
+                              </span>
+                            )}
+                          </>
+                        );
+                      })()}
                       {it.saved_regulator === "GDA" && (
                         <span className="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 text-[11px] font-bold">
                           농무부 GDA
@@ -815,7 +825,10 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                       ) : (
                         <p className="text-[11px] text-emerald-700 font-semibold pt-1">
                           {it.saved_regulator === "GDA"
-                            ? `✅ 농무부(GDA) 관할${it.saved_permit_number ? ` (${it.saved_permit_number})` : ""}로 확정되어 보호 중입니다.`
+                            ? (() => {
+                                const [pNum, pExp] = String(it.saved_permit_number || "").split("|");
+                                return `✅ 농무부(GDA) 관할${pNum ? ` (${pNum}${pExp ? ` · 만료 ${pExp}` : ""})` : ""}로 확정되어 보호 중입니다.`;
+                              })()
                             : `✅ 위생점수(${it.applied_score})가 실서비스 JSON에 반영되어 보호 중입니다.`}
                         </p>
                       )}

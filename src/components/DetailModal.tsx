@@ -45,9 +45,10 @@ export default function DetailModal({
   const isGda =
     String(item.regulator || "").toUpperCase() === "GDA" ||
     /GDA/i.test(String(item.score_or_grade || ""));
-  const gdaLicenseNum = String(item.permit_number || "")
+  const [rawGdaNum, gdaExpiry] = String(item.permit_number || "").split("|");
+  const gdaLicenseNum = String(rawGdaNum || "")
     .replace(/^GDA-/i, "")
-    .trim();  
+    .trim();
 
   // 점수 미확보 식당일 경우 detailed_report 내 '검사 일자' 관련 줄 숨김 처리
   const cleanDetailedReport = React.useMemo(() => {
@@ -251,9 +252,16 @@ export default function DetailModal({
                   : "🌾 Licensed by Georgia Dept. of Agriculture (GDA)"}
               </span>
               {gdaLicenseNum && (
-                <span className="px-2 py-0.5 rounded bg-white border border-indigo-200 text-[11px] font-bold text-indigo-800">
-                  {isKo ? `허가번호 #${gdaLicenseNum}` : `License #${gdaLicenseNum}`}
-                </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="px-2 py-0.5 rounded bg-white border border-indigo-200 text-[11px] font-bold text-indigo-800">
+                    {isKo ? `허가번호 #${gdaLicenseNum}` : `License #${gdaLicenseNum}`}
+                  </span>
+                  {gdaExpiry && (
+                    <span className="px-2 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800">
+                      {isKo ? `유효기간: ${gdaExpiry}` : `Expiry Date: ${gdaExpiry}`}
+                    </span>
+                  )}
+                </div>
               )}
             </div>
             <p className="text-indigo-900/90 leading-relaxed">

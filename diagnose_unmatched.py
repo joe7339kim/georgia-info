@@ -36,6 +36,13 @@ def clean_gda_company_name(raw_comp):
     s = re.sub(r"\b(?:INC|LLC|CORP|CO|LTD)\.?\b", "", s, flags=re.IGNORECASE).strip(" ,.-")
     return " ".join(w.capitalize() if len(w) > 2 else w.upper() for w in s.split())
 
+def format_gda_expiry(raw_exp):
+    s = str(raw_exp or "").strip()
+    m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", s)
+    if m:
+        return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    return s
+
 def should_update_en_name(cur_en, new_en):
     if not new_en or len(new_en) < 3:
         return False
@@ -168,7 +175,14 @@ def apply_gda_updates(gda_updates, cand_groups):
             r = rows[r_idx - 1]
             r["regulator"] = "GDA"
             r["health_exact_name"] = ""
-            r["permit_number"] = f"GDA-{info['license']}" if info.get("license") else ""
+            lic = str(info.get("license") or "").strip()
+            exp = format_gda_expiry(info.get("expiry", ""))
+            if lic and exp:
+                r["permit_number"] = f"GDA-{lic}|{exp}"
+            elif lic:
+                r["permit_number"] = f"GDA-{lic}"
+            else:
+                r["permit_number"] = ""
             cleaned_en = clean_gda_company_name(info.get("company", ""))
             if should_update_en_name(r.get("en_name", ""), cleaned_en):
                 r["en_name"] = cleaned_en
