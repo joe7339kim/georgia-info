@@ -41,6 +41,27 @@ GENERIC_WORDS = {
     "suwanee", "duluth", "buford", "johns", "creek", "alpharetta", "doraville", "atlanta"
 }
 
+PERMIT_REGEX = re.compile(
+    r"\b((?:FSP|FS)[-\s]?\d{3}[-\s]?\d{4,7}|(?!770|678|470|404|706|912|478|229)\d{3}-\d{3,6})\b",
+    re.IGNORECASE,
+)
+GNR_UUID_REGEX = re.compile(r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})", re.IGNORECASE)
+
+def extract_permit_number(text):
+    if not text:
+        return ""
+    s = str(text)
+    m_gnr = GNR_UUID_REGEX.search(s)
+    if m_gnr:
+        return m_gnr.group(1).upper()
+    m_labeled = re.search(r"Permit\s*Number\s*:\s*([A-Z0-9-]{6,20})", s, re.IGNORECASE)
+    if m_labeled:
+        val = m_labeled.group(1).strip().upper()
+        if val not in {"FOOD", "TOURIST", "SWIMMING"}:
+            return val
+    m = PERMIT_REGEX.search(s)
+    return m.group(1).strip().upper() if m else ""
+
 def extract_num(addr):
     m = re.match(r"^\s*(\d+)", str(addr))
     return m.group(1) if m else ""
@@ -48,6 +69,41 @@ def extract_num(addr):
 def get_core_tokens(name):
     words = re.findall(r"[a-z0-9]+", str(name).lower())
     return [w for w in words if len(w) >= 2 and w not in GENERIC_WORDS]
+
+def default_ym():
+    return datetime.now().strftime("%Y-%m")
+
+def parse_raw_details(raw_details):
+    """raw_details 원문에서 공식 등록명, 허가번호, 전화번호, 검사일, 점수를 안전하게 구조화 추출"""
+    s = " ".join(str(raw_details or "").split())
+    if not s:
+        return {"exact_name": "", "permit_number": "", "phone": "", "score": None, "grade": ""}
+
+    # 1) 헤더(Inspections List 등) 제거 후 주소/라벨 직전까지 공식 상호명 추출
+    cleaned = re.sub(r"^.*?(?:Inspections List|Current Inspections)\s*", "", s, flags=re.IGNORECASE).strip()
+    name_part = re.split(
+        r"(?:\s+\d{1,6}\s+[A-Za-z0-9\s.#-]*?(?:Rd|Road|St|Street|Blvd|Boulevard|Ave|Avenue|Hwy|Highway|Pkwy|Parkway|Dr|Drive|Ln|Lane|Way|Cir|Ct|Pl|Ter|Trl|Loop|Sq|Xing|Commons|Plaza|(?:US|GA|SR|I)[-\s]?\d+)\b|Phone Number:|Permit Type:|Permit Number:|MOST RECENT INSPECTION|\|)",
+        cleaned,
+        maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0].strip()
+
+    # 순수 숫자("90")나 점수/등급("90 A") 오인식 차단
+    if len(re.findall(r"[A-Za-z]", name_part)) < 2 or re.match(r"^\d{2,3}\s*[ABCU]?\b", name_part):
+        name_part = ""
+
+    # 2) 전화번호 10자리 추출
+    m_phone = re.search(r"(?:\+?1[-.\s]?)?\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})", s)
+    phone_10 = f"{m_phone.group(1)}{m_phone.group(2)}{m_phone.group(3)}" if m_phone else ""
+
+    # 3) 허가번호 추출 (기존 extract_permit_number 재활용)
+    permit = extract_permit_number(s)
+
+    return {
+        "exact_name": name_part,
+        "permit_number": permit,
+        "phone": phone_10,
+    }
 
 def to_iso_date(date_str):
     s = str(date_str).strip()
@@ -61,13 +117,19 @@ def to_iso_date(date_str):
             return datetime.strptime(s, fmt).strftime("%Y-%m-%d")
         except ValueError:
             pass
-    return "2026-12"
+    return default_ym()
 
-def is_verified_match(block_text, city, street_num, search_kw, exact_name=""):
+def is_verified_match(block_text, city, street_num, search_kw, exact_name="", permit_num=""):
     b_low = block_text.lower()
     b_compact = re.sub(r"[^a-z0-9]", "", b_low)
 
-    # 1) 검수 UI에서 확정된 공식 등록명(health_exact_name)이 있는 경우 최우선 1:1 확정 매칭
+    # 0) 고유 허가번호(permit_number)가 일치하면 상호 변경과 무관하게 평생 1:1 확정 매칭
+    if permit_num:
+        p_clean = re.sub(r"[^a-z0-9]", "", permit_num.strip().lower())
+        if len(p_clean) >= 6 and p_clean in b_compact:
+            return True
+
+    # 1) 검수 UI에서 확정된 공식 등록명(health_exact_name)이 있는 경우 1:1 확정 매칭
     if exact_name:
         ex_low = exact_name.strip().lower()
         ex_compact = re.sub(r"[^a-z0-9]", "", ex_low)
@@ -118,7 +180,6 @@ def record_score_history(history, item_id, score, grade, insp_date, violations=N
     if history is None or not item_id:
         return []
     entries = list(history.get(item_id, []))
-    # 동일 날짜+점수 중복 방지
     for existing in entries:
         if existing.get("date") == insp_date and existing.get("score") == score:
             if violations and not existing.get("violations"):
@@ -133,19 +194,38 @@ def record_score_history(history, item_id, score, grade, insp_date, violations=N
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
     return history[item_id]
-
 def apply_score_update(item, score, grade, insp_date, raw_text, history=None, violations=None):
     insp_date = to_iso_date(insp_date)
     new_score_str = f"{score} / {grade}"
+
+    # 표준 파서(parse_raw_details)로 Permit Number와 공식 등록명 자동 추출·보존
+    parsed = parse_raw_details(raw_text)
+    if parsed["permit_number"] and not item.get("permit_number"):
+        item["permit_number"] = parsed["permit_number"]
+    if parsed["exact_name"] and not item.get("health_exact_name"):
+        item["health_exact_name"] = parsed["exact_name"]    
+
+    # raw_text에 Permit Number가 있으면 자동 보존
+    detected_permit = extract_permit_number(raw_text)
+    if detected_permit and not item.get("permit_number"):
+        item["permit_number"] = detected_permit
+
+    old_date = str(item.get("updated_date", "")).strip()
+    # 과거 날짜 역전 덮어쓰기 방지 (둘 다 YYYY-MM-DD 형식일 때)
     if (
-        str(item.get("score_or_grade", "")).strip() == new_score_str
-        and str(item.get("updated_date", "")).strip() == insp_date
+        re.match(r"^\d{4}-\d{2}-\d{2}$", old_date)
+        and re.match(r"^\d{4}-\d{2}-\d{2}$", insp_date)
+        and insp_date < old_date
     ):
         return False
 
-    # 기존 점수·날짜가 있으면 prev_* 및 이력에 보존
+    if (
+        str(item.get("score_or_grade", "")).strip() == new_score_str
+        and old_date == insp_date
+    ):
+        return False
+
     old_score, old_grade = parse_score_grade(item.get("score_or_grade", ""))
-    old_date = str(item.get("updated_date", "")).strip()
     if old_score is not None:
         if history is not None:
             record_score_history(history, item.get("id"), old_score, old_grade or "A", old_date or insp_date)
@@ -219,14 +299,17 @@ def load_or_sync_restaurants():
     with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
 
-    existing_map = {}
+    existing_by_ko = {}
+    existing_by_en = {}
     if os.path.exists(OUT_REST_JSON):
         with open(OUT_REST_JSON, "r", encoding="utf-8") as f:
             for old in json.load(f):
-                key = (old.get("ko_name", "").strip(), extract_num(old.get("address", "")))
-                existing_map[key] = old
+                snum = extract_num(old.get("address", ""))
+                existing_by_ko[(old.get("ko_name", "").strip(), snum)] = old
+                existing_by_en[(old.get("en_name", "").strip().lower(), snum)] = old
 
     restaurants = []
+    ym_now = default_ym()
     for idx, row in enumerate(rows, 1):
         ko_name = row["ko_name"].strip()
         en_name = row["en_name"].strip()
@@ -240,15 +323,18 @@ def load_or_sync_restaurants():
         if regulator == "DELETE":
             continue
         exact_name = row.get("health_exact_name", "").strip()
+        permit_num = row.get("permit_number", "").strip().upper()
         city_ko = CITY_KO_MAP.get(city, city)
         is_gwinnett = (county.lower() == "gwinnett")
         is_gda = (regulator == "GDA")
 
-        prev = existing_map.get((ko_name, extract_num(addr)))
+        snum = extract_num(addr)
+        prev = existing_by_ko.get((ko_name, snum)) or existing_by_en.get((en_name.lower(), snum))
         if prev and "/" in str(prev.get("score_or_grade", "")):
             prev["id"] = f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}"
             prev["search_keyword"] = kw
             prev["health_exact_name"] = exact_name
+            prev["permit_number"] = permit_num or prev.get("permit_number", "")
             prev["phone"] = phone
             restaurants.append(prev)
             continue
@@ -290,12 +376,13 @@ def load_or_sync_restaurants():
             "ko_name": ko_name,
             "search_keyword": kw,
             "health_exact_name": exact_name,
+            "permit_number": permit_num,
             "phone": phone,
             "address": addr,
             "score_or_grade": badge_ko,
             "score_or_grade_en": badge_en,
             "status_color": badge_color,
-            "updated_date": "2026-12",
+            "updated_date": ym_now,
             "dining_metrics": {
                 "history": hist_ko,
                 "deduction": ded_ko,
@@ -337,6 +424,7 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
         exact_name = str(item.get("health_exact_name", "")).strip()
+        permit_num = str(item.get("permit_number", "")).strip()
         raw_query = exact_name if exact_name else str(item["search_keyword"])
         kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
@@ -370,8 +458,8 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
                 consecutive_403 = 0
                 cards = body_text.split("View Inspection")
                 for card in cards[:-1]:
-                    chunk = card[-450:]
-                    if is_verified_match(chunk, city, snum, kw, exact_name=exact_name):
+                    chunk = card[-600:]
+                    if is_verified_match(chunk, city, snum, kw, exact_name=exact_name, permit_num=permit_num):
                         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
                         if m and 50 <= int(m.group(2)) <= 100:
                             changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk, history=history)
@@ -402,7 +490,6 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
         if not matched:
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
-
 def crawl_state_ga(page, targets, restaurants, history=None):
     if not targets:
         return 0
@@ -410,7 +497,6 @@ def crawl_state_ga(page, targets, restaurants, history=None):
     page.goto(url, timeout=30000, wait_until="networkidle")
     page.wait_for_timeout(3000)
 
-																			   
     if "403 Forbidden" in page.inner_text("body"):
         print("🛑 [GA DPH] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 GA DPH 조회를 즉시 중단합니다.")
         return 0
@@ -419,7 +505,8 @@ def crawl_state_ga(page, targets, restaurants, history=None):
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
         exact_name = str(item.get("health_exact_name", "")).strip()
-        raw_query = exact_name if exact_name else str(item["search_keyword"])
+        permit_num = str(item.get("permit_number", "")).strip()
+        raw_query = exact_name if exact_name else (permit_num if permit_num else str(item["search_keyword"]))
         kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
 
@@ -433,7 +520,6 @@ def crawl_state_ga(page, targets, restaurants, history=None):
             inp.fill("")
             inp.fill(kw)
             inp.press("Enter")
-																						   
             page.wait_for_timeout(random.randint(5500, 8500))
 
             body_after = page.inner_text("body")
@@ -443,15 +529,15 @@ def crawl_state_ga(page, targets, restaurants, history=None):
 
             blocks = body_after.split("Last Inspection Score:")
             for b_idx in range(len(blocks) - 1):
-                header_part = blocks[b_idx][-350:]
+                header_part = blocks[b_idx][-500:]
                 score_part = blocks[b_idx + 1][:150]
-                if is_verified_match(header_part, city, snum, kw, exact_name=exact_name):
+                if is_verified_match(header_part, city, snum, kw, exact_name=exact_name, permit_num=permit_num):
                     ms = re.search(r"^\s*(\d{2,3})", score_part)
                     if ms and 50 <= int(ms.group(1)) <= 100:
                         sc = int(ms.group(1))
                         gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
                         md = re.search(r"Last Inspection Date:\s*([\d-]+)", score_part)
-                        dt = md.group(1) if md else "2026"
+                        dt = md.group(1) if md else default_ym()
                         changed = apply_score_update(item, sc, gr, dt, header_part + " | " + score_part, history=history)
                         matched = True
                         if changed:
@@ -471,6 +557,7 @@ def crawl_state_ga(page, targets, restaurants, history=None):
             print(f"[GA {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
 
+
 def main():
     only_new = "--only-new" in sys.argv
     only_exact = "--only-exact" in sys.argv
@@ -485,7 +572,7 @@ def main():
         if arg.startswith("--offset="):
             offset = int(arg.split("=")[1])
         if arg.startswith("--county="):
-            county_filter = arg.split("=", 1)[1].strip().lower()
+            county_filter = arg.split("=", 1).strip().lower()
 
     os.makedirs(DATA_DIR, exist_ok=True)
     restaurants = load_or_sync_restaurants()
@@ -502,7 +589,7 @@ def main():
 
     valid = [
         r for r in restaurants
-        if (r.get("health_exact_name") or (r.get("search_keyword") and get_core_tokens(r["search_keyword"])))
+        if (r.get("permit_number") or r.get("health_exact_name") or (r.get("search_keyword") and get_core_tokens(r["search_keyword"])))
         and "GDA" not in str(r.get("score_or_grade", ""))
         and (not only_new or "조회" in str(r.get("score_or_grade", "")))
     ]
@@ -510,7 +597,7 @@ def main():
     if only_scored:
         valid = [r for r in valid if "/" in str(r.get("score_or_grade", ""))]
     if only_exact:
-        valid = [r for r in valid if r.get("health_exact_name")]
+        valid = [r for r in valid if r.get("health_exact_name") or r.get("permit_number")]
     if county_filter:
         if county_filter == "others":
             valid = [r for r in valid if r.get("county", "").strip().lower() != "gwinnett"]
@@ -539,6 +626,7 @@ def main():
 
     total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
     print(f"\n🎉 통합 갱신 완료! (GNR: {c1}곳, GA: {c2}곳 / 전체 점수 공개 식당: {total_scored}곳 / GDA 지정: {gda_count}곳)")
+
 
 if __name__ == "__main__":
     main()

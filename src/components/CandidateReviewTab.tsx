@@ -309,6 +309,62 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       setApplyingKey(null);
     }
   };
+
+  const handleSaveSingleEdit = async (it: any) => {
+    if (!isItemModified(it)) return;
+    setApplyingKey(it.key);
+    onStatus("");
+    onError("");
+    try {
+      const res = await fetch("/api/admin/candidates", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          decisions: [
+            {
+              key: it.key,
+              row_index: it.row_index,
+              action: "edit_only",
+              edited_fields: editedMap[it.key],
+            },
+          ],
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        onError(data.error || "수정 내용 저장 실패");
+        return;
+      }
+
+      const listRes = await fetch("/api/admin/candidates");
+      const listData = await listRes.json();
+      if (listRes.ok && listData.items) {
+        setCandItems(listData.items);
+        setCandStats(listData.stats || { total: 0, reviewed: 0 });
+        const updatedTarget = listData.items.find((x: any) => x.key === it.key);
+        if (updatedTarget) {
+          setEditedMap((prev) => ({
+            ...prev,
+            [it.key]: {
+              ko_name: updatedTarget.ko_name || "",
+              en_name: updatedTarget.en_name || "",
+              city: updatedTarget.city || "",
+              county: updatedTarget.county || "",
+              address: updatedTarget.address || "",
+              phone: updatedTarget.phone || "",
+              specialty: updatedTarget.specialty || "",
+            },
+          }));
+        }
+      }
+      setEditingKey((prev) => (prev === it.key ? null : prev));
+      onStatus(`'${editedMap[it.key]?.ko_name || it.ko_name}' 수정 정보가 저장되었습니다.`);
+    } catch {
+      onError("네트워크 오류가 발생했습니다.");
+    } finally {
+      setApplyingKey(null);
+    }
+  };
   
   const handleSave = async () => {
     const decisions: any[] = [];
@@ -322,7 +378,13 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       if (modified) base.edited_fields = editedMap[it.key];
 
       if (p?.mode === "cand" && p.value) {
-        decisions.push({ ...base, action: "match", exact_name: p.value });
+        const matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === p.value);
+        decisions.push({
+          ...base,
+          action: "match",
+          exact_name: p.value,
+          permit_number: matchedCand?.permit_number || "",
+        });
       } else if (p?.mode === "custom" && p.value.trim()) {
         decisions.push({ ...base, action: "match", exact_name: p.value.trim() });
       } else if (p?.mode === "gda") {
@@ -673,6 +735,11 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                           확정: {it.saved_exact_name}
                         </span>
                       )}
+                      {it.saved_permit_number && (
+                        <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-bold">
+                          Permit: {it.saved_permit_number}
+                        </span>
+                      )}                      
                       {it.saved_regulator === "GDA" && (
                         <span className="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 text-[11px] font-bold">
                           농무부 GDA
@@ -767,9 +834,19 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                             ✏️ 정보 수정
                           </button>
                           {modified && (
-                            <button type="button" onClick={() => handleCancelEdit(it)} className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-[11px] font-bold hover:bg-amber-200">
-                              ✖️ 편집 취소
-                            </button>
+                            <>
+                              <button
+                                type="button"
+                                onClick={() => handleSaveSingleEdit(it)}
+                                disabled={applyingKey === it.key || saving}
+                                className="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold hover:bg-amber-700 disabled:opacity-50"
+                              >
+                                {applyingKey === it.key ? "⏳ 저장 중..." : "💾 이 업소 수정 저장"}
+                              </button>
+                              <button type="button" onClick={() => handleCancelEdit(it)} className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-[11px] font-bold hover:bg-amber-200">
+                                ✖️ 편집 취소
+                              </button>
+                            </>
                           )}
                           {hasSavedDiffFromOriginal(it) && (
                             <button type="button" onClick={() => handleResetToOriginal(it)} disabled={saving} className="px-2.5 py-1 rounded-lg bg-gray-200 text-gray-700 text-[11px] font-bold hover:bg-gray-300">
@@ -854,6 +931,9 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                   ) : (
                     it.candidates.map((c: any, idx: number) => {
                       const isSelected = curPick?.mode === "cand" && curPick?.value === c.suggested_name;
+                      const exactMatchReason = (c.match_reasons || []).find(
+                        (r: string) => r.includes("전화번호일치") || r.includes("허가번호일치")
+                      );
                       return (
                         <div
                           key={idx}
@@ -863,13 +943,20 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                               ? "bg-red-50/60 border-red-200"
                               : isSelected
                               ? "bg-emerald-50 border-emerald-400"
+                              : exactMatchReason
+                              ? "bg-emerald-50/40 border-emerald-300 hover:border-emerald-400"
                               : "bg-white border-gray-200 hover:border-emerald-300"
                           }`}
                         >
                           <div className="flex items-center justify-between gap-2">
-                            <div className="flex items-center gap-2 font-bold text-gray-900">
+                            <div className="flex flex-wrap items-center gap-1.5 font-bold text-gray-900">
                               <input type="radio" name={`pick_${it.key}`} checked={isSelected} readOnly />
                               <span>{c.suggested_name || c.raw_header}</span>
+                              {exactMatchReason && (
+                                <span className="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px] font-extrabold">
+                                  ✨ {exactMatchReason}
+                                </span>
+                              )}
                               {c.already_used_by && (
                                 <span className="px-1.5 py-0.5 rounded bg-red-100 text-red-800 text-[10px]">
                                   🔒 타 업소({c.already_used_by}) 기매칭됨
@@ -887,6 +974,8 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                           </div>
                           <p className="text-[11px] text-gray-500 mt-1 pl-5">
                             원문: {c.raw_header} · 검사일: {c.inspection_date}
+                            {c.phone ? ` · 📞 ${c.phone}` : ""}
+                            {c.permit_number ? ` · 🪪 ${c.permit_number}` : ""}
                           </p>
                         </div>
                       );
