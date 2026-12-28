@@ -54,7 +54,7 @@ Mama's Pho,MAMAS PHO,MAMAS PHO,Buford,Gwinnett,1950 Buford Mill Dr suite B Bufor
 Dai- Saki 스시,DAI SAKI SUSHI,DAI SAKI SUSHI,Buford,Gwinnett,2725 Hamilton Mill Rd. #2200 Buford GA 30519,일식 · 스시,470-323-7003,,DAI SAKI SUSHI,33113B47-A112-4504-AAC1-4A65E1079B35
 J-ONE Hibachi Sushi,J-ONE Hibachi Sushi,J-ONE Hibachi Sushi,Duluth,Gwinnett,3350 Steve Reynolds Blvd. #302 Duluth GA 30096,일식 · 스시,678-777-0666,,J-ONE HIBACHI SUSHI,6AF689C1-EAD9-4017-AC48-875B2B207F1F
 아리랑 K,Arirang,Arirang,Johns Creek,Fulton,7775 McGinnis Ferry Rd Johns Creek GA 30024,일식 · 스시,678-694-8832,,,FSP-060-006905
-아지카츠,Ajikatsu,Ajikatsu,Johns Creek,Fulton,7754 McGinnis Ferry Rd. Suwanee GA 30024,일식 · 스시,470-707-7084,,,
+아지카츠,Aji-Katsu,Aji-Katsu,Suwanee,Forsyth,"7754 McGinnis Ferry Rd, Suwanee, GA 30024",일식 · 스시,470-707-7084,,,
 쿠라 회전스시,Kura,Kura,Doraville,DeKalb,6035 Peachtree Rd Unit A-107 Doraville GA 30360,일식 · 스시,470-255-2071,,,
 도시스시,Doshi,Doshi,Duluth,Gwinnett,3473 Old Norcross Rd. #308 Duluth GA 30096,일식 · 스시,678-691-7188,,Doshi Sushi,AC43B29E-B919-4044-9533-5665635C2DA2
 오주리 이자카야,O Zuri,O Zuri,Duluth,Gwinnett,3525 Mall Blvd. NW #3 Duluth GA 30096,일식 · 스시,470-707-7086,,,F1E0D9FA-AC6E-46F6-9602-E43A30F5FC3B
@@ -116,7 +116,7 @@ Taste of China,Taste of China,Taste of China,Duluth,Gwinnett,2645 N. Berkeley La
 Kitchen Master Asian Fusion,Kitchen Master Asian Fusion,Kitchen Master Asian Fusion,Suwanee,Gwinnett,3131 Lawrenceville- Suwanee Rd. Suwanee GA 30024,중식 · 중화요리,470-589-1112,,,
 연경,Yun Kyung,Yun Kyung,Doraville,DeKalb,5302 Buford Hwy Ste A6 Doraville GA 30340,중식 · 중화요리,770-454-6688,,,
 금불(디케이터),Golden Buddha,Golden Buddha,Decatur,DeKalb,1905 Clairmont Rd. Decatur GA 30033,중식 · 중화요리,404-633-5252,,,
-중국집 스와니,Zoong guk jib,Chinese,Suwanee,Gwinnett,1291 Old Peachtree Rd NW #103,Suwanee,GA 30024,,,
+중국집 스와니,Zoong guk jib,Chinese,Suwanee,Gwinnett,"1291 Old Peachtree Rd NW #103, Suwanee, GA 30024",중식 · 중화요리,770-622-6022,DPH,ZOONG GUK JIB,
 홍콩 반점,Paik,Paik,Duluth,Gwinnett,3230 Steve Reynolds Blvd. #116 Duluth GA 30096,중식 · 중화요리,770-674-9615,,PAIK'S NOODLE,F5EEE576-F65B-48D9-99B2-3FFA447439B8
 베이징(도라빌 H-마트 내),Beijing,Beijing,Doraville,DeKalb,6035 Peachtree Rd. Bldg. Doraville GA 30360,중식 · 중화요리,770-559-3299,,,FS044-886322
 리즈 골든 부다(더글러스 빌),Golden Buddha,Golden Buddha,Douglasville,Douglas,7061 Arbor Pkwy. Douglasville GA 30135,중식 · 중화요리,770-947-2299,,,
@@ -221,7 +221,7 @@ Bally 부대찌게,Bally Budaejjigae,Bally,Suwanee,Gwinnett,1291 Old Peachtree R
 코너 카페,Corner Cafe,Corner Cafe,Union City,Fulton,6810 Shannon Pkwy. Union City GA 30291,카페 · 베이커리 · 떡집,770-964-3000,,,
 글램 104 바 & 가라오케 클럽,Glam,Glam,Duluth,Gwinnett,3620 Satellite Blvd. Ste 3A Duluth GA 30096,카페 · 베이커리 · 떡집,470-299-4352,,GLAM,52CE2A67-43E0-48A4-904C-960EE5305813
 카루젤 라운지,Carousel,Carousel,Columbus,Muscogee,3003 Victory Dr. Columbus GA 31903,카페 · 베이커리 · 떡집,706-689-1605,,,106-327
-카페 리도,Cafe Lido,Cafe Lido,Chamblee,DeKalb,3308 Laventure Dr. #110 Atlanta GA 30341,카페 · 베이커리 · 떡집,678-502-7168,,,
+카페 리도,Cafe Lido,Cafe Lido,Chamblee,DeKalb,3308 Laventure Dr. #110 Atlanta GA 30341,카페 · 베이커리 · 떡집,678-502-7168,DELETE,,
 한신포차 (백종원),Hanshin,Hanshin,Duluth,Gwinnett,3525 Mall Blvd . Ste 6B Duluth GA 30096,카페 · 베이커리 · 떡집,678-395-5198,,HANSHIN POCHA,9354CC7C-7F30-42C4-8F7E-1A78F2FFC684
 쎄시봉,Cest Si Bon,Cest Si Bon,Duluth,Gwinnett,3473 Old Norcross Rd. Duluth GA 30096,카페 · 베이커리 · 떡집,770-813-9878,,,
 사바나 젠틀맨,사바나 젠틀맨,,Savannah,Chatham,325 E. Montgomery Cross Rd. Savannah GA 31406,카페 · 베이커리 · 떡집,912-920-9800,,,
@@ -252,7 +252,7 @@ Cafe Flat,Cafe Flat,Cafe Flat,Duluth,Gwinnett,2227 Duluth Hwy.#109 Duluth GA 300
 세븐 커피 & 와인,Seven Coffee,Seven Coffee,Duluth,Gwinnett,3182 Steve Reynolds Blvd. Duluth GA 30096,카페 · 베이커리 · 떡집,678-417-0013,,,
 카페 블루 (몰오브 조지아),Cafe Blue,Cafe Blue,Buford,Gwinnett,3200 Woodward Crossing B-103 Buford GA 30519,카페 · 베이커리 · 떡집,470-589-1544,,CAFE BLUE AT MALL OF GA,818BAE4D-DC77-40DA-A368-2050971BC871
 디바인 커피,Divine Coffee,Divine Coffee,Duluth,Gwinnett,2550 Pleasant Hill Rd. #419 Duluth GA 30096,카페 · 베이커리 · 떡집,770-441-9998,,,
-풍년 떡집,Poongnyun,Poong Nyun,Doraville,DeKalb,"5273 Buford Hwy., Doraville GA 30340",카페 · 베이커리 · 떡집,770-451-3327,,,
+풍년 떡집,P N Rice Cake House,P N Rice Cake House,Doraville,DeKalb,"5273 Buford Hwy., Doraville GA 30340",카페 · 베이커리 · 떡집,770-451-3327,GDA,,GDA-31017
 종로 떡 방앗간,Jongro,Jong Ro,Suwanee,Gwinnett,1299 Old Peachtree Rd. #104 Suwanee GA 30024,카페 · 베이커리 · 떡집,678-584-9172,,,
 청담 떡방,Chungdam,Chungdam,Duluth,Gwinnett,2174 Pleasant Hill Rd. #104 Duluth GA 30096,카페 · 베이커리 · 떡집,678-873-9019,,,
 낙원 떡집 (아씨 몰),Nakwon,Nakwon,Suwanee,Gwinnett,1291 Old Peachtree Rd. NW. #206 Suwanee GA 30024,카페 · 베이커리 · 떡집,404-655-7578,,,
@@ -267,8 +267,8 @@ JS 키친,JS Kitchen,JS Kitchen,Duluth,Gwinnett,3492 Satellite Blvd. #130 Duluth
 진고개잔치집(도라빌),Jingogae,Jingogae,Doraville,DeKalb,6067 Buford Hwy. N. #B-1 Atlanta GA 30340,반찬 · 캐더링,770-368-8222,,,
 쉐프 장 캐더링,Chef Jang,Chef Jang,Duluth,Gwinnett,2645 N. Berkeley Lake Rd. #124 Duluth GA 30096,반찬 · 캐더링,404-783-1810,,CHEF CHANG,EB300A4B-8F6D-4592-A291-5A564CF40E71
 헨젤과 그레텔,Hansel,Hansel,Duluth,Gwinnett,2131 Pleasant Hill Rd UNIT 101 Duluth GA 30096,카페 · 베이커리 · 떡집,470-775-1515,,,
-파리 바게뜨(도라빌),Paris Baguette,Paris Baguette,Doraville,DeKalb,5252 Buford Highway NE Doraville GA 30340,카페 · 베이커리 · 떡집,770-455-8552,,,
-하얀풍차(도라빌),White Windmill,White Windmill,Doraville,DeKalb,5881 Buford Hwy. Doraville GA 30340,카페 · 베이커리 · 떡집,770-234-0914,,,
+파리 바게뜨(도라빌),Paris Baguette,Paris Baguette,Doraville,DeKalb,5252 Buford Highway NE Doraville GA 30340,카페 · 베이커리 · 떡집,770-455-8552,GDA,,GDA-6029136
+하얀풍차(도라빌),White Windmill Bakery & Cafe,White Windmill Bakery & Cafe,Doraville,DeKalb,"5881 Buford Hwy NE, Doraville, GA 30340",카페 · 베이커리 · 떡집,770-234-0914,GDA,,GDA-5511745
 스위트 헛 (도라빌),Sweet Hut,Sweet Hut,Doraville,DeKalb,"5150 Buford HWY, Suite A-100 Doraville GA 30340",카페 · 베이커리 · 떡집,470-545-2585,,,FS044-885896
 파리바게트(스와니),Paris Baguette,Paris Baguette,Duluth,Gwinnett,1290 Old Peachtree Rd NW Duluth GA 30097,카페 · 베이커리 · 떡집,470-260-2110,,,
 트리 스토리,Tree Story,Tree Story,Duluth,Gwinnett,2550 Pleasant Hill Road #415 Duluth GA 30096,카페 · 베이커리 · 떡집,678-584-0000,,,
@@ -286,7 +286,7 @@ JS 키친,JS Kitchen,JS Kitchen,Duluth,Gwinnett,3492 Satellite Blvd. #130 Duluth
 뚜레쥬르(도라빌 H-마트 내),Tous Les Jours,Tous Les Jours,Chamblee,DeKalb,6035 Peachtree Rd. Doraville GA 30341,카페 · 베이커리 · 떡집,678-691-7235,,,
 모짜르트 베이커리(아씨마트 내),Mozart,Mozart,Suwanee,Gwinnett,1291 Old Peachtree Rd. #300 B1 Suwanee GA 30024,카페 · 베이커리 · 떡집,678-694-8904,,,
 모짜르트 베이커리(둘루스),Mozart,Mozart,Duluth,Gwinnett,2131 Pleasant Hill Rd. #148 Duluth GA 30096,카페 · 베이커리 · 떡집,770-232-1111,,,
-모짜르트 베이커리(도라빌),Mozart,Mozart,Doraville,DeKalb,5301 Buford Hwy. N.E. Doraville GA 30340,카페 · 베이커리 · 떡집,770-936-8726,,,
+모짜르트 베이커리(도라빌),Mozart,Mozart,Doraville,DeKalb,5301 Buford Hwy. N.E. Doraville GA 30340,카페 · 베이커리 · 떡집,770-936-8726,DELETE,,
 뚜레쥬르(잔스크릭 H-마트 내),Tous Les Jours,Tous Les Jours,Johns Creek,Fulton,10820 Abbotts Bridge Rd. #S Johns Creek GA 30097,카페 · 베이커리 · 떡집,770-497-9180,,,
 뚜레쥬르(리버데일 H-마트 내),Tous Les Jours,Tous Les Jours,Riverdale,Clayton,6335 Hwy. 85 #T Riverdale GA 30274,카페 · 베이커리 · 떡집,770-909-0906,,,
 파리바게트 (피치트리코너스점),Paris Baguette Bakery and Cafe,Paris Baguette,Peachtree Corners,Gwinnett,"5230 Town Center Blvd Suite 140, Peachtree Corners, GA 30092",제과점 · 카페,,,PARIS BAGUETTE BAKERY AND CAFE,3568A47C-F75A-4313-BA48-199D417A1444
@@ -462,7 +462,7 @@ K 바이츠 (커밍),K Bites,K Bites,Cumming,Forsyth,"1595 Peachtree Pkwy, Cummi
 포 굿 티,For Good Tea,For Good Tea,Duluth,Gwinnett,"2180 Pleasant Hill Rd, Duluth, GA 30096",카페 · 베이커리 · 떡집,,,,
 누아르 아틀리에,Noir Atelier,Noir Atelier,Duluth,Gwinnett,"2645 N Berkeley Lake Rd NW, Duluth, GA 30096",카페 · 베이커리 · 떡집,(470) 269-9969,,,
 부산어묵 베이커리 (존스크릭),Busan Fish Cake Bakery,Busan Fish Cake,Johns Creek,Fulton,"10820 Abbotts Bridge Rd, Johns Creek, GA 30097",분식 · 떡볶이,,,,
-카페 폼,Cafe Foam,Cafe Foam,Suwanee,Gwinnett,"7788 McGinnis Ferry Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,470-366-4362,,,
+카페 폼,Cafe Foam,Cafe Foam,Suwanee,Forsyth,"7788 McGinnis Ferry Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,470-366-4362,DPH,CAFE FOAM,FSP-058-001206
 이 버블 카페,E Bubble Cafe,E Bubble,Suwanee,Gwinnett,"2855 Lawrenceville Suwanee Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,(470) 595-2545,,,
 카페 시소,Cafe SeeSaw,SeeSaw,Suwanee,Gwinnett,"2870 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,(678) 288-9121,,,
 브레드빌 베이커리,Breadville Bakery,Breadville,Suwanee,Gwinnett,"2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",카페 · 베이커리 · 떡집,(470) 595-9432,,,

@@ -2279,19 +2279,19 @@
     "permit_number": "FSP-060-006905"
   },
   {
-    "id": "dph-rest-johnscreek-056",
+    "id": "dph-rest-suwanee-056",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "Ajikatsu",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Forsyth",
+    "en_name": "Aji-Katsu",
     "ko_name": "아지카츠",
-    "search_keyword": "Ajikatsu",
+    "search_keyword": "Aji-Katsu",
     "health_exact_name": "",
     "permit_number": "",
     "phone": "470-707-7084",
-    "address": "7754 McGinnis Ferry Rd. Suwanee GA 30024",
+    "address": "7754 McGinnis Ferry Rd, Suwanee, GA 30024",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -2309,13 +2309,13 @@
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 아지카츠\n• 업종: 일식 · 스시\n• 전화번호: 470-707-7084\n• 등록 주소: 7754 McGinnis Ferry Rd. Suwanee GA 30024",
+      "one_line": "스와니(Forsyth) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 업소명: 아지카츠\n• 업종: 일식 · 스시\n• 전화번호: 470-707-7084\n• 등록 주소: 7754 McGinnis Ferry Rd, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: Ajikatsu\n• Category: 일식 · 스시\n• Address: 7754 McGinnis Ferry Rd. Suwanee GA 30024",
+      "one_line": "Korean dining in Suwanee (Forsyth County) · 일식 · 스시",
+      "detailed_report": "• Name: Aji-Katsu\n• Category: 일식 · 스시\n• Address: 7754 McGinnis Ferry Rd, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -4856,36 +4856,37 @@
     "en_name": "Zoong guk jib",
     "ko_name": "중국집 스와니",
     "search_keyword": "Chinese",
-    "health_exact_name": "",
+    "health_exact_name": "ZOONG GUK JIB",
     "permit_number": "",
-    "phone": "GA 30024",
-    "address": "1291 Old Peachtree Rd NW #103",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "phone": "770-622-6022",
+    "address": "1291 Old Peachtree Rd NW #103, Suwanee, GA 30024",
+    "score_or_grade": "80 / B",
+    "score_or_grade_en": "80 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-10-05",
     "dining_metrics": {
-      "history": "Suwanee · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 80점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Suwanee · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 80 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · Suwanee",
-      "detailed_report": "• 업소명: 중국집 스와니\n• 업종: Suwanee\n• 전화번호: GA 30024\n• 등록 주소: 1291 Old Peachtree Rd NW #103",
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
+      "detailed_report": "• 최신 검사 점수: 80 / B\n• 검사 일자: 2026-10-05\n• 업종: 중식 · 중화요리\n• 전화번호: 770-622-6022\n• 등록 주소: 1291 Old Peachtree Rd NW #103, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · Suwanee",
-      "detailed_report": "• Name: Zoong guk jib\n• Category: Suwanee\n• Address: 1291 Old Peachtree Rd NW #103",
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 중식 · 중화요리",
+      "detailed_report": "• Latest Score: 80 / B\n• Inspection Date: 2026-10-05\n• Category: 중식 · 중화요리\n• Address: 1291 Old Peachtree Rd NW #103, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "ZOONG GUK JIB 1291 Old Peachtree Rd NW Suite 103 Suwanee, GA 30024 Food 2025 | Follow-up October 5, 2026 | 80 B"
   },
   {
     "id": "dph-rest-duluth-119",
@@ -9206,47 +9207,6 @@
     "permit_number": "106-327"
   },
   {
-    "id": "dph-rest-chamblee-223",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Chamblee",
-    "city_ko": "챔블리",
-    "county": "DeKalb",
-    "en_name": "Cafe Lido",
-    "ko_name": "카페 리도",
-    "search_keyword": "Cafe Lido",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "678-502-7168",
-    "address": "3308 Laventure Dr. #110 Atlanta GA 30341",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "챔블리(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 카페 리도\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 678-502-7168\n• 등록 주소: 3308 Laventure Dr. #110 Atlanta GA 30341",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Chamblee (DeKalb County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Cafe Lido\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3308 Laventure Dr. #110 Atlanta GA 30341",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "dph-rest-duluth-224",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -10492,38 +10452,38 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "Poongnyun",
+    "en_name": "P N Rice Cake House",
     "ko_name": "풍년 떡집",
-    "search_keyword": "Poong Nyun",
+    "search_keyword": "P N Rice Cake House",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-31017",
     "phone": "770-451-3327",
     "address": "5273 Buford Hwy., Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
+    "score_or_grade": "농무부 GDA 관할",
+    "score_or_grade_en": "GA Dept. of Agriculture",
+    "status_color": "blue",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
+      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
+      "deduction": "Retail food establishment licensed under GDA",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 풍년 떡집\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-451-3327\n• 등록 주소: 5273 Buford Hwy., Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Poongnyun\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5273 Buford Hwy., Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
+      "detailed_report": "• Name: P N Rice Cake House\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5273 Buford Hwy., Doraville GA 30340",
+      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
   {
@@ -11115,34 +11075,34 @@
     "ko_name": "파리 바게뜨(도라빌)",
     "search_keyword": "Paris Baguette",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-6029136",
     "phone": "770-455-8552",
     "address": "5252 Buford Highway NE Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
+    "score_or_grade": "농무부 GDA 관할",
+    "score_or_grade_en": "GA Dept. of Agriculture",
+    "status_color": "blue",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
+      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
+      "deduction": "Retail food establishment licensed under GDA",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 파리 바게뜨(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-455-8552\n• 등록 주소: 5252 Buford Highway NE Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Paris Baguette\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5252 Buford Highway NE Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
+      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
   {
@@ -11152,38 +11112,38 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "White Windmill",
+    "en_name": "White Windmill Bakery & Cafe",
     "ko_name": "하얀풍차(도라빌)",
-    "search_keyword": "White Windmill",
+    "search_keyword": "White Windmill Bakery & Cafe",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5511745",
     "phone": "770-234-0914",
-    "address": "5881 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
+    "address": "5881 Buford Hwy NE, Doraville, GA 30340",
+    "score_or_grade": "농무부 GDA 관할",
+    "score_or_grade_en": "GA Dept. of Agriculture",
+    "status_color": "blue",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
+      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
+      "deduction": "Retail food establishment licensed under GDA",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 하얀풍차(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-234-0914\n• 등록 주소: 5881 Buford Hwy. Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+      "detailed_report": "• 업소명: 하얀풍차(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-234-0914\n• 등록 주소: 5881 Buford Hwy NE, Doraville, GA 30340",
+      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: White Windmill\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5881 Buford Hwy. Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
+      "detailed_report": "• Name: White Windmill Bakery & Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5881 Buford Hwy NE, Doraville, GA 30340",
+      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
   {
@@ -11882,47 +11842,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Mozart\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2131 Pleasant Hill Rd. #148 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-doraville-288",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "Mozart",
-    "ko_name": "모짜르트 베이커리(도라빌)",
-    "search_keyword": "Mozart",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "770-936-8726",
-    "address": "5301 Buford Hwy. N.E. Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 모짜르트 베이커리(도라빌)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-936-8726\n• 등록 주소: 5301 Buford Hwy. N.E. Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Mozart\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5301 Buford Hwy. N.E. Doraville GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -19131,40 +19050,41 @@
     "category_label": "식당 위생",
     "city": "Suwanee",
     "city_ko": "스와니",
-    "county": "Gwinnett",
+    "county": "Forsyth",
     "en_name": "Cafe Foam",
     "ko_name": "카페 폼",
     "search_keyword": "Cafe Foam",
-    "health_exact_name": "",
-    "permit_number": "",
+    "health_exact_name": "CAFE FOAM",
+    "permit_number": "FSP-058-001206",
     "phone": "470-366-4362",
     "address": "7788 McGinnis Ferry Rd, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-09-22",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "Forsyth 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Verified by Forsyth Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 카페 폼\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 470-366-4362\n• 등록 주소: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
+      "one_line": "스와니(Forsyth) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-09-22\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 470-366-4362\n• 등록 주소: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Cafe Foam\n• Category: 카페 · 베이커리 · 떡집\n• Address: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
+      "one_line": "Korean dining in Suwanee (Forsyth County) · 카페 · 베이커리 · 떡집",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-09-22\n• Category: 카페 · 베이커리 · 떡집\n• Address: 7788 McGinnis Ferry Rd, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CAFE FOAM 7788 MCGINNIS FERRY RD STE 140 SUWANEE, GA 30024 | 100 Last Inspection Date: 09-22-2026 For More Information Call: (770) 781-6909 POWERED BY TYLER TECHNOLOGIES, INC."
   },
   {
     "id": "dph-rest-suwanee-465",

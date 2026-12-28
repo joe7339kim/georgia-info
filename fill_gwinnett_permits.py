@@ -60,9 +60,12 @@ def search_and_find_card(page, query_str, city, snum, kw, effective_exact):
 
 def main():
     limit = 25
+    target_row = 0
     for arg in sys.argv:
         if arg.startswith("--limit="):
             limit = int(arg.split("=")[1])
+        if arg.startswith("--row="):
+            target_row = int(arg.split("=")[1])
 
     scored_gnr_raw = {}
     if os.path.exists(OUT_REST_JSON):
@@ -91,6 +94,8 @@ def main():
 
     targets = []
     for idx, r in enumerate(rows):
+        if target_row and (idx + 1) != target_row:
+            continue
         ko = r.get("ko_name", "").strip()
         snum = extract_num(r.get("address", ""))
         county = r.get("county", "").strip().lower()

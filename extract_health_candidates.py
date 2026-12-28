@@ -16,7 +16,7 @@ PLAZA_CACHE_FILE = os.path.join(BASE_DIR, "raw_data", "plaza_cache.json")
 NORTH_4_COUNTIES = {"gwinnett", "fulton", "dekalb", "forsyth"}
 
 GENERIC_WORDS = {
-    "korean", "restaurant", "bbq", "bar", "grill", "house", "cafe", "bakery",
+    "korean", "japanese", "restaurant", "bbq", "bar", "grill", "house", "cafe", "bakery",
     "chicken", "tofu", "the", "and", "inc", "llc", "of", "in", "at",
     "hibachi", "chinese", "sushi", "buffet", "food", "kitchen", "truck",
     "suwanee", "duluth", "buford", "johns", "creek", "alpharetta", "doraville", "atlanta"
@@ -27,7 +27,15 @@ STREET_SUFFIXES = {
     "hwy", "highway", "pkwy", "parkway", "dr", "drive", "ln", "lane", "way", "cir", "ct", "pl"
 }
 
-PERMIT_REGEX = re.compile(r"\b((?:FSP|FS)[-\s]?\d{3}[-\s]?\d{4,7}|\d{3}-\d{3,6})\b", re.IGNORECASE)
+PERMIT_REGEX = re.compile(
+    r"\b((?:FSP|FS)[-\s]?\d{3}[-\s]?\d{4,7}|(?!770|678|470|404|706|912|478|229)\d{3}-\d{4,6})\b",
+    re.IGNORECASE,
+)
+GNR_UUID_REGEX = re.compile(
+    r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})",
+    re.IGNORECASE,
+)
+
 
 
 def normalize_phone(phone_str):
@@ -118,10 +126,13 @@ def score_candidate(cand, city, street_num, target_tokens, target_phone="", targ
     return score, reasons
 
 
-def parse_gnr_raw_cards(body_text):
+def parse_gnr_raw_cards(page, body_text):
     results = []
     cards = body_text.split("View Inspection")
-    for card in cards[:-1]:
+    btns = page.get_by_text("View Inspection")
+    btn_count = btns.count()
+
+    for idx, card in enumerate(cards[:-1]):
         chunk = " ".join(card[-600:].split())
         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
         if not m:
@@ -129,6 +140,17 @@ def parse_gnr_raw_cards(body_text):
         sc = int(m.group(2))
         if not (50 <= sc <= 100):
             continue
+
+        permit_id = ""
+        if idx < btn_count:
+            try:
+                href = btns.nth(idx).get_attribute("href") or ""
+                m_uuid = GNR_UUID_REGEX.search(href)
+                if m_uuid:
+                    permit_id = m_uuid.group(1).upper()
+            except Exception:
+                pass
+
         prefix = chunk[:m.start()].strip()
         prefix = re.split(r"Inspections List\s*", prefix, flags=re.IGNORECASE)[-1].strip()
         phones = list(extract_phones(chunk))
@@ -138,11 +160,10 @@ def parse_gnr_raw_cards(body_text):
             "grade": m.group(3),
             "inspection_date": m.group(1),
             "phone": phones[0] if phones else "",
-            "permit_number": extract_permit(chunk),
+            "permit_number": permit_id,
             "snippet": chunk[-260:]
         })
     return results
-
 
 def parse_ga_raw_blocks(body_text):
     results = []
@@ -150,17 +171,24 @@ def parse_ga_raw_blocks(body_text):
     for i in range(len(blocks) - 1):
         raw_prev = " ".join(blocks[i][-650:].split())
         after_prev = re.split(
-            r"(?:Last Inspection Date:\s*[\d-]+|For More Information Call:\s*\(\d{3}\)\s*\d{3}-\d{4}\s*(?:ext\.?)?|Permit Type:\s*select an option\s*Food Service\s*Tourist Accommodation\s*Swimming Pool)",
+            r"(?:Most\s+Current\s+Inspections|Last\s+Inspection\s+Date:\s*(?:[\d-]+|From\s+To)|For\s+More\s+Information\s+Call:\s*\(\d{3}\)\s*\d{3}-\d{4}\s*(?:ext\.?)?|Permit\s+Type:\s*select\s+an\s+option\s*Food\s+Service\s*Tourist\s+Accommodation\s*Swimming\s+Pool)",
             raw_prev,
             flags=re.IGNORECASE,
         )[-1].strip()
-        header = re.split(r"(?:Phone Number:|Permit Number:)", after_prev, flags=re.IGNORECASE)[0].strip()
+
+        cleaned_prev = re.sub(
+            r"^Permit\s*Type\s*:\s*Permit\s*Number\s*:\s*",
+            "",
+            after_prev,
+            flags=re.IGNORECASE,
+        ).strip()
+        header = re.split(r"(?:Phone Number:|Permit Number:)", cleaned_prev, flags=re.IGNORECASE)[0].strip()
         if len(re.sub(r"[^A-Za-z0-9]", "", header)) < 2:
             continue
 
-        m_phone = re.search(r"Phone Number:\s*\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})", after_prev, re.IGNORECASE)
+        m_phone = re.search(r"Phone Number:\s*\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})", cleaned_prev, re.IGNORECASE)
         phone_10 = f"{m_phone.group(1)}{m_phone.group(2)}{m_phone.group(3)}" if m_phone else ""
-        permit_num = extract_permit(after_prev)
+        permit_num = extract_permit(cleaned_prev)
 
         tail = " ".join(blocks[i + 1][:160].split())
         ms = re.search(r"^\s*(\d{2,3})", tail)
@@ -200,9 +228,9 @@ def safe_goto(page, url):
         except Exception:
             return False
 
-
-def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache=False):
-    cache_key = f"{portal_type}:{query_str.lower().strip()}"
+def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache=False, city=""):
+    city_norm = city.strip().upper()
+    cache_key = f"{portal_type}:{city_norm}:{query_str.lower().strip()}" if portal_type == "GA" and city_norm else f"{portal_type}:{query_str.lower().strip()}"
     if not refresh_cache and cache_key in plaza_cache:
         return plaza_cache[cache_key], True
 
@@ -220,13 +248,25 @@ def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache
         body = page.inner_text("body")
         if "403 Forbidden" in body:
             sys.exit(43)
-        raw_items = parse_gnr_raw_cards(body)
+        raw_items = parse_gnr_raw_cards(page, body)
     else:
+        if city_norm:
+            try:
+                page.goto("https://" + "ga.healthinspections" + ".us/stateofgeorgia/", timeout=20000, wait_until="domcontentloaded")
+                page.wait_for_timeout(2000)
+                city_sel = page.locator("#city")
+                opts = city_sel.locator("option").all_inner_texts()
+                matched_opt = next((o for o in opts if o.strip().upper() == city_norm), None)
+                if matched_opt:
+                    city_sel.select_option(label=matched_opt)
+                    page.wait_for_timeout(1000)
+            except Exception:
+                pass
         inp = page.get_by_placeholder("Name or zip code of establishment")
         inp.wait_for(state="visible", timeout=10000)
         inp.fill("")
         inp.fill(query_str)
-        inp.press("Enter")
+        page.get_by_role("button", name="Search").first.click()
         page.wait_for_timeout(random.randint(5500, 8000))
         body = page.inner_text("body")
         if "403 Forbidden" in body:
@@ -236,7 +276,6 @@ def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache
     plaza_cache[cache_key] = raw_items
     save_plaza_cache(plaza_cache)
     return raw_items, False
-
 
 def load_unscored_targets(existing_groups, refresh=False, north4_only=False):
     scored_keys = set()
@@ -292,23 +331,38 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         tokens = get_core_tokens(f"{row.get('search_keyword', '')} {row.get('en_name', '')}")
 
         queries = []
-        if num and street_core:
-            queries.append(("addr_street", f"{num} {street_core}"))
-        if num and len(num) >= 2:
-            queries.append(("addr_num", num))
-        sorted_toks = sorted(set(tokens), key=len, reverse=True)
-        if sorted_toks:
-            queries.append(("core_word", sorted_toks[0]))
-        kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(row.get("search_keyword", ""))).strip()
-        if kw:
-            queries.append(("full_kw", kw))
+        if portal_type == "GA":
+            if tokens:
+                queries.append(("first_word", tokens[0]))
+            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(row.get("search_keyword", ""))).strip()
+            if kw and kw.lower() != (tokens[0] if tokens else ""):
+                queries.append(("full_kw", kw))
+                if "-" in kw:
+                    queries.append(("space_kw", kw.replace("-", " ")))
+            sorted_toks = sorted(set(tokens), key=len, reverse=True)
+            if sorted_toks and sorted_toks[0] != (tokens[0] if tokens else ""):
+                queries.append(("core_word", sorted_toks[0]))
+            m_zip = re.search(r"\b(\d{5})\b", row.get("address", ""))
+            if m_zip:
+                queries.append(("zip_code", m_zip.group(1)))
+        else:
+            if num and street_core:
+                queries.append(("addr_street", f"{num} {street_core}"))
+            if num and len(num) >= 2:
+                queries.append(("addr_num", num))
+            sorted_toks = sorted(set(tokens), key=len, reverse=True)
+            if sorted_toks:
+                queries.append(("core_word", sorted_toks[0]))
+            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(row.get("search_keyword", ""))).strip()
+            if kw:
+                queries.append(("full_kw", kw))
 
         dedup_cands = {}
         cache_hits = 0
         for q_type, q_val in queries:
             try:
                 raw_items, from_cache = query_portal_cached(
-                    page, portal_type, q_val, plaza_cache, refresh_cache=refresh_cache
+                    page, portal_type, q_val, plaza_cache, refresh_cache=refresh_cache, city=city
                 )
                 if from_cache:
                     cache_hits += 1

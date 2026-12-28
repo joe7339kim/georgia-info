@@ -9,12 +9,14 @@ const BAK_CSV = path.join(ROOT_DIR, "raw_data", "master_restaurants.csv.bak");
 const TMP_CSV = path.join(ROOT_DIR, "raw_data", "master_restaurants.csv.tmp");
 const REST_JSON = path.join(ROOT_DIR, "data", "restaurants.json");
 const CAND_JSON = path.join(ROOT_DIR, "raw_data", "health_candidates.json");
+const DIAG_CSV = path.join(ROOT_DIR, "raw_data", "diagnosed_unmatched.csv");
+
 const CITY_TO_COUNTY: Record<string, string> = {
   duluth: "Gwinnett", suwanee: "Gwinnett", lawrenceville: "Gwinnett",
   norcross: "Gwinnett", buford: "Gwinnett", sugarhill: "Gwinnett",
   "sugar hill": "Gwinnett", dacula: "Gwinnett", lilburn: "Gwinnett",
   snellville: "Gwinnett", peachtreecorners: "Gwinnett", "peachtree corners": "Gwinnett",
-  "johnscreek": "Fulton", "johns creek": "Fulton", alpharetta: "Fulton",
+  johnscreek: "Fulton", "johns creek": "Fulton", alpharetta: "Fulton",
   roswell: "Fulton", atlanta: "Fulton", sandysprings: "Fulton", "sandy springs": "Fulton",
   milton: "Fulton", eastpoint: "Fulton", "east point": "Fulton", unioncity: "Fulton",
   doraville: "DeKalb", chamblee: "DeKalb", dunwoody: "DeKalb",
@@ -28,7 +30,6 @@ const CITY_TO_COUNTY: Record<string, string> = {
   dalton: "Whitfield", lagrange: "Troup", dawsonville: "Dawson",
   fayetteville: "Fayette", stockbridge: "Henry", mcdonough: "Henry",
 };
-
 function extractNum(addr: string): string {
   const m = String(addr || "").trim().match(/^(\d+)/);
   return m ? m[1] : "";
@@ -36,30 +37,17 @@ function extractNum(addr: string): string {
 
 function cleanRegisteredName(rawHeader: string): string {
   let s = String(rawHeader || "");
-
-  // 1) GNR/GA 상단 UI 잔여 문구 제거 ("r Grade A B C U Inspections List ..." 순서 포함)
   s = s.replace(
     /^.*?(?:(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*)?(?:Inspections List|Current Inspections)\s*/i,
     ""
   );
   s = s.replace(/^.*?(?:Any\s+)?(?:Letter\s+)?Grade\s*A\s*B\s*C\s*U\s*/i, "");
-
-  // 2) 일반 도로 접미사 + 국도/주도(US-29, GA-120, SR-141, Hwy 78) 기준 주소 절단
   s = s.replace(
     /\s+(?:\d{1,6}\s+)+[A-Za-z0-9\s.#-]*?(?:Rd|Road|St|Street|Blvd|Boulevard|Ave|Avenue|Hwy|Highway|Pkwy|Parkway|Dr|Drive|Ln|Lane|Way|Cir|Circle|Ct|Court|Pl|Place|Ter|Terrace|Trl|Trail|Loop|Sq|Square|Xing|Crossing|Commons|Plaza|(?:US|GA|SR|I)[-\s]?\d+)\b.*$/i,
     ""
   );
-
-  // 3) 도로 접미사가 생략된 주소(예: "1234 Peachtree Industrial Duluth, GA 30096") 최후 방어선 절단
-  s = s.replace(
-    /\s+(?:\d{1,6}\s+)[A-Za-z0-9\s.#-]+,\s*GA\s*\d{5}.*$/i,
-    ""
-  );
-
-  // 4) 윗줄 전화번호 잔여 숫자 제거 (예: "04) 508-7900 ")
+  s = s.replace(/\s+(?:\d{1,6}\s+)[A-Za-z0-9\s.#-]+,\s*GA\s*\d{5}.*$/i, "");
   s = s.replace(/^(?:\(?\d{1,3}\)\s*)?\d{3}-\d{4}\s+/g, "");
-
-  // 5) 앞뒤 특수기호 및 공백 정리
   return s.replace(/^[|\-:\s.]+|[|\-:\s]+$/g, "").trim();
 }
 
@@ -110,6 +98,15 @@ function readMasterCsv() {
   return { headers, rows };
 }
 
+function writeMasterCsv(headers: string[], rows: Record<string, string>[]) {
+  fs.copyFileSync(MASTER_CSV, BAK_CSV);
+  const outLines = [headers.map(escapeCsvCell).join(",")];
+  rows.forEach((r) => {
+    outLines.push(headers.map((h) => escapeCsvCell(r[h] || "")).join(","));
+  });
+  fs.writeFileSync(TMP_CSV, "\uFEFF" + outLines.join("\n") + "\n", "utf-8");
+  fs.renameSync(TMP_CSV, MASTER_CSV);
+}
 export async function GET() {
   if (process.env.NODE_ENV !== "development") {
     return NextResponse.json({ error: "로컬 개발 환경에서만 사용할 수 있습니다." }, { status: 403 });
@@ -146,6 +143,30 @@ export async function GET() {
   const { rows: masterRows } = readMasterCsv();
   const sameAddrMap = new Map<string, any[]>();
 
+  const diagByRow = new Map<number, { action: string; gda: string; text: string }>();
+  if (fs.existsSync(DIAG_CSV)) {
+    const dRaw = fs.readFileSync(DIAG_CSV, "utf-8").replace(/^\uFEFF/, "");
+    const dLines = dRaw.split(/\r?\n/).filter((l) => l.trim().length > 0);
+    if (dLines.length > 1) {
+      const dHeaders = parseCsvLine(dLines[0]).map((h) => h.trim());
+      const idxCol = dHeaders.indexOf("row_index");
+      const actCol = dHeaders.indexOf("recommended_action");
+      const gdaCol = dHeaders.indexOf("gda_license_check");
+      const diagCol = dHeaders.indexOf("diagnosis");
+      for (const line of dLines.slice(1)) {
+        const vals = parseCsvLine(line);
+        const rNum = Number(vals[idxCol] || 0);
+        if (rNum > 0) {
+          diagByRow.set(rNum, {
+            action: (vals[actCol] || "").trim(),
+            gda: (vals[gdaCol] || "").trim(),
+            text: (vals[diagCol] || "").trim(),
+          });
+        }
+      }
+    }
+  }
+
   masterRows.forEach((r, idx) => {
     const rowIndex = idx + 1;
     const ko = r.ko_name || "";
@@ -164,7 +185,6 @@ export async function GET() {
       sameAddrMap.set(locKey, list);
     }
   });
-
   const items: any[] = [];
   let reviewedCount = 0;
 
@@ -209,6 +229,7 @@ export async function GET() {
       .filter((c: any) => c.suggested_name.replace(/[^A-Za-z0-9]/g, "").length >= 2);
 
     const savedExact = (mRow.health_exact_name || "").trim();
+    const savedPermit = (mRow.permit_number || "").trim();
     const savedReg = (mRow.regulator || "").trim().toUpperCase();
     const isDone = Boolean(
       appliedScore || savedExact || savedReg === "GDA" || savedReg === "DELETE" || grp?.reviewed
@@ -236,9 +257,13 @@ export async function GET() {
       siblings,
       candidates: enrichedCandidates,
       saved_exact_name: savedExact,
+      saved_permit_number: savedPermit,
       saved_regulator: savedReg,
       applied_score: appliedScore,
       reviewed: isDone,
+      diag_action: diagByRow.get(rowIndex)?.action || "",
+      diag_gda: diagByRow.get(rowIndex)?.gda || "",
+      diag_text: diagByRow.get(rowIndex)?.text || "",
     });
   });
 
@@ -247,7 +272,6 @@ export async function GET() {
     stats: { total: items.length, reviewed: reviewedCount },
   });
 }
-
 export async function POST(req: NextRequest) {
   if (process.env.NODE_ENV !== "development") {
     return NextResponse.json({ error: "로컬 개발 환경에서만 사용할 수 있습니다." }, { status: 403 });
@@ -256,7 +280,7 @@ export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
 
-    // 폐업/제외(DELETE) 지정된 행을 마스터 CSV에서 영구 삭제하고 JSON 즉시 동기화
+    // 1) 폐업/제외(DELETE) 영구 정리
     if (body.mode === "purge_deleted") {
       const { headers, rows } = readMasterCsv();
       const toDelete = rows.filter((r) => (r.regulator || "").trim().toUpperCase() === "DELETE");
@@ -265,18 +289,9 @@ export async function POST(req: NextRequest) {
         return NextResponse.json({ error: "영구 삭제할 폐업/제외(DELETE) 항목이 없습니다." }, { status: 400 });
       }
 
-      fs.copyFileSync(MASTER_CSV, BAK_CSV);
-
       const keptRows = rows.filter((r) => (r.regulator || "").trim().toUpperCase() !== "DELETE");
-      const outLines = [headers.map(escapeCsvCell).join(",")];
-      keptRows.forEach((r) => {
-        outLines.push(headers.map((h) => escapeCsvCell(r[h] || "")).join(","));
-      });
+      writeMasterCsv(headers, keptRows);
 
-      fs.writeFileSync(TMP_CSV, "\uFEFF" + outLines.join("\n") + "\n", "utf-8");
-      fs.renameSync(TMP_CSV, MASTER_CSV);
-
-      // 삭제 후 밀린 row_index를 새 마스터 CSV 기준으로 자동 재정렬 (기존 검색 후보 100% 보존)
       if (fs.existsSync(CAND_JSON)) {
         const oldCands: Record<string, any> = JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"));
         const newIndexByKey = new Map<string, number>();
@@ -305,11 +320,11 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({
         ok: true,
         deleted: toDelete.length,
-        message: `폐업/제외(DELETE) ${toDelete.length}곳을 마스터 CSV 및 실서비스 JSON에서 영구 정리했습니다. (백업: master_restaurants.csv.bak)`,
+        message: `폐업/제외(DELETE) ${toDelete.length}곳을 마스터 CSV 및 실서비스 JSON에서 영구 정리했습니다.`,
       });
     }
 
-    // 단일 업소 새 주소 기준 후보 재검색 액션
+    // 2) 단일 업소 새 주소 기준 후보 재검색
     if (body.mode === "research") {
       const rowIndex = Number(body.row_index);
       const scriptPath = path.join(ROOT_DIR, "refresh_single_candidate.py");
@@ -332,20 +347,20 @@ export async function POST(req: NextRequest) {
         message: `#${rowIndex} 업소의 새 주소 기준으로 보건국 후보를 재검색했습니다.`,
       });
     }
-
-    // 단일 업소 즉시 점수 반영 (CSV 저장 + candidates.json의 점수/날짜로 restaurants.json 즉시 업데이트)
+    // 3) 단일 업소 즉시 점수 + 허가번호(귀넷 자동 수집 포함) 반영
     if (body.mode === "apply_single") {
       const { key, row_index, edited_fields, exact_name, candidate } = body;
+      const rowIndexNum = Number(row_index);
       const { headers, rows } = readMasterCsv();
-      for (const col of ["regulator", "health_exact_name"]) {
+      for (const col of ["regulator", "health_exact_name", "permit_number"]) {
         if (!headers.includes(col)) headers.push(col);
       }
 
-      fs.copyFileSync(MASTER_CSV, BAK_CSV);
-      const outLines = [headers.map(escapeCsvCell).join(",")];
+      let isGwinnett = false;
+      let existingPermit = "";
 
       rows.forEach((r, idx) => {
-        if (idx + 1 === Number(row_index)) {
+        if (idx + 1 === rowIndexNum) {
           if (edited_fields) {
             if (edited_fields.ko_name !== undefined) r.ko_name = String(edited_fields.ko_name).trim();
             if (edited_fields.en_name !== undefined) r.en_name = String(edited_fields.en_name).trim();
@@ -361,61 +376,90 @@ export async function POST(req: NextRequest) {
             }
           }
           r.health_exact_name = String(exact_name || "").trim();
+          if (candidate?.permit_number) {
+            r.permit_number = String(candidate.permit_number).trim();
+          }
           r.regulator = "DPH";
+          isGwinnett = (r.county || "").trim().toLowerCase() === "gwinnett";
+          existingPermit = (r.permit_number || "").trim();
         }
-        outLines.push(headers.map((h) => escapeCsvCell(r[h] || "")).join(","));
       });
 
-      fs.writeFileSync(TMP_CSV, "\uFEFF" + outLines.join("\n") + "\n", "utf-8");
-      fs.renameSync(TMP_CSV, MASTER_CSV);
+      writeMasterCsv(headers, rows);
 
-      // 보조 파이썬 스크립트로 restaurants.json 동기화 및 후보 점수 즉시 주입
+      // 3-1) 1차 JSON 반영 (점수/등급/날짜/이력)
       const applyScript = path.join(ROOT_DIR, "apply_single_score.py");
-      execFileSync(
-        "python",
-        [
-          applyScript,
-          String(row_index),
-          String(candidate?.score ?? ""),
-          String(candidate?.grade ?? ""),
-          String(candidate?.inspection_date ?? ""),
-          String(candidate?.snippet ?? exact_name ?? ""),
-        ],
-        { cwd: ROOT_DIR, timeout: 30000 }
-      );
+      const scoreArgs = [
+        applyScript,
+        String(rowIndexNum),
+        String(candidate?.score ?? ""),
+        String(candidate?.grade ?? ""),
+        String(candidate?.inspection_date ?? ""),
+        String(candidate?.snippet ?? exact_name ?? ""),
+      ];
+      execFileSync("python", scoreArgs, { cwd: ROOT_DIR, timeout: 30000 });
+      // 3-2) 귀넷(Gwinnett) 업소인데 permit_number가 없으면 즉시 상세 페이지에서 permitID 수집 후 재동기화
+      let collectedPermit = existingPermit;
+      if (isGwinnett && !existingPermit) {
+        const gnrScript = path.join(ROOT_DIR, "fill_gwinnett_permits.py");
+        try {
+          execFileSync("python", [gnrScript, `--row=${rowIndexNum}`, "--limit=1"], {
+            cwd: ROOT_DIR,
+            timeout: 45000,
+          });
+          // CSV에 기록된 최신 permit_number를 읽어 restaurants.json에도 즉시 반영
+          const updated = readMasterCsv();
+          collectedPermit = (updated.rows[rowIndexNum - 1]?.permit_number || "").trim();
+          if (collectedPermit) {
+            execFileSync("python", scoreArgs, { cwd: ROOT_DIR, timeout: 30000 });
+          }
+        } catch (err: any) {
+          if (err?.status === 43) {
+            return NextResponse.json(
+              { error: "🛑 귀넷 보건국 서버 일시 차단(403)으로 허가번호 수집이 중단되었습니다. 점수는 저장되었으며 잠시 후 다시 시도해 주세요." },
+              { status: 429 }
+            );
+          }
+        }
+      }
 
+      // 3-3) health_candidates.json 내 해당 후보에도 reviewed 및 permit_number 기록
       if (fs.existsSync(CAND_JSON)) {
         const candGroups = JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"));
         if (key && candGroups[key]) {
           candGroups[key].reviewed = true;
+          if (collectedPermit && Array.isArray(candGroups[key].candidates)) {
+            candGroups[key].candidates = candGroups[key].candidates.map((c: any) =>
+              c.raw_header === candidate?.raw_header ? { ...c, permit_number: collectedPermit } : c
+            );
+          }
           fs.writeFileSync(CAND_JSON, JSON.stringify(candGroups, null, 2), "utf-8");
         }
       }
 
+      const permitMsg = collectedPermit ? ` (Permit: ${collectedPermit})` : "";
       return NextResponse.json({
         ok: true,
-        message: `#${row_index} 업소의 마스터 CSV 및 restaurants.json 위생점수가 즉시 반영되었습니다.`,
+        permit_number: collectedPermit,
+        message: `#${rowIndexNum} 업소의 마스터 CSV 및 실서비스 JSON 반영 완료${permitMsg}`,
       });
     }
-
+    // 4) 개별 카드 단순 정보 저장 (텍스트 수정 / GDA / DELETE / 원본 복구)
     const decisions: any[] = body.decisions || [];
     if (decisions.length === 0) {
       return NextResponse.json({ error: "저장할 항목이 없습니다." }, { status: 400 });
     }
 
     const { headers, rows } = readMasterCsv();
-    for (const col of ["regulator", "health_exact_name"]) {
+    for (const col of ["regulator", "health_exact_name", "permit_number"]) {
       if (!headers.includes(col)) headers.push(col);
     }
-
-    fs.copyFileSync(MASTER_CSV, BAK_CSV);
 
     const byIndex = new Map<number, any>();
     for (const d of decisions) {
       byIndex.set(Number(d.row_index), d);
     }
 
-    const outLines = [headers.map(escapeCsvCell).join(",")];
     rows.forEach((r, idx) => {
       const rowIndex = idx + 1;
       const d = byIndex.get(rowIndex);
@@ -437,39 +481,42 @@ export async function POST(req: NextRequest) {
           const cityKey = (r.city || "").trim().toLowerCase();
           if (!r.county && CITY_TO_COUNTY[cityKey]) {
             r.county = CITY_TO_COUNTY[cityKey];
-          }          
+          }
         }
 
         const addrOrNameChanged = oldKo !== (r.ko_name || "") || oldAddr !== (r.address || "");
         if (addrOrNameChanged) {
           r.health_exact_name = "";
+          r.permit_number = "";
         }
 
         if (d.action === "reset") {
           r.regulator = "";
           r.health_exact_name = "";
-        } else if (d.action === "match") {
-          r.health_exact_name = String(d.exact_name || "").trim();
-          r.regulator = "DPH";
+          r.permit_number = "";
         } else if (d.action === "gda") {
           r.regulator = "GDA";
           r.health_exact_name = "";
+          r.permit_number = "";
         } else if (d.action === "delete") {
           r.regulator = "DELETE";
           r.health_exact_name = "";
+          r.permit_number = "";
+        } else if (d.action === "skip") {
+          if (r.regulator === "GDA" || r.regulator === "DELETE") {
+            r.regulator = "";
+          }
         }
       }
-      outLines.push(headers.map((h) => escapeCsvCell(r[h] || "")).join(","));
     });
 
-    fs.writeFileSync(TMP_CSV, "\uFEFF" + outLines.join("\n") + "\n", "utf-8");
-    fs.renameSync(TMP_CSV, MASTER_CSV);
+    writeMasterCsv(headers, rows);
 
     if (fs.existsSync(CAND_JSON)) {
       const candGroups = JSON.parse(fs.readFileSync(CAND_JSON, "utf-8"));
       for (const d of decisions) {
         if (d.key && candGroups[d.key]) {
-          candGroups[d.key].reviewed = d.action !== "reset";
+          candGroups[d.key].reviewed = d.action === "gda" || d.action === "delete";
         }
       }
       fs.writeFileSync(CAND_JSON, JSON.stringify(candGroups, null, 2), "utf-8");
@@ -478,7 +525,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       ok: true,
       saved: decisions.length,
-      message: `${decisions.length}건이 마스터 CSV 및 JSON에 안전하게 반영되었습니다.`,
+      message: "수정된 정보가 로컬 마스터 CSV에 안전하게 저장되었습니다.",
     });
   } catch (err: any) {
     return NextResponse.json(

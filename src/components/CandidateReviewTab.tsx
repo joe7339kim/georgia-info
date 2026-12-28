@@ -22,9 +22,9 @@ interface EditFields {
 export default function CandidateReviewTab({ onStatus, onError }: CandidateReviewTabProps) {
   const [candItems, setCandItems] = useState<any[]>([]);
   const [candStats, setCandStats] = useState({ total: 0, reviewed: 0 });
-  const [candFilter, setCandFilter] = useState<"all" | "has_cand" | "no_cand" | "unreviewed" | "unsearched" | "deleted">("unreviewed"); 
+  const [candFilter, setCandFilter] = useState<"all" | "has_cand" | "no_cand" | "unreviewed" | "unsearched" | "deleted">("unreviewed");
   const [page, setPage] = useState(1);
-  const PAGE_SIZE = 10;  
+  const PAGE_SIZE = 10;
   const [picks, setPicks] = useState<Record<string, { mode: PickMode; value: string }>>({});
   const [editedMap, setEditedMap] = useState<Record<string, EditFields>>({});
   const [editingKey, setEditingKey] = useState<string | null>(null);
@@ -32,12 +32,11 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
   const [applyingKey, setApplyingKey] = useState<string | null>(null);
   const [unlockedKeys, setUnlockedKeys] = useState<Record<string, boolean>>({});
   const [searchQuery, setSearchQuery] = useState("");
-  const [batchProgress, setBatchProgress] = useState<string | null>(null);  
+  const [batchProgress, setBatchProgress] = useState<string | null>(null);
   const [elapsedSec, setElapsedSec] = useState(0);
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
   const [showPurgeModal, setShowPurgeModal] = useState(false);
-
   const fetchCandidates = async () => {
     setLoading(true);
     onError("");
@@ -95,7 +94,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
     const timer = setInterval(() => setElapsedSec((s) => s + 1), 1000);
     return () => clearInterval(timer);
   }, [researchingKey]);
-  
+
   const isItemModified = (it: any) => {
     const cur = editedMap[it.key];
     if (!cur) return false;
@@ -135,7 +134,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
     }));
     setEditingKey(null);
   };
-
   const handleResetToOriginal = async (it: any) => {
     if (!window.confirm(`'${it.ko_name}' 항목의 수정 내역 및 확정 상태를 초기 원본으로 되돌리시겠습니까?`)) {
       return;
@@ -185,7 +183,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
     onStatus("");
     onError("");
     try {
-      // 1) 해당 업소에 미저장 수정 내용이 있으면 이 업소 1건만 먼저 CSV에 저장
       if (isItemModified(it)) {
         const saveRes = await fetch("/api/admin/candidates", {
           method: "POST",
@@ -208,7 +205,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         }
       }
 
-      // 2) 해당 업소 1건만 새 주소 기준으로 보건국 재검색
       const res = await fetch("/api/admin/candidates", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -220,7 +216,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         return;
       }
 
-      // 3) 최신 후보 목록을 받아오되, 다른 카드의 미저장 수정/선택 상태는 그대로 유지
       const listRes = await fetch("/api/admin/candidates");
       const listData = await listRes.json();
       if (listRes.ok && listData.items) {
@@ -252,12 +247,11 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       setResearchingKey(null);
     }
   };
-
   const handleApplySingleScore = async (it: any) => {
     const p = picks[it.key];
     let exactName = "";
     let matchedCand: any = null;
-  
+
     if (p?.mode === "cand" && p.value) {
       exactName = p.value;
       matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === p.value) || null;
@@ -267,12 +261,12 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       exactName = it.saved_exact_name;
       matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === it.saved_exact_name) || null;
     }
-  
+
     if (!exactName) {
       onError("먼저 우측에서 보건국 후보를 선택하거나 등록명을 직접 입력해 주세요.");
       return;
     }
-  
+
     setApplyingKey(it.key);
     onStatus("");
     onError("");
@@ -294,7 +288,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         onError(data.error || "점수 즉시 반영 실패");
         return;
       }
-  
+
       const listRes = await fetch("/api/admin/candidates");
       const listData = await listRes.json();
       if (listRes.ok && listData.items) {
@@ -310,8 +304,20 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
     }
   };
 
-  const handleSaveSingleEdit = async (it: any) => {
-    if (!isItemModified(it)) return;
+  const handleSaveSingleInfo = async (it: any) => {
+    const p = picks[it.key];
+    const modified = isItemModified(it);
+    let action = "edit_only";
+
+    if (p?.mode === "gda") action = "gda";
+    else if (p?.mode === "delete") action = "delete";
+    else if (p?.mode === "skip" && (it.saved_regulator === "GDA" || it.saved_regulator === "DELETE")) {
+      action = "skip";
+    } else if (!modified) {
+      onError("변경된 업소 정보나 상태(농무부/폐업)가 없습니다.");
+      return;
+    }
+
     setApplyingKey(it.key);
     onStatus("");
     onError("");
@@ -324,15 +330,15 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
             {
               key: it.key,
               row_index: it.row_index,
-              action: "edit_only",
-              edited_fields: editedMap[it.key],
+              action,
+              edited_fields: modified ? editedMap[it.key] : undefined,
             },
           ],
         }),
       });
       const data = await res.json();
       if (!res.ok) {
-        onError(data.error || "수정 내용 저장 실패");
+        onError(data.error || "정보 저장 실패");
         return;
       }
 
@@ -358,72 +364,13 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         }
       }
       setEditingKey((prev) => (prev === it.key ? null : prev));
-      onStatus(`'${editedMap[it.key]?.ko_name || it.ko_name}' 수정 정보가 저장되었습니다.`);
+      onStatus(`'${editedMap[it.key]?.ko_name || it.ko_name}' 정보가 마스터 CSV에 저장되었습니다.`);
     } catch {
       onError("네트워크 오류가 발생했습니다.");
     } finally {
       setApplyingKey(null);
     }
   };
-  
-  const handleSave = async () => {
-    const decisions: any[] = [];
-    for (const it of candItems) {
-      if (it.applied_score && !unlockedKeys[it.key]) continue;
-      const p = picks[it.key];
-      const modified = isItemModified(it);
-      if ((!p || p.mode === "skip") && !modified) continue;
-
-      const base: any = { key: it.key, row_index: it.row_index };
-      if (modified) base.edited_fields = editedMap[it.key];
-
-      if (p?.mode === "cand" && p.value) {
-        const matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === p.value);
-        decisions.push({
-          ...base,
-          action: "match",
-          exact_name: p.value,
-          permit_number: matchedCand?.permit_number || "",
-        });
-      } else if (p?.mode === "custom" && p.value.trim()) {
-        decisions.push({ ...base, action: "match", exact_name: p.value.trim() });
-      } else if (p?.mode === "gda") {
-        decisions.push({ ...base, action: "gda" });
-      } else if (p?.mode === "delete") {
-        decisions.push({ ...base, action: "delete" });
-      } else if (modified) {
-        decisions.push({ ...base, action: "edit_only" });
-      }
-    }
-
-    if (decisions.length === 0) {
-      onError("저장할 선택 항목이나 수정된 내용이 없습니다.");
-      return;
-    }
-
-    setSaving(true);
-    onStatus("");
-    onError("");
-    try {
-      const res = await fetch("/api/admin/candidates", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ decisions }),
-      });
-      const data = await res.json();
-      if (res.ok) {
-        onStatus(data.message);
-        await fetchCandidates();
-      } else {
-        onError(data.error || "저장 실패");
-      }
-    } catch {
-      onError("네트워크 오류가 발생했습니다.");
-    } finally {
-      setSaving(false);
-    }
-  };
-
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return candItems.filter((it) => {
@@ -440,7 +387,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       return true;
     });
   }, [candItems, candFilter, searchQuery]);
-
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const safePage = Math.min(page, totalPages);
@@ -503,11 +449,11 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
     () => candItems.filter((it) => it.saved_regulator === "DELETE"),
     [candItems]
   );
-  
+
   const handlePurgeDeleted = async () => {
     if (deletedItems.length === 0) return;
     setShowPurgeModal(false);
-    setSaving(true); 
+    setSaving(true);
     onStatus("");
     onError("");
     try {
@@ -532,7 +478,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       setSaving(false);
     }
   };
-  
   return (
     <div className="space-y-4">
       {showPurgeModal && (
@@ -584,6 +529,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
           </div>
         </div>
       )}
+
       <div className="sticky top-2 z-20 bg-white/95 backdrop-blur rounded-2xl p-3.5 border border-gray-200 shadow-md space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-1.5">
@@ -640,14 +586,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                 </button>
               </div>
             )}
-            <button
-              type="button"
-              onClick={handleSave}
-              disabled={saving || loading || Boolean(batchProgress)}
-              className="px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 disabled:opacity-50 shadow-sm transition"
-            >
-              {saving ? "저장 중..." : "💾 로컬 마스터 CSV에 저장"}
-            </button>
           </div>
         </div>
 
@@ -668,7 +606,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
             >
               🧹 폐업 영구 정리 ({deletedItems.length})
             </button>
-          )}          
+          )}
           <button
             type="button"
             onClick={handleBatchSearchPage}
@@ -679,7 +617,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
           </button>
         </div>
       </div>
-
       {loading ? (
         <div className="bg-white rounded-2xl p-10 text-center text-sm text-gray-500 border border-gray-200">
           후보 데이터를 불러오는 중입니다...
@@ -691,7 +628,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       ) : (
         <div className="space-y-4">
           {paginatedItems.map((it) => {
-            const isLocked = Boolean(it.applied_score) && !unlockedKeys[it.key];
+            const isLocked = Boolean(it.applied_score || it.saved_regulator === "GDA") && !unlockedKeys[it.key];
             const curPick = picks[it.key];
             const ef = editedMap[it.key] || {
               ko_name: it.ko_name,
@@ -739,7 +676,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                         <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-800 text-[11px] font-bold">
                           Permit: {it.saved_permit_number}
                         </span>
-                      )}                      
+                      )}
                       {it.saved_regulator === "GDA" && (
                         <span className="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 text-[11px] font-bold">
                           농무부 GDA
@@ -751,7 +688,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                         </span>
                       )}
                     </div>
-                    {it.applied_score && (
+                    {(it.applied_score || it.saved_regulator === "GDA") && (
                       <button
                         type="button"
                         onClick={() =>
@@ -833,20 +770,22 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                           <button type="button" onClick={() => setEditingKey(it.key)} className="px-2.5 py-1 rounded-lg bg-white border border-gray-300 text-[11px] font-bold text-gray-800 hover:bg-gray-100">
                             ✏️ 정보 수정
                           </button>
+                          <button
+                            type="button"
+                            onClick={() => handleSaveSingleInfo(it)}
+                            disabled={applyingKey === it.key || saving}
+                            className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition disabled:opacity-50 ${
+                              modified || curPick?.mode === "gda" || curPick?.mode === "delete"
+                                ? "bg-amber-600 text-white hover:bg-amber-700"
+                                : "bg-gray-200 text-gray-800 hover:bg-gray-300"
+                            }`}
+                          >
+                            {applyingKey === it.key ? "⏳ 처리 중..." : "💾 정보 저장"}
+                          </button>
                           {modified && (
-                            <>
-                              <button
-                                type="button"
-                                onClick={() => handleSaveSingleEdit(it)}
-                                disabled={applyingKey === it.key || saving}
-                                className="px-2.5 py-1 rounded-lg bg-amber-600 text-white text-[11px] font-bold hover:bg-amber-700 disabled:opacity-50"
-                              >
-                                {applyingKey === it.key ? "⏳ 저장 중..." : "💾 이 업소 수정 저장"}
-                              </button>
-                              <button type="button" onClick={() => handleCancelEdit(it)} className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-[11px] font-bold hover:bg-amber-200">
-                                ✖️ 편집 취소
-                              </button>
-                            </>
+                            <button type="button" onClick={() => handleCancelEdit(it)} className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-[11px] font-bold hover:bg-amber-200">
+                              ✖️ 편집 취소
+                            </button>
                           )}
                           {hasSavedDiffFromOriginal(it) && (
                             <button type="button" onClick={() => handleResetToOriginal(it)} disabled={saving} className="px-2.5 py-1 rounded-lg bg-gray-200 text-gray-700 text-[11px] font-bold hover:bg-gray-300">
@@ -858,25 +797,30 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                               {researchingKey === it.key ? "⏳ 재검색 중..." : "🔄 새 주소로 후보 재검색"}
                             </button>
                           )}
-                          {curPick?.mode === "cand" && (
+                          {(curPick?.mode === "cand" || (curPick?.mode === "custom" && curPick.value.trim())) && (
                             <button
                               type="button"
                               onClick={() => handleApplySingleScore(it)}
                               disabled={applyingKey === it.key || saving}
                               className="px-2.5 py-1 rounded-lg bg-emerald-700 text-white text-[11px] font-bold hover:bg-emerald-800 disabled:opacity-50"
                             >
-                              {applyingKey === it.key ? "⏳ 반영 중..." : "✅ 점수 즉시 반영"}
+                              {applyingKey === it.key
+                                ? ef.county?.toLowerCase() === "gwinnett"
+                                  ? "⏳ 귀넷 허가번호 조회 및 반영 중..."
+                                  : "⏳ 반영 중..."
+                                : "✅ 점수 즉시 반영"}
                             </button>
                           )}
                         </div>
                       ) : (
                         <p className="text-[11px] text-emerald-700 font-semibold pt-1">
-                          ✅ 위생점수({it.applied_score})가 실서비스 JSON에 반영되어 보호 중입니다.
+                          {it.saved_regulator === "GDA"
+                            ? `✅ 농무부(GDA) 관할${it.saved_permit_number ? ` (${it.saved_permit_number})` : ""}로 확정되어 보호 중입니다.`
+                            : `✅ 위생점수(${it.applied_score})가 실서비스 JSON에 반영되어 보호 중입니다.`}
                         </p>
-                      )}                        
+                      )}
                     </>
                   )}
-
                   {it.siblings && it.siblings.length > 0 && (
                     <div className="mt-2 bg-amber-50 border border-amber-200 rounded-xl p-2.5 text-xs space-y-1">
                       <p className="font-bold text-amber-900">
@@ -894,7 +838,23 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                       ))}
                     </div>
                   )}
+                  {(it.diag_action || it.diag_text) && !it.reviewed && (
+                    <div className="mt-2 bg-indigo-50/70 border border-indigo-200 rounded-xl p-2.5 text-[11px] space-y-1">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="px-1.5 py-0.5 rounded bg-indigo-600 text-white font-bold">
+                          🩺 {it.diag_action}
+                        </span>
+                        {it.diag_gda && it.diag_gda !== "대상 아님" && (
+                          <span className="px-1.5 py-0.5 rounded bg-white border border-indigo-200 text-indigo-900 font-semibold">
+                            {it.diag_gda}
+                          </span>
+                        )}
+                      </div>
+                      {it.diag_text && <p className="text-indigo-900 leading-snug">{it.diag_text}</p>}
+                    </div>
+                  )}
                 </div>
+
                 <div className={`md:col-span-7 p-4 space-y-2 ${isLocked ? "pointer-events-none opacity-65" : ""}`}>
                   {(it.candidates || []).length === 0 ? (
                     !it.searched ? (
@@ -981,7 +941,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                       );
                     })
                   )}
-
                   <div className="pt-2 border-t border-dashed border-gray-200 flex flex-wrap items-center gap-3 text-xs">
                     <div
                       onClick={() => setPicks((prev) => ({ ...prev, [it.key]: { mode: "custom", value: curPick?.mode === "custom" ? curPick.value : "" } }))}
@@ -1019,6 +978,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
               </div>
             );
           })}
+
           {totalPages > 1 && (
             <div className="bg-white rounded-2xl p-3.5 border border-gray-200 shadow-sm flex flex-wrap items-center justify-between gap-2 text-xs">
               <span className="text-gray-500">
@@ -1083,7 +1043,6 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
               </div>
             </div>
           )}
-
         </div>
       )}
     </div>
