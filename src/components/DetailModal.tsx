@@ -42,6 +42,12 @@ export default function DetailModal({
   const s = isKo ? item.ai_summary : item.ai_summary_en;
   const bText = isKo ? item.score_or_grade : item.score_or_grade_en;
   const hasScore = /\d{2,3}/.test(String(item.score_or_grade || ""));
+  const isGda =
+    String(item.regulator || "").toUpperCase() === "GDA" ||
+    /GDA/i.test(String(item.score_or_grade || ""));
+  const gdaLicenseNum = String(item.permit_number || "")
+    .replace(/^GDA-/i, "")
+    .trim();  
 
   // 점수 미확보 식당일 경우 detailed_report 내 '검사 일자' 관련 줄 숨김 처리
   const cleanDetailedReport = React.useMemo(() => {
@@ -235,8 +241,31 @@ export default function DetailModal({
           );
         })()}
 
+        {/* 농무부(GDA) 관할 공식 라이선스 안내 */}
+        {item.category === "restaurant" && !hasScore && isGda && (
+          <div className="bg-indigo-50/70 border border-indigo-200/80 rounded-xl p-3.5 text-xs text-indigo-950 space-y-1">
+            <div className="flex flex-wrap items-center justify-between gap-1.5">
+              <span className="font-bold text-indigo-900">
+                {isKo
+                  ? "🌾 조지아주 농무부(GDA) 정식 식품영업 허가 업소"
+                  : "🌾 Licensed by Georgia Dept. of Agriculture (GDA)"}
+              </span>
+              {gdaLicenseNum && (
+                <span className="px-2 py-0.5 rounded bg-white border border-indigo-200 text-[11px] font-bold text-indigo-800">
+                  {isKo ? `허가번호 #${gdaLicenseNum}` : `License #${gdaLicenseNum}`}
+                </span>
+              )}
+            </div>
+            <p className="text-indigo-900/90 leading-relaxed">
+              {isKo
+                ? "떡집·베이커리·반찬·정육·마트 등은 보건국(DPH) 숫자 점수제 대신 조지아 농무부(GDA) 정기 위생점검 기준을 적용받습니다."
+                : "Bakeries, rice cake shops, and food markets are regulated and inspected by the Georgia Department of Agriculture (GDA) rather than DPH numeric scores."}
+            </p>
+          </div>
+        )}
+
         {/* 식당 위생점수 미확보 안내 (검사 일자 숨김 처리) */}
-        {item.category === "restaurant" && !hasScore && (
+        {item.category === "restaurant" && !hasScore && !isGda && (
           <div className="bg-gray-50 border border-gray-200/80 rounded-xl p-3.5 text-xs text-gray-600 flex items-center justify-between gap-2">
             <span>
               {isKo
@@ -332,7 +361,9 @@ export default function DetailModal({
             {item.category === "restaurant" && (
               <a
                 href={
-                  item.county === "Gwinnett"
+                  isGda
+                    ? ["https://forms.agr" + ".georgia.gov", "LicenseSearch"].join("/")
+                    : item.county === "Gwinnett"
                     ? ["https://inspections" + ".myhealthdepartment.com", "gwinnett"].join("/")
                     : ["https://dph" + ".georgia.gov", "environmental-health", "environmental-health-inspections"].join("/")
                 }
@@ -342,7 +373,13 @@ export default function DetailModal({
                   hasScore ? "hidden sm:inline-flex" : "inline-flex"
                 } items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap`}
               >
-                {isKo ? "🏛️ 보건국 조회" : "🏛️ Health Report"}
+                {isGda
+                  ? isKo
+                    ? "🌾 농무부(GDA) 조회"
+                    : "🌾 GDA License"
+                  : isKo
+                  ? "🏛️ 보건국 조회"
+                  : "🏛️ Health Report"}
               </a>
             )}
           </div>
