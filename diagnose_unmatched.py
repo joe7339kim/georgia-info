@@ -1,13 +1,11 @@
-import csv
 import json
 import os
 import re
-import shutil
-import subprocess
 import sys
 from playwright.sync_api import sync_playwright
+from safe_io import safe_write_csv, safe_write_json
 from extract_health_candidates import (
-    MASTER_CSV,
+    MASTER_JSON,
     OUT_CANDIDATES,
     REST_JSON,
     extract_street_parts,
@@ -21,12 +19,11 @@ from extract_health_candidates import (
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 OUT_DIAGNOSED = os.path.join(BASE_DIR, "raw_data", "diagnosed_unmatched.csv")
-BAK_CSV = MASTER_CSV + ".bak"
-TMP_CSV = MASTER_CSV + ".tmp"
 GDA_SEARCH_URL = "https://" + "www.forms.agr.georgia" + ".gov/LicenseSearch"
 
 GDA_KEYWORDS = ("떡집", "떡방", "베이커리", "제과", "반찬", "마트", "정육", "활어", "홀세일", "bakery", "rice cake", "market")
 MART_KEYWORDS = ("h-mart", "h mart", "assi", "아씨", "mega", "메가", "zion", "시온")
+
 
 def clean_gda_company_name(raw_comp):
     s = str(raw_comp or "").strip()
@@ -36,6 +33,7 @@ def clean_gda_company_name(raw_comp):
     s = re.sub(r"\b(?:INC|LLC|CORP|CO|LTD)\.?\b", "", s, flags=re.IGNORECASE).strip(" ,.-")
     return " ".join(w.capitalize() if len(w) > 2 else w.upper() for w in s.split())
 
+
 def format_gda_expiry(raw_exp):
     s = str(raw_exp or "").strip()
     m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})$", s)
@@ -43,16 +41,17 @@ def format_gda_expiry(raw_exp):
         return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
     return s
 
+
 def should_update_en_name(cur_en, new_en):
     if not new_en or len(new_en) < 3:
         return False
     cur = str(cur_en or "").strip()
     if not cur:
         return True
-    # 기존 en_name이 띄어쓰기 없는 단일 한글 로마자 표기(예: Poongnyun)이고 새 영문 간판명이 명확할 때 업데이트
     if " " not in cur and " " in new_en:
         return True
     return False
+
 
 def load_same_address_index():
     by_num = {}
@@ -66,6 +65,7 @@ def load_same_address_index():
                     )
     return by_num
 
+
 def rule_based_diagnose(row, cands, same_addr_map):
     ko = row.get("ko_name", "")
     en = row.get("en_name", "")
@@ -73,12 +73,13 @@ def rule_based_diagnose(row, cands, same_addr_map):
     spec = row.get("specialty", "")
     city = row.get("city", "")
     county = row.get("county", "")
+    reg = str(row.get("regulator", "")).upper()
     num, _ = extract_street_parts(addr)
 
     combined_low = f"{ko} {en} {addr} {spec}".lower()
     reasons = []
     recommended_action = "구글맵/웹 수동확인"
-    is_gda_suspect = False
+    is_gda_suspect = (reg == "GDA")
 
     is_mart = any(m in combined_low for m in MART_KEYWORDS)
     is_gda_type = any(k in combined_low for k in GDA_KEYWORDS)
@@ -109,6 +110,7 @@ def rule_based_diagnose(row, cands, same_addr_map):
     diag_str = " / ".join(reasons) if reasons else "보건국 DB 미검색 (상호명 차이 또는 폐업/신규 의심)"
     return diag_str, recommended_action, is_gda_suspect
 
+
 def init_gda_form(page):
     safe_goto(page, GDA_SEARCH_URL)
     page.locator(".k-dropdownlist, .k-picker").first.click()
@@ -116,10 +118,11 @@ def init_gda_form(page):
     page.locator("ul[role=listbox] li").filter(has_text="Food Establishment Licenses").first.click()
     page.wait_for_timeout(800)
 
+
 def query_gda_license(page, row):
     city = row.get("city", "").strip()
     num, _ = extract_street_parts(row.get("address", ""))
-    tokens = get_core_tokens(f"{row.get('search_keyword', '')} {row.get('en_name', '')}")
+    tokens = get_core_tokens(f"{row.get('health_exact_name', '')} {row.get('search_keyword', '')} {row.get('en_name', '')}")
 
     attempts = []
     if num:
@@ -157,58 +160,42 @@ def query_gda_license(page, row):
 def apply_gda_updates(gda_updates, cand_groups):
     if not gda_updates:
         return 0
-    shutil.copy2(MASTER_CSV, BAK_CSV)
-    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
-        reader = csv.DictReader(f)
-        headers = list(reader.fieldnames or [])
-        rows = list(reader)
-
-    for col in ("regulator", "health_exact_name", "permit_number"):
-        if col not in headers:
-            headers.append(col)
-            for r in rows:
-                r[col] = ""
+    with open(MASTER_JSON, "r", encoding="utf-8") as f:
+        records = json.load(f)
 
     applied = 0
-    for r_idx, info in gda_updates.items():
-        if 1 <= r_idx <= len(rows):
-            r = rows[r_idx - 1]
+    for r in records:
+        r_idx = r.get("master_index")
+        if r_idx in gda_updates:
+            info = gda_updates[r_idx]
+            r["verification_status"] = "gda_verified"
             r["regulator"] = "GDA"
             r["health_exact_name"] = ""
             lic = str(info.get("license") or "").strip()
             exp = format_gda_expiry(info.get("expiry", ""))
+            r["gda_license"] = {"permit_number": lic, "expiration_date": exp}
             if lic and exp:
                 r["permit_number"] = f"GDA-{lic}|{exp}"
             elif lic:
                 r["permit_number"] = f"GDA-{lic}"
             else:
                 r["permit_number"] = ""
+
             cleaned_en = clean_gda_company_name(info.get("company", ""))
             if should_update_en_name(r.get("en_name", ""), cleaned_en):
                 r["en_name"] = cleaned_en
                 r["search_keyword"] = cleaned_en
             applied += 1
 
-    with open(TMP_CSV, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=headers)
-        w.writeheader()
-        w.writerows(rows)
-    os.replace(TMP_CSV, MASTER_CSV)
+    safe_write_json(MASTER_JSON, records)
 
-    # health_candidates.json 완료 표시
     for grp in cand_groups.values():
         if grp.get("row_index") in gda_updates:
             grp["reviewed"] = True
-    with open(OUT_CANDIDATES, "w", encoding="utf-8") as f:
-        json.dump(cand_groups, f, ensure_ascii=False, indent=2)
+    safe_write_json(OUT_CANDIDATES, cand_groups)
 
-    # 실서비스 data/restaurants.json 즉시 동기화
-    subprocess.run(
-        [sys.executable, os.path.join(BASE_DIR, "sync_all_restaurants.py"), "--sync-only"],
-        cwd=BASE_DIR,
-        check=False,
-    )
     return applied
+
 
 def save_report(report_rows):
     fields = [
@@ -222,10 +209,8 @@ def save_report(report_rows):
         "gda_license_check",
         "diagnosis",
     ]
-    with open(OUT_DIAGNOSED, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
-        w.writeheader()
-        w.writerows(report_rows)
+    safe_write_csv(OUT_DIAGNOSED, fields, report_rows)
+
 
 def main():
     online_mode = "--online" in sys.argv
@@ -236,30 +221,22 @@ def main():
         if arg.startswith("--limit="):
             limit = int(arg.split("=")[1])
 
-    if not os.path.exists(OUT_CANDIDATES):
-        print("⚠️ health_candidates.json 파일이 없습니다.")
-        return
+    cand_groups = {}
+    if os.path.exists(OUT_CANDIDATES):
+        with open(OUT_CANDIDATES, "r", encoding="utf-8") as f:
+            cand_groups = json.load(f)
 
-    with open(OUT_CANDIDATES, "r", encoding="utf-8") as f:
-        cand_groups = json.load(f)
+    with open(MASTER_JSON, "r", encoding="utf-8") as f:
+        master_records = json.load(f)
 
-    master_by_idx = {}
-    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
-        for idx, row in enumerate(csv.DictReader(f), 1):
-            master_by_idx[idx] = row
+    cands_by_idx = {grp.get("row_index"): grp.get("candidates") or [] for grp in cand_groups.values()}
 
     weak_targets = []
-    for key, grp in sorted(cand_groups.items(), key=lambda x: x[1].get("row_index", 0)):
-        r_idx = grp.get("row_index")
-        m_row = master_by_idx.get(r_idx)
-        if not m_row:
+    for m_row in master_records:
+        if m_row.get("verification_status") != "target":
             continue
-        reg = m_row.get("regulator", "").strip().upper()
-        exact = m_row.get("health_exact_name", "").strip()
-        if reg in ("GDA", "DELETE") or exact:
-            continue
-
-        cands = grp.get("candidates") or []
+        r_idx = m_row.get("master_index")
+        cands = cands_by_idx.get(r_idx, [])
         max_conf = max((int(c.get("confidence", 0)) for c in cands), default=0)
         if max_conf <= 60:
             weak_targets.append((r_idx, m_row, cands))
@@ -314,7 +291,7 @@ def main():
             city = m_row.get("city", "").strip()
             county = m_row.get("county", "").strip()
             num, _ = extract_street_parts(m_row.get("address", ""))
-            tokens = get_core_tokens(f"{m_row.get('search_keyword', '')} {m_row.get('en_name', '')}")
+            tokens = get_core_tokens(f"{m_row.get('health_exact_name', '')} {m_row.get('search_keyword', '')} {m_row.get('en_name', '')}")
             target_phone = normalize_phone(m_row.get("phone", ""))
 
             diag_text, rec_action, is_gda_suspect = rule_based_diagnose(m_row, cands, same_addr_map)
@@ -382,10 +359,11 @@ def main():
 
     if apply_gda and gda_updates:
         cnt_applied = apply_gda_updates(gda_updates, cand_groups)
-        print(f"💾 GDA 공식 등록 확인 {cnt_applied}곳 -> master_restaurants.csv 및 restaurants.json 즉시 반영 완료!")
+        print(f"💾 GDA 공식 등록 확인 {cnt_applied}곳 -> master_restaurants.json 즉시 반영 완료!")
 
     save_report(report_rows)
     print(f"✅ 전체 {len(report_rows)}건 리포트 저장 완료 -> {OUT_DIAGNOSED}")
+
 
 if __name__ == "__main__":
     main()

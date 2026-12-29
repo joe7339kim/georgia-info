@@ -1,10 +1,10 @@
-import csv
 import json
 import os
 import sys
 from playwright.sync_api import sync_playwright
+from safe_io import backup_file, safe_write_csv
 from extract_health_candidates import (
-    MASTER_CSV,
+    MASTER_JSON,
     OUT_CANDIDATES,
     OUT_UNMATCHED,
     load_plaza_cache,
@@ -18,22 +18,24 @@ def main():
     target_idx = int(sys.argv[1])
 
     target_row = None
-    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
-        for idx, row in enumerate(csv.DictReader(f), 1):
-            if idx == target_idx:
-                row["_row_index"] = idx
+    with open(MASTER_JSON, "r", encoding="utf-8") as f:
+        records = json.load(f)
+        for idx, row in enumerate(records, 1):
+            r_idx = int(row.get("master_index") or idx)
+            if r_idx == target_idx:
+                row["_row_index"] = r_idx
                 target_row = row
                 break
 
     if not target_row:
-        raise ValueError(f"#{target_idx} 행을 찾을 수 없습니다.")
+        raise ValueError(f"#{target_idx} 레코드를 master_restaurants.json에서 찾을 수 없습니다.")
 
     existing_groups = {}
     if os.path.exists(OUT_CANDIDATES):
+        backup_file(OUT_CANDIDATES)
         with open(OUT_CANDIDATES, "r", encoding="utf-8") as f:
             existing_groups = json.load(f)
 
-    # 동일 row_index의 기존 후보 그룹 키 제거 후 새 주소로 재추출
     old_keys = [k for k, v in existing_groups.items() if v.get("row_index") == target_idx]
     for k in old_keys:
         del existing_groups[k]
@@ -65,21 +67,15 @@ def main():
         )
         browser.close()
 
-    # unmatched_candidates.csv 최신화
     unmatched = sorted(
         [v for v in existing_groups.values() if v.get("candidate_count", 0) == 0],
         key=lambda x: x.get("row_index", 0),
     )
     fields = ["row_index", "ko_name", "en_name", "city", "county", "address", "specialty", "phone"]
-    with open(OUT_UNMATCHED, "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fields)
-        w.writeheader()
-        for item in unmatched:
-            w.writerow({k: item.get(k, "") for k in fields})
+    safe_write_csv(OUT_UNMATCHED, fields, [{k: item.get(k, "") for k in fields} for item in unmatched])
 
     print(f"✅ #{target_idx} ({target_row['ko_name']}) 새 주소 기준 후보 재검색 완료")
 
 
 if __name__ == "__main__":
     main()
-

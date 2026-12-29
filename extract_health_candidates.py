@@ -7,7 +7,7 @@ import sys
 from playwright.sync_api import sync_playwright
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MASTER_CSV = os.path.join(BASE_DIR, "raw_data", "master_restaurants.csv")
+MASTER_JSON = os.path.join(BASE_DIR, "raw_data", "master_restaurants.json")
 REST_JSON = os.path.join(BASE_DIR, "data", "restaurants.json")
 OUT_CANDIDATES = os.path.join(BASE_DIR, "raw_data", "health_candidates.json")
 OUT_UNMATCHED = os.path.join(BASE_DIR, "raw_data", "unmatched_candidates.csv")
@@ -35,7 +35,6 @@ GNR_UUID_REGEX = re.compile(
     r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})",
     re.IGNORECASE,
 )
-
 
 
 def normalize_phone(phone_str):
@@ -95,22 +94,23 @@ def save_plaza_cache(cache):
     with open(PLAZA_CACHE_FILE, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=2)
 
-
-def score_candidate(cand, city, street_num, target_tokens, target_phone="", target_permit=""):
+def score_candidate(cand, city, street_num, target_tokens, target_phone="", target_permit="", exact_name=""):
     low = f"{cand.get('raw_header', '')} {cand.get('snippet', '')}".lower()
+    header_low = cand.get("raw_header", "").lower()
     cand_phone = normalize_phone(cand.get("phone", ""))
     cand_permit = str(cand.get("permit_number", "")).strip().upper()
 
-    # 1) Permit 번호 직접 일치
     if target_permit and cand_permit and target_permit.upper() == cand_permit:
         return 100, ["허가번호일치(100%)"]
 
-    # 2) 전화번호 10자리 직접 일치
     if target_phone and cand_phone and target_phone == cand_phone:
         return 100, [f"전화번호일치({target_phone})"]
 
     score = 0
     reasons = []
+    if exact_name and len(exact_name) >= 4 and exact_name.lower() in header_low:
+        score += 55
+        reasons.append(f"정식명칭일치({exact_name})")
     if city and city.lower() in low:
         score += 40
         reasons.append("도시일치")
@@ -123,17 +123,28 @@ def score_candidate(cand, city, street_num, target_tokens, target_phone="", targ
         score += min(20, len(matched_toks) * 10)
         reasons.append(f"단어일치({','.join(matched_toks[:2])})")
 
-    return score, reasons
-
+    return min(100, score), reasons
 
 def parse_gnr_raw_cards(page, body_text):
     results = []
-    cards = body_text.split("View Inspection")
-    btns = page.get_by_text("View Inspection")
-    btn_count = btns.count()
+    # 각 업소 결과 카드 컨테이너 내부에서 텍스트와 permitID 링크를 1:1로 동시 추출
+    card_items = page.evaluate("""() => {
+        const links = Array.from(document.querySelectorAll("a[href*='permitID']"));
+        return links.map(a => {
+            let box = a.parentElement;
+            for (let i = 0; i < 5 && box; i++) {
+                if ((box.innerText || '').includes('|')) break;
+                box = box.parentElement;
+            }
+            return {
+                href: a.getAttribute('href') || '',
+                text: box ? box.innerText : ''
+            };
+        });
+    }""")
 
-    for idx, card in enumerate(cards[:-1]):
-        chunk = " ".join(card[-600:].split())
+    for item in card_items:
+        chunk = " ".join(str(item.get("text", "")).split())
         m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
         if not m:
             continue
@@ -141,15 +152,8 @@ def parse_gnr_raw_cards(page, body_text):
         if not (50 <= sc <= 100):
             continue
 
-        permit_id = ""
-        if idx < btn_count:
-            try:
-                href = btns.nth(idx).get_attribute("href") or ""
-                m_uuid = GNR_UUID_REGEX.search(href)
-                if m_uuid:
-                    permit_id = m_uuid.group(1).upper()
-            except Exception:
-                pass
+        m_uuid = GNR_UUID_REGEX.search(str(item.get("href", "")))
+        permit_id = m_uuid.group(1).upper() if m_uuid else ""
 
         prefix = chunk[:m.start()].strip()
         prefix = re.split(r"Inspections List\s*", prefix, flags=re.IGNORECASE)[-1].strip()
@@ -213,6 +217,7 @@ def parse_ga_raw_blocks(body_text):
         })
     return results
 
+
 def safe_goto(page, url):
     try:
         page.goto(url, timeout=30000, wait_until="domcontentloaded")
@@ -227,7 +232,6 @@ def safe_goto(page, url):
             return True
         except Exception:
             return False
-
 def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache=False, city=""):
     city_norm = city.strip().upper()
     cache_key = f"{portal_type}:{city_norm}:{query_str.lower().strip()}" if portal_type == "GA" and city_norm else f"{portal_type}:{query_str.lower().strip()}"
@@ -277,41 +281,32 @@ def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache
     save_plaza_cache(plaza_cache)
     return raw_items, False
 
+
 def load_unscored_targets(existing_groups, refresh=False, north4_only=False):
-    scored_keys = set()
-    if os.path.exists(REST_JSON):
-        with open(REST_JSON, "r", encoding="utf-8") as f:
-            for item in json.load(f):
-                if "/" in str(item.get("score_or_grade", "")):
-                    num, _ = extract_street_parts(item.get("address", ""))
-                    scored_keys.add((item.get("ko_name", "").strip(), num))
+    with open(MASTER_JSON, "r", encoding="utf-8") as f:
+        master_records = json.load(f)
 
     targets = []
-    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
-        for idx, row in enumerate(csv.DictReader(f), 1):
-            ko = row.get("ko_name", "").strip()
-            addr = row.get("address", "").strip()
-            reg = row.get("regulator", "").strip().upper()
-            exact = row.get("health_exact_name", "").strip()
-            county = row.get("county", "").strip().lower()
-            num, _ = extract_street_parts(addr)
+    for row in master_records:
+        if row.get("verification_status") != "target":
+            continue
+        if str(row.get("regulator", "")).upper() == "GDA":
+            continue
 
-            if reg in ("GDA", "DELETE") or exact:
-                continue
-            if (ko, num) in scored_keys:
-                continue
-            if north4_only and county not in NORTH_4_COUNTIES:
-                continue
+        idx = row.get("master_index", 0)
+        ko = row.get("ko_name", "").strip()
+        county = row.get("county", "").strip().lower()
 
-            key = f"{idx:03d}_{ko}"
-            if not refresh and key in existing_groups:
-                continue
+        if north4_only and county not in NORTH_4_COUNTIES:
+            continue
 
-            row["_row_index"] = idx
-            targets.append(row)
+        key = f"{idx:03d}_{ko}"
+        if not refresh and key in existing_groups:
+            continue
+
+        row["_row_index"] = idx
+        targets.append(row)
     return targets
-
-
 def process_targets(page, portal_type, url, targets, existing_groups, plaza_cache, refresh_cache=False):
     if not targets:
         return
@@ -319,7 +314,6 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         print(f"🛑 [{portal_type}] 초기 접속 실패 -> 중단합니다.")
         return
 
-    # 동일 플라자(번지수)가 연속 처리되도록 정렬하여 캐시 효율 극대화
     targets.sort(key=lambda r: extract_street_parts(r.get("address", "")))
 
     for idx, row in enumerate(targets, 1):
@@ -328,13 +322,22 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         num, street_core = extract_street_parts(row["address"])
         target_phone = normalize_phone(row.get("phone", ""))
         target_permit = str(row.get("permit_number", "")).strip().upper()
-        tokens = get_core_tokens(f"{row.get('search_keyword', '')} {row.get('en_name', '')}")
+        exact_name = str(row.get("health_exact_name", "")).strip()
+        search_kw = str(row.get("search_keyword", "")).strip()
+        tokens = get_core_tokens(f"{exact_name} {search_kw} {row.get('en_name', '')}")
+
+        no_space_kw = re.sub(r"[^A-Za-z0-9]", "", search_kw or row.get("en_name", ""))
+        phone_last7 = f"{target_phone[3:6]}-{target_phone[6:]}" if len(target_phone) == 10 else ""
 
         queries = []
         if portal_type == "GA":
+            if exact_name:
+                queries.append(("exact_name", exact_name))
             if tokens:
                 queries.append(("first_word", tokens[0]))
-            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(row.get("search_keyword", ""))).strip()
+            if len(no_space_kw) >= 5 and no_space_kw.lower() != (tokens[0] if tokens else ""):
+                queries.append(("nospace_kw", no_space_kw))
+            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", search_kw).strip()
             if kw and kw.lower() != (tokens[0] if tokens else ""):
                 queries.append(("full_kw", kw))
                 if "-" in kw:
@@ -342,24 +345,39 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
             sorted_toks = sorted(set(tokens), key=len, reverse=True)
             if sorted_toks and sorted_toks[0] != (tokens[0] if tokens else ""):
                 queries.append(("core_word", sorted_toks[0]))
+            if phone_last7:
+                queries.append(("phone_7", phone_last7))
             m_zip = re.search(r"\b(\d{5})\b", row.get("address", ""))
             if m_zip:
                 queries.append(("zip_code", m_zip.group(1)))
         else:
+            if exact_name:
+                queries.append(("exact_name", exact_name))
             if num and street_core:
                 queries.append(("addr_street", f"{num} {street_core}"))
+            if len(no_space_kw) >= 5:
+                queries.append(("nospace_kw", no_space_kw))
+            if phone_last7:
+                queries.append(("phone_7", phone_last7))
             if num and len(num) >= 2:
                 queries.append(("addr_num", num))
             sorted_toks = sorted(set(tokens), key=len, reverse=True)
             if sorted_toks:
                 queries.append(("core_word", sorted_toks[0]))
-            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", str(row.get("search_keyword", ""))).strip()
+            kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", search_kw).strip()
             if kw:
                 queries.append(("full_kw", kw))
 
+        seen_q = set()
+        dedup_queries = []
+        for qt, qv in queries:
+            if qv.lower() not in seen_q:
+                seen_q.add(qv.lower())
+                dedup_queries.append((qt, qv))
+
         dedup_cands = {}
         cache_hits = 0
-        for q_type, q_val in queries:
+        for q_type, q_val in dedup_queries:
             try:
                 raw_items, from_cache = query_portal_cached(
                     page, portal_type, q_val, plaza_cache, refresh_cache=refresh_cache, city=city
@@ -369,7 +387,7 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
 
                 for c in raw_items:
                     conf, reasons = score_candidate(
-                        c, city, num, tokens, target_phone=target_phone, target_permit=target_permit
+                        c, city, num, tokens, target_phone=target_phone, target_permit=target_permit, exact_name=exact_name
                     )
                     if conf < 40:
                         continue
@@ -396,6 +414,7 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         key = f"{row['_row_index']:03d}_{ko}"
         existing_groups[key] = {
             "row_index": row["_row_index"],
+            "id": row.get("id", ""),
             "ko_name": ko,
             "en_name": row["en_name"].strip(),
             "city": city,
@@ -441,9 +460,9 @@ def main():
     plaza_cache = load_plaza_cache()
     targets = load_unscored_targets(existing_groups, refresh=refresh, north4_only=north4_only)
     if ga_only:
-        targets = [r for r in targets if r.get("county", "").lower() != "gwinnett"] 
+        targets = [r for r in targets if r.get("county", "").lower() != "gwinnett"]
     elif gnr_only:
-        targets = [r for r in targets if r.get("county", "").lower() == "gwinnett"]            
+        targets = [r for r in targets if r.get("county", "").lower() == "gwinnett"]
     total_remaining = len(targets)
     if offset > 0:
         targets = targets[offset:]
@@ -451,9 +470,9 @@ def main():
         targets = targets[:limit]
 
     gnr_targets = [r for r in targets if r.get("county", "").lower() == "gwinnett"]
-    ga_targets = [r for r in targets if r.get("county", "").lower() != "gwinnett"]   
+    ga_targets = [r for r in targets if r.get("county", "").lower() != "gwinnett"]
 
-    print(f"🔎 플라자 캐싱 & 교차검증 역검색 시작 (미추출 {total_remaining}곳 중 {len(targets)}곳 | GNR: {len(gnr_targets)}, GA: {len(ga_targets)})")
+    print(f"🔎 master_restaurants.json 기반 재검증 시작 (타겟 {total_remaining}곳 중 {len(targets)}곳 | GNR: {len(gnr_targets)}, GA: {len(ga_targets)})")
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(

@@ -1,4 +1,3 @@
-import csv
 from datetime import datetime
 import json
 import os
@@ -6,9 +5,10 @@ import random
 import re
 import sys
 from playwright.sync_api import sync_playwright
+from safe_io import safe_write_json
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MASTER_CSV = os.path.join(BASE_DIR, "raw_data", "master_restaurants.csv")
+MASTER_JSON = os.path.join(BASE_DIR, "raw_data", "master_restaurants.json")
 DATA_DIR = os.path.join(BASE_DIR, "data")
 OUT_REST_JSON = os.path.join(DATA_DIR, "restaurants.json")
 OUT_HISTORY_JSON = os.path.join(DATA_DIR, "inspection_history.json")
@@ -45,7 +45,11 @@ PERMIT_REGEX = re.compile(
     r"\b((?:FSP|FS)[-\s]?\d{3}[-\s]?\d{4,7}|(?!770|678|470|404|706|912|478|229)\d{3}-\d{3,6})\b",
     re.IGNORECASE,
 )
-GNR_UUID_REGEX = re.compile(r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})", re.IGNORECASE)
+GNR_UUID_REGEX = re.compile(
+    r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})",
+    re.IGNORECASE,
+)
+
 
 def extract_permit_number(text):
     if not text:
@@ -62,41 +66,37 @@ def extract_permit_number(text):
     m = PERMIT_REGEX.search(s)
     return m.group(1).strip().upper() if m else ""
 
+
 def extract_num(addr):
     m = re.match(r"^\s*(\d+)", str(addr))
     return m.group(1) if m else ""
+
 
 def get_core_tokens(name):
     words = re.findall(r"[a-z0-9]+", str(name).lower())
     return [w for w in words if len(w) >= 2 and w not in GENERIC_WORDS]
 
+
 def default_ym():
     return datetime.now().strftime("%Y-%m")
-
 def parse_raw_details(raw_details):
-    """raw_details 원문에서 공식 등록명, 허가번호, 전화번호, 검사일, 점수를 안전하게 구조화 추출"""
     s = " ".join(str(raw_details or "").split())
     if not s:
         return {"exact_name": "", "permit_number": "", "phone": "", "score": None, "grade": ""}
 
-    # 1) 헤더(Inspections List 등) 제거 후 주소/라벨 직전까지 공식 상호명 추출
     cleaned = re.sub(r"^.*?(?:Inspections List|Current Inspections)\s*", "", s, flags=re.IGNORECASE).strip()
     name_part = re.split(
-        r"(?:\s+\d{1,6}\s+[A-Za-z0-9\s.#-]*?(?:Rd|Road|St|Street|Blvd|Boulevard|Ave|Avenue|Hwy|Highway|Pkwy|Parkway|Dr|Drive|Ln|Lane|Way|Cir|Ct|Pl|Ter|Trl|Loop|Sq|Xing|Commons|Plaza|(?:US|GA|SR|I)[-\s]?\d+)\b|Phone Number:|Permit Type:|Permit Number:|MOST RECENT INSPECTION|\|)",
+        r"(?:\s+\d{1,6}\s+[A-Za-z0-9\s.#-]*?(?:Rd|Road|St|Street|Blvd|Boulevard|Ave|Avenue|Hwy|Highway|Pkwy|Parkway|Dr|Drive|Ln|Lane|Way|Cir|Circle|Ct|Court|Pl|Place|Ter|Terrace|Trl|Trail|Loop|Sq|Xing|Commons|Plaza|(?:US|GA|SR|I)[-\s]?\d+)\b|Phone Number:|Permit Type:|Permit Number:|MOST RECENT INSPECTION|\|)",
         cleaned,
         maxsplit=1,
         flags=re.IGNORECASE,
-    )[0].strip()
+    ).strip()
 
-    # 순수 숫자("90")나 점수/등급("90 A") 오인식 차단
     if len(re.findall(r"[A-Za-z]", name_part)) < 2 or re.match(r"^\d{2,3}\s*[ABCU]?\b", name_part):
         name_part = ""
 
-    # 2) 전화번호 10자리 추출
     m_phone = re.search(r"(?:\+?1[-.\s]?)?\(?(\d{3})\)?[-.\s]?(\d{3})[-.\s]?(\d{4})", s)
     phone_10 = f"{m_phone.group(1)}{m_phone.group(2)}{m_phone.group(3)}" if m_phone else ""
-
-    # 3) 허가번호 추출 (기존 extract_permit_number 재활용)
     permit = extract_permit_number(s)
 
     return {
@@ -104,6 +104,7 @@ def parse_raw_details(raw_details):
         "permit_number": permit,
         "phone": phone_10,
     }
+
 
 def to_iso_date(date_str):
     s = str(date_str).strip()
@@ -119,17 +120,16 @@ def to_iso_date(date_str):
             pass
     return default_ym()
 
+
 def is_verified_match(block_text, city, street_num, search_kw, exact_name="", permit_num=""):
     b_low = block_text.lower()
     b_compact = re.sub(r"[^a-z0-9]", "", b_low)
 
-    # 0) 고유 허가번호(permit_number)가 일치하면 상호 변경과 무관하게 평생 1:1 확정 매칭
     if permit_num:
         p_clean = re.sub(r"[^a-z0-9]", "", permit_num.strip().lower())
         if len(p_clean) >= 6 and p_clean in b_compact:
             return True
 
-    # 1) 검수 UI에서 확정된 공식 등록명(health_exact_name)이 있는 경우 1:1 확정 매칭
     if exact_name:
         ex_low = exact_name.strip().lower()
         ex_compact = re.sub(r"[^a-z0-9]", "", ex_low)
@@ -142,7 +142,6 @@ def is_verified_match(block_text, city, street_num, search_kw, exact_name="", pe
             return True
         return False
 
-    # 2) 기존 자동 키워드 매칭 (exact_name 미지정 업소)
     if city.lower() not in b_low:
         return False
     if not street_num or not re.search(rf"\b{re.escape(street_num)}\b", b_low):
@@ -156,6 +155,7 @@ def is_verified_match(block_text, city, street_num, search_kw, exact_name="", pe
     compact_match = len(kw_compact) >= 4 and (kw_compact in b_compact)
     return word_match or compact_match
 
+
 def load_inspection_history():
     if not os.path.exists(OUT_HISTORY_JSON):
         return {}
@@ -166,15 +166,17 @@ def load_inspection_history():
     except Exception:
         return {}
 
+
 def save_inspection_history(history):
-    with open(OUT_HISTORY_JSON, "w", encoding="utf-8") as f:
-        json.dump(history, f, ensure_ascii=False, indent=2)
+    safe_write_json(OUT_HISTORY_JSON, history)
+
 
 def parse_score_grade(score_str):
     m = re.match(r"^\s*(\d{2,3})\s*/\s*([ABCU])\s*$", str(score_str or ""))
     if not m:
         return None, None
     return int(m.group(1)), m.group(2)
+
 
 def record_score_history(history, item_id, score, grade, insp_date, violations=None):
     if history is None or not item_id:
@@ -198,20 +200,17 @@ def apply_score_update(item, score, grade, insp_date, raw_text, history=None, vi
     insp_date = to_iso_date(insp_date)
     new_score_str = f"{score} / {grade}"
 
-    # 표준 파서(parse_raw_details)로 Permit Number와 공식 등록명 자동 추출·보존
     parsed = parse_raw_details(raw_text)
     if parsed["permit_number"] and not item.get("permit_number"):
         item["permit_number"] = parsed["permit_number"]
     if parsed["exact_name"] and not item.get("health_exact_name"):
-        item["health_exact_name"] = parsed["exact_name"]    
+        item["health_exact_name"] = parsed["exact_name"]
 
-    # raw_text에 Permit Number가 있으면 자동 보존
     detected_permit = extract_permit_number(raw_text)
     if detected_permit and not item.get("permit_number"):
         item["permit_number"] = detected_permit
 
     old_date = str(item.get("updated_date", "")).strip()
-    # 과거 날짜 역전 덮어쓰기 방지 (둘 다 YYYY-MM-DD 형식일 때)
     if (
         re.match(r"^\d{4}-\d{2}-\d{2}$", old_date)
         and re.match(r"^\d{4}-\d{2}-\d{2}$", insp_date)
@@ -260,7 +259,8 @@ def apply_score_update(item, score, grade, insp_date, raw_text, history=None, vi
     item["score_or_grade_en"] = new_score_str
     item["status_color"] = "green" if score >= 90 else ("yellow" if score >= 80 else "red")
     item["updated_date"] = insp_date
-    item["raw_details"] = raw_text.strip()
+    if raw_text and raw_text.strip():
+        item["raw_details"] = raw_text.strip()
 
     one_line = item.get("ai_summary", {}).get("one_line", "")
     if "·" in one_line:
@@ -295,45 +295,61 @@ def apply_score_update(item, score, grade, insp_date, raw_text, history=None, vi
     )
     return True
 
-def load_or_sync_restaurants():
-    with open(MASTER_CSV, "r", encoding="utf-8-sig") as f:
-        rows = list(csv.DictReader(f))
 
+def load_or_sync_restaurants():
+    with open(MASTER_JSON, "r", encoding="utf-8") as f:
+        records = json.load(f)
+
+    existing_by_id = {}
     existing_by_ko = {}
     existing_by_en = {}
     if os.path.exists(OUT_REST_JSON):
         with open(OUT_REST_JSON, "r", encoding="utf-8") as f:
             for old in json.load(f):
+                if old.get("id"):
+                    existing_by_id[old["id"]] = old
                 snum = extract_num(old.get("address", ""))
                 existing_by_ko[(old.get("ko_name", "").strip(), snum)] = old
                 existing_by_en[(old.get("en_name", "").strip().lower(), snum)] = old
 
     restaurants = []
     ym_now = default_ym()
-    for idx, row in enumerate(rows, 1):
-        ko_name = row["ko_name"].strip()
-        en_name = row["en_name"].strip()
-        kw = row["search_keyword"].strip()
-        city = row["city"].strip()
-        county = row["county"].strip()
-        addr = row["address"].strip()
-        spec = row["specialty"].strip()
-        phone = row.get("phone", "").strip()
-        regulator = row.get("regulator", "").strip().upper()
-        if regulator == "DELETE":
+    for idx, row in enumerate(records, 1):
+        status = str(row.get("verification_status") or "").strip().lower()
+        regulator = str(row.get("regulator") or "").strip().upper()
+        if status == "deleted" or regulator == "DELETE":
             continue
-        exact_name = row.get("health_exact_name", "").strip()
-        permit_num = row.get("permit_number", "").strip().upper()
+
+        ko_name = str(row.get("ko_name") or "").strip()
+        en_name = str(row.get("en_name") or "").strip()
+        kw = str(row.get("search_keyword") or "").strip()
+        city = str(row.get("city") or "").strip()
+        county = str(row.get("county") or "").strip()
+        addr = str(row.get("address") or "").strip()
+        spec = str(row.get("specialty") or "").strip()
+        phone = str(row.get("phone") or "").strip()
+        exact_name = str(row.get("health_exact_name") or "").strip()
+        permit_num = str(row.get("permit_number") or "").strip().upper()
+        m_idx = int(row.get("master_index") or idx)
+        rec_id = str(row.get("id") or f"dph-rest-{city.lower().replace(' ', '')}-{m_idx:03d}")
+
         city_ko = CITY_KO_MAP.get(city, city)
         is_gwinnett = (county.lower() == "gwinnett")
-        is_gda = (regulator == "GDA")
+        is_gda = (regulator == "GDA" or status == "gda_verified")
 
         snum = extract_num(addr)
-        prev = existing_by_ko.get((ko_name, snum)) or existing_by_en.get((en_name.lower(), snum))
-        if prev and "/" in str(prev.get("score_or_grade", "")):
-            prev["id"] = f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}"
+        prev = existing_by_id.get(rec_id) or existing_by_ko.get((ko_name, snum)) or existing_by_en.get((en_name.lower(), snum))
+
+        if prev and "/" in str(prev.get("score_or_grade", "")) and not is_gda:
+            prev["id"] = rec_id
+            prev["ko_name"] = ko_name
+            prev["en_name"] = en_name
+            prev["city"] = city
+            prev["city_ko"] = city_ko
+            prev["county"] = county
+            prev["address"] = addr
             prev["search_keyword"] = kw
-            prev["health_exact_name"] = exact_name
+            prev["health_exact_name"] = exact_name or prev.get("health_exact_name", "")
             prev["permit_number"] = permit_num or prev.get("permit_number", "")
             prev["phone"] = phone
             restaurants.append(prev)
@@ -365,8 +381,8 @@ def load_or_sync_restaurants():
             tip_ko = "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
             tip_en = "Click Official Health Report below for the latest inspection score."
 
-        restaurants.append({
-            "id": f"dph-rest-{city.lower().replace(' ', '')}-{idx:03d}",
+        item = {
+            "id": rec_id,
             "category": "restaurant",
             "category_label": "식당 위생",
             "city": city,
@@ -405,7 +421,15 @@ def load_or_sync_restaurants():
                 "detailed_report": f"• Name: {en_name}\n• Category: {spec}\n• Address: {addr}",
                 "tip": tip_en,
             },
-        })
+        }
+
+        v_score = str(row.get("verified_score") or "").strip()
+        v_date = str(row.get("verified_date") or "").strip()
+        sc, gr = parse_score_grade(v_score)
+        if not is_gda and sc is not None and gr:
+            apply_score_update(item, sc, gr, v_date or ym_now, f"{exact_name or en_name} | {addr} | {v_score}")
+
+        restaurants.append(item)
     return restaurants
 def crawl_gwinnett(page, targets, restaurants, history=None):
     if not targets:
@@ -466,8 +490,7 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
                             matched = True
                             if changed:
                                 count += 1
-                                with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
-                                    json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                                safe_write_json(OUT_REST_JSON, restaurants)
                                 if history is not None:
                                     save_inspection_history(history)
                                 print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
@@ -490,6 +513,8 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
         if not matched:
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
+
+
 def crawl_state_ga(page, targets, restaurants, history=None):
     if not targets:
         return 0
@@ -542,8 +567,7 @@ def crawl_state_ga(page, targets, restaurants, history=None):
                         matched = True
                         if changed:
                             count += 1
-                            with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
-                                json.dump(restaurants, f, ensure_ascii=False, indent=2)
+                            safe_write_json(OUT_REST_JSON, restaurants)
                             if history is not None:
                                 save_inspection_history(history)
                             print(f"[GA {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {sc} / {gr} [{dt}] (갱신)")
@@ -556,8 +580,6 @@ def crawl_state_ga(page, targets, restaurants, history=None):
         if not matched:
             print(f"[GA {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
-
-
 def main():
     only_new = "--only-new" in sys.argv
     only_exact = "--only-exact" in sys.argv
@@ -577,8 +599,7 @@ def main():
     os.makedirs(DATA_DIR, exist_ok=True)
     restaurants = load_or_sync_restaurants()
 
-    with open(OUT_REST_JSON, "w", encoding="utf-8") as f:
-        json.dump(restaurants, f, ensure_ascii=False, indent=2)
+    safe_write_json(OUT_REST_JSON, restaurants)
 
     gda_count = sum(1 for r in restaurants if "GDA" in str(r.get("score_or_grade", "")))
     total_scored = sum(1 for r in restaurants if "/" in str(r.get("score_or_grade", "")))
