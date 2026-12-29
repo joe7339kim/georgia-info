@@ -232,10 +232,11 @@ def safe_goto(page, url):
             return True
         except Exception:
             return False
+
 def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache=False, city=""):
     city_norm = city.strip().upper()
     cache_key = f"{portal_type}:{city_norm}:{query_str.lower().strip()}" if portal_type == "GA" and city_norm else f"{portal_type}:{query_str.lower().strip()}"
-    if not refresh_cache and cache_key in plaza_cache:
+    if not refresh_cache and cache_key in plaza_cache and plaza_cache[cache_key]:
         return plaza_cache[cache_key], True
 
     if "403 Forbidden" in page.inner_text("body"):
@@ -248,7 +249,11 @@ def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache
         inp.fill("")
         inp.fill(query_str)
         page.get_by_role("button", name="Search").first.click()
-        page.wait_for_timeout(random.randint(4500, 7000))
+        try:
+            page.wait_for_selector("a[href*='permitID']", timeout=8500)
+        except Exception:
+            pass
+        page.wait_for_timeout(random.randint(1500, 2500))
         body = page.inner_text("body")
         if "403 Forbidden" in body:
             sys.exit(43)
@@ -277,10 +282,10 @@ def query_portal_cached(page, portal_type, query_str, plaza_cache, refresh_cache
             sys.exit(43)
         raw_items = parse_ga_raw_blocks(body)
 
-    plaza_cache[cache_key] = raw_items
-    save_plaza_cache(plaza_cache)
+    if raw_items:
+        plaza_cache[cache_key] = raw_items
+        save_plaza_cache(plaza_cache)
     return raw_items, False
-
 
 def load_unscored_targets(existing_groups, refresh=False, north4_only=False):
     with open(MASTER_JSON, "r", encoding="utf-8") as f:
@@ -307,6 +312,7 @@ def load_unscored_targets(existing_groups, refresh=False, north4_only=False):
         row["_row_index"] = idx
         targets.append(row)
     return targets
+
 def process_targets(page, portal_type, url, targets, existing_groups, plaza_cache, refresh_cache=False):
     if not targets:
         return
@@ -315,6 +321,7 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         return
 
     targets.sort(key=lambda r: extract_street_parts(r.get("address", "")))
+    consecutive_zeros = 0
 
     for idx, row in enumerate(targets, 1):
         ko = row["ko_name"].strip()
@@ -411,6 +418,17 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
                     return
 
         sorted_cands = sorted(dedup_cands.values(), key=lambda x: x["confidence"], reverse=True)[:15]
+        cache_tag = f" [캐시 {cache_hits}회]" if cache_hits else ""
+
+        if not sorted_cands:
+            consecutive_zeros += 1
+            print(f"[{portal_type} {idx}/{len(targets)}]{cache_tag} ⚠️ {ko} ({city}) -> 후보 0건 (연속 {consecutive_zeros}회, 저장 생략)")
+            if consecutive_zeros >= 2:
+                print(f"🛑 [{portal_type}] 연속 2곳 후보 0건 감지 -> 서버 지연/세션 만료로 판단해 안전 종료합니다.")
+                return
+            continue
+
+        consecutive_zeros = 0
         key = f"{row['_row_index']:03d}_{ko}"
         existing_groups[key] = {
             "row_index": row["_row_index"],
@@ -429,13 +447,8 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         with open(OUT_CANDIDATES, "w", encoding="utf-8") as f:
             json.dump(existing_groups, f, ensure_ascii=False, indent=2)
 
-        cache_tag = f" [캐시 {cache_hits}회]" if cache_hits else ""
-        top_info = (
-            f"최고신뢰도 {sorted_cands[0]['confidence']}점 ({sorted_cands[0]['raw_header'][:30]}...)"
-            if sorted_cands else "후보 0건"
-        )
+        top_info = f"최고신뢰도 {sorted_cands[0]['confidence']}점 ({sorted_cands[0]['raw_header'][:30]}...)"
         print(f"[{portal_type} {idx}/{len(targets)}]{cache_tag} 🔍 {ko} ({city}) -> 후보 {len(sorted_cands)}건 | {top_info}")
-
 
 def main():
     limit = 30

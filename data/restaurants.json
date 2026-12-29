@@ -551,8 +551,8 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Mandoo",
-    "ko_name": "만두아저씨(스와니 H-Mart 내)",
+    "en_name": "ToreOre Mandoo",
+    "ko_name": "또래오래 & 만두아저씨(스와니 H-Mart 내)",
     "search_keyword": "TOREORE MANDOO",
     "health_exact_name": "TOREORE MANDOO",
     "permit_number": "",
@@ -576,12 +576,12 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 만두아저씨(스와니 H-Mart 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "detailed_report": "• 업소명: 또래오래 & 만두아저씨(스와니 H-Mart 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Mandoo\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "detailed_report": "• Name: ToreOre Mandoo\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -808,31 +808,31 @@
     "permit_number": "",
     "phone": "770-271-1129",
     "address": "45 Satellite Blvd. #D Suwanee GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "한식 · 고기구이 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
       "detailed_report": "• 업소명: 사라 도넛\n• 업종: 한식 · 고기구이\n• 전화번호: 770-271-1129\n• 등록 주소: 45 Satellite Blvd. #D Suwanee GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
       "detailed_report": "• Name: Sara Donut\n• Category: 한식 · 고기구이\n• Address: 45 Satellite Blvd. #D Suwanee GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -842,9 +842,9 @@
     "city": "Columbus",
     "city_ko": "콜럼버스",
     "county": "Muscogee",
-    "en_name": "쉐프 챙스 아시안 그릴",
+    "en_name": "Chef Chang's Asian Grill",
     "ko_name": "쉐프 챙스 아시안 그릴",
-    "search_keyword": "CHEF CHANG S ASIAN GRILL",
+    "search_keyword": "Chef Chang's Asian Grill",
     "health_exact_name": "CHEF CHANG S ASIAN GRILL",
     "permit_number": "",
     "phone": "706-563-6854",
@@ -872,7 +872,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 쉐프 챙스 아시안 그릴\n• Category: 한식 · 고기구이\n• Address: 6381 Milgen Rd. #8 Columbus GA 31907",
+      "detailed_report": "• Name: Chef Chang's Asian Grill\n• Category: 한식 · 고기구이\n• Address: 6381 Milgen Rd. #8 Columbus GA 31907",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -2162,58 +2162,17 @@
     "permit_number": "75B6C662-742C-4423-8EC9-2FFB2248D858"
   },
   {
-    "id": "dph-rest-duluth-063",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Odaeyang",
-    "ko_name": "오대양 수산 활어 전문 홀세일",
-    "search_keyword": "Odaeyang",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "201-336-2800",
-    "address": "3940 Buford Hwy #A108 Duluth GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "일식 · 스시 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 오대양 수산 활어 전문 홀세일\n• 업종: 일식 · 스시\n• 전화번호: 201-336-2800\n• 등록 주소: 3940 Buford Hwy #A108 Duluth GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: Odaeyang\n• Category: 일식 · 스시\n• Address: 3940 Buford Hwy #A108 Duluth GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
     "id": "dph-rest-riverdale-064",
     "category": "restaurant",
     "category_label": "식당 위생",
     "city": "Riverdale",
     "city_ko": "리버데일",
     "county": "Clayton",
-    "en_name": "Hikari",
+    "en_name": "Super H Mart",
     "ko_name": "히카리(리버데일 H-마트 내)",
-    "search_keyword": "Hikari",
+    "search_keyword": "Super H Mart",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-98586|2027-06-30",
     "phone": "770-991-2838",
     "address": "6335 Hwy. 85 Riverdale GA 30274",
     "score_or_grade": "농무부 GDA 관할",
@@ -2239,7 +2198,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Riverdale (Clayton County) · 일식 · 스시",
-      "detailed_report": "• Name: Hikari\n• Category: 일식 · 스시\n• Address: 6335 Hwy. 85 Riverdale GA 30274",
+      "detailed_report": "• Name: Super H Mart\n• Category: 일식 · 스시\n• Address: 6335 Hwy. 85 Riverdale GA 30274",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -7912,11 +7871,11 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Jongro",
+    "en_name": "Chong RO Rice Cake",
     "ko_name": "종로 떡 방앗간",
-    "search_keyword": "Jong Ro",
+    "search_keyword": "Chong RO Rice Cake",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-100247|2027-06-30",
     "phone": "678-584-9172",
     "address": "1299 Old Peachtree Rd. #104 Suwanee GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -7942,7 +7901,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Jongro\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1299 Old Peachtree Rd. #104 Suwanee GA 30024",
+      "detailed_report": "• Name: Chong RO Rice Cake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1299 Old Peachtree Rd. #104 Suwanee GA 30024",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -7953,11 +7912,11 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Chungdam",
+    "en_name": "Chung Dam Rice Cake",
     "ko_name": "청담 떡방",
-    "search_keyword": "Chungdam",
+    "search_keyword": "Chung Dam Rice Cake",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5512061|2027-06-30",
     "phone": "678-873-9019",
     "address": "2174 Pleasant Hill Rd. #104 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -7983,7 +7942,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Chungdam\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2174 Pleasant Hill Rd. #104 Duluth GA 30096",
+      "detailed_report": "• Name: Chung Dam Rice Cake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2174 Pleasant Hill Rd. #104 Duluth GA 30096",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -7994,11 +7953,11 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Nakwon",
+    "en_name": "Sweet Rice Cake",
     "ko_name": "낙원 떡집 (아씨 몰)",
-    "search_keyword": "NAKWON RICE CAKE HOUSE",
-    "health_exact_name": "NAKWON RICE CAKE HOUSE",
-    "permit_number": "",
+    "search_keyword": "Sweet Rice Cake",
+    "health_exact_name": "",
+    "permit_number": "GDA-4919434|2027-06-30",
     "phone": "404-655-7578",
     "address": "1291 Old Peachtree Rd. NW. #206 Suwanee GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -8024,7 +7983,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Nakwon\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. NW. #206 Suwanee GA 30024",
+      "detailed_report": "• Name: Sweet Rice Cake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. NW. #206 Suwanee GA 30024",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8077,11 +8036,11 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Nakwon",
+    "en_name": "Nak Won Rice Cake",
     "ko_name": "낙원 떡집 피치트리 (공장 /본점)",
-    "search_keyword": "Nakwon",
+    "search_keyword": "Nak Won Rice Cake",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4896533|2027-06-30",
     "phone": "770-851-3858",
     "address": "2900 Peachtree Industrial Blvd. Duluth GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -8107,7 +8066,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Nakwon\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2900 Peachtree Industrial Blvd. Duluth GA 30097",
+      "detailed_report": "• Name: Nak Won Rice Cake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2900 Peachtree Industrial Blvd. Duluth GA 30097",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8118,11 +8077,11 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "Zion",
+    "en_name": "Zion Rice Cake",
     "ko_name": "시온 떡집",
-    "search_keyword": "Zion",
+    "search_keyword": "Zion Rice Cake",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-43238|2027-06-30",
     "phone": "770-458-4117",
     "address": "5302 Buford Hwy. #A-1 Doraville GA 30340",
     "score_or_grade": "농무부 GDA 관할",
@@ -8148,7 +8107,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Zion\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5302 Buford Hwy. #A-1 Doraville GA 30340",
+      "detailed_report": "• Name: Zion Rice Cake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 5302 Buford Hwy. #A-1 Doraville GA 30340",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8159,11 +8118,11 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Nakwon",
+    "en_name": "NAKWON RICE CAKE",
     "ko_name": "낙원 떡집 둘루스 (둘루스 H마트 안)",
     "search_keyword": "NAKWON RICE CAKE",
-    "health_exact_name": "NAKWON RICE CAKE",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-91908|2027-06-30",
     "phone": "770-476-9303",
     "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8189,7 +8148,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Nakwon\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
+      "detailed_report": "• Name: NAKWON RICE CAKE\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8246,7 +8205,7 @@
     "ko_name": "더 반찬",
     "search_keyword": "Banchan",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4788896|2027-06-30",
     "phone": "678-656-9138",
     "address": "3230 Steve Reynolds Blvd. #104 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8290,31 +8249,31 @@
     "permit_number": "",
     "phone": "770-696-1401",
     "address": "3370 Venture Pkwy. Duluth GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "반찬 · 캐더링 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "반찬 · 캐더링 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "반찬 · 캐더링 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "반찬 · 캐더링 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 반찬 · 캐더링",
       "detailed_report": "• 업소명: 더 파티(메가마트 건너편)\n• 업종: 반찬 · 캐더링\n• 전화번호: 770-696-1401\n• 등록 주소: 3370 Venture Pkwy. Duluth GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 반찬 · 캐더링",
       "detailed_report": "• Name: The Party\n• Category: 반찬 · 캐더링\n• Address: 3370 Venture Pkwy. Duluth GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -8373,31 +8332,31 @@
     "permit_number": "",
     "phone": "770-368-8222",
     "address": "6067 Buford Hwy. N. #B-1 Atlanta GA 30340",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "주정부 DPH 조회",
+    "score_or_grade_en": "GA DPH",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "반찬 · 캐더링 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "반찬 · 캐더링 · 조지아 DPH 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "반찬 · 캐더링 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "반찬 · 캐더링 · GA DPH",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 반찬 · 캐더링",
       "detailed_report": "• 업소명: 진고개잔치집(도라빌)\n• 업종: 반찬 · 캐더링\n• 전화번호: 770-368-8222\n• 등록 주소: 6067 Buford Hwy. N. #B-1 Atlanta GA 30340",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 반찬 · 캐더링",
       "detailed_report": "• Name: Jingogae\n• Category: 반찬 · 캐더링\n• Address: 6067 Buford Hwy. N. #B-1 Atlanta GA 30340",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -8618,7 +8577,7 @@
     "ko_name": "파리바게트(스와니)",
     "search_keyword": "Paris Baguette",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5310859|2027-06-30",
     "phone": "470-260-2110",
     "address": "1290 Old Peachtree Rd NW Duluth GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -8659,7 +8618,7 @@
     "ko_name": "트리 스토리",
     "search_keyword": "Tree Story",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5067403|2027-06-30",
     "phone": "678-584-0000",
     "address": "2550 Pleasant Hill Road #415 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8700,7 +8659,7 @@
     "ko_name": "하얀풍차(뉴코아 단지 내)",
     "search_keyword": "White Windmill",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5511745|2027-06-30",
     "phone": "770-622-1181",
     "address": "3230 Steve Reynolds Blvd. #105 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8740,8 +8699,8 @@
     "en_name": "Tous Les Jours",
     "ko_name": "뚜레쥬르(둘루스 H-마트 내)",
     "search_keyword": "TOUS LES JOURS",
-    "health_exact_name": "TOUS LES JOURS",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-5451745|2027-06-30",
     "phone": "678-587-5101",
     "address": "2550 Pleasant Hill Rd. Bldg 300 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8778,11 +8737,11 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Hansel",
+    "en_name": "Hansel & Grete Bakery Cafe",
     "ko_name": "헨젤과 그레텔",
-    "search_keyword": "Hansel",
+    "search_keyword": "Hansel & Grete Bakery Cafe",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4162851|2027-06-30",
     "phone": "770-667-7884",
     "address": "1291 Old Peachtree Rd. #405&406 Suwanee GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -8808,7 +8767,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Hansel\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. #405&406 Suwanee GA 30024",
+      "detailed_report": "• Name: Hansel & Grete Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. #405&406 Suwanee GA 30024",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8819,11 +8778,11 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "Vincent",
+    "en_name": "Vincent Bakery",
     "ko_name": "빈센트 베이커리-Johns Creek",
-    "search_keyword": "Vincent",
+    "search_keyword": "Vincent Bakery",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4919858|2027-06-30",
     "phone": "770-361-2134",
     "address": "10900 Medlock Bridge Rd. #106 Johns Creek GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -8849,7 +8808,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Vincent\n• Category: 카페 · 베이커리 · 떡집\n• Address: 10900 Medlock Bridge Rd. #106 Johns Creek GA 30097",
+      "detailed_report": "• Name: Vincent Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 10900 Medlock Bridge Rd. #106 Johns Creek GA 30097",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -8864,7 +8823,7 @@
     "ko_name": "빈센트 베이커리 카페 스와니 (5호점)",
     "search_keyword": "Vincent",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4919858|2027-06-30",
     "phone": "678-521-9503",
     "address": "3131 Lawrenceville Suwanee Rd. # B-3 Suwanee GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -8947,7 +8906,7 @@
     "ko_name": "파리 바게뜨(둘루스)",
     "search_keyword": "Paris Baguette",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5310859|2027-06-30",
     "phone": "470-767-8695",
     "address": "3492 Satellite Blvd #100, Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -8978,129 +8937,6 @@
     }
   },
   {
-    "id": "dph-rest-duluth-281",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Cheesecake",
-    "ko_name": "치즈케익",
-    "search_keyword": "Cheesecake",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "770-545-8263",
-    "address": "3585 Peachtree Ind. Blvd. #129 Duluth GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 치즈케익\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-545-8263\n• 등록 주소: 3585 Peachtree Ind. Blvd. #129 Duluth GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Cheesecake\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3585 Peachtree Ind. Blvd. #129 Duluth GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
-    "id": "dph-rest-duluth-282",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "White Windmill",
-    "ko_name": "하얀풍차(피치트리)",
-    "search_keyword": "White Windmill",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "678-957-3003",
-    "address": "3585 Peachtree Ind Blvd. #166 Duluth GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 하얀풍차(피치트리)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 678-957-3003\n• 등록 주소: 3585 Peachtree Ind Blvd. #166 Duluth GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: White Windmill\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3585 Peachtree Ind Blvd. #166 Duluth GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
-    "id": "dph-rest-johnscreek-283",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "White Windmill",
-    "ko_name": "하얀풍차(잔스크릭)",
-    "search_keyword": "White Windmill",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "770-497-9000",
-    "address": "10820 Abbotts Bridge Rd. #360 Johns Creek GA 30097",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• 업소명: 하얀풍차(잔스크릭)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 770-497-9000\n• 등록 주소: 10820 Abbotts Bridge Rd. #360 Johns Creek GA 30097",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: White Windmill\n• Category: 카페 · 베이커리 · 떡집\n• Address: 10820 Abbotts Bridge Rd. #360 Johns Creek GA 30097",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
     "id": "dph-rest-duluth-284",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -9111,7 +8947,7 @@
     "ko_name": "빈센트 베이커리(둘루스)",
     "search_keyword": "Vincent",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-4919858|2027-06-30",
     "phone": "770-622-2028",
     "address": "2442 Pleasant Hill Rd. #A Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -9145,14 +8981,14 @@
     "id": "dph-rest-chamblee-285",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Chamblee",
-    "city_ko": "챔블리",
+    "city": "Doraville",
+    "city_ko": "도라빌",
     "county": "DeKalb",
     "en_name": "Tous Les Jours",
     "ko_name": "뚜레쥬르(도라빌 H-마트 내)",
     "search_keyword": "TOUS LES JOURS",
     "health_exact_name": "TOUS LES JOURS",
-    "permit_number": "",
+    "permit_number": "GDA-1381823|2027-06-30",
     "phone": "678-691-7235",
     "address": "6035 Peachtree Rd. Doraville GA 30341",
     "score_or_grade": "농무부 GDA 관할",
@@ -9172,12 +9008,12 @@
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "챔블리(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
+      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 뚜레쥬르(도라빌 H-마트 내)\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: 678-691-7235\n• 등록 주소: 6035 Peachtree Rd. Doraville GA 30341",
       "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Chamblee (DeKalb County) · 카페 · 베이커리 · 떡집",
+      "one_line": "Korean dining in Doraville (DeKalb County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Tous Les Jours\n• Category: 카페 · 베이커리 · 떡집\n• Address: 6035 Peachtree Rd. Doraville GA 30341",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
@@ -9189,11 +9025,11 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Mozart",
+    "en_name": "Mozart Bakery Cafe",
     "ko_name": "모짜르트 베이커리(아씨마트 내)",
-    "search_keyword": "CAFE MOZART BAKERY",
-    "health_exact_name": "CAFE MOZART BAKERY",
-    "permit_number": "",
+    "search_keyword": "Mozart Bakery Cafe",
+    "health_exact_name": "",
+    "permit_number": "GDA-5105983|2027-06-30",
     "phone": "678-694-8904",
     "address": "1291 Old Peachtree Rd. #300 B1 Suwanee GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -9219,7 +9055,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Mozart\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. #300 B1 Suwanee GA 30024",
+      "detailed_report": "• Name: Mozart Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 1291 Old Peachtree Rd. #300 B1 Suwanee GA 30024",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -9230,11 +9066,11 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Mozart",
+    "en_name": "Mozart Bakery Cafe",
     "ko_name": "모짜르트 베이커리(둘루스)",
-    "search_keyword": "Mozart",
+    "search_keyword": "Mozart Bakery Cafe",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-17571930|2027-06-30",
     "phone": "770-232-1111",
     "address": "2131 Pleasant Hill Rd. #148 Duluth GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -9260,7 +9096,7 @@
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
-      "detailed_report": "• Name: Mozart\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2131 Pleasant Hill Rd. #148 Duluth GA 30096",
+      "detailed_report": "• Name: Mozart Bakery Cafe\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2131 Pleasant Hill Rd. #148 Duluth GA 30096",
       "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
@@ -9275,7 +9111,7 @@
     "ko_name": "뚜레쥬르(잔스크릭 H-마트 내)",
     "search_keyword": "TOUS LES JOURS",
     "health_exact_name": "TOUS LES JOURS",
-    "permit_number": "",
+    "permit_number": "GDA-99335|2027-06-30",
     "phone": "770-497-9180",
     "address": "10820 Abbotts Bridge Rd. #S Johns Creek GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -9316,7 +9152,7 @@
     "ko_name": "뚜레쥬르(리버데일 H-마트 내)",
     "search_keyword": "Tous Les Jours",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-2796227|2027-06-30",
     "phone": "770-909-0906",
     "address": "6335 Hwy. 85 #T Riverdale GA 30274",
     "score_or_grade": "농무부 GDA 관할",
@@ -10570,7 +10406,7 @@
     "ko_name": "파리바게트 (뷰포드점)",
     "search_keyword": "Paris Baguette",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5310859|2027-06-30",
     "phone": "(470) 266-2084",
     "address": "2925 Buford Dr, Buford, GA 30519",
     "score_or_grade": "농무부 GDA 관할",
@@ -11304,38 +11140,38 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "KPL Fish Market Restaurant",
-    "ko_name": "어촌횟집 Fishing Village Sushi Restaurant",
-    "search_keyword": "KPL Fish",
+    "en_name": "One Bowl",
+    "ko_name": "한그릇 (One Bowl)",
+    "search_keyword": "One Bowl",
     "health_exact_name": "",
     "permit_number": "",
     "phone": "(470) 395-8848",
     "address": "3751 Satellite Blvd #400, Duluth, GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "일식 · 스시/돈카츠 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "한식 · 분식 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시/돈카츠 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "한식 · 분식 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 일식 · 스시/돈카츠",
-      "detailed_report": "• 업소명: 어촌횟집 Fishing Village Sushi Restaurant\n• 업종: 일식 · 스시/돈카츠\n• 전화번호: (470) 395-8848\n• 등록 주소: 3751 Satellite Blvd #400, Duluth, GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 분식",
+      "detailed_report": "• 업소명: 한그릇 (One Bowl)\n• 업종: 한식 · 분식\n• 전화번호: (470) 395-8848\n• 등록 주소: 3751 Satellite Blvd #400, Duluth, GA 30096",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 일식 · 스시/돈카츠",
-      "detailed_report": "• Name: KPL Fish Market Restaurant\n• Category: 일식 · 스시/돈카츠\n• Address: 3751 Satellite Blvd #400, Duluth, GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 분식",
+      "detailed_report": "• Name: One Bowl\n• Category: 한식 · 분식\n• Address: 3751 Satellite Blvd #400, Duluth, GA 30096",
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -12938,88 +12774,6 @@
     }
   },
   {
-    "id": "dph-rest-suwanee-387",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "BCD Tofu House H-Mart Suwanee",
-    "ko_name": "북창동순두부 (스와니 H마트)",
-    "search_keyword": "BCD Tofu House H-Mart Suwanee",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "",
-    "address": "2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "한식 · 순두부 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 순두부 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 순두부",
-      "detailed_report": "• 업소명: 북창동순두부 (스와니 H마트)\n• 업종: 한식 · 순두부\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 순두부",
-      "detailed_report": "• Name: BCD Tofu House H-Mart Suwanee\n• Category: 한식 · 순두부\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
-    "id": "dph-rest-suwanee-388",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "Yong Su San",
-    "ko_name": "용수산 (스와니 H마트)",
-    "search_keyword": "Yong Su San",
-    "health_exact_name": "",
-    "permit_number": "",
-    "phone": "",
-    "address": "2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "한식 · 일반 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 일반 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 일반",
-      "detailed_report": "• 업소명: 용수산 (스와니 H마트)\n• 업종: 한식 · 일반\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 일반",
-      "detailed_report": "• Name: Yong Su San\n• Category: 한식 · 일반\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
-    }
-  },
-  {
     "id": "dph-rest-suwanee-389",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -13030,7 +12784,7 @@
     "ko_name": "사쿠라 스시 (스와니 H마트)",
     "search_keyword": "Sakura Sushi H-Mart",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-527237|2027-06-30",
     "phone": "",
     "address": "2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -13112,7 +12866,7 @@
     "ko_name": "메가 푸드홀 한식코너",
     "search_keyword": "MEGA MART",
     "health_exact_name": "MEGA MART",
-    "permit_number": "",
+    "permit_number": "GDA-6278111|2027-06-30",
     "phone": "(770) 817-6400",
     "address": "3750 Venture Dr, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -13153,7 +12907,7 @@
     "ko_name": "메가 중화요리",
     "search_keyword": "MEGA MART",
     "health_exact_name": "MEGA MART",
-    "permit_number": "",
+    "permit_number": "GDA-6278111|2027-06-30",
     "phone": "",
     "address": "3750 Venture Dr, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -13194,7 +12948,7 @@
     "ko_name": "메가 스시바",
     "search_keyword": "MEGA MART",
     "health_exact_name": "MEGA MART",
-    "permit_number": "",
+    "permit_number": "GDA-6278111|2027-06-30",
     "phone": "",
     "address": "3750 Venture Dr, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -13234,8 +12988,8 @@
     "en_name": "Zion Market Korean Food",
     "ko_name": "시온 한식당",
     "search_keyword": "ZION MARKET",
-    "health_exact_name": "ZION MARKET",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-3240341|2027-06-30",
     "phone": "(770) 813-3200",
     "address": "2340 Pleasant Hill Rd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -13275,8 +13029,8 @@
     "en_name": "Zion Sushi Bar",
     "ko_name": "시온 일식스시",
     "search_keyword": "ZION MARKET",
-    "health_exact_name": "ZION MARKET",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-3240341|2027-06-30",
     "phone": "",
     "address": "2340 Pleasant Hill Rd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -13316,8 +13070,8 @@
     "en_name": "H-Mart Doraville Korean Kitchen",
     "ko_name": "도라빌 H마트 한식코너",
     "search_keyword": "H MART",
-    "health_exact_name": "H MART",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-1381823|2027-06-30",
     "phone": "",
     "address": "6035 Peachtree Rd Bldg B, Doraville, GA 30360",
     "score_or_grade": "농무부 GDA 관할",
@@ -13358,7 +13112,7 @@
     "ko_name": "도라빌 H마트 일식스시",
     "search_keyword": "H-Mart Doraville Sushi",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-1381823|2027-06-30",
     "phone": "",
     "address": "6035 Peachtree Rd Bldg B, Doraville, GA 30360",
     "score_or_grade": "농무부 GDA 관할",
@@ -13443,31 +13197,31 @@
     "permit_number": "",
     "phone": "(470) 755-6545",
     "address": "3455 Duluth Hwy, Duluth, GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 더 크림 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 755-6545\n• 등록 주소: 3455 Duluth Hwy, Duluth, GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: The Cream\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3455 Duluth Hwy, Duluth, GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -13812,31 +13566,31 @@
     "permit_number": "",
     "phone": "",
     "address": "2645 N Berkeley Lake Rd, Duluth, GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "반찬 · 캐더링 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "반찬 · 캐더링 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "반찬 · 캐더링 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "반찬 · 캐더링 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 반찬 · 캐더링",
       "detailed_report": "• 업소명: 도토화 캐더링 하우스\n• 업종: 반찬 · 캐더링\n• 등록 주소: 2645 N Berkeley Lake Rd, Duluth, GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 반찬 · 캐더링",
       "detailed_report": "• Name: To To Wha Catering House\n• Category: 반찬 · 캐더링\n• Address: 2645 N Berkeley Lake Rd, Duluth, GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -13935,31 +13689,31 @@
     "permit_number": "",
     "phone": "(770) 356-9652",
     "address": "4319 Abbotts Bridge Rd, Duluth, GA 30097",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "반찬 · 캐더링 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "반찬 · 캐더링 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "반찬 · 캐더링 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "반찬 · 캐더링 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 반찬 · 캐더링",
       "detailed_report": "• 업소명: 심플리 김치\n• 업종: 반찬 · 캐더링\n• 전화번호: (770) 356-9652\n• 등록 주소: 4319 Abbotts Bridge Rd, Duluth, GA 30097",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 반찬 · 캐더링",
       "detailed_report": "• Name: Simply Kimchi\n• Category: 반찬 · 캐더링\n• Address: 4319 Abbotts Bridge Rd, Duluth, GA 30097",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -14124,47 +13878,6 @@
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 치킨 · 펍",
       "detailed_report": "• Name: Yogi\n• Category: 치킨 · 펍\n• Address: 80 Horizon Dr, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-suwanee-426",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "ToreOre Chicken and Joy",
-    "ko_name": "또래오래 치킨 (스와니 H마트)",
-    "search_keyword": "TOREORE MANDOO",
-    "health_exact_name": "TOREORE MANDOO",
-    "permit_number": "",
-    "phone": "(770) 932-9517",
-    "address": "2700 Lawrenceville Suwanee Rd NE, Suwanee, GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "치킨 · 펍 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "치킨 · 펍 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 또래오래 치킨 (스와니 H마트)\n• 업종: 치킨 · 펍\n• 전화번호: (770) 932-9517\n• 등록 주소: 2700 Lawrenceville Suwanee Rd NE, Suwanee, GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Name: ToreOre Chicken and Joy\n• Category: 치킨 · 펍\n• Address: 2700 Lawrenceville Suwanee Rd NE, Suwanee, GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
     }
   },
   {
@@ -14386,31 +14099,31 @@
     "permit_number": "",
     "phone": "(678) 804-9567",
     "address": "80 Horizon Dr, Suwanee, GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 더 포크스 카페\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (678) 804-9567\n• 등록 주소: 80 Horizon Dr, Suwanee, GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: The Forks USA\n• Category: 카페 · 베이커리 · 떡집\n• Address: 80 Horizon Dr, Suwanee, GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -15449,7 +15162,7 @@
     "ko_name": "골드 버니 도넛",
     "search_keyword": "Gold Bunny",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-6316783|2027-06-30",
     "phone": "(470) 292-3066",
     "address": "2131 Pleasant Hill Rd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -15490,7 +15203,7 @@
     "ko_name": "아트 베이커리 & 카페",
     "search_keyword": "Art's Bakery",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-1481446|2027-06-30",
     "phone": "(770) 446-5656",
     "address": "4500 Satellite Blvd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -15534,31 +15247,31 @@
     "permit_number": "",
     "phone": "",
     "address": "2106 Pleasant Hill Rd, Duluth, GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 바스키아 베이커리\n• 업종: 카페 · 베이커리 · 떡집\n• 등록 주소: 2106 Pleasant Hill Rd, Duluth, GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Basquia Bakery\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2106 Pleasant Hill Rd, Duluth, GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -15616,31 +15329,31 @@
     "permit_number": "",
     "phone": "(470) 269-9969",
     "address": "2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 누아르 아틀리에\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (470) 269-9969\n• 등록 주소: 2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Noir Atelier\n• Category: 카페 · 베이커리 · 떡집\n• Address: 2645 N Berkeley Lake Rd NW, Duluth, GA 30096",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -15654,7 +15367,7 @@
     "ko_name": "부산어묵 베이커리 (존스크릭)",
     "search_keyword": "Busan Fish Cake",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-99335|2027-06-30",
     "phone": "",
     "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -15819,7 +15532,7 @@
     "ko_name": "브레드빌 베이커리",
     "search_keyword": "Breadville",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-6029012|2027-06-30",
     "phone": "(470) 595-9432",
     "address": "2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -15983,7 +15696,7 @@
     "ko_name": "도토리 베이커리 & 카페",
     "search_keyword": "Dotori",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5203901|2027-06-30",
     "phone": "(470) 786-9660",
     "address": "2615 Peachtree Pkwy, Suwanee, GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -16068,31 +15781,31 @@
     "permit_number": "",
     "phone": "(770) 932-0088",
     "address": "3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
-    "score_or_grade": "농무부 GDA 관할",
-    "score_or_grade_en": "GA Dept. of Agriculture",
-    "status_color": "blue",
+    "score_or_grade": "귀넷 보건국 조회",
+    "score_or_grade_en": "Gwinnett Health",
+    "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "카페 · 베이커리 · 떡집 · 조지아 농무부(GDA) 식품안전국 관할",
-      "deduction": "일반 식당(DPH)이 아닌 농무부 소매식품 허가 업소",
+      "history": "카페 · 베이커리 · 떡집 · 귀넷 보건국 관할",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "카페 · 베이커리 · 떡집 · Regulated by GA Dept. of Agriculture",
-      "deduction": "Retail food establishment licensed under GDA",
+      "history": "카페 · 베이커리 · 떡집 · GNR Health",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리 · 떡집",
       "detailed_report": "• 업소명: 케이크 하우스 크라운\n• 업종: 카페 · 베이커리 · 떡집\n• 전화번호: (770) 932-0088\n• 등록 주소: 3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
-      "tip": "떡집·반찬·정육·마트 등은 조지아 보건국(DPH) 점수제 대신 농무부(GDA) 정기 위생점검 대상입니다."
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리 · 떡집",
       "detailed_report": "• Name: Cake House Crown\n• Category: 카페 · 베이커리 · 떡집\n• Address: 3370 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
-      "tip": "Bakeries, rice cake shops, banchan, and grocers are inspected by GDA rather than County Health Dept."
+      "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
   {
@@ -16106,7 +15819,7 @@
     "ko_name": "헨젤과 그레텔 (피치트리코너스)",
     "search_keyword": "Hansel",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5451517|2027-06-30",
     "phone": "",
     "address": "6135 Peachtree Pkwy, Peachtree Corners, GA 30092",
     "score_or_grade": "농무부 GDA 관할",
@@ -16147,7 +15860,7 @@
     "ko_name": "하얀풍차 베이커리 (미드타운)",
     "search_keyword": "White Windmill",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-6204388|2027-06-30",
     "phone": "(770) 209-2557",
     "address": "1331 Spring St NW, Atlanta, GA 30309",
     "score_or_grade": "농무부 GDA 관할",
@@ -16187,8 +15900,8 @@
     "en_name": "Hansel & Gretel Bakery Cafe",
     "ko_name": "헨젤과 그레텔 (존스크릭 H마트)",
     "search_keyword": "HANSEL & GRETEL BAKERY",
-    "health_exact_name": "HANSEL & GRETEL BAKERY",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-4823691|2027-06-30",
     "phone": "(770) 497-9000",
     "address": "10820 Abbotts Bridge Rd, Johns Creek, GA 30097",
     "score_or_grade": "농무부 GDA 관할",
@@ -16229,7 +15942,7 @@
     "ko_name": "헨젤과 그레텔 (둘루스 피치트리)",
     "search_keyword": "Hansel",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5511965|2027-06-30",
     "phone": "(678) 957-3003",
     "address": "3585 Peachtree Industrial Blvd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",
@@ -16270,7 +15983,7 @@
     "ko_name": "헨젤과 그레텔 (조지아텍)",
     "search_keyword": "Hansel",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5451533|2027-06-30",
     "phone": "(404) 797-7422",
     "address": "130 Luckie St NW, Atlanta, GA 30303",
     "score_or_grade": "농무부 GDA 관할",
@@ -16311,7 +16024,7 @@
     "ko_name": "뚜레쥬르 (뷰포드점)",
     "search_keyword": "Tous Les Jours",
     "health_exact_name": "",
-    "permit_number": "",
+    "permit_number": "GDA-5451745|2027-06-30",
     "phone": "(470) 915-5573",
     "address": "2725 Hamilton Mill Rd, Buford, GA 30519",
     "score_or_grade": "농무부 GDA 관할",
@@ -16351,8 +16064,8 @@
     "en_name": "Tous Les Jours",
     "ko_name": "뚜레쥬르 (스와니 H마트)",
     "search_keyword": "TOUS LES JOURS",
-    "health_exact_name": "TOUS LES JOURS",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-1912437|2027-06-30",
     "phone": "(678) 546-1526",
     "address": "2700 Lawrenceville Suwanee Rd, Suwanee, GA 30024",
     "score_or_grade": "농무부 GDA 관할",
@@ -16392,8 +16105,8 @@
     "en_name": "Mozart Bakery",
     "ko_name": "모짜르트 베이커리 (둘루스 H마트)",
     "search_keyword": "MOZART BAKERY",
-    "health_exact_name": "MOZART BAKERY",
-    "permit_number": "",
+    "health_exact_name": "",
+    "permit_number": "GDA-17571930|2027-06-30",
     "phone": "(770) 623-4258",
     "address": "2550 Pleasant Hill Rd, Duluth, GA 30096",
     "score_or_grade": "농무부 GDA 관할",

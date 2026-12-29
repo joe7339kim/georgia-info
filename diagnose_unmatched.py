@@ -1,3 +1,4 @@
+from difflib import SequenceMatcher
 import json
 import os
 import re
@@ -23,6 +24,11 @@ GDA_SEARCH_URL = "https://" + "www.forms.agr.georgia" + ".gov/LicenseSearch"
 
 GDA_KEYWORDS = ("떡집", "떡방", "베이커리", "제과", "반찬", "마트", "정육", "활어", "홀세일", "bakery", "rice cake", "market")
 MART_KEYWORDS = ("h-mart", "h mart", "assi", "아씨", "mega", "메가", "zion", "시온")
+
+
+def _extract_suite(addr):
+    m = re.search(r"(?:ste|suite|unit|bldg|#)\s*([a-z0-9-]+)", str(addr or ""), re.IGNORECASE)
+    return m.group(1).lower() if m else ""
 
 
 def clean_gda_company_name(raw_comp):
@@ -121,21 +127,25 @@ def init_gda_form(page):
 
 def query_gda_license(page, row):
     city = row.get("city", "").strip()
-    num, _ = extract_street_parts(row.get("address", ""))
-    tokens = get_core_tokens(f"{row.get('health_exact_name', '')} {row.get('search_keyword', '')} {row.get('en_name', '')}")
+    ko = row.get("ko_name", "")
+    en = row.get("en_name", "")
+    addr = row.get("address", "")
+    notes = row.get("notes", "")
+    num, street_core = extract_street_parts(addr)
+    target_suite = _extract_suite(addr)
+    tokens = get_core_tokens(f"{row.get('health_exact_name', '')} {row.get('search_keyword', '')} {en}")
+    combined_low = f"{ko} {en} {addr} {notes}".lower()
 
-    attempts = []
-    if num:
-        attempts.append(("", num, city))
-    if tokens:
-        attempts.append((tokens[0], "", city))
+    is_mart_corner = any(m in combined_low for m in MART_KEYWORDS)
+    is_mart_direct = is_mart_corner and any(
+        k in combined_low for k in ("직영", "푸드홀", "한식코너", "일식스시", "스시바", "kitchen", "sushi")
+    )
 
-    for biz_q, addr_q, city_q in attempts:
+    def _run_search(biz_q, addr_q, city_q):
         try:
             page.locator("#ktxtBusinessName").fill(biz_q or "")
             page.locator("#ktxtAddress").fill(addr_q or "")
             page.locator("#ktxtCity").fill(city_q or "")
-
             page.locator("#kBtnSearch").click()
             page.wait_for_timeout(3500)
 
@@ -152,11 +162,71 @@ def query_gda_license(page, row):
                         "address": cells[4],
                         "expiry": cells[11] if len(cells) > 11 else "",
                     })
-            if hits:
-                return hits
+            return hits
         except Exception:
+            return []
+
+    def _score_gda_hit(h, same_addr_total=0):
+        comp_low = h.get("company", "").lower()
+        h_addr = h.get("address", "")
+        h_num, h_street = extract_street_parts(h_addr)
+        h_suite = _extract_suite(h_addr)
+
+        if num and h_num and num != h_num:
+            return 0
+
+        sc = 0
+        if num and h_num == num:
+            sc += 25
+        if street_core and h_street and street_core.lower() == h_street.lower():
+            sc += 15
+
+        GDA_GENERIC = {"rice", "cake", "bakery", "cafe", "donut", "food", "foods", "market", "mart", "house", "kitchen", "sushi", "sweet"}
+        core_toks = [t for t in tokens if len(t) >= 3 and t not in GDA_GENERIC]
+        comp_words = re.findall(r"[a-z0-9]+", comp_low)
+        tok_hit = any(t in comp_low for t in core_toks if len(t) >= 3)
+        fuzzy_hit = any(
+            SequenceMatcher(None, t, cw).ratio() >= 0.78
+            for t in core_toks if len(t) >= 4
+            for cw in comp_words if len(cw) >= 4
+        )
+        if tok_hit or fuzzy_hit:
+            sc += 50
+
+        if target_suite and h_suite and target_suite == h_suite:
+            sc += 25        # 50 -> 35
+
+        if is_mart_direct and any(m in comp_low for m in ("h mart", "hmart", "assi", "mega", "zion")):
+            sc += 45
+
+        return sc
+
+    for tok in dict.fromkeys(tokens):
+        if len(tok) < 3:
             continue
-    return []
+        name_hits = _run_search(tok, "", city)
+        scored = [(_score_gda_hit(h), h) for h in name_hits]
+        scored = [x for x in scored if x[0] >= 70]
+        if scored:
+            scored.sort(key=lambda x: x[0], reverse=True)
+            return [x[1] for x in scored], []
+
+    if num:
+        raw_addr_hits = _run_search("", num, city)
+        same_street_hits = [
+            h for h in raw_addr_hits
+            if not street_core or extract_street_parts(h.get("address", ""))[1].lower() == street_core.lower()
+        ]
+        target_pool = same_street_hits if same_street_hits else raw_addr_hits
+        scored = [(_score_gda_hit(h, same_addr_total=len(target_pool)), h) for h in target_pool]
+        valid = [x[1] for x in sorted(scored, key=lambda x: x[0], reverse=True) if x[0] >= 70]
+        if valid:
+            return valid, []
+        return [], target_pool
+
+    return [], []
+
+
 def apply_gda_updates(gda_updates, cand_groups):
     if not gda_updates:
         return 0
@@ -195,8 +265,6 @@ def apply_gda_updates(gda_updates, cand_groups):
     safe_write_json(OUT_CANDIDATES, cand_groups)
 
     return applied
-
-
 def save_report(report_rows):
     fields = [
         "row_index",
@@ -302,13 +370,19 @@ def main():
                     if gda_page is None:
                         gda_page = context.new_page()
                         init_gda_form(gda_page)
-                    gda_hits = query_gda_license(gda_page, m_row)
+                    gda_hits, gda_raw_candidates = query_gda_license(gda_page, m_row)
                     gda_checked += 1
                     if gda_hits:
                         first = gda_hits[0]
                         gda_status = f"✅ 등록확인: {first['company']} [#{first['license']}, 만료:{first['expiry']}]"
                         rec_action = "농무부(GDA) 자동 확정 완료" if apply_gda else "농무부(GDA) 공식 등록 확인됨 -> GDA 지정"
                         gda_updates[r_idx] = first
+                    elif gda_raw_candidates:
+                        cand_str = ", ".join(
+                            f"{c['company']}(#{c['license']}, 만료:{c['expiry']})" for c in gda_raw_candidates[:5]
+                        )
+                        gda_status = f"⚠️ 동일번지 복수후보(수동선택): {cand_str}"
+                        rec_action = "GDA 동일번지 후보 중 수동 확정 필요"
                     else:
                         gda_status = "❌ GDA 미등록 (0건)"
                         rec_action = "DPH·GDA 양쪽 미등록 (법인명/폐업 확인)"

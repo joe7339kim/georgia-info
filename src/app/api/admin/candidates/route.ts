@@ -272,6 +272,8 @@ export async function GET() {
       orig_phone: grp?.phone ?? mRow.phone ?? "",
       ko_name: ko,
       en_name: mRow.en_name || "",
+      search_keyword: String(mRow.search_keyword || "").trim(),
+      orig_search_keyword: String(grp?.search_keyword || mRow.search_keyword || "").trim(),      
       city: curCity,
       county: mRow.county || "",
       address: curAddr,
@@ -350,7 +352,7 @@ export async function POST(req: NextRequest) {
       try {
         execFileSync("python", [scriptPath, String(rowIndex)], {
           cwd: ROOT_DIR,
-          timeout: 60000,
+          timeout: 180000,
         });
       } catch (err: any) {
         if (err?.status === 43) {
@@ -387,7 +389,11 @@ export async function POST(req: NextRequest) {
             if (edited_fields.address !== undefined) r.address = String(edited_fields.address).trim();
             if (edited_fields.phone !== undefined) r.phone = String(edited_fields.phone).trim();
             if (edited_fields.specialty !== undefined) r.specialty = String(edited_fields.specialty).trim();
-            if (edited_fields.en_name) r.search_keyword = String(edited_fields.en_name).trim();
+            if (edited_fields.search_keyword !== undefined) {
+              r.search_keyword = String(edited_fields.search_keyword).trim();
+            } else if (!r.search_keyword && edited_fields.en_name) {
+              r.search_keyword = String(edited_fields.en_name).trim();
+            }            
             const cityKey = String(r.city || "").trim().toLowerCase();
             if (!r.county && CITY_TO_COUNTY[cityKey]) {
               r.county = CITY_TO_COUNTY[cityKey];
@@ -462,8 +468,6 @@ export async function POST(req: NextRequest) {
       const rowIndex = Number(r.master_index || idx + 1);
       const d = byIndex.get(rowIndex);
       if (d) {
-        const oldKo = String(r.ko_name || "");
-        const oldAddr = String(r.address || "");
 
         if (d.edited_fields) {
           const ef = d.edited_fields;
@@ -474,19 +478,12 @@ export async function POST(req: NextRequest) {
           if (ef.address !== undefined) r.address = String(ef.address).trim();
           if (ef.phone !== undefined) r.phone = String(ef.phone).trim();
           if (ef.specialty !== undefined) r.specialty = String(ef.specialty).trim();
-          if (ef.en_name) r.search_keyword = String(ef.en_name).trim();
-
-          const cityKey = String(r.city || "").trim().toLowerCase();
-          if (!r.county && CITY_TO_COUNTY[cityKey]) {
-            r.county = CITY_TO_COUNTY[cityKey];
-          }
-        }
-
-        const addrOrNameChanged = oldKo !== String(r.ko_name || "") || oldAddr !== String(r.address || "");
-        if (addrOrNameChanged) {
-          r.health_exact_name = "";
-          r.permit_number = "";
-        }
+          if (ef.search_keyword !== undefined) {
+            r.search_keyword = String(ef.search_keyword).trim();
+          } else if (!r.search_keyword && ef.en_name) {
+            r.search_keyword = String(ef.en_name).trim();
+          }   
+        } 
 
         const isGwinnett = String(r.county || "").trim().toLowerCase() === "gwinnett";
 

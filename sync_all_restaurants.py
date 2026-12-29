@@ -71,6 +71,10 @@ def extract_num(addr):
     m = re.match(r"^\s*(\d+)", str(addr))
     return m.group(1) if m else ""
 
+def to_clean_str(val):
+    if isinstance(val, list):
+        val = val[0] if val else ""
+    return str(val or "").strip()
 
 def get_core_tokens(name):
     words = re.findall(r"[a-z0-9]+", str(name).lower())
@@ -320,16 +324,16 @@ def load_or_sync_restaurants():
         if status == "deleted" or regulator == "DELETE":
             continue
 
-        ko_name = str(row.get("ko_name") or "").strip()
-        en_name = str(row.get("en_name") or "").strip()
-        kw = str(row.get("search_keyword") or "").strip()
-        city = str(row.get("city") or "").strip()
-        county = str(row.get("county") or "").strip()
-        addr = str(row.get("address") or "").strip()
-        spec = str(row.get("specialty") or "").strip()
-        phone = str(row.get("phone") or "").strip()
-        exact_name = str(row.get("health_exact_name") or "").strip()
-        permit_num = str(row.get("permit_number") or "").strip().upper()
+        ko_name = to_clean_str(row.get("ko_name"))
+        en_name = to_clean_str(row.get("en_name"))
+        kw = to_clean_str(row.get("search_keyword"))
+        city = to_clean_str(row.get("city"))
+        county = to_clean_str(row.get("county"))
+        addr = to_clean_str(row.get("address"))
+        spec = to_clean_str(row.get("specialty"))
+        phone = to_clean_str(row.get("phone"))
+        exact_name = to_clean_str(row.get("health_exact_name"))
+        permit_num = to_clean_str(row.get("permit_number")).upper()
         m_idx = int(row.get("master_index") or idx)
         rec_id = str(row.get("id") or f"dph-rest-{city.lower().replace(' ', '')}-{m_idx:03d}")
 
@@ -447,9 +451,9 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
     max_consecutive_403 = 3
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
-        exact_name = str(item.get("health_exact_name", "")).strip()
-        permit_num = str(item.get("permit_number", "")).strip()
-        raw_query = exact_name if exact_name else str(item["search_keyword"])
+        exact_name = to_clean_str(item.get("health_exact_name"))
+        permit_num = to_clean_str(item.get("permit_number"))
+        raw_query = exact_name if exact_name else to_clean_str(item.get("search_keyword"))
         kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
         hit_403 = False
@@ -529,9 +533,9 @@ def crawl_state_ga(page, targets, restaurants, history=None):
     count = 0
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
-        exact_name = str(item.get("health_exact_name", "")).strip()
-        permit_num = str(item.get("permit_number", "")).strip()
-        raw_query = exact_name if exact_name else (permit_num if permit_num else str(item["search_keyword"]))
+        exact_name = to_clean_str(item.get("health_exact_name"))
+        permit_num = to_clean_str(item.get("permit_number"))
+        raw_query = exact_name if exact_name else to_clean_str(item.get("search_keyword"))
         kw = re.sub(r"[^A-Za-z0-9\s&'-]", " ", raw_query).strip()
         matched = False
 

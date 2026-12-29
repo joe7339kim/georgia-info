@@ -12,6 +12,7 @@ type PickMode = "cand" | "custom" | "gda" | "delete" | "skip";
 interface EditFields {
   ko_name: string;
   en_name: string;
+  search_keyword: string;
   city: string;
   county: string;
   address: string;
@@ -56,6 +57,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         initEdits[it.key] = {
           ko_name: it.ko_name || "",
           en_name: it.en_name || "",
+          search_keyword: it.search_keyword || "",
           city: it.city || "",
           county: it.county || "",
           address: it.address || "",
@@ -125,6 +127,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       [it.key]: {
         ko_name: it.ko_name || "",
         en_name: it.en_name || "",
+        search_keyword: it.search_keyword || "",
         city: it.city || "",
         county: it.county || "",
         address: it.address || "",
@@ -154,6 +157,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
               edited_fields: {
                 ko_name: it.orig_ko_name,
                 en_name: it.orig_en_name,
+                search_keyword: it.orig_search_keyword || "",
                 city: it.orig_city,
                 county: it.orig_county,
                 address: it.orig_address,
@@ -229,6 +233,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
             [it.key]: {
               ko_name: updatedTarget.ko_name || "",
               en_name: updatedTarget.en_name || "",
+              search_keyword: updatedTarget.search_keyword || "",
               city: updatedTarget.city || "",
               county: updatedTarget.county || "",
               address: updatedTarget.address || "",
@@ -354,6 +359,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
             [it.key]: {
               ko_name: updatedTarget.ko_name || "",
               en_name: updatedTarget.en_name || "",
+              search_keyword: updatedTarget.search_keyword || "",
               city: updatedTarget.city || "",
               county: updatedTarget.county || "",
               address: updatedTarget.address || "",
@@ -633,6 +639,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
             const ef = editedMap[it.key] || {
               ko_name: it.ko_name,
               en_name: it.en_name,
+              search_keyword: it.search_keyword || "",
               city: it.city,
               county: it.county,
               address: it.address,
@@ -734,6 +741,16 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                           <input type="text" value={ef.en_name} onChange={(e) => setEditedMap((prev) => ({ ...prev, [it.key]: { ...ef, en_name: e.target.value } }))} className="w-full px-2 py-1 rounded border border-gray-300" />
                         </div>
                       </div>
+                      <div>
+                        <p className="text-[11px] font-bold text-indigo-700 mb-0.5">🔎 검색 키워드 (보건국 조회용)</p>
+                        <input
+                          type="text"
+                          value={ef.search_keyword}
+                          placeholder="예: TOREORE MANDOO (비워두면 영문 상호명 사용)"
+                          onChange={(e) => setEditedMap((prev) => ({ ...prev, [it.key]: { ...ef, search_keyword: e.target.value } }))}
+                          className="w-full px-2 py-1 rounded border border-indigo-300 bg-indigo-50/30"
+                        />
+                      </div>                      
                       <div className="grid grid-cols-2 gap-1.5">
                         <div>
                           <p className="text-[11px] font-bold text-gray-600 mb-0.5">도시 (City)</p>
@@ -771,6 +788,9 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                     <>
                       <h3 className="text-base font-bold text-gray-900">{ef.ko_name}</h3>
                       <p className="text-xs font-semibold text-gray-700">{ef.en_name}</p>
+                      {ef.search_keyword && (
+                        <p className="text-[11px] text-indigo-700 font-medium">🔎 검색 키워드: {ef.search_keyword}</p>
+                      )}                      
                       <p className="text-xs text-gray-600">📍 {ef.address}</p>
                       <p className="text-xs text-gray-500">
                         🏷️ {ef.specialty} {ef.phone ? `· 📞 ${ef.phone}` : ""}
