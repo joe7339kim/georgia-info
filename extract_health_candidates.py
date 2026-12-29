@@ -36,6 +36,10 @@ GNR_UUID_REGEX = re.compile(
     re.IGNORECASE,
 )
 
+def to_clean_str(val):
+    if isinstance(val, list):
+        val = val[0] if val else ""
+    return str(val or "").strip()
 
 def normalize_phone(phone_str):
     digits = re.sub(r"\D", "", str(phone_str or ""))
@@ -293,14 +297,14 @@ def load_unscored_targets(existing_groups, refresh=False, north4_only=False):
 
     targets = []
     for row in master_records:
-        if row.get("verification_status") != "target":
+        if to_clean_str(row.get("verification_status")) != "target":
             continue
-        if str(row.get("regulator", "")).upper() == "GDA":
+        if to_clean_str(row.get("regulator")).upper() == "GDA":
             continue
 
-        idx = row.get("master_index", 0)
-        ko = row.get("ko_name", "").strip()
-        county = row.get("county", "").strip().lower()
+        idx = int(row.get("master_index") or 0)
+        ko = to_clean_str(row.get("ko_name"))
+        county = to_clean_str(row.get("county")).lower()
 
         if north4_only and county not in NORTH_4_COUNTIES:
             continue
@@ -324,16 +328,18 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
     consecutive_zeros = 0
 
     for idx, row in enumerate(targets, 1):
-        ko = row["ko_name"].strip()
-        city = row["city"].strip()
-        num, street_core = extract_street_parts(row["address"])
-        target_phone = normalize_phone(row.get("phone", ""))
-        target_permit = str(row.get("permit_number", "")).strip().upper()
-        exact_name = str(row.get("health_exact_name", "")).strip()
-        search_kw = str(row.get("search_keyword", "")).strip()
-        tokens = get_core_tokens(f"{exact_name} {search_kw} {row.get('en_name', '')}")
+        ko = to_clean_str(row.get("ko_name"))
+        city = to_clean_str(row.get("city"))
+        addr = to_clean_str(row.get("address"))
+        num, street_core = extract_street_parts(addr)
+        target_phone = normalize_phone(to_clean_str(row.get("phone")))
+        target_permit = to_clean_str(row.get("permit_number")).upper()
+        exact_name = to_clean_str(row.get("health_exact_name"))
+        search_kw = to_clean_str(row.get("search_keyword"))
+        en_name = to_clean_str(row.get("en_name"))
+        tokens = get_core_tokens(f"{exact_name} {search_kw} {en_name}")
 
-        no_space_kw = re.sub(r"[^A-Za-z0-9]", "", search_kw or row.get("en_name", ""))
+        no_space_kw = re.sub(r"[^A-Za-z0-9]", "", search_kw or en_name)
         phone_last7 = f"{target_phone[3:6]}-{target_phone[6:]}" if len(target_phone) == 10 else ""
 
         queries = []
@@ -432,14 +438,14 @@ def process_targets(page, portal_type, url, targets, existing_groups, plaza_cach
         key = f"{row['_row_index']:03d}_{ko}"
         existing_groups[key] = {
             "row_index": row["_row_index"],
-            "id": row.get("id", ""),
+            "id": to_clean_str(row.get("id")),
             "ko_name": ko,
-            "en_name": row["en_name"].strip(),
+            "en_name": to_clean_str(row.get("en_name")),
             "city": city,
-            "county": row["county"].strip(),
-            "address": row["address"].strip(),
-            "specialty": row["specialty"].strip(),
-            "phone": row.get("phone", "").strip(),
+            "county": to_clean_str(row.get("county")),
+            "address": addr,
+            "specialty": to_clean_str(row.get("specialty")),
+            "phone": to_clean_str(row.get("phone")),
             "candidate_count": len(sorted_cands),
             "candidates": sorted_cands
         }

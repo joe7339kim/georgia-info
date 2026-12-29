@@ -55,9 +55,21 @@ function backupFile(targetPath: string) {
 
 function safeWriteJson(targetPath: string, data: any) {
   backupFile(targetPath);
+  const content = JSON.stringify(data, null, 2) + "\n";
   const tmpPath = `${targetPath}.tmp`;
-  fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2) + "\n", "utf-8");
-  fs.renameSync(tmpPath, targetPath);
+  try {
+    fs.writeFileSync(tmpPath, content, "utf-8");
+    fs.renameSync(tmpPath, targetPath);
+  } catch (err: any) {
+    if (err?.code === "EPERM" || err?.code === "EBUSY") {
+      fs.writeFileSync(targetPath, content, "utf-8");
+      if (fs.existsSync(tmpPath)) {
+        try { fs.unlinkSync(tmpPath); } catch {}
+      }
+    } else {
+      throw err;
+    }
+  }
 }
 
 function extractNum(addr: string): string {
@@ -113,10 +125,9 @@ function readMasterJson(): any[] {
 }
 
 function writeMasterJson(records: any[]) {
-  backupFile(MASTER_JSON);
-  fs.writeFileSync(TMP_JSON, JSON.stringify(records, null, 2) + "\n", "utf-8");
-  fs.renameSync(TMP_JSON, MASTER_JSON);
+  safeWriteJson(MASTER_JSON, records);
 }
+
 export async function GET() {
   if (process.env.NODE_ENV !== "development") {
     return NextResponse.json({ error: "로컬 개발 환경에서만 사용할 수 있습니다." }, { status: 403 });

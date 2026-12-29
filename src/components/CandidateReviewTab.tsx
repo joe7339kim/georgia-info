@@ -26,7 +26,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
   const [candFilter, setCandFilter] = useState<"all" | "has_cand" | "no_cand" | "unreviewed" | "unsearched" | "deleted">("unreviewed");
   const [page, setPage] = useState(1);
   const PAGE_SIZE = 10;
-  const [picks, setPicks] = useState<Record<string, { mode: PickMode; value: string }>>({});
+  const [picks, setPicks] = useState<Record<string, { mode: PickMode; value: string; candIdx?: number }>>({});
   const [editedMap, setEditedMap] = useState<Record<string, EditFields>>({});
   const [editingKey, setEditingKey] = useState<string | null>(null);
   const [researchingKey, setResearchingKey] = useState<string | null>(null);
@@ -51,7 +51,7 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
       setCandItems(data.items || []);
       setCandStats(data.stats || { total: 0, reviewed: 0 });
 
-      const initPicks: Record<string, { mode: PickMode; value: string }> = {};
+      const initPicks: Record<string, { mode: PickMode; value: string; candIdx?: number }> = {};
       const initEdits: Record<string, EditFields> = {};
       for (const it of data.items || []) {
         initEdits[it.key] = {
@@ -69,8 +69,15 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
         } else if (it.saved_regulator === "DELETE") {
           initPicks[it.key] = { mode: "delete", value: "" };
         } else if (it.saved_exact_name) {
-          const inCand = (it.candidates || []).some((c: any) => c.suggested_name === it.saved_exact_name);
-          initPicks[it.key] = { mode: inCand ? "cand" : "custom", value: it.saved_exact_name };
+          const matchedIdx = (it.candidates || []).findIndex(
+            (c: any) =>
+              (it.saved_permit_number && c.permit_number === it.saved_permit_number) ||
+              c.suggested_name === it.saved_exact_name
+          );
+          initPicks[it.key] =
+            matchedIdx >= 0
+              ? { mode: "cand", value: it.saved_exact_name, candIdx: matchedIdx }
+              : { mode: "custom", value: it.saved_exact_name };
         }
       }
       setPicks(initPicks);
@@ -259,13 +266,22 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
 
     if (p?.mode === "cand" && p.value) {
       exactName = p.value;
-      matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === p.value) || null;
+      matchedCand =
+        typeof p.candIdx === "number" && it.candidates?.[p.candIdx]
+          ? it.candidates[p.candIdx]
+          : (it.candidates || []).find((c: any) => c.suggested_name === p.value) || null;
     } else if (p?.mode === "custom" && p.value.trim()) {
       exactName = p.value.trim();
     } else if (it.saved_exact_name) {
       exactName = it.saved_exact_name;
-      matchedCand = (it.candidates || []).find((c: any) => c.suggested_name === it.saved_exact_name) || null;
+      matchedCand =
+        (it.candidates || []).find(
+          (c: any) =>
+            (it.saved_permit_number && c.permit_number === it.saved_permit_number) ||
+            c.suggested_name === it.saved_exact_name
+        ) || null;
     }
+
 
     if (!exactName) {
       onError("먼저 우측에서 보건국 후보를 선택하거나 등록명을 직접 입력해 주세요.");
@@ -923,14 +939,23 @@ export default function CandidateReviewTab({ onStatus, onError }: CandidateRevie
                     )
                   ) : (
                     it.candidates.map((c: any, idx: number) => {
-                      const isSelected = curPick?.mode === "cand" && curPick?.value === c.suggested_name;
+                      const isSelected =
+                        curPick?.mode === "cand" &&
+                        (typeof curPick?.candIdx === "number"
+                          ? curPick.candIdx === idx
+                          : curPick?.value === c.suggested_name);
                       const exactMatchReason = (c.match_reasons || []).find(
                         (r: string) => r.includes("전화번호일치") || r.includes("허가번호일치")
                       );
                       return (
                         <div
                           key={idx}
-                          onClick={() => setPicks((prev) => ({ ...prev, [it.key]: { mode: "cand", value: c.suggested_name } }))}
+                          onClick={() =>
+                            setPicks((prev) => ({
+                              ...prev,
+                              [it.key]: { mode: "cand", value: c.suggested_name, candIdx: idx },
+                            }))
+                          }
                           className={`p-2.5 rounded-xl border text-xs cursor-pointer transition ${
                             c.already_used_by
                               ? "bg-red-50/60 border-red-200"

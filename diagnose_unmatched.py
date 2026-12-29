@@ -16,6 +16,7 @@ from extract_health_candidates import (
     query_portal_cached,
     safe_goto,
     score_candidate,
+    to_clean_str,
 )
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +52,7 @@ def format_gda_expiry(raw_exp):
 def should_update_en_name(cur_en, new_en):
     if not new_en or len(new_en) < 3:
         return False
-    cur = str(cur_en or "").strip()
+    cur = to_clean_str(cur_en)
     if not cur:
         return True
     if " " not in cur and " " in new_en:
@@ -73,13 +74,13 @@ def load_same_address_index():
 
 
 def rule_based_diagnose(row, cands, same_addr_map):
-    ko = row.get("ko_name", "")
-    en = row.get("en_name", "")
-    addr = row.get("address", "")
-    spec = row.get("specialty", "")
-    city = row.get("city", "")
-    county = row.get("county", "")
-    reg = str(row.get("regulator", "")).upper()
+    ko = to_clean_str(row.get("ko_name"))
+    en = to_clean_str(row.get("en_name"))
+    addr = to_clean_str(row.get("address"))
+    spec = to_clean_str(row.get("specialty"))
+    city = to_clean_str(row.get("city"))
+    county = to_clean_str(row.get("county"))
+    reg = to_clean_str(row.get("regulator")).upper()
     num, _ = extract_street_parts(addr)
 
     combined_low = f"{ko} {en} {addr} {spec}".lower()
@@ -123,17 +124,17 @@ def init_gda_form(page):
     page.wait_for_timeout(800)
     page.locator("ul[role=listbox] li").filter(has_text="Food Establishment Licenses").first.click()
     page.wait_for_timeout(800)
-
-
 def query_gda_license(page, row):
-    city = row.get("city", "").strip()
-    ko = row.get("ko_name", "")
-    en = row.get("en_name", "")
-    addr = row.get("address", "")
-    notes = row.get("notes", "")
+    city = to_clean_str(row.get("city"))
+    ko = to_clean_str(row.get("ko_name"))
+    en = to_clean_str(row.get("en_name"))
+    addr = to_clean_str(row.get("address"))
+    notes = to_clean_str(row.get("notes"))
     num, street_core = extract_street_parts(addr)
     target_suite = _extract_suite(addr)
-    tokens = get_core_tokens(f"{row.get('health_exact_name', '')} {row.get('search_keyword', '')} {en}")
+    tokens = get_core_tokens(
+        f"{to_clean_str(row.get('health_exact_name'))} {to_clean_str(row.get('search_keyword'))} {en}"
+    )
     combined_low = f"{ko} {en} {addr} {notes}".lower()
 
     is_mart_corner = any(m in combined_low for m in MART_KEYWORDS)
@@ -194,7 +195,7 @@ def query_gda_license(page, row):
             sc += 50
 
         if target_suite and h_suite and target_suite == h_suite:
-            sc += 25        # 50 -> 35
+            sc += 20
 
         if is_mart_direct and any(m in comp_low for m in ("h mart", "hmart", "assi", "mega", "zion")):
             sc += 45
@@ -241,7 +242,7 @@ def apply_gda_updates(gda_updates, cand_groups):
             r["verification_status"] = "gda_verified"
             r["regulator"] = "GDA"
             r["health_exact_name"] = ""
-            lic = str(info.get("license") or "").strip()
+            lic = to_clean_str(info.get("license"))
             exp = format_gda_expiry(info.get("expiry", ""))
             r["gda_license"] = {"permit_number": lic, "expiration_date": exp}
             if lic and exp:
@@ -265,6 +266,8 @@ def apply_gda_updates(gda_updates, cand_groups):
     safe_write_json(OUT_CANDIDATES, cand_groups)
 
     return applied
+
+
 def save_report(report_rows):
     fields = [
         "row_index",
@@ -278,8 +281,6 @@ def save_report(report_rows):
         "diagnosis",
     ]
     safe_write_csv(OUT_DIAGNOSED, fields, report_rows)
-
-
 def main():
     online_mode = "--online" in sys.argv
     check_gda = "--check-gda" in sys.argv or "--apply-gda" in sys.argv
@@ -297,11 +298,11 @@ def main():
     with open(MASTER_JSON, "r", encoding="utf-8") as f:
         master_records = json.load(f)
 
-    cands_by_idx = {grp.get("row_index"): grp.get("candidates") or [] for grp in cand_groups.values()}
+    cands_by_idx = {grp.get("row_index"): (grp.get("candidates") or []) for grp in cand_groups.values()}
 
     weak_targets = []
     for m_row in master_records:
-        if m_row.get("verification_status") != "target":
+        if to_clean_str(m_row.get("verification_status")) != "target":
             continue
         r_idx = m_row.get("master_index")
         cands = cands_by_idx.get(r_idx, [])
@@ -323,11 +324,11 @@ def main():
             diag_text, rec_action, _ = rule_based_diagnose(m_row, cands, same_addr_map)
             report_rows.append({
                 "row_index": r_idx,
-                "ko_name": m_row.get("ko_name", "").strip(),
-                "en_name": m_row.get("en_name", ""),
-                "city": m_row.get("city", ""),
-                "county": m_row.get("county", ""),
-                "address": m_row.get("address", ""),
+                "ko_name": to_clean_str(m_row.get("ko_name")),
+                "en_name": to_clean_str(m_row.get("en_name")),
+                "city": to_clean_str(m_row.get("city")),
+                "county": to_clean_str(m_row.get("county")),
+                "address": to_clean_str(m_row.get("address")),
                 "recommended_action": rec_action,
                 "gda_license_check": "미조회 (오프라인 모드)",
                 "diagnosis": diag_text,
@@ -355,12 +356,15 @@ def main():
         alt_checked = 0
 
         for i, (r_idx, m_row, cands) in enumerate(weak_targets, 1):
-            ko = m_row.get("ko_name", "").strip()
-            city = m_row.get("city", "").strip()
-            county = m_row.get("county", "").strip()
-            num, _ = extract_street_parts(m_row.get("address", ""))
-            tokens = get_core_tokens(f"{m_row.get('health_exact_name', '')} {m_row.get('search_keyword', '')} {m_row.get('en_name', '')}")
-            target_phone = normalize_phone(m_row.get("phone", ""))
+            ko = to_clean_str(m_row.get("ko_name"))
+            city = to_clean_str(m_row.get("city"))
+            county = to_clean_str(m_row.get("county"))
+            addr = to_clean_str(m_row.get("address"))
+            num, _ = extract_street_parts(addr)
+            tokens = get_core_tokens(
+                f"{to_clean_str(m_row.get('health_exact_name'))} {to_clean_str(m_row.get('search_keyword'))} {to_clean_str(m_row.get('en_name'))}"
+            )
+            target_phone = normalize_phone(to_clean_str(m_row.get("phone")))
 
             diag_text, rec_action, is_gda_suspect = rule_based_diagnose(m_row, cands, same_addr_map)
             gda_status = "대상 아님"
@@ -420,10 +424,10 @@ def main():
             report_rows.append({
                 "row_index": r_idx,
                 "ko_name": ko,
-                "en_name": m_row.get("en_name", ""),
+                "en_name": to_clean_str(m_row.get("en_name")),
                 "city": city,
                 "county": county,
-                "address": m_row.get("address", ""),
+                "address": addr,
                 "recommended_action": rec_action,
                 "gda_license_check": gda_status,
                 "diagnosis": diag_text,

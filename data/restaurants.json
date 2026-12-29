@@ -384,13 +384,13 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Pinocchio",
+    "en_name": "Pinokio",
     "ko_name": "피노키오 분식(스와니 아씨마트 내)",
     "search_keyword": "PINOKIO",
     "health_exact_name": "PINOKIO",
     "permit_number": "",
-    "phone": "404-542-6208",
-    "address": "1291 Old Peachtree Rd. #B-6 Suwanee GA 30024",
+    "phone": "770-418-1444",
+    "address": "1291 Old Peachtree Rd NW #300, Suwanee, GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
@@ -409,12 +409,12 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 피노키오 분식(스와니 아씨마트 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 404-542-6208\n• 등록 주소: 1291 Old Peachtree Rd. #B-6 Suwanee GA 30024",
+      "detailed_report": "• 업소명: 피노키오 분식(스와니 아씨마트 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-418-1444\n• 등록 주소: 1291 Old Peachtree Rd NW #300, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Pinocchio\n• Category: 분식 · 떡볶이\n• Address: 1291 Old Peachtree Rd. #B-6 Suwanee GA 30024",
+      "detailed_report": "• Name: Pinokio\n• Category: 분식 · 떡볶이\n• Address: 1291 Old Peachtree Rd NW #300, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -554,36 +554,37 @@
     "en_name": "ToreOre Mandoo",
     "ko_name": "또래오래 & 만두아저씨(스와니 H-Mart 내)",
     "search_keyword": "TOREORE MANDOO",
-    "health_exact_name": "TOREORE MANDOO",
-    "permit_number": "",
+    "health_exact_name": "MOA K CHICKEN",
+    "permit_number": "CA48D5DF-A85B-40E0-B7C1-226E2F54420C",
     "phone": "678-907-2345",
     "address": "2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-11-19",
     "dining_metrics": {
-      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 또래오래 & 만두아저씨(스와니 H-Mart 내)\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-11-19\n• 업종: 분식 · 떡볶이\n• 전화번호: 678-907-2345\n• 등록 주소: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: ToreOre Mandoo\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-11-19\n• Category: 분식 · 떡볶이\n• Address: 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "MOA K CHICKEN | 2700 Lawrenceville-Suwanee Rd, Suwanee, GA 30024 | 100 / A"
   },
   {
     "id": "dph-rest-suwanee-016",
@@ -722,35 +723,36 @@
     "ko_name": "쉼플",
     "search_keyword": "SIMFULL",
     "health_exact_name": "SIMFULL",
-    "permit_number": "",
+    "permit_number": "16AFE36F-E500-4EA0-891B-0C8E4F71F0CA",
     "phone": "770-614-9200",
     "address": "2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "97 / A",
+    "score_or_grade_en": "97 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-05",
     "dining_metrics": {
-      "history": "분식 · 떡볶이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 97점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "분식 · 떡볶이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 97 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 업소명: 쉼플\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-614-9200\n• 등록 주소: 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 97 / A\n• 검사 일자: 2026-12-05\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-614-9200\n• 등록 주소: 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Name: Shimple\n• Category: 분식 · 떡볶이\n• Address: 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
+      "detailed_report": "• Latest Score: 97 / A\n• Inspection Date: 2026-12-05\n• Category: 분식 · 떡볶이\n• Address: 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "SIMFULL | 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024 | 97 / A"
   },
   {
     "id": "dph-rest-duluth-021",
@@ -845,36 +847,37 @@
     "en_name": "Chef Chang's Asian Grill",
     "ko_name": "쉐프 챙스 아시안 그릴",
     "search_keyword": "Chef Chang's Asian Grill",
-    "health_exact_name": "CHEF CHANG S ASIAN GRILL",
-    "permit_number": "",
+    "health_exact_name": "CHEF CHANG'S ASIAN GRILL",
+    "permit_number": "106-328",
     "phone": "706-563-6854",
     "address": "6381 Milgen Rd. #8 Columbus GA 31907",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-09-24",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Muscogee 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Muscogee Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 쉐프 챙스 아시안 그릴\n• 업종: 한식 · 고기구이\n• 전화번호: 706-563-6854\n• 등록 주소: 6381 Milgen Rd. #8 Columbus GA 31907",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-09-24\n• 업종: 한식 · 고기구이\n• 전화번호: 706-563-6854\n• 등록 주소: 6381 Milgen Rd. #8 Columbus GA 31907",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Chef Chang's Asian Grill\n• Category: 한식 · 고기구이\n• Address: 6381 Milgen Rd. #8 Columbus GA 31907",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-09-24\n• Category: 한식 · 고기구이\n• Address: 6381 Milgen Rd. #8 Columbus GA 31907",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CHEF CHANG'S ASIAN GRILL | 6381 Milgen Rd. #8 Columbus GA 31907 | 96 / A"
   },
   {
     "id": "dph-rest-columbus-025",
@@ -886,36 +889,37 @@
     "en_name": "씨씨스 플레이스",
     "ko_name": "씨씨스 플레이스",
     "search_keyword": "CC S PLACE",
-    "health_exact_name": "CC S PLACE",
-    "permit_number": "",
+    "health_exact_name": "CC'S PLACE",
+    "permit_number": "FSP-106-000127",
     "phone": "706-682-8888",
     "address": "2023 Fort Benning Rd. Columbus GA 31903",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "99 / A",
+    "score_or_grade_en": "99 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-10-07",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 99점 (A등급)",
+      "deduction": "Muscogee 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 99 (A)",
+      "deduction": "Verified by Muscogee Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 씨씨스 플레이스\n• 업종: 한식 · 고기구이\n• 전화번호: 706-682-8888\n• 등록 주소: 2023 Fort Benning Rd. Columbus GA 31903",
+      "detailed_report": "• 최신 검사 점수: 99 / A\n• 검사 일자: 2026-10-07\n• 업종: 한식 · 고기구이\n• 전화번호: 706-682-8888\n• 등록 주소: 2023 Fort Benning Rd. Columbus GA 31903",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 씨씨스 플레이스\n• Category: 한식 · 고기구이\n• Address: 2023 Fort Benning Rd. Columbus GA 31903",
+      "detailed_report": "• Latest Score: 99 / A\n• Inspection Date: 2026-10-07\n• Category: 한식 · 고기구이\n• Address: 2023 Fort Benning Rd. Columbus GA 31903",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CC'S PLACE | 2023 Fort Benning Rd. Columbus GA 31903 | 99 / A"
   },
   {
     "id": "dph-rest-savannah-026",
@@ -1010,36 +1014,37 @@
     "en_name": "데이비드 크랩 하우스",
     "ko_name": "데이비드 크랩 하우스",
     "search_keyword": "DAVID S CRAB HOUSE",
-    "health_exact_name": "DAVID S CRAB HOUSE",
-    "permit_number": "",
+    "health_exact_name": "DAVID'S CRAB HOUSE",
+    "permit_number": "FSP-025-004839",
     "phone": "912-232-4876",
     "address": "1824 Montgomery St. Savannah GA 31402",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-06-15",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Chatham 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Chatham Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "사바나(Chatham) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 데이비드 크랩 하우스\n• 업종: 한식 · 고기구이\n• 전화번호: 912-232-4876\n• 등록 주소: 1824 Montgomery St. Savannah GA 31402",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-06-15\n• 업종: 한식 · 고기구이\n• 전화번호: 912-232-4876\n• 등록 주소: 1824 Montgomery St. Savannah GA 31402",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Savannah (Chatham County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 데이비드 크랩 하우스\n• Category: 한식 · 고기구이\n• Address: 1824 Montgomery St. Savannah GA 31402",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-06-15\n• Category: 한식 · 고기구이\n• Address: 1824 Montgomery St. Savannah GA 31402",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "DAVID'S CRAB HOUSE | 1824 Montgomery St. Savannah GA 31402 | 96 / A"
   },
   {
     "id": "dph-rest-duluth-029",
@@ -1051,36 +1056,37 @@
     "en_name": "Captain Loui",
     "ko_name": "캡틴 루이",
     "search_keyword": "CAP T LOUI",
-    "health_exact_name": "CAP T LOUI",
-    "permit_number": "",
+    "health_exact_name": "CAP'T LOUI",
+    "permit_number": "475A60E7-89A7-4E6C-B08C-6BB2F3A985C2",
     "phone": "678-740-8888",
     "address": "3330 Satellite Blvd., Suite 4 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-10-14",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 캡틴 루이\n• 업종: 한식 · 고기구이\n• 전화번호: 678-740-8888\n• 등록 주소: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-10-14\n• 업종: 한식 · 고기구이\n• 전화번호: 678-740-8888\n• 등록 주소: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Captain Loui\n• Category: 한식 · 고기구이\n• Address: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-10-14\n• Category: 한식 · 고기구이\n• Address: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CAP'T LOUI | 3330 Satellite Blvd., Suite 4 Duluth GA 30096 | 96 / A"
   },
   {
     "id": "dph-rest-duluth-031",
@@ -1175,77 +1181,37 @@
     "en_name": "체프 리스 페킹 레스토랑",
     "ko_name": "체프 리스 페킹 레스토랑",
     "search_keyword": "CHEF LEE S PEKING RESTAURANT",
-    "health_exact_name": "CHEF LEE S PEKING RESTAURANT",
-    "permit_number": "",
+    "health_exact_name": "CHEF LEE'S PEKING RESTAURANT",
+    "permit_number": "FSP-106-001248",
     "phone": "706-653-8888",
     "address": "6100 Bradley Park Dr. Columbus GA 31904",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "score_or_grade": "70 / C",
+    "score_or_grade_en": "70 / C",
+    "status_color": "red",
+    "updated_date": "2026-08-25",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 70점 (C등급)",
+      "deduction": "Muscogee 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 70 (C)",
+      "deduction": "Verified by Muscogee Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 체프 리스 페킹 레스토랑\n• 업종: 한식 · 고기구이\n• 전화번호: 706-653-8888\n• 등록 주소: 6100 Bradley Park Dr. Columbus GA 31904",
+      "detailed_report": "• 최신 검사 점수: 70 / C\n• 검사 일자: 2026-08-25\n• 업종: 한식 · 고기구이\n• 전화번호: 706-653-8888\n• 등록 주소: 6100 Bradley Park Dr. Columbus GA 31904",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 체프 리스 페킹 레스토랑\n• Category: 한식 · 고기구이\n• Address: 6100 Bradley Park Dr. Columbus GA 31904",
+      "detailed_report": "• Latest Score: 70 / C\n• Inspection Date: 2026-08-25\n• Category: 한식 · 고기구이\n• Address: 6100 Bradley Park Dr. Columbus GA 31904",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-doraville-035",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "Red & Green 스테이크 하우스",
-    "ko_name": "Red & Green 스테이크 하우스",
-    "search_keyword": "RED AND GREEN EVENT HALL",
-    "health_exact_name": "RED AND GREEN EVENT HALL",
-    "permit_number": "",
-    "phone": "678-710-0888",
-    "address": "5979 Buford Hwy. #B-1 Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
     },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: Red & Green 스테이크 하우스\n• 업종: 한식 · 고기구이\n• 전화번호: 678-710-0888\n• 등록 주소: 5979 Buford Hwy. #B-1 Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Red & Green 스테이크 하우스\n• Category: 한식 · 고기구이\n• Address: 5979 Buford Hwy. #B-1 Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    "raw_details": "CHEF LEE'S PEKING RESTAURANT | 6100 Bradley Park Dr. Columbus GA 31904 | 70 / C"
   },
   {
     "id": "dph-rest-suwanee-039",
@@ -1373,47 +1339,6 @@
     "permit_number": "344703C5-A99E-419D-90CB-DA1C0A3B09BA"
   },
   {
-    "id": "dph-rest-duluth-042",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Pho House",
-    "ko_name": "포 하우스 (1호점)",
-    "search_keyword": "PHO HOUSE",
-    "health_exact_name": "PHO HOUSE",
-    "permit_number": "",
-    "phone": "470-448-4556",
-    "address": "3606 Satellite Blvd. Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "월남국수 · 아시안 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
-      "detailed_report": "• 업소명: 포 하우스 (1호점)\n• 업종: 월남국수 · 아시안\n• 전화번호: 470-448-4556\n• 등록 주소: 3606 Satellite Blvd. Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 월남국수 · 아시안",
-      "detailed_report": "• Name: Pho House\n• Category: 월남국수 · 아시안\n• Address: 3606 Satellite Blvd. Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
     "id": "dph-rest-mulberry-044",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -1424,35 +1349,36 @@
     "ko_name": "Atl Sushi Pho",
     "search_keyword": "ATL SUSHI PHO",
     "health_exact_name": "ATL SUSHI PHO",
-    "permit_number": "",
+    "permit_number": "CC0626AB-7D0B-4946-85A2-926C812272B1",
     "phone": "678-587-5436",
     "address": "1152 Auburn Rd. Suite 201 Mulberry GA 30019",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "92 / A",
+    "score_or_grade_en": "92 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-11-12",
     "dining_metrics": {
-      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 92점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "월남국수 · 아시안 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 92 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "멀베리(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
-      "detailed_report": "• 업소명: Atl Sushi Pho\n• 업종: 월남국수 · 아시안\n• 전화번호: 678-587-5436\n• 등록 주소: 1152 Auburn Rd. Suite 201 Mulberry GA 30019",
+      "detailed_report": "• 최신 검사 점수: 92 / A\n• 검사 일자: 2026-11-12\n• 업종: 월남국수 · 아시안\n• 전화번호: 678-587-5436\n• 등록 주소: 1152 Auburn Rd. Suite 201 Mulberry GA 30019",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Mulberry (Gwinnett County) · 월남국수 · 아시안",
-      "detailed_report": "• Name: Atl Sushi Pho\n• Category: 월남국수 · 아시안\n• Address: 1152 Auburn Rd. Suite 201 Mulberry GA 30019",
+      "detailed_report": "• Latest Score: 92 / A\n• Inspection Date: 2026-11-12\n• Category: 월남국수 · 아시안\n• Address: 1152 Auburn Rd. Suite 201 Mulberry GA 30019",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "ATL SUSHI PHO | 1152 Auburn Rd. Suite 201 Mulberry GA 30019 | 92 / A"
   },
   {
     "id": "dph-rest-suwanee-046",
@@ -1492,47 +1418,6 @@
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 월남국수 · 아시안",
       "detailed_report": "• Name: Pho & Hibachi (아씨 후드코트)\n• Category: 월남국수 · 아시안\n• Address: 1291 Old Peachtree Rd. NW. Suwanee GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-duluth-047",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "I LUV PHO",
-    "ko_name": "아이 러브 포 (I LUV PHO)(둘루스)",
-    "search_keyword": "I LOVE PHO 2",
-    "health_exact_name": "I LOVE PHO 2",
-    "permit_number": "",
-    "phone": "770-249-8989",
-    "address": "4500 Satellite Blvd. #1100 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "월남국수 · 아시안 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "월남국수 · 아시안 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 월남국수 · 아시안",
-      "detailed_report": "• 업소명: 아이 러브 포 (I LUV PHO)(둘루스)\n• 업종: 월남국수 · 아시안\n• 전화번호: 770-249-8989\n• 등록 주소: 4500 Satellite Blvd. #1100 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 월남국수 · 아시안",
-      "detailed_report": "• Name: I LUV PHO\n• Category: 월남국수 · 아시안\n• Address: 4500 Satellite Blvd. #1100 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -1670,36 +1555,37 @@
     "en_name": "Lee Kyu",
     "ko_name": "이규 회전식 스시 & 바베큐(개인스빌)",
     "search_keyword": "E GYU REVOLVING SUSHI AND KOREAN BBQ",
-    "health_exact_name": "E GYU REVOLVING SUSHI AND KOREAN BBQ",
-    "permit_number": "",
+    "health_exact_name": "E-GYU REVOLVING SUSHI & KOREAN BBQ",
+    "permit_number": "FSP-069-001162",
     "phone": "678-971-1099",
     "address": "635 Jesse Jewell Pkwy. Gainesville GA 30501",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "94 / A",
+    "score_or_grade_en": "94 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-09-08",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 94점 (A등급)",
+      "deduction": "Hall 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 94 (A)",
+      "deduction": "Verified by Hall Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "게인스빌(Hall) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 이규 회전식 스시 & 바베큐(개인스빌)\n• 업종: 일식 · 스시\n• 전화번호: 678-971-1099\n• 등록 주소: 635 Jesse Jewell Pkwy. Gainesville GA 30501",
+      "detailed_report": "• 최신 검사 점수: 94 / A\n• 검사 일자: 2026-09-08\n• 업종: 일식 · 스시\n• 전화번호: 678-971-1099\n• 등록 주소: 635 Jesse Jewell Pkwy. Gainesville GA 30501",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Gainesville (Hall County) · 일식 · 스시",
-      "detailed_report": "• Name: Lee Kyu\n• Category: 일식 · 스시\n• Address: 635 Jesse Jewell Pkwy. Gainesville GA 30501",
+      "detailed_report": "• Latest Score: 94 / A\n• Inspection Date: 2026-09-08\n• Category: 일식 · 스시\n• Address: 635 Jesse Jewell Pkwy. Gainesville GA 30501",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "E-GYU REVOLVING SUSHI & KOREAN BBQ | 635 Jesse Jewell Pkwy. Gainesville GA 30501 | 94 / A"
   },
   {
     "id": "dph-rest-suwanee-052",
@@ -1918,39 +1804,40 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "Kura",
+    "en_name": "Kura Revolving Sushi Bar",
     "ko_name": "쿠라 회전스시",
     "search_keyword": "KURA REVOLVING SUSHI BAR",
     "health_exact_name": "KURA REVOLVING SUSHI BAR",
-    "permit_number": "",
+    "permit_number": "FS044-888712",
     "phone": "470-255-2071",
     "address": "6035 Peachtree Rd Unit A-107 Doraville GA 30360",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-07-01",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "DeKalb 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by DeKalb Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 쿠라 회전스시\n• 업종: 일식 · 스시\n• 전화번호: 470-255-2071\n• 등록 주소: 6035 Peachtree Rd Unit A-107 Doraville GA 30360",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-07-01\n• 업종: 일식 · 스시\n• 전화번호: 470-255-2071\n• 등록 주소: 6035 Peachtree Rd Unit A-107 Doraville GA 30360",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 일식 · 스시",
-      "detailed_report": "• Name: Kura\n• Category: 일식 · 스시\n• Address: 6035 Peachtree Rd Unit A-107 Doraville GA 30360",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-07-01\n• Category: 일식 · 스시\n• Address: 6035 Peachtree Rd Unit A-107 Doraville GA 30360",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KURA REVOLVING SUSHI BAR | 6035 Peachtree Rd Unit A-107 Doraville GA 30360 | 96 / A"
   },
   {
     "id": "dph-rest-duluth-058",
@@ -2335,39 +2222,40 @@
     "city": "Macon",
     "city_ko": "메이컨",
     "county": "Bibb",
-    "en_name": "미카타",
+    "en_name": "Mikata Japanese Steakhouse & Sushi Bar",
     "ko_name": "미카타",
     "search_keyword": "MIKATA JAPANESE STEAK HOUSE AND SUSHI BAR",
-    "health_exact_name": "MIKATA JAPANESE STEAK HOUSE AND SUSHI BAR",
-    "permit_number": "",
+    "health_exact_name": "MIKATA JAPANESE STEAK HOUSE & SUSHI BAR",
+    "permit_number": "FSP-011-001673",
     "phone": "478-471-7573",
-    "address": "2972 Riverside Dr. Macon GA 31204",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "2972 Riverside Dr, Macon, GA 31204",
+    "score_or_grade": "99 / A",
+    "score_or_grade_en": "99 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-08-10",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 99점 (A등급)",
+      "deduction": "Bibb 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 99 (A)",
+      "deduction": "Verified by Bibb Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "메이컨(Bibb) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 미카타\n• 업종: 일식 · 스시\n• 전화번호: 478-471-7573\n• 등록 주소: 2972 Riverside Dr. Macon GA 31204",
+      "detailed_report": "• 최신 검사 점수: 99 / A\n• 검사 일자: 2026-08-10\n• 업종: 일식 · 스시\n• 전화번호: 478-471-7573\n• 등록 주소: 2972 Riverside Dr, Macon, GA 31204",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Macon (Bibb County) · 일식 · 스시",
-      "detailed_report": "• Name: 미카타\n• Category: 일식 · 스시\n• Address: 2972 Riverside Dr. Macon GA 31204",
+      "detailed_report": "• Latest Score: 99 / A\n• Inspection Date: 2026-08-10\n• Category: 일식 · 스시\n• Address: 2972 Riverside Dr, Macon, GA 31204",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "MIKATA JAPANESE STEAK HOUSE & SUSHI BAR | 2972 Riverside Dr, Macon, GA 31204 | 99 / A"
   },
   {
     "id": "dph-rest-norcross-074",
@@ -2380,76 +2268,78 @@
     "ko_name": "해피스모(노크로스)",
     "search_keyword": "HAPPY SUMO JAPANESE STEAK AND SUSHI BAR",
     "health_exact_name": "HAPPY SUMO JAPANESE STEAK AND SUSHI BAR",
-    "permit_number": "",
+    "permit_number": "A87D0841-031C-4006-B1FC-06C77D890820",
     "phone": "770-248-0203",
     "address": "6135 Peachtree Pkwy. #610 Norcross GA 30092",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "score_or_grade": "84 / B",
+    "score_or_grade_en": "84 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-12-21",
     "dining_metrics": {
-      "history": "일식 · 스시 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 84점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 84 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "노크로스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 해피스모(노크로스)\n• 업종: 일식 · 스시\n• 전화번호: 770-248-0203\n• 등록 주소: 6135 Peachtree Pkwy. #610 Norcross GA 30092",
+      "detailed_report": "• 최신 검사 점수: 84 / B\n• 검사 일자: 2026-12-21\n• 업종: 일식 · 스시\n• 전화번호: 770-248-0203\n• 등록 주소: 6135 Peachtree Pkwy. #610 Norcross GA 30092",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Norcross (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: Happy Sumo\n• Category: 일식 · 스시\n• Address: 6135 Peachtree Pkwy. #610 Norcross GA 30092",
+      "detailed_report": "• Latest Score: 84 / B\n• Inspection Date: 2026-12-21\n• Category: 일식 · 스시\n• Address: 6135 Peachtree Pkwy. #610 Norcross GA 30092",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "HAPPY SUMO JAPANESE STEAK AND SUSHI BAR | 6135 Peachtree Pkwy. #610 Norcross GA 30092 | 84 / B"
   },
   {
     "id": "dph-rest-johnscreek-075",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
+    "city": "Alpharetta",
+    "city_ko": "알파레타",
     "county": "Fulton",
-    "en_name": "Coco",
+    "en_name": "Koko's Japanese Restaurant",
     "ko_name": "코코스 스시",
     "search_keyword": "KOKO S SUSHI",
-    "health_exact_name": "KOKO S SUSHI",
-    "permit_number": "",
+    "health_exact_name": "KOKO'S SUSHI",
+    "permit_number": "1-30740",
     "phone": "770-740-8337",
-    "address": "9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "9950 Jones Bridge Rd #500, Alpharetta, GA 30022",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-03-02",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 91점 (A등급)",
+      "deduction": "Fulton 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 91 (A)",
+      "deduction": "Verified by Fulton Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 코코스 스시\n• 업종: 일식 · 스시\n• 전화번호: 770-740-8337\n• 등록 주소: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
+      "one_line": "알파레타(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-03-02\n• 업종: 일식 · 스시\n• 전화번호: 770-740-8337\n• 등록 주소: 9950 Jones Bridge Rd #500, Alpharetta, GA 30022",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: Coco\n• Category: 일식 · 스시\n• Address: 9950 Jones Bridge Rd. #500 Alpharetta GA 30022",
+      "one_line": "Korean dining in Alpharetta (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-03-02\n• Category: 일식 · 스시\n• Address: 9950 Jones Bridge Rd #500, Alpharetta, GA 30022",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KOKO'S SUSHI | 9950 Jones Bridge Rd #500, Alpharetta, GA 30022 | 91 / A"
   },
   {
     "id": "dph-rest-columbus-076",
@@ -2458,39 +2348,40 @@
     "city": "Columbus",
     "city_ko": "콜럼버스",
     "county": "Muscogee",
-    "en_name": "미카타",
+    "en_name": "Mikata Japanese Steakhouse and Sushi Bar",
     "ko_name": "미카타",
     "search_keyword": "MIKATA",
     "health_exact_name": "MIKATA",
-    "permit_number": "",
+    "permit_number": "FSP-106-000062",
     "phone": "706-327-5100",
-    "address": "5300 Sidney Simons Blvd. #19 Columbus GA 31904",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "5300 Sidney Simons Blvd Suite 19, Columbus, GA 31904",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-01",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "Muscogee 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by Muscogee Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 미카타\n• 업종: 일식 · 스시\n• 전화번호: 706-327-5100\n• 등록 주소: 5300 Sidney Simons Blvd. #19 Columbus GA 31904",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-12-01\n• 업종: 일식 · 스시\n• 전화번호: 706-327-5100\n• 등록 주소: 5300 Sidney Simons Blvd Suite 19, Columbus, GA 31904",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Columbus (Muscogee County) · 일식 · 스시",
-      "detailed_report": "• Name: 미카타\n• Category: 일식 · 스시\n• Address: 5300 Sidney Simons Blvd. #19 Columbus GA 31904",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-12-01\n• Category: 일식 · 스시\n• Address: 5300 Sidney Simons Blvd Suite 19, Columbus, GA 31904",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "MIKATA | 5300 Sidney Simons Blvd Suite 19, Columbus, GA 31904 | 96 / A"
   },
   {
     "id": "dph-rest-johnscreek-077",
@@ -2709,39 +2600,40 @@
     "city": "Buford",
     "city_ko": "뷰포드",
     "county": "Gwinnett",
-    "en_name": "Shogun",
+    "en_name": "Shogun Sushi and Steak House",
     "ko_name": "쇼건 스테이크 하우스 - 뷰포드",
     "search_keyword": "SHOGUN JAPANESE STEAK AND SUSHI BAR",
-    "health_exact_name": "SHOGUN JAPANESE STEAK AND SUSHI BAR",
-    "permit_number": "",
-    "phone": "770-580-5188",
-    "address": "3420 Buford Dr ste e710, Buford, GA 30519",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "health_exact_name": "SHOGUN JAPANESE STEAK & SUSHI BAR",
+    "permit_number": "C3146541-D9A1-462A-93F9-359814D7CC27",
+    "phone": "678-541-6000",
+    "address": "3420 Buford Dr Ste E710, Buford, GA 30519",
+    "score_or_grade": "83 / B",
+    "score_or_grade_en": "83 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-09-22",
     "dining_metrics": {
-      "history": "일식 · 스시 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 83점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 83 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 쇼건 스테이크 하우스 - 뷰포드\n• 업종: 일식 · 스시\n• 전화번호: 770-580-5188\n• 등록 주소: 3420 Buford Dr ste e710, Buford, GA 30519",
+      "detailed_report": "• 최신 검사 점수: 83 / B\n• 검사 일자: 2026-09-22\n• 업종: 일식 · 스시\n• 전화번호: 678-541-6000\n• 등록 주소: 3420 Buford Dr Ste E710, Buford, GA 30519",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Buford (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: Shogun\n• Category: 일식 · 스시\n• Address: 3420 Buford Dr ste e710, Buford, GA 30519",
+      "detailed_report": "• Latest Score: 83 / B\n• Inspection Date: 2026-09-22\n• Category: 일식 · 스시\n• Address: 3420 Buford Dr Ste E710, Buford, GA 30519",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "SHOGUN JAPANESE STEAK & SUSHI BAR | 3420 Buford Dr Ste E710, Buford, GA 30519 | 83 / B"
   },
   {
     "id": "dph-rest-woodstock-085",
@@ -2876,13 +2768,13 @@
     "city": "Atlanta",
     "city_ko": "애틀랜타",
     "county": "Fulton",
-    "en_name": "Yoshino",
+    "en_name": "Sushi Yoshino",
     "ko_name": "요시노",
     "search_keyword": "SUSHI YOSHINO",
     "health_exact_name": "SUSHI YOSHINO",
     "permit_number": "",
     "phone": "770-558-3515",
-    "address": "2150-A Johnson Ferry Rd. Atlanta GA 30319",
+    "address": "2150 Johnson Ferry Rd NE, Atlanta, GA 30319",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -2901,12 +2793,12 @@
     },
     "ai_summary": {
       "one_line": "애틀랜타(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 요시노\n• 업종: 일식 · 스시\n• 전화번호: 770-558-3515\n• 등록 주소: 2150-A Johnson Ferry Rd. Atlanta GA 30319",
+      "detailed_report": "• 업소명: 요시노\n• 업종: 일식 · 스시\n• 전화번호: 770-558-3515\n• 등록 주소: 2150 Johnson Ferry Rd NE, Atlanta, GA 30319",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Atlanta (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Name: Yoshino\n• Category: 일식 · 스시\n• Address: 2150-A Johnson Ferry Rd. Atlanta GA 30319",
+      "detailed_report": "• Name: Sushi Yoshino\n• Category: 일식 · 스시\n• Address: 2150 Johnson Ferry Rd NE, Atlanta, GA 30319",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -2956,42 +2848,43 @@
     "id": "dph-rest-norcross-094",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Norcross",
-    "city_ko": "노크로스",
+    "city": "Peachtree Corners",
+    "city_ko": "피치트리코너스",
     "county": "Gwinnett",
-    "en_name": "Mito",
+    "en_name": "Sushi Mito",
     "ko_name": "스시 미토",
     "search_keyword": "SUSHI MITO JAPANESE CUISINE",
     "health_exact_name": "SUSHI MITO JAPANESE CUISINE",
-    "permit_number": "",
+    "permit_number": "BD7CF69B-EBDE-46AF-BD12-6D32FB744A5F",
     "phone": "770-734-0398",
-    "address": "6470 Spalding Dr. #P Norcross GA 30092",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "6470 Spalding Dr Ste P, Peachtree Corners, GA 30092",
+    "score_or_grade": "81 / B",
+    "score_or_grade_en": "81 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-09-24",
     "dining_metrics": {
-      "history": "일식 · 스시 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 81점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 81 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "노크로스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 스시 미토\n• 업종: 일식 · 스시\n• 전화번호: 770-734-0398\n• 등록 주소: 6470 Spalding Dr. #P Norcross GA 30092",
+      "one_line": "피치트리코너스(Gwinnett) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 최신 검사 점수: 81 / B\n• 검사 일자: 2026-09-24\n• 업종: 일식 · 스시\n• 전화번호: 770-734-0398\n• 등록 주소: 6470 Spalding Dr Ste P, Peachtree Corners, GA 30092",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Norcross (Gwinnett County) · 일식 · 스시",
-      "detailed_report": "• Name: Mito\n• Category: 일식 · 스시\n• Address: 6470 Spalding Dr. #P Norcross GA 30092",
+      "one_line": "Korean dining in Peachtree Corners (Gwinnett County) · 일식 · 스시",
+      "detailed_report": "• Latest Score: 81 / B\n• Inspection Date: 2026-09-24\n• Category: 일식 · 스시\n• Address: 6470 Spalding Dr Ste P, Peachtree Corners, GA 30092",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "SUSHI MITO JAPANESE CUISINE | 6470 Spalding Dr Ste P, Peachtree Corners, GA 30092 | 81 / B"
   },
   {
     "id": "dph-rest-duluth-096",
@@ -3081,42 +2974,43 @@
     "id": "dph-rest-lithonia-099",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Lithonia",
-    "city_ko": "리소니아",
+    "city": "Stonecrest",
+    "city_ko": "Stonecrest",
     "county": "DeKalb",
-    "en_name": "Kampai",
+    "en_name": "Kampai Sushi & Steak",
     "ko_name": "감빠이(스톤크레스트)",
     "search_keyword": "KAMPAI SUSHI AND HIBACHI",
-    "health_exact_name": "KAMPAI SUSHI AND HIBACHI",
-    "permit_number": "",
+    "health_exact_name": "KAMPAI SUSHI & HIBACHI",
+    "permit_number": "FSP-044-002697",
     "phone": "770-484-1801",
-    "address": "7105 Stonecrest Pkwy. #101-102 Lithonia GA 30038",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "7105 Stonecrest Pkwy, Stonecrest, GA 30038",
+    "score_or_grade": "96 / A",
+    "score_or_grade_en": "96 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-11-20",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 96점 (A등급)",
+      "deduction": "DeKalb 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 96 (A)",
+      "deduction": "Verified by DeKalb Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "리소니아(DeKalb) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 감빠이(스톤크레스트)\n• 업종: 일식 · 스시\n• 전화번호: 770-484-1801\n• 등록 주소: 7105 Stonecrest Pkwy. #101-102 Lithonia GA 30038",
+      "one_line": "Stonecrest(DeKalb) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-11-20\n• 업종: 일식 · 스시\n• 전화번호: 770-484-1801\n• 등록 주소: 7105 Stonecrest Pkwy, Stonecrest, GA 30038",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Lithonia (DeKalb County) · 일식 · 스시",
-      "detailed_report": "• Name: Kampai\n• Category: 일식 · 스시\n• Address: 7105 Stonecrest Pkwy. #101-102 Lithonia GA 30038",
+      "one_line": "Korean dining in Stonecrest (DeKalb County) · 일식 · 스시",
+      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-11-20\n• Category: 일식 · 스시\n• Address: 7105 Stonecrest Pkwy, Stonecrest, GA 30038",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KAMPAI SUSHI & HIBACHI | 7105 Stonecrest Pkwy, Stonecrest, GA 30038 | 96 / A"
   },
   {
     "id": "dph-rest-lawrenceville-103",
@@ -3164,42 +3058,43 @@
     "id": "dph-rest-doraville-104",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
+    "city": "Atlanta",
+    "city_ko": "애틀랜타",
     "county": "DeKalb",
     "en_name": "Kang Nam",
     "ko_name": "강남 일식",
     "search_keyword": "KANG NAM JAPANESE RESTAURANT",
     "health_exact_name": "KANG NAM JAPANESE RESTAURANT",
-    "permit_number": "",
+    "permit_number": "FS044-881672",
     "phone": "770-455-3464",
-    "address": "5715 Buford Hwy. #101 Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "5715 Buford Hwy NE #101, Atlanta, GA 30340",
+    "score_or_grade": "84 / B",
+    "score_or_grade_en": "84 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-02-05",
     "dining_metrics": {
-      "history": "일식 · 스시 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 84점 (B등급)",
+      "deduction": "DeKalb 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "일식 · 스시 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 84 (B)",
+      "deduction": "Verified by DeKalb Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 업소명: 강남 일식\n• 업종: 일식 · 스시\n• 전화번호: 770-455-3464\n• 등록 주소: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "one_line": "애틀랜타(DeKalb) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 최신 검사 점수: 84 / B\n• 검사 일자: 2026-02-05\n• 업종: 일식 · 스시\n• 전화번호: 770-455-3464\n• 등록 주소: 5715 Buford Hwy NE #101, Atlanta, GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 일식 · 스시",
-      "detailed_report": "• Name: Kang Nam\n• Category: 일식 · 스시\n• Address: 5715 Buford Hwy. #101 Doraville GA 30340",
+      "one_line": "Korean dining in Atlanta (DeKalb County) · 일식 · 스시",
+      "detailed_report": "• Latest Score: 84 / B\n• Inspection Date: 2026-02-05\n• Category: 일식 · 스시\n• Address: 5715 Buford Hwy NE #101, Atlanta, GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KANG NAM JAPANESE RESTAURANT | 5715 Buford Hwy NE #101, Atlanta, GA 30340 | 84 / B"
   },
   {
     "id": "dph-rest-duluth-105",
@@ -3460,39 +3355,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Chai Hong",
+    "en_name": "Chai Hong K-Chinese Cuisine",
     "ko_name": "차이홍",
     "search_keyword": "CHAI HONG CHINESE RESTAURANT",
     "health_exact_name": "CHAI HONG CHINESE RESTAURANT",
-    "permit_number": "",
+    "permit_number": "648CA155-2BAF-43ED-824B-49B484381F21",
     "phone": "470-877-9636",
-    "address": "3131 Lawrenceville-Suwanee Rd Suite C-10, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "3131 Lawrenceville-Suwanee Rd Ste C10, Suwanee, GA 30024",
+    "score_or_grade": "85 / B",
+    "score_or_grade_en": "85 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-11-06",
     "dining_metrics": {
-      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 85점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 85 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 차이홍\n• 업종: 중식 · 중화요리\n• 전화번호: 470-877-9636\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd Suite C-10, Suwanee, GA 30024",
+      "detailed_report": "• 최신 검사 점수: 85 / B\n• 검사 일자: 2026-11-06\n• 업종: 중식 · 중화요리\n• 전화번호: 470-877-9636\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd Ste C10, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 중식 · 중화요리",
-      "detailed_report": "• Name: Chai Hong\n• Category: 중식 · 중화요리\n• Address: 3131 Lawrenceville-Suwanee Rd Suite C-10, Suwanee, GA 30024",
+      "detailed_report": "• Latest Score: 85 / B\n• Inspection Date: 2026-11-06\n• Category: 중식 · 중화요리\n• Address: 3131 Lawrenceville-Suwanee Rd Ste C10, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "CHAI HONG CHINESE RESTAURANT | 3131 Lawrenceville-Suwanee Rd Ste C10, Suwanee, GA 30024 | 85 / B"
   },
   {
     "id": "dph-rest-duluth-112",
@@ -3546,77 +3442,37 @@
     "en_name": "Chui Sung Ru",
     "ko_name": "취성루(잔스크릭 H-마트 내)",
     "search_keyword": "CHUI SUNG RU",
-    "health_exact_name": "CHUI SUNG RU",
-    "permit_number": "",
+    "health_exact_name": "CHEW SEUNG ROO",
+    "permit_number": "FSP-060-013490",
     "phone": "770-622-4336",
-    "address": "10820 Abbotts Bridge Rd. Johns Creek GA 30097",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "10820 Abbotts Bridge Rd, Duluth, GA 30097",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-16",
     "dining_metrics": {
-      "history": "중식 · 중화요리 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "Fulton 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 95 (A)",
+      "deduction": "Verified by Fulton Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 취성루(잔스크릭 H-마트 내)\n• 업종: 중식 · 중화요리\n• 전화번호: 770-622-4336\n• 등록 주소: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "detailed_report": "• 최신 검사 점수: 95 / A\n• 검사 일자: 2026-12-16\n• 업종: 중식 · 중화요리\n• 전화번호: 770-622-4336\n• 등록 주소: 10820 Abbotts Bridge Rd, Duluth, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 중식 · 중화요리",
-      "detailed_report": "• Name: Chui Sung Ru\n• Category: 중식 · 중화요리\n• Address: 10820 Abbotts Bridge Rd. Johns Creek GA 30097",
+      "detailed_report": "• Latest Score: 95 / A\n• Inspection Date: 2026-12-16\n• Category: 중식 · 중화요리\n• Address: 10820 Abbotts Bridge Rd, Duluth, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-duluth-114",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Sorim",
-    "ko_name": "소림마라",
-    "search_keyword": "SORIMMARA",
-    "health_exact_name": "SORIMMARA",
-    "permit_number": "",
-    "phone": "770-674-2821",
-    "address": "3350 steve reynolds Blvd #405 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
     },
-    "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 소림마라\n• 업종: 중식 · 중화요리\n• 전화번호: 770-674-2821\n• 등록 주소: 3350 steve reynolds Blvd #405 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 중식 · 중화요리",
-      "detailed_report": "• Name: Sorim\n• Category: 중식 · 중화요리\n• Address: 3350 steve reynolds Blvd #405 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    "raw_details": "CHEW SEUNG ROO | 10820 Abbotts Bridge Rd, Duluth, GA 30097 | 95 / A"
   },
   {
     "id": "dph-rest-suwanee-115",
@@ -3629,35 +3485,36 @@
     "ko_name": "Kitchen Master Asian Fusion",
     "search_keyword": "KITCHEN MASTER",
     "health_exact_name": "KITCHEN MASTER",
-    "permit_number": "",
+    "permit_number": "EEE87839-B9A4-4CEF-843B-AD6C791B0955",
     "phone": "470-589-1112",
-    "address": "3131 Lawrenceville- Suwanee Rd. Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "3131 Lawrenceville-Suwanee Rd Ste B5, Suwanee, GA 30024",
+    "score_or_grade": "86 / B",
+    "score_or_grade_en": "86 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-11-12",
     "dining_metrics": {
-      "history": "중식 · 중화요리 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 86점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "중식 · 중화요리 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 86 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: Kitchen Master Asian Fusion\n• 업종: 중식 · 중화요리\n• 전화번호: 470-589-1112\n• 등록 주소: 3131 Lawrenceville- Suwanee Rd. Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 86 / B\n• 검사 일자: 2026-11-12\n• 업종: 중식 · 중화요리\n• 전화번호: 470-589-1112\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd Ste B5, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 중식 · 중화요리",
-      "detailed_report": "• Name: Kitchen Master Asian Fusion\n• Category: 중식 · 중화요리\n• Address: 3131 Lawrenceville- Suwanee Rd. Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 86 / B\n• Inspection Date: 2026-11-12\n• Category: 중식 · 중화요리\n• Address: 3131 Lawrenceville-Suwanee Rd Ste B5, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KITCHEN MASTER | 3131 Lawrenceville-Suwanee Rd Ste B5, Suwanee, GA 30024 | 86 / B"
   },
   {
     "id": "dph-rest-doraville-116",
@@ -3707,13 +3564,13 @@
     "city": "Decatur",
     "city_ko": "디케이터",
     "county": "DeKalb",
-    "en_name": "Golden Buddha",
+    "en_name": "Golden Buddha Restaurant",
     "ko_name": "금불(디케이터)",
     "search_keyword": "GOLDEN BUDDHA RESTAURANT",
     "health_exact_name": "GOLDEN BUDDHA RESTAURANT",
     "permit_number": "",
     "phone": "404-633-5252",
-    "address": "1905 Clairmont Rd. Decatur GA 30033",
+    "address": "1905 Clairmont Rd, Decatur, GA 30033",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -3732,12 +3589,12 @@
     },
     "ai_summary": {
       "one_line": "디케이터(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 업소명: 금불(디케이터)\n• 업종: 중식 · 중화요리\n• 전화번호: 404-633-5252\n• 등록 주소: 1905 Clairmont Rd. Decatur GA 30033",
+      "detailed_report": "• 업소명: 금불(디케이터)\n• 업종: 중식 · 중화요리\n• 전화번호: 404-633-5252\n• 등록 주소: 1905 Clairmont Rd, Decatur, GA 30033",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Decatur (DeKalb County) · 중식 · 중화요리",
-      "detailed_report": "• Name: Golden Buddha\n• Category: 중식 · 중화요리\n• Address: 1905 Clairmont Rd. Decatur GA 30033",
+      "detailed_report": "• Name: Golden Buddha Restaurant\n• Category: 중식 · 중화요리\n• Address: 1905 Clairmont Rd, Decatur, GA 30033",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -3958,39 +3815,40 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Kkokkio",
+    "en_name": "Koquio Restaurant & Bar",
     "ko_name": "꼬끼오",
     "search_keyword": "KOQUIO",
     "health_exact_name": "KOQUIO",
-    "permit_number": "",
+    "permit_number": "538080C7-CE6A-45C3-B487-F7770D6B9B7D",
     "phone": "470-294-2155",
-    "address": "1290 Old Peachtree Rd NW Duluth GA 30097",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "address": "1290 Old Peachtree Rd NW Ste R101, Duluth, GA 30097",
+    "score_or_grade": "93 / A",
+    "score_or_grade_en": "93 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-17",
     "dining_metrics": {
-      "history": "치킨 · 펍 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 93점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "치킨 · 펍 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 93 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 꼬끼오\n• 업종: 치킨 · 펍\n• 전화번호: 470-294-2155\n• 등록 주소: 1290 Old Peachtree Rd NW Duluth GA 30097",
+      "detailed_report": "• 최신 검사 점수: 93 / A\n• 검사 일자: 2026-12-17\n• 업종: 치킨 · 펍\n• 전화번호: 470-294-2155\n• 등록 주소: 1290 Old Peachtree Rd NW Ste R101, Duluth, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Name: Kkokkio\n• Category: 치킨 · 펍\n• Address: 1290 Old Peachtree Rd NW Duluth GA 30097",
+      "detailed_report": "• Latest Score: 93 / A\n• Inspection Date: 2026-12-17\n• Category: 치킨 · 펍\n• Address: 1290 Old Peachtree Rd NW Ste R101, Duluth, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KOQUIO | 1290 Old Peachtree Rd NW Ste R101, Duluth, GA 30097 | 93 / A"
   },
   {
     "id": "dph-rest-duluth-127",
@@ -4041,13 +3899,13 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "bb.q",
+    "en_name": "bb.q Chicken Doraville",
     "ko_name": "비비큐 치킨 도라빌",
     "search_keyword": "BBQ CHICKEN",
     "health_exact_name": "BBQ CHICKEN",
     "permit_number": "",
     "phone": "770-559-3806",
-    "address": "5805 Buford Hwy NE #2 Doraville GA 30340",
+    "address": "5805 Buford Hwy NE #2, Doraville, GA 30340",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -4066,12 +3924,12 @@
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 비비큐 치킨 도라빌\n• 업종: 치킨 · 펍\n• 전화번호: 770-559-3806\n• 등록 주소: 5805 Buford Hwy NE #2 Doraville GA 30340",
+      "detailed_report": "• 업소명: 비비큐 치킨 도라빌\n• 업종: 치킨 · 펍\n• 전화번호: 770-559-3806\n• 등록 주소: 5805 Buford Hwy NE #2, Doraville, GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 치킨 · 펍",
-      "detailed_report": "• Name: bb.q\n• Category: 치킨 · 펍\n• Address: 5805 Buford Hwy NE #2 Doraville GA 30340",
+      "detailed_report": "• Name: bb.q Chicken Doraville\n• Category: 치킨 · 펍\n• Address: 5805 Buford Hwy NE #2, Doraville, GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -4250,39 +4108,40 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "99 Chicken",
+    "en_name": "99K Chicken & Pizza-Johns Creek",
     "ko_name": "99 치킨 &피자(구 피자굽는 치킨마을) 잔스크릭",
     "search_keyword": "99K CHICKEN AND PIZZA",
     "health_exact_name": "99K CHICKEN AND PIZZA",
-    "permit_number": "",
+    "permit_number": "FSP-060-012524",
     "phone": "770-813-8882",
     "address": "10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "score_or_grade": "94 / A",
+    "score_or_grade_en": "94 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-15",
     "dining_metrics": {
-      "history": "치킨 · 펍 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 94점 (A등급)",
+      "deduction": "Fulton 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "치킨 · 펍 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 94 (A)",
+      "deduction": "Verified by Fulton Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 99 치킨 &피자(구 피자굽는 치킨마을) 잔스크릭\n• 업종: 치킨 · 펍\n• 전화번호: 770-813-8882\n• 등록 주소: 10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097",
+      "detailed_report": "• 최신 검사 점수: 94 / A\n• 검사 일자: 2026-12-15\n• 업종: 치킨 · 펍\n• 전화번호: 770-813-8882\n• 등록 주소: 10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 치킨 · 펍",
-      "detailed_report": "• Name: 99 Chicken\n• Category: 치킨 · 펍\n• Address: 10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097",
+      "detailed_report": "• Latest Score: 94 / A\n• Inspection Date: 2026-12-15\n• Category: 치킨 · 펍\n• Address: 10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "99K CHICKEN AND PIZZA | 10820 Abbotts Bridge Rd. #350 Johns Creek GA 30097 | 94 / A"
   },
   {
     "id": "dph-rest-johnscreek-135",
@@ -4291,13 +4150,13 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "bb.q",
+    "en_name": "bb.q Chicken Johns Creek",
     "ko_name": "비비큐 치킨 쟌스크릭",
-    "search_keyword": "BBQ OLIVE CHICKEN",
-    "health_exact_name": "BBQ OLIVE CHICKEN",
+    "search_keyword": "BBQ CHICKEN",
+    "health_exact_name": "BBQ CHICKEN",
     "permit_number": "",
     "phone": "470-246-5456",
-    "address": "11300 medlock bridge Rd #350 Duluth GA 30097",
+    "address": "11300 Medlock Bridge Rd #350, Duluth, GA 30097",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -4316,12 +4175,12 @@
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 업소명: 비비큐 치킨 쟌스크릭\n• 업종: 치킨 · 펍\n• 전화번호: 470-246-5456\n• 등록 주소: 11300 medlock bridge Rd #350 Duluth GA 30097",
+      "detailed_report": "• 업소명: 비비큐 치킨 쟌스크릭\n• 업종: 치킨 · 펍\n• 전화번호: 470-246-5456\n• 등록 주소: 11300 Medlock Bridge Rd #350, Duluth, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 치킨 · 펍",
-      "detailed_report": "• Name: bb.q\n• Category: 치킨 · 펍\n• Address: 11300 medlock bridge Rd #350 Duluth GA 30097",
+      "detailed_report": "• Name: bb.q Chicken Johns Creek\n• Category: 치킨 · 펍\n• Address: 11300 Medlock Bridge Rd #350, Duluth, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -4416,39 +4275,40 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Big Sisters",
+    "en_name": "Big Sister's Kitchen",
     "ko_name": "빅 시스터즈 키친 & K 바베큐",
     "search_keyword": "BIG SISTER S",
-    "health_exact_name": "BIG SISTER S",
-    "permit_number": "",
+    "health_exact_name": "BIG SISTER'S",
+    "permit_number": "7892BF12-C6C8-4B7B-9146-837A076789FF",
     "phone": "678-350-4537",
-    "address": "3095 Peachtree Ind. Blvd., Suite 100 Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "3095 Peachtree Industrial Blvd Ste 100, Duluth, GA 30097",
+    "score_or_grade": "86 / B",
+    "score_or_grade_en": "86 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-10-09",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 86점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 86 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 빅 시스터즈 키친 & K 바베큐\n• 업종: 한식 · 고기구이\n• 전화번호: 678-350-4537\n• 등록 주소: 3095 Peachtree Ind. Blvd., Suite 100 Duluth GA 30096",
+      "detailed_report": "• 최신 검사 점수: 86 / B\n• 검사 일자: 2026-10-09\n• 업종: 한식 · 고기구이\n• 전화번호: 678-350-4537\n• 등록 주소: 3095 Peachtree Industrial Blvd Ste 100, Duluth, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Big Sisters\n• Category: 한식 · 고기구이\n• Address: 3095 Peachtree Ind. Blvd., Suite 100 Duluth GA 30096",
+      "detailed_report": "• Latest Score: 86 / B\n• Inspection Date: 2026-10-09\n• Category: 한식 · 고기구이\n• Address: 3095 Peachtree Industrial Blvd Ste 100, Duluth, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "BIG SISTER'S | 3095 Peachtree Industrial Blvd Ste 100, Duluth, GA 30097 | 86 / B"
   },
   {
     "id": "dph-rest-duluth-139",
@@ -4667,13 +4527,13 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Tudari",
-    "ko_name": "투다리",
+    "en_name": "Chi Maek Chicken",
+    "ko_name": "치맥 치킨",
     "search_keyword": "TUDARI",
     "health_exact_name": "TUDARI",
     "permit_number": "",
     "phone": "470-266-1996",
-    "address": "80 Horizon Dr #103, 104 Suwanee GA 30024",
+    "address": "80 Horizon Dr Ste 103, Suwanee, GA 30024",
     "score_or_grade": "귀넷 보건국 조회",
     "score_or_grade_en": "Gwinnett Health",
     "status_color": "green",
@@ -4692,12 +4552,12 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 투다리\n• 업종: 한식 · 고기구이\n• 전화번호: 470-266-1996\n• 등록 주소: 80 Horizon Dr #103, 104 Suwanee GA 30024",
+      "detailed_report": "• 업소명: 치맥 치킨\n• 업종: 한식 · 고기구이\n• 전화번호: 470-266-1996\n• 등록 주소: 80 Horizon Dr Ste 103, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Tudari\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr #103, 104 Suwanee GA 30024",
+      "detailed_report": "• Name: Chi Maek Chicken\n• Category: 한식 · 고기구이\n• Address: 80 Horizon Dr Ste 103, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -4879,36 +4739,37 @@
     "en_name": "Yi Si Cuisine",
     "ko_name": "이씨명가",
     "search_keyword": "YI SI CUISINE",
-    "health_exact_name": "YI SI CUISINE",
-    "permit_number": "",
-    "phone": "",
+    "health_exact_name": "YI-SI CUISINE",
+    "permit_number": "4D2FFA1E-78C9-481D-A40D-BC59673C43F5",
+    "phone": "770-559-7473",
     "address": "1960 Day Dr NW Ste 100, Duluth, GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-09-18",
     "dining_metrics": {
-      "history": "한식 · 일반 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 일반 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 일반",
-      "detailed_report": "• 업소명: 이씨명가\n• 업종: 한식 · 일반\n• 등록 주소: 1960 Day Dr NW Ste 100, Duluth, GA 30096",
+      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-09-18\n• 업종: 한식 · 일반\n• 전화번호: 770-559-7473\n• 등록 주소: 1960 Day Dr NW Ste 100, Duluth, GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 일반",
-      "detailed_report": "• Name: Yi Si Cuisine\n• Category: 한식 · 일반\n• Address: 1960 Day Dr NW Ste 100, Duluth, GA 30096",
+      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-09-18\n• Category: 한식 · 일반\n• Address: 1960 Day Dr NW Ste 100, Duluth, GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "YI-SI CUISINE | 1960 Day Dr NW Ste 100, Duluth, GA 30096 | 100 / A"
   },
   {
     "id": "dph-rest-atlanta-153",
@@ -5250,42 +5111,43 @@
     "id": "dph-rest-johnscreek-162",
     "category": "restaurant",
     "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "Wonmi",
+    "city": "Suwanee",
+    "city_ko": "스와니",
+    "county": "Forsyth",
+    "en_name": "Won Mi Chan Bang",
     "ko_name": "원미찬방",
     "search_keyword": "WON MI CHAN BANG",
     "health_exact_name": "WON MI CHAN BANG",
-    "permit_number": "",
+    "permit_number": "FSP-058-000868",
     "phone": "678-404-7699",
-    "address": "8020 McGinnis Ferry Rd. Ste 104 Suwanee GA 30024",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "8020 McGinnis Ferry Rd Ste 104, Suwanee, GA 30024",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-04-21",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 91점 (A등급)",
+      "deduction": "Forsyth 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 91 (A)",
+      "deduction": "Verified by Forsyth Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 원미찬방\n• 업종: 한식 · 고기구이\n• 전화번호: 678-404-7699\n• 등록 주소: 8020 McGinnis Ferry Rd. Ste 104 Suwanee GA 30024",
+      "one_line": "스와니(Forsyth) 소재 한인 업소 · 한식 · 고기구이",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-04-21\n• 업종: 한식 · 고기구이\n• 전화번호: 678-404-7699\n• 등록 주소: 8020 McGinnis Ferry Rd Ste 104, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Wonmi\n• Category: 한식 · 고기구이\n• Address: 8020 McGinnis Ferry Rd. Ste 104 Suwanee GA 30024",
+      "one_line": "Korean dining in Suwanee (Forsyth County) · 한식 · 고기구이",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-04-21\n• Category: 한식 · 고기구이\n• Address: 8020 McGinnis Ferry Rd Ste 104, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "WON MI CHAN BANG | 8020 McGinnis Ferry Rd Ste 104, Suwanee, GA 30024 | 91 / A"
   },
   {
     "id": "dph-rest-suwanee-163",
@@ -5378,39 +5240,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Mackerel",
+    "en_name": "OJANGDONG SUWANEE",
     "ko_name": "고등어 구이",
     "search_keyword": "OJANGDONG",
     "health_exact_name": "OJANGDONG",
-    "permit_number": "",
+    "permit_number": "6ADB425C-03A7-4C26-99D9-56BAE8BAD0AB",
     "phone": "470-266-1856",
-    "address": "2855 Lawrenceville-Suwanee Rd #740 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "2855 Lawrenceville-Suwanee Rd #740, Suwanee, GA 30024",
+    "score_or_grade": "89 / B",
+    "score_or_grade_en": "89 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-12-10",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 89점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 89 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 고등어 구이\n• 업종: 한식 · 고기구이\n• 전화번호: 470-266-1856\n• 등록 주소: 2855 Lawrenceville-Suwanee Rd #740 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2026-12-10\n• 업종: 한식 · 고기구이\n• 전화번호: 470-266-1856\n• 등록 주소: 2855 Lawrenceville-Suwanee Rd #740, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Mackerel\n• Category: 한식 · 고기구이\n• Address: 2855 Lawrenceville-Suwanee Rd #740 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2026-12-10\n• Category: 한식 · 고기구이\n• Address: 2855 Lawrenceville-Suwanee Rd #740, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "OJANGDONG | 2855 Lawrenceville-Suwanee Rd #740, Suwanee, GA 30024 | 89 / B"
   },
   {
     "id": "dph-rest-duluth-167",
@@ -5503,39 +5366,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Damon",
+    "en_name": "Damon - Noodle & Rice Bowl",
     "ko_name": "담온",
     "search_keyword": "DAMON",
     "health_exact_name": "DAMON",
-    "permit_number": "",
-    "phone": "213-700-1668",
-    "address": "3131 Lawrenceville Suwanee Rd. #A2 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "permit_number": "298D6E91-BB54-4BB9-9656-B80438CEF53E",
+    "phone": "678-765-0211",
+    "address": "3131 Lawrenceville-Suwanee Rd #A2, Suwanee, GA 30024",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-04-21",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 91점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 91 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 담온\n• 업종: 한식 · 고기구이\n• 전화번호: 213-700-1668\n• 등록 주소: 3131 Lawrenceville Suwanee Rd. #A2 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-04-21\n• 업종: 한식 · 고기구이\n• 전화번호: 678-765-0211\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd #A2, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Damon\n• Category: 한식 · 고기구이\n• Address: 3131 Lawrenceville Suwanee Rd. #A2 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-04-21\n• Category: 한식 · 고기구이\n• Address: 3131 Lawrenceville-Suwanee Rd #A2, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "DAMON | 3131 Lawrenceville-Suwanee Rd #A2, Suwanee, GA 30024 | 91 / A"
   },
   {
     "id": "dph-rest-suwanee-171",
@@ -5590,35 +5454,36 @@
     "ko_name": "만두랑",
     "search_keyword": "MANDOO RANG",
     "health_exact_name": "MANDOO RANG",
-    "permit_number": "",
+    "permit_number": "0D78D47F-BC0A-4E99-8319-7011DFDD0038",
     "phone": "678-926-3737",
     "address": "686 Peachtree Industrial Blvd #200, Suwanee, GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "score_or_grade": "80 / B",
+    "score_or_grade_en": "80 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-12-17",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 80점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 80 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 만두랑\n• 업종: 한식 · 고기구이\n• 전화번호: 678-926-3737\n• 등록 주소: 686 Peachtree Industrial Blvd #200, Suwanee, GA 30024",
+      "detailed_report": "• 최신 검사 점수: 80 / B\n• 검사 일자: 2026-12-17\n• 업종: 한식 · 고기구이\n• 전화번호: 678-926-3737\n• 등록 주소: 686 Peachtree Industrial Blvd #200, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Mandoo Rang\n• Category: 한식 · 고기구이\n• Address: 686 Peachtree Industrial Blvd #200, Suwanee, GA 30024",
+      "detailed_report": "• Latest Score: 80 / B\n• Inspection Date: 2026-12-17\n• Category: 한식 · 고기구이\n• Address: 686 Peachtree Industrial Blvd #200, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "MANDOO RANG | 686 Peachtree Industrial Blvd #200, Suwanee, GA 30024 | 80 / B"
   },
   {
     "id": "dph-rest-suwanee-173",
@@ -5627,39 +5492,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Cow Wow",
+    "en_name": "Cow Wow Korean BBQ",
     "ko_name": "카우와우 코리안 바베큐",
     "search_keyword": "COW WOW KOREAN BBQ",
     "health_exact_name": "COW WOW KOREAN BBQ",
-    "permit_number": "",
+    "permit_number": "31C431BD-93FD-444D-85BF-39FE43D25F84",
     "phone": "678-926-3596",
     "address": "2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "score_or_grade": "94 / A",
+    "score_or_grade_en": "94 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-07-31",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 94점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 94 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 카우와우 코리안 바베큐\n• 업종: 한식 · 고기구이\n• 전화번호: 678-926-3596\n• 등록 주소: 2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 94 / A\n• 검사 일자: 2026-07-31\n• 업종: 한식 · 고기구이\n• 전화번호: 678-926-3596\n• 등록 주소: 2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Cow Wow\n• Category: 한식 · 고기구이\n• Address: 2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
+      "detailed_report": "• Latest Score: 94 / A\n• Inspection Date: 2026-07-31\n• Category: 한식 · 고기구이\n• Address: 2850 lawrenceville-suwanee RD ste F suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "COW WOW KOREAN BBQ | 2850 lawrenceville-suwanee RD ste F suwanee GA 30024 | 94 / A"
   },
   {
     "id": "dph-rest-suwanee-174",
@@ -5668,39 +5534,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Gopchang",
+    "en_name": "Gopchang Salon",
     "ko_name": "곱창쌀롱",
     "search_keyword": "GOPCHANG SALON",
     "health_exact_name": "GOPCHANG SALON",
-    "permit_number": "",
+    "permit_number": "0B7669ED-A804-4A76-A275-1CEDAE09ABFE",
     "phone": "678-765-7922",
-    "address": "2850 Lawrenceville-Suwanee Rd. #10-12 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "address": "2850 Lawrenceville-Suwanee Rd #10-12, Suwanee, GA 30024",
+    "score_or_grade": "95 / A",
+    "score_or_grade_en": "95 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-11-17",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 95점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 95 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 곱창쌀롱\n• 업종: 한식 · 고기구이\n• 전화번호: 678-765-7922\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd. #10-12 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 95 / A\n• 검사 일자: 2026-11-17\n• 업종: 한식 · 고기구이\n• 전화번호: 678-765-7922\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd #10-12, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Gopchang\n• Category: 한식 · 고기구이\n• Address: 2850 Lawrenceville-Suwanee Rd. #10-12 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 95 / A\n• Inspection Date: 2026-11-17\n• Category: 한식 · 고기구이\n• Address: 2850 Lawrenceville-Suwanee Rd #10-12, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "GOPCHANG SALON | 2850 Lawrenceville-Suwanee Rd #10-12, Suwanee, GA 30024 | 95 / A"
   },
   {
     "id": "dph-rest-duluth-175",
@@ -5965,35 +5832,36 @@
     "ko_name": "소반",
     "search_keyword": "SOBAN",
     "health_exact_name": "SOBAN",
-    "permit_number": "",
+    "permit_number": "A4EDA16F-0FE5-483D-B106-67693B4AD6BE",
     "phone": "770-674-5735",
     "address": "3490 Gwinnett Place Dr. Duluth GA 30096",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "score_or_grade": "81 / B",
+    "score_or_grade_en": "81 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-11-19",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 81점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 81 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 소반\n• 업종: 한식 · 고기구이\n• 전화번호: 770-674-5735\n• 등록 주소: 3490 Gwinnett Place Dr. Duluth GA 30096",
+      "detailed_report": "• 최신 검사 점수: 81 / B\n• 검사 일자: 2026-11-19\n• 업종: 한식 · 고기구이\n• 전화번호: 770-674-5735\n• 등록 주소: 3490 Gwinnett Place Dr. Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Soban\n• Category: 한식 · 고기구이\n• Address: 3490 Gwinnett Place Dr. Duluth GA 30096",
+      "detailed_report": "• Latest Score: 81 / B\n• Inspection Date: 2026-11-19\n• Category: 한식 · 고기구이\n• Address: 3490 Gwinnett Place Dr. Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "SOBAN | 3490 Gwinnett Place Dr. Duluth GA 30096 | 81 / B"
   },
   {
     "id": "dph-rest-suwanee-183",
@@ -6044,39 +5912,40 @@
     "city": "LaGrange",
     "city_ko": "라그레인지",
     "county": "Troup",
-    "en_name": "Geumsu",
+    "en_name": "Keum Soo Kang Korean Restaurant",
     "ko_name": "금수강산",
     "search_keyword": "TOPKANGSAN INC",
-    "health_exact_name": "TOPKANGSAN INC",
-    "permit_number": "",
+    "health_exact_name": "TOPKANGSAN, INC.",
+    "permit_number": "FSP-141-000689",
     "phone": "706-882-3606",
-    "address": "1510 LAFAYETTE PKWY. LAGRANGE GA 30241",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "1510 Lafayette Pkwy D-1, LaGrange, GA 30241",
+    "score_or_grade": "92 / A",
+    "score_or_grade_en": "92 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-06-22",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 92점 (A등급)",
+      "deduction": "Troup 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 92 (A)",
+      "deduction": "Verified by Troup Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "라그레인지(Troup) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 금수강산\n• 업종: 한식 · 고기구이\n• 전화번호: 706-882-3606\n• 등록 주소: 1510 LAFAYETTE PKWY. LAGRANGE GA 30241",
+      "detailed_report": "• 최신 검사 점수: 92 / A\n• 검사 일자: 2026-06-22\n• 업종: 한식 · 고기구이\n• 전화번호: 706-882-3606\n• 등록 주소: 1510 Lafayette Pkwy D-1, LaGrange, GA 30241",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in LaGrange (Troup County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Geumsu\n• Category: 한식 · 고기구이\n• Address: 1510 LAFAYETTE PKWY. LAGRANGE GA 30241",
+      "detailed_report": "• Latest Score: 92 / A\n• Inspection Date: 2026-06-22\n• Category: 한식 · 고기구이\n• Address: 1510 Lafayette Pkwy D-1, LaGrange, GA 30241",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "TOPKANGSAN, INC. | 1510 Lafayette Pkwy D-1, LaGrange, GA 30241 | 92 / A"
   },
   {
     "id": "dph-rest-johnscreek-185",
@@ -6085,13 +5954,13 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "Tofu Kitchen",
+    "en_name": "Tofu Kitchen Johns Creek",
     "ko_name": "토푸키친 순두부",
     "search_keyword": "TOFU AND GALBI",
     "health_exact_name": "TOFU AND GALBI",
     "permit_number": "",
     "phone": "770-814-7747",
-    "address": "10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+    "address": "10900 Medlock Bridge Rd, Johns Creek, GA 30097",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -6110,12 +5979,12 @@
     },
     "ai_summary": {
       "one_line": "존스크릭(Fulton) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 토푸키친 순두부\n• 업종: 한식 · 고기구이\n• 전화번호: 770-814-7747\n• 등록 주소: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+      "detailed_report": "• 업소명: 토푸키친 순두부\n• 업종: 한식 · 고기구이\n• 전화번호: 770-814-7747\n• 등록 주소: 10900 Medlock Bridge Rd, Johns Creek, GA 30097",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Johns Creek (Fulton County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Tofu Kitchen\n• Category: 한식 · 고기구이\n• Address: 10900 Medlock Bridge Rd. #402 Duluth GA 30097",
+      "detailed_report": "• Name: Tofu Kitchen Johns Creek\n• Category: 한식 · 고기구이\n• Address: 10900 Medlock Bridge Rd, Johns Creek, GA 30097",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -6132,7 +6001,7 @@
     "health_exact_name": "YET TUH",
     "permit_number": "",
     "phone": "770-454-9292",
-    "address": "3042 Oakcliff Rd. #104 Doraville GA 30340",
+    "address": "3042 Oakcliff Rd, Doraville, GA 30340",
     "score_or_grade": "주정부 DPH 조회",
     "score_or_grade_en": "GA DPH",
     "status_color": "green",
@@ -6151,53 +6020,12 @@
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 옛터\n• 업종: 한식 · 고기구이\n• 전화번호: 770-454-9292\n• 등록 주소: 3042 Oakcliff Rd. #104 Doraville GA 30340",
+      "detailed_report": "• 업소명: 옛터\n• 업종: 한식 · 고기구이\n• 전화번호: 770-454-9292\n• 등록 주소: 3042 Oakcliff Rd, Doraville, GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Yet Tuh\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd. #104 Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    }
-  },
-  {
-    "id": "dph-rest-westpoint-189",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "West Point",
-    "city_ko": "웨스트포인트",
-    "county": "Troup",
-    "en_name": "Suwon",
-    "ko_name": "수원갈비",
-    "search_keyword": "SUWON BBQ INC",
-    "health_exact_name": "SUWON BBQ INC",
-    "permit_number": "",
-    "phone": "706-645-3888",
-    "address": "303 E.10TH STREET WESTPOINT GA 31833",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "웨스트포인트(Troup) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 수원갈비\n• 업종: 한식 · 고기구이\n• 전화번호: 706-645-3888\n• 등록 주소: 303 E.10TH STREET WESTPOINT GA 31833",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in West Point (Troup County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Suwon\n• Category: 한식 · 고기구이\n• Address: 303 E.10TH STREET WESTPOINT GA 31833",
+      "detailed_report": "• Name: Yet Tuh\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd, Doraville, GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     }
   },
@@ -6208,39 +6036,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Gom Shabu",
+    "en_name": "Gom Shabu Shabu",
     "ko_name": "곰 샤브샤브(스와니)",
     "search_keyword": "GOM SHABU SHABU",
     "health_exact_name": "GOM SHABU SHABU",
-    "permit_number": "",
+    "permit_number": "EB4AA7A7-FAF2-421B-8C23-A09C8A7B7609",
     "phone": "678-765-8083",
     "address": "3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "score_or_grade": "89 / B",
+    "score_or_grade_en": "89 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-09-03",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 89점 (B등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 89 (B)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 곰 샤브샤브(스와니)\n• 업종: 한식 · 고기구이\n• 전화번호: 678-765-8083\n• 등록 주소: 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2026-09-03\n• 업종: 한식 · 고기구이\n• 전화번호: 678-765-8083\n• 등록 주소: 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Gom Shabu\n• Category: 한식 · 고기구이\n• Address: 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2026-09-03\n• Category: 한식 · 고기구이\n• Address: 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "GOM SHABU SHABU | 3131 Lawrenceville Suwanee Rd Suite C-1 Suwanee GA 30024 | 89 / B"
   },
   {
     "id": "dph-rest-columbus-192",
@@ -6290,39 +6119,40 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "Haeundae",
+    "en_name": "Kalbi / Hae Woon Dae",
     "ko_name": "해운대 암소갈비",
     "search_keyword": "HAE WOON DAE RESTAURANT",
     "health_exact_name": "HAE WOON DAE RESTAURANT",
-    "permit_number": "",
+    "permit_number": "FS044-885291",
     "phone": "770-458-6999",
-    "address": "5805 Buford Hwy. Doraville GA 30340",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
+    "address": "5805 Buford Hwy NE, Doraville, GA 30340",
+    "score_or_grade": "84 / B",
+    "score_or_grade_en": "84 / B",
+    "status_color": "yellow",
+    "updated_date": "2026-04-10",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 84점 (B등급)",
+      "deduction": "DeKalb 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 84 (B)",
+      "deduction": "Verified by DeKalb Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 해운대 암소갈비\n• 업종: 한식 · 고기구이\n• 전화번호: 770-458-6999\n• 등록 주소: 5805 Buford Hwy. Doraville GA 30340",
+      "detailed_report": "• 최신 검사 점수: 84 / B\n• 검사 일자: 2026-04-10\n• 업종: 한식 · 고기구이\n• 전화번호: 770-458-6999\n• 등록 주소: 5805 Buford Hwy NE, Doraville, GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Haeundae\n• Category: 한식 · 고기구이\n• Address: 5805 Buford Hwy. Doraville GA 30340",
+      "detailed_report": "• Latest Score: 84 / B\n• Inspection Date: 2026-04-10\n• Category: 한식 · 고기구이\n• Address: 5805 Buford Hwy NE, Doraville, GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "HAE WOON DAE RESTAURANT | 5805 Buford Hwy NE, Doraville, GA 30340 | 84 / B"
   },
   {
     "id": "dph-rest-suwanee-195",
@@ -6331,39 +6161,40 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Buttumat",
+    "en_name": "BUTTUMAK Korean BBQ",
     "ko_name": "부뚜막",
     "search_keyword": "BUTTUMAK",
     "health_exact_name": "BUTTUMAK",
-    "permit_number": "",
+    "permit_number": "6378446F-1166-4EB7-A875-43A3B53E37B9",
     "phone": "404-772-8888",
-    "address": "45 Satellite Blvd. #B&C Suwanee GA 30024",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
+    "address": "45 Satellite Blvd NW, Suwanee, GA 30024",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-12-21",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 91점 (A등급)",
+      "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 91 (A)",
+      "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 부뚜막\n• 업종: 한식 · 고기구이\n• 전화번호: 404-772-8888\n• 등록 주소: 45 Satellite Blvd. #B&C Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-21\n• 업종: 한식 · 고기구이\n• 전화번호: 404-772-8888\n• 등록 주소: 45 Satellite Blvd NW, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Buttumat\n• Category: 한식 · 고기구이\n• Address: 45 Satellite Blvd. #B&C Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-12-21\n• Category: 한식 · 고기구이\n• Address: 45 Satellite Blvd NW, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "BUTTUMAK | 45 Satellite Blvd NW, Suwanee, GA 30024 | 91 / A"
   },
   {
     "id": "dph-rest-hinesville-196",
@@ -6372,39 +6203,40 @@
     "city": "Hinesville",
     "city_ko": "하인즈빌",
     "county": "Liberty",
-    "en_name": "Seoul",
+    "en_name": "K-Restaurant",
     "ko_name": "서울 식당",
     "search_keyword": "KOREAN RESTAURANT",
     "health_exact_name": "KOREAN RESTAURANT",
-    "permit_number": "",
+    "permit_number": "FSP-089-000566",
     "phone": "912-368-6783",
-    "address": "844 E.G. Miles Pkwy. Hinesville GA 31313",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
+    "address": "844 Elma G Miles Pkwy, Hinesville, GA 31313",
+    "score_or_grade": "99 / A",
+    "score_or_grade_en": "99 / A",
     "status_color": "green",
-    "updated_date": "2026-12",
+    "updated_date": "2026-07-27",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
+      "history": "정기점검 · 최신 99점 (A등급)",
+      "deduction": "Liberty 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
+      "history": "Latest Inspection: 99 (A)",
+      "deduction": "Verified by Liberty Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "하인즈빌(Liberty) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 서울 식당\n• 업종: 한식 · 고기구이\n• 전화번호: 912-368-6783\n• 등록 주소: 844 E.G. Miles Pkwy. Hinesville GA 31313",
+      "detailed_report": "• 최신 검사 점수: 99 / A\n• 검사 일자: 2026-07-27\n• 업종: 한식 · 고기구이\n• 전화번호: 912-368-6783\n• 등록 주소: 844 Elma G Miles Pkwy, Hinesville, GA 31313",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Hinesville (Liberty County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Seoul\n• Category: 한식 · 고기구이\n• Address: 844 E.G. Miles Pkwy. Hinesville GA 31313",
+      "detailed_report": "• Latest Score: 99 / A\n• Inspection Date: 2026-07-27\n• Category: 한식 · 고기구이\n• Address: 844 Elma G Miles Pkwy, Hinesville, GA 31313",
       "tip": "Click Official Health Report below for the latest inspection score."
-    }
+    },
+    "raw_details": "KOREAN RESTAURANT | 844 Elma G Miles Pkwy, Hinesville, GA 31313 | 99 / A"
   },
   {
     "id": "dph-rest-duluth-197",

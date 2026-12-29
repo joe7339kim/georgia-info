@@ -80,10 +80,12 @@ def get_core_tokens(name):
     words = re.findall(r"[a-z0-9]+", str(name).lower())
     return [w for w in words if len(w) >= 2 and w not in GENERIC_WORDS]
 
-
 def default_ym():
     return datetime.now().strftime("%Y-%m")
+
 def parse_raw_details(raw_details):
+    if isinstance(raw_details, list):
+        raw_details = " ".join(str(x) for x in raw_details if x is not None)
     s = " ".join(str(raw_details or "").split())
     if not s:
         return {"exact_name": "", "permit_number": "", "phone": "", "score": None, "grade": ""}
@@ -94,7 +96,7 @@ def parse_raw_details(raw_details):
         cleaned,
         maxsplit=1,
         flags=re.IGNORECASE,
-    ).strip()
+    )[0].strip()
 
     if len(re.findall(r"[A-Za-z]", name_part)) < 2 or re.match(r"^\d{2,3}\s*[ABCU]?\b", name_part):
         name_part = ""
@@ -200,7 +202,11 @@ def record_score_history(history, item_id, score, grade, insp_date, violations=N
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
     return history[item_id]
+
 def apply_score_update(item, score, grade, insp_date, raw_text, history=None, violations=None):
+    if isinstance(raw_text, list):
+        raw_text = "\n".join(str(x) for x in raw_text if x is not None)
+    raw_text = str(raw_text or "")
     insp_date = to_iso_date(insp_date)
     new_score_str = f"{score} / {grade}"
 
