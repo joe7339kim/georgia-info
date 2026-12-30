@@ -1824,10 +1824,14 @@
     },
     "raw_details": "E-GYU REVOLVING SUSHI & KOREAN BBQ | 635 Jesse Jewell Pkwy. Gainesville GA 30501 | 94 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 94.0,
+    "inspection_count": 3,
+    "avg_score": 95.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장",
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
+    ]
   },
   {
     "id": "dph-rest-suwanee-052",
@@ -2553,10 +2557,13 @@
     },
     "raw_details": "KI-KU JAPENESE STEAKHOUSE & SUSHI 3630 MARKETPLACE BLVD STE 850 ATLANTA, GA 30344 | 96 Last Inspection Date: 09-02-2026 For More Information Call: (770) 520-7500 ext. GSRS WINGSTOP GA 1 LLC 3630 MARKETPLACE BLVD STE 830 ATLANTA, GA 30344 Phone",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 5,
+    "avg_score": 96.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
+    ]
   },
   {
     "id": "dph-rest-macon-073",
@@ -7511,10 +7518,14 @@
     },
     "raw_details": "IL MEE RESTAURANT | 1000 Cobb Pkwy N, Marietta, GA 30062 | 87 / B",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 87.0,
+    "inspection_count": 3,
+    "avg_score": 88.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지) [반복 위반]",
+      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지 [반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-suwanee-210",

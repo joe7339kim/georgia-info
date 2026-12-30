@@ -359,8 +359,10 @@ def fetch_dph_permit_history(page, item):
 
     cnt = 0
     core_word = re.split(r"[\s-]+", exact_name or base_kw)[0]
+    permit_matched = False
+    name_targets = None
 
-    # 1순위: 허가번호(permit_number)가 있으면 Additional Search Filters 열어서 허가번호로 직접 검색
+    # 1순위: 허가번호(permit_number) 검색 (Enter 키 제출 적용)
     if permit_num:
         try:
             print(f"  -> [DPH] 1순위 허가번호 검색 시도: '{permit_num}'")
@@ -372,41 +374,44 @@ def fetch_dph_permit_history(page, item):
             p_inp.wait_for(state="visible", timeout=5000)
             p_inp.fill("")
             p_inp.fill(permit_num)
-            page.get_by_role("button", name="Search").first.click()
-            page.wait_for_timeout(random.randint(4500, 6500))
+            p_inp.press("Enter")
+            page.wait_for_timeout(random.randint(4000, 5500))
 
-            if "403 Forbidden" in page.inner_text("body"):
+            body_after = page.inner_text("body")
+            if "403 Forbidden" in body_after:
                 raise RuntimeError("403_FORBIDDEN")
 
-            name_targets = page.locator(f"text=/{re.escape(core_word)}/i")
+            match_kw = exact_name if len(core_word) <= 2 and exact_name else core_word
+            name_targets = page.locator(f"text=/{re.escape(match_kw)}/i")
             cnt = name_targets.count()
             print(f"  -> [DPH] 허가번호 검색 결과 매칭 요소: {cnt}개")
+
+            if 1 <= cnt <= 5 and permit_num.upper() in body_after.upper():
+                permit_matched = True
+            else:
+                print("  -> [DPH] 허가번호 1:1 매칭 실패 -> 2순위 상호명 검색으로 전환")
+                cnt = 0
         except RuntimeError:
             raise
         except Exception as e:
             print(f"  -> [DPH] 허가번호 필터 입력 생략 ({e})")
+            cnt = 0
 
-    # 2순위 (폴백): 허가번호로 못 찾은 경우 기존 도시 + 상호명 검색
-    if cnt == 0:
+    # 2순위 (폴백): 페이지 새로고침 후 깔끔한 상태에서 상호명 + Enter 키 제출
+    if not permit_matched:
+        page.goto(GA_BASE_URL, timeout=30000, wait_until="domcontentloaded")
+        page.wait_for_timeout(2000)
+
+        two_words = " ".join((exact_name or base_kw).split()[:2])
         search_candidates = []
         for cand_q in [
             exact_name,
+            two_words,
             exact_name.replace(" ", "-") if " " in exact_name else "",
-            base_kw.split()[0] if base_kw else "",
+            base_kw.split()[0] if base_kw and len(base_kw.split()[0]) >= 3 else "",
         ]:
             if cand_q and cand_q not in search_candidates:
                 search_candidates.append(cand_q)
-
-        if city_norm:
-            try:
-                city_sel = page.locator("#city")
-                opts = city_sel.locator("option").all_inner_texts()
-                matched_opt = next((o for o in opts if o.strip().upper() == city_norm), None)
-                if matched_opt:
-                    city_sel.select_option(label=matched_opt)
-                    page.wait_for_timeout(1000)
-            except Exception:
-                pass
 
         for q_try in search_candidates:
             print(f"  -> [DPH] 2순위 상호명 검색 시도: '{q_try}' ({city})")
@@ -414,19 +419,20 @@ def fetch_dph_permit_history(page, item):
             inp.wait_for(state="visible", timeout=10000)
             inp.fill("")
             inp.fill(q_try)
-            page.get_by_role("button", name="Search").first.click()
-            page.wait_for_timeout(random.randint(4500, 6500))
+            inp.press("Enter")
+            page.wait_for_timeout(random.randint(4000, 5500))
 
             if "403 Forbidden" in page.inner_text("body"):
                 raise RuntimeError("403_FORBIDDEN")
 
-            name_targets = page.locator(f"text=/{re.escape(core_word)}/i")
+            name_targets = page.locator(f"text=/{re.escape(q_try)}/i")
             cnt = name_targets.count()
             print(f"  -> [DPH] 상호명 검색 결과 매칭 요소: {cnt}개")
-            if cnt > 0:
+            if 1 <= cnt <= 15:
                 break
+            cnt = 0
 
-    if cnt == 0:
+    if cnt == 0 or name_targets is None:
         return []
 
     for i in range(min(cnt, 10)):
@@ -461,7 +467,6 @@ def fetch_dph_permit_history(page, item):
             continue
         seen_urls.add(full_href)
 
-        # 링크 주변 조상(최대 4단계)에서 날짜/점수 탐색
         row_txt = ""
         for depth in (1, 2, 3, 4):
             try:
@@ -486,7 +491,6 @@ def fetch_dph_permit_history(page, item):
         if not m_dt:
             m_dt = re.search(r"\b(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})\b", f"{row_txt} {clean_rep[:1500]}")
 
-        # 'CURRENT SCORE CURRENT GRADE 91 A' 패턴 최우선 추출
         m_sc = re.search(r"CURRENT\s*SCORE(?:\s*CURRENT\s*GRADE)?\s*[:\-]?\s*\b([5-9]\d|100)\b", clean_rep, re.IGNORECASE)
         if not m_sc:
             no_prev = re.sub(r"(?:Last|Prior|Previous)\s*Score\s*\d{2,3}", "", clean_rep[:2500], flags=re.IGNORECASE)
@@ -499,9 +503,7 @@ def fetch_dph_permit_history(page, item):
         insp_date = to_iso_date(m_dt.group(1).replace("/", "-"))
         sc = int(m_sc.group(1))
         gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
-        # 체크박스 라벨('Routine Followup Initial') 오탐 방지: row_txt에 명시된 경우만 Follow-Up
         insp_type = "Follow-Up" if "follow" in row_txt.lower() else "Routine"
-
 
         violations = parse_violations_from_report_text(rep_text)
         entries.append({

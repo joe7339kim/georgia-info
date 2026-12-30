@@ -2233,7 +2233,126 @@
     {
       "date": "2026-09-02",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.07(3)(a)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D (511-6-1.07(3)(a))",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "Observed failure to provide handwashing sink in main kitchen with hand cleaning provision. 511-6-1.07(3)(a) - Handwashing Cleanser, Availability (Pf) (3) Numbers and Capacities. (a) Handwashing Cleanser, Availability. Each handwashing sink or group of two adjacent handwashing sinks shall be provided with a supply of hand cleaning liquid, powder, or bar soap. Pf PIC put bottle of hand soap at sink, shipment of more soap arriving in a day. Corrected On-Site. New Violation.",
+          "comment_ko": "주 주방에 손 세척 장치와 함께 손을 씻을 수 있는 싱크대를 제공하지 않는 것이 관찰되었습니다. 511-6-1.07(3)(a) - 손 세척제, 가용성(Pf) (3) 수량 및 용량. (a) 손세정제, 가용성. 각 손세척대 또는 인접한 두 개의 손세척대 그룹에는 손 세척액, 분말 또는 비누가 공급되어야 합니다. Pf PIC는 세면대에 손 비누 한 병을 놓아두었고, 하루 안에 더 많은 비누가 도착했습니다. 현장에서 수정되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2026-04-13",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(6)(c)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "11C (511-6-1.04(6)(c))",
+          "title_ko": "농산물·식재료 세척 기준 준수",
+          "comment_en": "Observed failure to use approved thawing method for TCS control for safety food. Observed container of rice thawing on counter at 54F. (c) Thawing. Except as specified in paragraph 4 of this subsection, time/temperature control for safety food shall be thawed: 2. Completely submerged under running water: (i) At a water temperature of 70°F (21°C) or below, PF (ii) With sufficient water velocity to agitate and float off loose particles in an overflow PF, and (iii) For a period of time that does not allow thawed portions of ready-to-eat food to rise above 41°F (5°C), or (iv) For a period of time ",
+          "comment_ko": "안전 식품의 TCS 관리를 위해 승인된 해동 방법을 사용하지 않는 것이 관찰되었습니다. 54층 카운터에서 쌀이 해동되는 컨테이너를 관찰했습니다. (c) 해동. 본 하위 섹션의 4항에 명시된 경우를 제외하고 안전 식품의 시간/온도 관리는 해동되어야 합니다. 2. 흐르는 물에 완전히 담그십시오. (i) 수온이 70°F(21°C) 이하인 경우 PF (ii) 오버플로 PF에서 느슨한 입자를 휘젓고 떠내릴 수 있을 만큼 충분한 물 속도로 (iii) 해동되지 않는 기간"
+        },
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "Observed failure to maintain ice scoop placed in a clean, protected location, observed ice scoop submerged in ice. (k)Storage of In-Use Utensils. During pauses in food preparation or dispensing, food preparation and dispensing utensils shall be stored: 2. Completely submerged under running water: (i) At a water temperature of 70°F (21°C) or below, PF (ii) With sufficient water velocity to agitate and float off loose particles in an overflow PF, and (iii) For a period of time that does not allow thawed portions of ready-to-eat food to rise above 41°F (5°C), or (iv) For a period of time that doe",
+          "comment_ko": "얼음 주걱을 깨끗하고 보호된 위치에 두지 않은 것이 관찰되었으며, 얼음 주걱이 얼음 속에 잠겨 있는 것이 관찰되었습니다. (k) 사용 중인 기구의 보관. 음식 준비 또는 분배가 중단되는 동안 음식 준비 및 분배 도구는 다음과 같이 보관해야 합니다. 2. 흐르는 물에 완전히 잠겨야 합니다. (i) 수온이 21°C(70°F) 이하인 경우 PF (ii) 오버플로 PF에서 느슨한 입자를 휘저어 떠내릴 수 있을 만큼 충분한 물 속도로 (iii) 허용되지 않는 기간 동안"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-04",
+      "score": 90,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.05(7)(a)1",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B (511-6-1.05(7)(a)1)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed porous towels under cutting boards on prep table removed after cutting raw chicken. Observed heavy stain and black mold-like substance on cutting boards in the bar area. 511-6-1.05(7)(a)1 - Equipment, Food-Contact Surfaces & Utensils. Cleaning of Equipment and Utensils. (a) Equipment, Food-Contact Surfaces, and Utensils. 1. Equipment food-contact surfaces and utensils shall be clean to sight and touch. PIC will replace cutting boards, and will not use porous cloths under cutting boards, do not place dirty cutting boards in prep sink, and must clean and sanitize prep area between uses.",
+          "comment_ko": "생 닭고기를 자른 후 제거한 준비 테이블의 도마 아래에 있는 다공성 수건이 관찰되었습니다. 바 부분의 도마에 심한 얼룩과 검은 곰팡이 같은 물질이 관찰되었습니다. 511-6-1.05(7)(a)1 - 장비, 식품 접촉 표면 및 기구. 장비 및 기구 청소. (a) 장비, 식품 접촉 표면 및 기구. 1. 장비의 식품 접촉 표면과 기구는 눈에 보이고 만질 때 깨끗해야 합니다. PIC에서는 도마를 교체하고, 도마 밑에 다공성 천을 사용하지 않으며,"
+        },
+        {
+          "code": "511-6-1.04(6)(g)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-2 (511-6-1.04(6)(g))",
+          "title_ko": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+          "comment_en": "Observed several foods in walk-in cooler with no date marking (ready to eat rice, shrimp, chicken, fish, etc.). 511-6-1.04(6)(g) - Ready-To-Eat Time/Temperature Control for Safety Food, Date Marking (Pf) (g) Ready-to-Eat Time/Temperature Control for Safety Food, Date Marking 1. Except when packaging food using a reduced oxygen packaging method, and except as specified in paragraphs 5 and 6 of this subsection, refrigerated, ready-to-eat, time/temperature control for safety food prepared and held in a food establishment for more than 24 hours shall be clearly marked to indicate the date or day b",
+          "comment_ko": "날짜 표시 없이 워크인 쿨러에서 여러 가지 음식을 관찰했습니다(밥, 새우, 닭고기, 생선 등을 바로 먹을 수 있음). 511-6-1.04(6)(g) - 안전 식품에 대한 바로 먹을 수 있는 시간/온도 관리, 날짜 표시(Pf) (g) 안전 식품에 대한 바로 먹을 수 있는 시간/온도 관리, 날짜 표시 1. 산소 감소 포장 방법을 사용하여 식품을 포장하는 경우를 제외하고, 본 하위 섹션의 5항과 6항에 명시된 경우를 제외하고, 냉장 보관, 즉석 식품, 준비 및 보관되는 안전 식품에 대한 시간/온도 관리"
+        },
+        {
+          "code": "511-6-1.06(2)(r)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "16B (511-6-1.06(2)(r))",
+          "title_ko": "화장실 위생 관리 및 환기·청결 유지",
+          "comment_en": "Observed Faucet/handle of the bar area hand sink not working and will need to be fixed. 511-6-1.06(2)(r) - System Maintained in Good Repair (P, C) (r) System Maintained in Good Repair. A plumbing system shall be repaired according to law; P and maintained in good repair. PIC will fix and maintain in good condition. New Violation.",
+          "comment_ko": "바 영역 세면대의 수도꼭지/손잡이가 작동하지 않는 것으로 확인되어 수정해야 합니다. 511-6-1.06(2)(r) - 시스템이 양호한 상태로 유지 관리됨(P, C) (r) 시스템이 양호한 상태로 유지됨. 배관 시스템은 법에 따라 수리해야 합니다. P이며 수리 상태가 양호하게 유지되었습니다. PIC는 양호한 상태로 수리하고 유지관리할 것입니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-02-10",
+      "score": 99,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "Observed in-use utensil (bowl) improperly stored within the vegetables. CA: PIC was advised to remove utensil and that any scoop needs a handle that is not in contact with food. Storage of In-Use Utensils. During pauses in food preparation or dispensing, food preparation and dispensing utensils shall be stored New Violation.",
+          "comment_ko": "사용 중인 식기(그릇)가 야채 안에 부적절하게 보관되어 있는 것이 관찰되었습니다. CA: PIC는 식기를 제거하고 모든 국자는 음식과 접촉하지 않는 손잡이가 필요하다는 권고를 받았습니다. 사용 중인 기구 보관. 식품 준비 또는 제공이 중단되는 동안 식품 준비 및 제공 도구는 신규 위반으로 보관되어야 합니다."
+        }
+      ]
+    },
+    {
+      "date": "2024-01-02",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-johnscreek-077": [
@@ -7768,6 +7887,265 @@
           "comment_ko": "EHS는 바 구역의 세면대와 음료수 상자 근처에 파리 트랩이 걸려 있는 것을 관찰했습니다. (l) 죽거나 갇힌 새, 곤충, 설치류 및 기타 해충 제거. 죽거나 갇힌 새, 곤충, 설치류 및 기타 해충은 축적, 분해 또는 해충 유인을 방지하는 빈도로 통제 장치 및 건물에서 제거되어야 합니다. PIC가 파리덫을 제거했습니다. COS. 현장 수정이었습니다. 새로운 위반. 수정일: 2024년 7월 2일"
         }
       ]
+    }
+  ],
+  "dph-rest-marietta-209": [
+    {
+      "date": "2026-07-16",
+      "score": 87,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지) [반복 위반]",
+          "comment_en": "Observed several items (peeled onions, salt, sugar, msg, dry seasonings) on prep top counter in main kitchen. Observed sliced carrots, mushrooms, raw pork, sprouts, spicy sauce, and radish) in main kitchen 3 door RIC uncovered. C/A- When storing the food in packages, covered containers, or wrappings, except for loosely covered or uncovered containers in which food is being cooled if protected from overhead contamination; COS- All items were covered with plastic or lids Corrected On-Site. Repeat Violation.",
+          "comment_ko": "메인 주방의 조리대 상단 카운터에서 여러 품목(껍질을 벗긴 양파, 소금, 설탕, msg, 건조 조미료)을 관찰했습니다. 메인 주방 3도어 RIC에서 얇게 썬 당근, 버섯, 생돼지고기, 콩나물, 매운 소스, 무)를 관찰합니다. C/A- 식품을 포장, 덮개가 있는 용기 또는 랩에 보관하는 경우. 단, 머리 위 오염으로부터 보호되는 경우 식품을 냉각시키는 느슨하게 덮거나 덮지 않은 용기는 제외됩니다. COS - 모든 품목은 플라스틱이나 뚜껑으로 덮여 있었고 현장에서 수정되었습니다. 반복하다"
+        },
+        {
+          "code": "511-6-1-.04(7)(e)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "5-2 (511-6-1-.04(7)(e))",
+          "title_ko": "생식·덜 익힌 동물성 식품 소비자 주의문구 고지 [반복 위반]",
+          "comment_en": "Observed consumer advisory missing on Lunch Special menu. Observed consumer advisory missing proper disclosure description for raw animal protein (egg) that is served raw or under cooked. C/A-if an animal food such as beef, eggs, fish, lamb, pork, poultry, or shellfish is served or sold raw, undercooked, or without otherwise being processed to eliminate pathogens, either in ready-to-eat form or as an ingredient in another ready-to-eat food, the permit holder shall inform consumers of the significantly increased risk of consuming such foods by way of a disclosure and reminder, as specified in p",
+          "comment_ko": "점심 특별 메뉴에 소비자 권고 사항이 누락되었습니다. 관찰된 소비자 권고에는 날것 또는 덜 익힌 상태로 제공되는 생동물성 단백질(계란)에 대한 적절한 공개 설명이 누락되었습니다. C/A-소고기, 계란, 생선, 양고기, 돼지고기, 가금류 또는 조개류와 같은 동물성 식품이 날것, 덜 익은 상태 또는 병원균 제거를 위한 가공을 거치지 않은 상태로 바로 먹을 수 있는 형태로 또는 다른 즉석 먹을 수 있는 식품의 성분으로 제공되거나 판매되는 경우, 허가증 보유자는 소비자에게 다음과 같은 의미를 알려야 합니다."
+        },
+        {
+          "code": "511-6-1.07(3)(d)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "13A (511-6-1.07(3)(d))",
+          "title_ko": "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+          "comment_en": "Observed hand sink in main kitchen and front service missing hand washing signage. C/A- A sign or poster that notifies food employees to wash their hands shall be provided at all handwashing sinks used by food employees and shall be clearly visible to food employees. New Violation.",
+          "comment_ko": "메인 주방의 세면대와 손 씻기 표지판이 없는 프런트 서비스를 발견했습니다. C/A - 식품 직원이 사용하는 모든 세면대에 식품 직원에게 손을 씻으라고 알리는 표지판이나 포스터를 제공해야 하며 식품 직원이 명확하게 볼 수 있어야 합니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-12-02",
+      "score": 81,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 6,
+      "summary_ko": "정기 점검 결과 총 6건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "6 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(5)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-1B (511-6-1.03(5)(c))",
+          "title_ko": "손 씻기 및 위생 수칙 준수",
+          "comment_en": "OBSERVED EMPLOYEE LEAVE BATHROOM AND PREPARE RICE BOWLS WITHOUT WASHING HANDS UPON RE-ENTERING THE KITCHEN. OBSERVED COOK HANDLE RAW BEEF WITH GLOVED HANDS AND PREPARE READY TO EAT FOODS AND TOUCH CLEAN EQUIPMENT WITHOUT WASHING HANDS IN BETWEEN GLOVE CHANGES. C/A: Food employees shall clean their hands and exposed portions of their arms immediately before engaging in food preparation including working with exposed food, clean equipment and utensils, and unwrapped single-service and single-use articles P and: (i) After touching bare human body parts other than clean hands and clean, exposed ar",
+          "comment_ko": "관찰된 직원은 주방에 다시 들어갈 때 손을 씻지 않고 화장실을 떠나 밥그릇을 준비합니다. 관찰된 요리사는 장갑을 낀 손으로 생 쇠고기를 다루고 음식을 먹을 준비를 하고 장갑 교체 사이에 손을 씻지 않고 깨끗한 장비를 만집니다. C/A: 식품 직원은 노출된 식품 작업, 깨끗한 장비 및 기구, 포장되지 않은 일회용품 및 일회용품을 포함하여 음식 준비에 참여하기 직전에 손과 팔의 노출된 부분을 씻어야 합니다."
+        },
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+          "comment_en": "OBSERVED LEAFY GREENS, DUMPLINGS, CUT CELERY, CUCUMBER AND CABBAGE, RAW PORK, TOFU, BEAN SPROUTS, CONTAINER WATERCREST, BOWL OF CILANTRO AND CONTAINER OF RED PASTE STORED UNCOVERED AND UNPROTECTED FROM CONTAMINATION IN REACH IN COOLER IN MAIN KITCHEN. OBSERVED CUT CELERY, ONION, BELL PEPPERS AND CABBAGE, TOFU, CONTAINER OF GARLIC, SEASONINGS INCLUDING SALT, SUGAR, MSG AND DRY SAUCE STORED UNCOVERED AND UNPROTECTED FROM CONTAMINATION ON SMALL PREP TABLE NEAR GRILL IN MAIN KITCHEN. OBSERVED INTESTINES, INNARDS, DUMPLINGS, RAW BEEF, HOT DOGS, SHRIMP, CLAMS, MUSSELS, WHOLE CRABS AND SLICED COW TON",
+          "comment_ko": "관찰된 잎채소, 만두, 잘린 셀러리, 오이 및 양배추, 생돼지고기, 두부, 콩나물, 용기 물냉이, 고수 한 그릇, 붉은 페이스트 용기는 덮지 않고 오염으로부터 보호되지 않은 상태로 메인 주방의 쿨러에 보관되어 있습니다. 잘린 셀러리, 양파, 피망, 양배추, 두부, 마늘 용기, 소금을 포함한 조미료, 설탕, MSG 및 건조 소스를 메인 주방 그릴 근처의 작은 준비 테이블에 덮지 않고 오염으로부터 보호되지 않은 상태로 보관합니다. 관찰된 관심"
+        },
+        {
+          "code": "511-6-1.05(7)(a)1",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B (511-6-1.05(7)(a)1)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "OBSERVED FOOD RESIDUE IN BOWLS STORED AS CLEAN AND READY TO EAT IN FRONT FOOD SERVICE AREA C/A: ALL FOOD CONTACT SURFACES SHALL BE CLEAN TO SIGHT AND TOUCH COS: BOWLS PLACED IN WAREWASHING TO BE CLEANED AND SANITIZED Corrected On-Site. New Violation.",
+          "comment_ko": "관찰된 그릇에 남아 있는 음식 잔여물은 깨끗한 상태로 보관되어 앞 음식 서비스 구역에서 바로 먹을 수 있습니다. C/A: 모든 음식 접촉 표면은 보고 만질 수 있을 정도로 깨끗해야 합니다. COS: 그릇은 현장에서 세척 및 소독되도록 식기 세척기에 놓아두었습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1-.04(7)(e)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "5-2 (511-6-1-.04(7)(e))",
+          "title_ko": "생식·덜 익힌 동물성 식품 소비자 주의문구 고지",
+          "comment_en": "OBSERVED CONSUMER ADVISORY WITHOUT PROPER DISCLOSURE FOR RAW ANIMAL PROTEINS THAT MAY BE SERVED RAW OR UNDERCOOKED C/A: If an animal food such as beef, eggs, fish, lamb, pork, poultry, or shellfish is served or sold raw, undercooked, or without otherwise being processed to eliminate pathogens, either in ready-to-eat form or as an ingredient in another ready-to-eat food, the permit holder shall inform consumers of the significantly increased risk of consuming such foods by way of a disclosure and reminder, as specified in paragraphs 2 and 3 of this subsection using brochures, deli case or menu ",
+          "comment_ko": "날것 또는 덜 익힌 상태로 제공될 수 있는 생 동물성 단백질에 대한 적절한 공개가 없는 관찰된 소비자 권고 C/A: 쇠고기, 계란, 생선, 양고기, 돼지고기, 가금류 또는 조개류와 같은 동물성 식품이 날것, 덜 익은 상태 또는 병원균 제거를 위한 가공 없이 즉석 섭취 형태 또는 다른 즉석 섭취 식품의 성분으로 제공 또는 판매되는 경우, 허가는 소유자는 공개를 통해 소비자에게 해당 식품을 섭취할 때 발생할 수 있는 위험이 크게 증가했음을 알려야 합니다."
+        },
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "OBERVED TONGS STORED IN STANDING WATER BEING MAINTAINED AT 66F ON PREP TABLE IN MAIN KITCHEN C/A: WHEN STORING UTENSILS IN STANDING WATER IN BETWEEN USE, THE WATER SHALL BE MAINTAINED AT 135F OR ABOVE COS: WATER REMOVED; UTENSIL REPLACED Corrected On-Site. New Violation.",
+          "comment_ko": "고인 물에 보관된 집게는 메인 주방의 준비 테이블에서 66F로 유지됩니다. C/A: 사용 사이에 식기를 고인 물에 보관할 때 물은 135F 이상으로 유지되어야 합니다. COS: 물을 제거합니다. 기구가 현장에서 수정되어 교체되었습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(4)(b)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17D (511-6-1.07(4)(b))",
+          "title_ko": "주방 조명 조도 및 환기 후드 설비 유지",
+          "comment_en": "OBSERVED FOOD FOR EMPLOYEES STORED AMONGST FOOD FOR SALE IN REACH IN COOLER IN MAIN KITCHEN. C/A: THERE SHALL BE A DESIGNATED AREA FOR EMPLOYEE PERSONAL BELONGINGS STORED AWAY FROM FOOD FOR SALE AND CLEAN EQUIPMENT/UTENSILS TO PREVENT CONTAMINATION COS: BELONGINGS REMOVED Corrected On-Site. New Violation.",
+          "comment_ko": "관찰된 직원용 식품은 메인 주방의 쿨러에 있는 판매용 식품 사이에 보관되어 있습니다. C/A: 직원의 개인 소지품을 판매용 식품과 멀리 떨어진 곳에 보관하고 오염을 방지하기 위한 깨끗한 장비/기구를 위한 지정된 구역이 있어야 합니다. COS: 소지품은 현장에서 제거하고 수정했습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2024-04-16",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(m)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12C (511-6-1.04(4)(m))",
+          "title_ko": "행주·물수건 소독액 농도 및 위생적 보관",
+          "comment_en": "Observed front service sanitizer bucket and main kitchen sanitizer bucket testing at 10ppm chlorine. C/A-When not in use wiping cloths shall be held between uses in a chemical sanitizer solution at a concentration specified under DPH Rule 511-6-1-.05(6)(n); Chlorine 50-100ppm chlorine COS-PIC remade sanitizer buckets to 50 ppm chlorine Corrected On-Site. New Violation.",
+          "comment_ko": "10ppm 염소에서 전면 서비스 소독제 통과 메인 주방 소독제 통 테스트를 관찰했습니다. C/A-사용하지 않을 때 닦는 천은 DPH 규칙 511-6-1-.05(6)(n)에 지정된 농도의 화학 소독제 용액에 담가두어야 합니다. 염소 50-100ppm 염소 COS-PIC은 소독제 버킷을 염소 50ppm으로 재제작하여 현장에서 수정했습니다. 새로운 위반."
+        }
+      ]
+    }
+  ],
+  "dph-rest-gainesville-051": [
+    {
+      "date": "2026-09-08",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 5,
+      "summary_ko": "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "5 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(5)(g)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12B (511-6-1.03(5)(g))",
+          "title_ko": "개인 위생, 머리망·모자 착용 및 청결한 복장",
+          "comment_en": "Employee observed preparing food wearing a wrist watch on her wrist. 511-6-1.03(5)(g) - Jewelry (C) (g) Jewelry. Except for a plain ring such as a wedding band food employees may not wear jewelry including medical information jewelry on their arms and hands while preparing food. New Violation.",
+          "comment_ko": "직원은 손목시계를 차고 음식을 준비하는 모습을 지켜봤습니다. 511-6-1.03(5)(g) - 보석류 (C) (g) 보석류. 결혼반지 등 일반 반지를 제외하고 음식을 준비하는 동안 직원은 팔과 손에 의료정보 장신구를 포함한 장신구를 착용할 수 없습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.02(1)(d)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "13A (511-6-1.02(1)(d))",
+          "title_ko": "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+          "comment_en": "The current inspection report was not displayed during the inspection. The previous inital inspection was displayed on the wall.This inspection report had a 100 on it. The last inspection has a score of 92. New Violation.",
+          "comment_ko": "검사 중에는 현재 검사 보고서가 표시되지 않았습니다. 이전 초기 검사가 벽에 전시되어 있었습니다. 이 검사 보고서에는 100이 표시되어 있었습니다. 마지막 검사의 점수는 92입니다. 새로운 위반입니다."
+        },
+        {
+          "code": "511-6-1.05(3)(h),(i),(j)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "15B (511-6-1.05(3)(h),(i),(j))",
+          "title_ko": "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
+          "comment_en": "Facility uses Quart sanitizer at the (3) Compartment sink, but no quart sanitizer test strip was observed in the facility during the inspection. ) Sanitizing Solutions, Testing Devices. A test kit or other device that accurately measures the concentration in mg/L of sanitizing solutions shall be provided. Pf j) Cleaning Agents and Sanitizers. 1. Cleaning agents that are used to clean equipment and utensils as specified under section (7) of this Rule, shall be provided and available for use during all hours of operation. Pf 2. Except for those that are generated on-site at the time of use, chem",
+          "comment_ko": "시설에서는 (3) 칸막이 싱크대에서 쿼트 소독제를 사용했지만 검사 중 시설에서 쿼트 소독제 테스트 스트립이 관찰되지 않았습니다. ) 살균 솔루션, 테스트 장치. 소독액의 농도를 mg/L 단위로 정확하게 측정하는 테스트 키트 또는 기타 장치가 제공되어야 합니다. Pf j) 세척제 및 소독제. 1. 본 규칙의 (7)항에 명시된 장비 및 기구를 청소하는 데 사용되는 세척제를 제공하고 해당 기간 동안 사용할 수 있도록 해야 합니다."
+        },
+        {
+          "code": "511-6-1.06(5)(k),(l)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17B (511-6-1.06(5)(k),(l))",
+          "title_ko": "불필요한 물품 적치 금지 및 정리정돈",
+          "comment_en": "Accumulated debris was observed on the floor around the Dumpster at the back of the facility. New Violation.",
+          "comment_ko": "시설 뒤편 쓰레기 수거통 주변 바닥에 쌓인 잔해가 관찰되었습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(5)(a),(b)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17C (511-6-1.07(5)(a),(b))",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Acuumulated ice debris was observed in the reach in (2) door unit in the kitchen. New Violation.",
+          "comment_ko": "주방의 (2) 도어 유닛 손이 닿는 부분에 쌓인 얼음 잔해가 관찰되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.06(2)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D (511-6-1.06(2)(c))",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "The hand sinks in the restroom were observed at temperatures less than 85 Degrees Fahrenheit. 511-6-1.06(2)(c) - Handwashing sinks, Installation (Pf, C) (c) Handwashing Sink Installation. 1. A handwashing sink shall be equipped to provide tempered water at a temperature of at least 85ºF (29.4 ºC) through a mixing valve or combination faucet. P New Violation.",
+          "comment_ko": "화장실의 세면대는 화씨 85도 미만의 온도에서 관찰되었습니다. 511-6-1.06(2)(c) - 손세척대, 설치(Pf, C) (c) 손세척대 설치. 1. 손세척용 싱크대는 혼합 밸브 또는 복합 수도꼭지를 통해 최소 85°F(29.4°C) 온도의 온도 조절된 물을 제공할 수 있어야 합니다. P 새로운 위반."
+        },
+        {
+          "code": "511-6-1.06(2)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D (511-6-1.06(2)(c))",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "The hand sinks at the rest rooms were observed not maintaining a continous flow of runing water for 15 seconds A self-closing, slow-closing, or metering faucet shall provide a flow of water for at least 15 seconds without the need to reactivate the faucet. New Violation.",
+          "comment_ko": "화장실의 세수대에서는 15초 동안 흐르는 물이 지속적으로 흐르지 않는 것이 관찰되었습니다. 자동 닫힘, 천천히 닫히는 수도꼭지 또는 계량 수도꼭지는 수도꼭지를 다시 작동할 필요 없이 최소 15초 동안 물의 흐름을 제공해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.05(6)(n)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B (511-6-1.05(6)(n))",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Dish machine in kitchen measured less than 10ppm of chlorine when measured with a chemical test kit. 511-6-1.05(6)(n) - Manual and Mechanical Warewashing Equipment, Chemical Sanitization-Temperature, pH, Concentration, Hardness (P,Pf) (n) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical sanitizer used in a sanitizing solution for a manual or mechanical operation at contact times specified under subsection (8)(b)3 of this Rule shall meet the requirements specified in DPH Rule 511-6-1-.07(6)(g), shall be used in accorda",
+          "comment_ko": "주방에 있는 식기세척기는 화학 테스트 키트로 측정했을 때 염소 함량이 10ppm 미만으로 측정되었습니다. 511-6-1.05(6)(n) - 수동 및 기계 세척 장비, 화학적 살균 - 온도, pH, 농도, 경도(P,Pf)(n) 수동 및 기계 세척 장비, 화학적 살균 - 온도, pH, 농도 및 경도. 본 조항의 하위 섹션 (8)(b)3에 따라 지정된 접촉 시간에 수동 또는 기계적 작업을 위한 소독 용액에 사용되는 화학적 소독제"
+        },
+        {
+          "code": "511-6-1.05(7)(a)1",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B (511-6-1.05(7)(a)1)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Accumulated mold debris was observed inside the ice machine in the kitchen. 511-6-1.05(7)(a)1 - Equipment, Food-Contact Surfaces,& Utensils (Pf) (7) Cleaning of Equipment and Utensils. (a) Equipment, Food-Contact Surfaces, and Utensils. 1. Equipment food-contact surfaces and utensils shall be clean to sight and touch. Pf. Note: Manager will clean the ice machine at the end of the day. New Violation.",
+          "comment_ko": "주방 제빙기 내부에 쌓인 곰팡이 잔해가 관찰되었습니다. 511-6-1.05(7)(a)1 - 장비, 식품 접촉 표면 및 기구(Pf) (7) 장비 및 기구 세척. (a) 장비, 식품 접촉 표면 및 기구. 1. 장비의 식품 접촉 표면과 기구는 눈에 보이고 만질 때 깨끗해야 합니다. Pf. 참고: 하루가 끝나면 관리자가 제빙기를 청소할 것입니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-11-10",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ]
 }
