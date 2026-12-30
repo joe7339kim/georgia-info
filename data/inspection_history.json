@@ -3137,9 +3137,9 @@
       "score": 95,
       "grade": "A",
       "inspection_type": "Routine",
-      "violation_count": 1,
-      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "Inspectors cited 1 violation(s).",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
       "violations": [
         {
           "code": "12C (511-6-1.04(4)(m))",
@@ -3150,6 +3150,26 @@
           "title_ko": "위생 점검 항목 (12C)",
           "comment_en": "Observed a soiled wiping cloth on the prep table. Cloths in-use for wiping counters and other equipment surfaces shall be stored in sanitizer of the appropriate concentration in-between uses and laundered daily. (C)\nCorrective Actions: Person in charge placed the soiled wiping cloth in the sanitizer bucket. | Corrective Actions: Person in charge placed the soiled wiping cloth in the sanitizer bucket.",
           "comment_ko": "준비 테이블 위의 더러워진 걸레를 관찰했습니다. 카운터 및 기타 장비 표면을 닦는 데 사용하는 천은 사용 중간에 적절한 농도의 소독제에 보관하고 매일 세탁해야 합니다. (다)\n시정 조치: 담당자가 더러워진 닦는 천을 소독제 통에 넣었습니다.\n• 현장 시정 조치: 담당자가 더러워진 걸레를 소독제 ​​통에 넣었습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "위생 점검 항목 (14B)",
+          "comment_en": "Observed metal food containers that were stored as clean containers that were stacked together wet. Cleaned equipment and utensils, laundered linens, and single-service and single-use articles shall be stored: (i) in a clean, dry location; (ii) where they are not exposed to splash, dust, or other contamination; and (iii) at least 6 inches above the floor. (C)\nCorrective Actions: Person in charge re-washed all dishes and allowed them to dry appropriately so that they were not stacked together wet. | Corrective Actions: Person in charge re-washed all dishes and allowed them to dry appropriately ",
+          "comment_ko": "젖은 상태로 쌓아서 깨끗한 용기로 보관된 금속 식품 용기를 관찰했습니다. 청소된 장비 및 기구, 세탁된 리넨, 일회용 및 일회용 물품은 다음과 같이 보관해야 합니다. (i) 깨끗하고 건조한 장소; (ii) 물 튀김, 먼지 또는 기타 오염 물질에 노출되지 않는 경우 (iii) 바닥에서 최소 6인치 위에 위치합니다. (다)\n시정 조치: 담당자가 모든 식기를 다시 세척하고 적절하게 건조시켜 젖은 채로 쌓이지 않도록 했습니다.\n• 현장 시정 조치: 담당자는 모든 식기를 다시 세척하고 적절하게 건조시켜 젖은 채로 쌓이지 않도록 했습니다."
+        },
+        {
+          "code": "15C (511-6-1.05(7)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15C: .05(7)(a)",
+          "title_ko": "위생 점검 항목 (15C)",
+          "comment_en": "Observed sticker/label residue on the exterior portion of the containers that were being stored as clean containers. Nonfood-contact surfaces of equipment shall be kept free of an accumulation of dust, dirt, food residue, and other debris. (C)\nCorrective Actions: Person in charge removed the sticker from the container and re-washed the food container. | Corrective Actions: Person in charge removed the sticker from the container and re-washed the food container.",
+          "comment_ko": "깨끗한 용기로 보관되었던 용기 외부 부분에 스티커/라벨 잔여물이 관찰되었습니다. 식품과 접촉하지 않는 장비 표면에는 먼지, 오물, 식품 잔여물, 기타 잔해물이 쌓이지 않도록 유지해야 합니다. (다)\n시정조치: 담당자가 용기에 부착된 스티커를 제거하고 식품용기를 다시 세척하였습니다.\n• 현장 시정 조치: 담당자가 용기에 부착된 스티커를 제거하고 식품용기를 다시 세척하였습니다."
         }
       ]
     },
@@ -3158,10 +3178,31 @@
       "score": 82,
       "grade": "B",
       "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "No violations cited.",
-      "violations": []
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "2-1C (511-6-1.04(4)(a))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-1C: .04(4)(a)",
+          "title_ko": "위생 점검 항목 (2-1C)",
+          "comment_en": "Observed employee cutting and preparing raw broccoli for service (not to be cooked) with bare hands. Except when washing fruits and vegetables, food employees shall not contact exposed, ready-to-eat food with their bare hands and shall use suitable utensils such as deli tissue, spatulas, tongs, single-use gloves, or dispensing equipment. (P)\nCorrective Actions: Broccoli was discarded. | Corrective Actions: Broccoli was discarded.",
+          "comment_ko": "직원이 맨손으로 서비스용 생브로콜리를 자르고 준비하는 모습(조리하지 않음)을 관찰했습니다. 과일과 채소를 세척할 때를 제외하고, 식품 직원은 노출된 바로 먹을 수 있는 식품을 맨손으로 접촉해서는 안 되며, 델리 티슈, 주걱, 집게, 일회용 장갑 또는 분배 장비와 같은 적절한 도구를 사용해야 합니다. (피)\n시정 조치: 브로콜리는 폐기되었습니다.\n• 현장 시정 조치: 브로콜리는 버려졌습니다."
+        },
+        {
+          "code": "3-1A (511-6-1.04(2)(e))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "3-1A: .04(2)(e)",
+          "title_ko": "승인된 출처의 안전한 식재료 사용",
+          "comment_en": "Facility is getting clams from retailer that is not registered on the Interstate Certified Shellfish Shippers List (ICSSL). Molluscan shellfish shall be obtained from sources according to law and the requirements specified in the National Shellfish Sanitation Program Guide for the Control of Molluscan Shellfish by regulation. Molluscan shellfish received in interstate commerce shall be from sources that are listed in the Interstate Certified Shellfish Shippers List. (P)\nCorrective Actions: Clams were discarded. | Corrective Actions: Clams were discarded.",
+          "comment_ko": "해당 시설은 ICSSL(Interstate Certified Shellfish Shippers List)에 등록되지 않은 소매점으로부터 조개를 받고 있습니다. 연체동물 조개류는 법과 연체동물 조개류 통제를 위한 국가 조개류 위생 프로그램 지침에 규정된 요건에 따라 공급원으로부터 얻어야 합니다. 주간 상거래를 통해 수령한 연체동물 조개류는 주간 인증 조개류 배송업체 목록에 나열된 출처에서 나온 것이어야 합니다. (피)\n시정 조치: 조개\n• 현장 시정 조치: 조개는 폐기되었습니다."
+        }
+      ]
     },
     {
       "date": "2025-08-12",
@@ -3170,7 +3211,7 @@
       "inspection_type": "Routine",
       "violation_count": 2,
       "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "Inspectors cited 2 violation(s).",
+      "summary_en": "2 violation(s) cited.",
       "violations": [
         {
           "code": "8-2B (511-6-1.07(6)(b))",
@@ -3189,8 +3230,8 @@
           "is_repeat": false,
           "title_en": "10D: .04(4)(d)",
           "title_ko": "식품 용기 라벨링 및 원재료 표기",
-          "comment_en": "Observed containers of sauces, MSG, and salt without labels in English. Except for containers holding food that can be readily and unmistakably recognized, such as dry pasta, working containers holding food or food ingredients that are removed from their original packages for use in the food establishment, such as cooking oils, flour, herbs, potato flakes, salt, spices, and sugar shall be clearly and legibly identified, in English, with the common name of the food. (C)\nCorrective Actions: Items were labeled.\n\n\n\nAdditional Comments\n\nNote: All cold-holding and hot-holding in compliance unless no",
-          "comment_ko": "영어로 라벨이 붙지 않은 소스, MSG, 소금 용기가 관찰되었습니다. 건조 파스타와 같이 쉽게 인식할 수 있는 식품을 담은 용기를 제외하고, 식용유, 밀가루, 허브, 감자 플레이크, 소금, 향신료, 설탕 등 요식업소에서 사용하기 위해 원래 포장에서 꺼낸 식품 또는 식품 성분을 담은 작업 용기에는 식품의 일반 명칭을 영어로 명확하고 읽기 쉽게 표시해야 합니다. (다)\n정정 조치: 품목\n• 현장 시정 조치: 항목에 라벨이 지정되었습니다.\n\n\n\n추가 의견\n\n참고: 달리 명시하지 않는 한 모든 냉간 유지 및 온간 유지는 규정을 준수합니다.\n참고: 시설에서는 계란 및 토마토 색조와 같은 첨가물을 사용합니다.\n\n질문/의견이 있으신가요? 770-963-5132 또는 gnrhealth.com\n\n페이지 상단으로 돌아가기\n저작권 © 2026 나의 건강 부서. 모든 권리 보유."
+          "comment_en": "Observed containers of sauces, MSG, and salt without labels in English. Except for containers holding food that can be readily and unmistakably recognized, such as dry pasta, working containers holding food or food ingredients that are removed from their original packages for use in the food establishment, such as cooking oils, flour, herbs, potato flakes, salt, spices, and sugar shall be clearly and legibly identified, in English, with the common name of the food. (C)\nCorrective Actions: Items were labeled. | Corrective Actions: Items were labeled.",
+          "comment_ko": "영어로 라벨이 붙지 않은 소스, MSG, 소금 용기가 관찰되었습니다. 건조 파스타와 같이 쉽게 인식할 수 있는 식품을 담은 용기를 제외하고, 식용유, 밀가루, 허브, 감자 플레이크, 소금, 향신료, 설탕 등 요식업소에서 사용하기 위해 원래 포장에서 꺼낸 식품 또는 식품 성분을 담은 작업 용기에는 식품의 일반 명칭을 영어로 명확하고 읽기 쉽게 표시해야 합니다. (다)\n정정 조치: 품목\n• 현장 시정 조치: 항목에 라벨이 지정되었습니다."
         }
       ]
     },
@@ -3199,9 +3240,9 @@
       "score": 89,
       "grade": "B",
       "inspection_type": "Routine",
-      "violation_count": 2,
-      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "Inspectors cited 2 violation(s).",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
       "violations": [
         {
           "code": "8-2B (511-6-1.07(6)(c))",
@@ -3222,6 +3263,26 @@
           "title_ko": "위생 점검 항목 (12C)",
           "comment_en": "Observed wiping cloths being stored in sanitizer at too low of a concentration. Cloths in-use for wiping counters and other equipment surfaces shall be stored in sanitizer of the appropriate concentration in-between uses and laundered daily. (C)\nCorrective Actions: Sanitizer was remade. | Corrective Actions: Sanitizer was remade.",
           "comment_ko": "너무 낮은 농도로 소독제에 보관된 걸레 천이 관찰되었습니다. 카운터 및 기타 장비 표면을 닦는 데 사용하는 천은 사용 중간에 적절한 농도의 소독제에 보관하고 매일 세탁해야 합니다. (다)\n시정 조치: 소독제가 다시 만들어졌습니다.\n• 현장 시정 조치: 살균제가 리메이크되었습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "위생 점검 항목 (14B)",
+          "comment_en": "Observed multiple pans stacked while wet to dry. Clean equipment and utensils shall be stored in a self-draining position that allows air drying and covered or inverted. (C)\nCorrective Actions: Pans were spaced to air dry. | Corrective Actions: Pans were spaced to air dry.",
+          "comment_ko": "젖은 상태에서 건조한 상태까지 여러 개의 팬이 쌓여 있는 것을 관찰했습니다. 깨끗한 장비와 기구는 자연 건조가 가능한 자체 배수 위치에 보관하고 덮개를 덮거나 뒤집어 놓아야 합니다. (다)\n시정 조치: 팬을 자연 건조되도록 간격을 두었습니다.\n• 현장 시정 조치: 팬을 공기 건조되도록 간격을 두었습니다."
+        },
+        {
+          "code": "18 (511-6-1.07(2)(m))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "18: .07(2)(m)",
+          "title_ko": "위생 점검 항목 (18)",
+          "comment_en": "Back screen door has holes in it and weather stripping is in disrepair. When windows or doors of a food service establishment are kept open for ventilation, the openings shall be protected against the entry of insects and rodents by: 1) 16 mesh to 1 inch screens; (C) 2) a properly designed and installed air curtain; (C) or 3) other effective means. (C)",
+          "comment_ko": "뒤쪽 스크린 도어에 구멍이 있고 웨더 스트리핑이 파손되었습니다. 요식업소의 창문이나 문이 환기를 위해 열려 있는 경우, 다음과 같이 개구부를 곤충과 설치류의 침입으로부터 보호해야 합니다. 1) 16메시 ~ 1인치 스크린; (C) 2) 적절하게 설계되고 설치된 에어 커튼; (C) 또는 3) 기타 효과적인 수단. (기음)"
         }
       ]
     }

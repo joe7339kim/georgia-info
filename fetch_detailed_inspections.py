@@ -42,27 +42,98 @@ GA_BASE_URL = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
 UUID_RE = re.compile(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$")
 
 GNR_ITEM_TITLES_KO = {
+    # 1. 관리 감독 (Supervision)
     "1-2A": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
     "1-2B": "공인 식품안전 관리자 자격증 게시",
+
+    # 2. 직원 건강 및 개인 위생 (Employee Health & Good Hygienic Practices)
+    "2-1A": "질환·증상 직원의 업무 제한 및 배제 수칙 준수",
     "2-1B": "손 씻기 및 위생 수칙 준수",
-    "2-2A": "직원 건강 상태 관리 및 보고",
-    "2-2B": "음식 섭취, 시식, 음주 및 흡연 구역 준수",
-    "3-1C": "식재료 출처 및 안전성 기준",
+    "2-1C": "즉석섭취식품(RTE) 맨손 접촉 금지 준수",
+    "2-2A": "직원 건강 상태 관리 및 보고 절차",
+    "2-2B": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+    "2-2C": "눈·코·입 분비물 관리 및 위생 수칙",
+    "2-2D": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+    "2-2E": "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
+
+    # 3. 승인된 식재료 출처 (Approved Source)
+    "3-1A": "승인된 출처의 안전한 식재료 사용",
+    "3-1B": "식재료 입고 시 적정 온도 준수",
+    "3-1C": "식재료 상태 양호 및 변질·오염 방지",
+    "3-1D": "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지",
+
+    # 4. 오염 방지 (Protection From Contamination)
     "4-1A": "식재료 분리 보관 및 교차오염 방지",
+    "4-1B": "반품·재사용 또는 오염된 음식의 적법한 폐기",
+    "4-2A": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
     "4-2B": "조리 기구 및 식품 접촉면 세척·소독",
+
+    # 5. 조리 및 재가열 온도 (Cooking and Reheating)
     "5-1A": "적정 조리 온도 및 재가열 온도 준수",
+    "5-1B": "가열·조리 후 적정 온도 유지 기준",
+    "5-2": "생식·덜 익힌 동물성 식품 소비자 주의문구 고지",
+
+    # 6. 온도 및 시간 관리 (Holding / Cooling / Date Marking)
     "6-1A": "냉장 보관 온도(41°F 이하) 유지",
     "6-1B": "온장 보관 온도(135°F 이상) 유지",
-    "6-1C": "조리 후 냉각 속도 및 온도 기준",
+    "6-1C": "조리 후 냉각 속도 및 온도 기준 준수",
     "6-1D": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
     "6-2": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
-    "10D": "식품 용기 라벨링 및 원재료 표기",
+
+    # 7. 고위험군 대상 식품 (Highly Susceptible Populations)
+    "7-1": "노약자·병원 등 고위험군 대상 식품 안전 기준",
+
+    # 8. 화학물질 관리 (Chemicals)
+    "8-2A": "승인된 식품첨가물만 적정량 사용",
+    "8-2B": "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+
+    # 9. 특별 공정 및 HACCP (Conformance with Approved Procedures)
+    "9-2": "진공포장·훈제·초밥 산도 조절 등 특별 공정 계획 준수",
+
+    # 10. 안전한 물, 온도계 및 표시 (Safe Food and Water, Identification)
+    "10A": "승인된 식수 사용 및 수질 기준 준수",
+    "10B": "음용수·비음용수 배관 분리 및 역류 방지",
+    "10C": "온수·냉수 적정 수압 및 공급 유지",
+    "10D": "식품 용기 라벨링 및 원재료·알레르기 표기",
+
+    # 11. 식품 온도 및 해동 관리 (Food Temperature Control)
     "11A": "적정 냉각 및 해동 방법 준수",
+    "11B": "조리·보관 온도 확인용 탐침 온도계 구비 및 영점 조정",
+    "11C": "농산물·식재료 세척 기준 준수",
+
+    # 12. 진열·배식 오염 방지 및 개인 복장 (Prevention of Food Contamination)
     "12A": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
-    "12B": "개인 위생 및 복장·장갑 착용",
-    "14A": "조리·배식 도구(국자·스쿱) 위생적 보관",
-    "15A": "조리 기구 및 시설 청결 유지",
+    "12B": "개인 위생, 머리망·모자 착용 및 청결한 복장",
+    "12C": "행주·물수건 소독액 농도 및 위생적 보관",
+    "12D": "과일·채소 세척 및 오염 방지 관리",
+
+    # 13. 허가증 및 안내문 게시 (Posted Documents)
+    "13A": "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+
+    # 14. 조리 기구 및 식기 보관 (Proper Use of Utensils)
+    "14A": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+    "14B": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+    "14C": "일회용 장갑 올바른 교체 및 사용",
+    "14D": "식기류·조리도구 건조 및 청결 보관",
+
+    # 15. 설비 및 식기세척기 관리 (Food and Nonfood-Contact Surfaces)
+    "15A": "조리 기구, 냉장고 및 주방 설비 청결 유지",
+    "15B": "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
+    "15C": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
+
+    # 16. 급수, 배수 및 폐기물 (Water, Plumbing and Waste)
+    "16A": "배수구·그리스 트랩 및 하수 설비 정상 작동",
+    "16B": "화장실 위생 관리 및 환기·청결 유지",
+    "16C": "쓰레기통 덮개 밀폐 및 외부 폐기물 구역 청결",
+
+    # 17. 시설 구조 및 해충 방제 (Physical Facilities)
+    "17A": "해충·설치류 유입 차단 및 방제 관리",
+    "17B": "불필요한 물품 적치 금지 및 정리정돈",
     "17C": "바닥·벽·천장 등 시설 청결 및 보수",
+    "17D": "주방 조명 조도 및 환기 후드 설비 유지",
+
+    # 18. 기타 공중보건 규정 (Other Operations)
+    "18": "기타 공중보건 및 식품위생 관련 규정 준수",
 }
 
 def extract_text_from_report_url(context, page, url):
@@ -148,9 +219,9 @@ def parse_violations_from_report_text(text):
             })
         return violations
 
-    # 패턴 B: 귀넷 보건국(GNR) 리포트 포맷
+    # 패턴 B: 귀넷 보건국(GNR) 리포트 포맷 (Observed 유무 관계없이 모든 항목 포착)
     gnr_pattern = re.compile(
-        r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s*:\s*(\.\d+(?:\([a-zA-Z0-9]+\))+)\s*(Observed[\s\S]*?)(?=\n\s*\d{1,2}(?:-\d{1,2})?[A-Z]?\s*:\s*\.\d+|\n\s*Inspection Comments|\Z)",
+        r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s*:\s*(\.\d+(?:\([a-zA-Z0-9]+\))+)\s*([\s\S]*?)(?=\n\s*\d{1,2}(?:-\d{1,2})?[A-Z]?\s*:\s*\.\d+|\n\s*(?:Inspection Comments|Additional Comments)|\Z)",
         re.IGNORECASE,
     )
     gnr_matches = list(gnr_pattern.finditer(clean_txt))
@@ -161,7 +232,10 @@ def parse_violations_from_report_text(text):
             full_code = f"511-6-1{sub_code}"
             block = m.group(3).strip()
 
-            obs_part = block.split("//")[0].strip()
+            # 서브 번호(예: '1,2,3')가 본문 앞에 붙은 경우 정리
+            obs_raw = block.split("//")[0].strip()
+            obs_part = re.sub(r"^[\d,\s&-]+(?=[A-Z])", "", obs_raw).strip()
+
             ca_match = re.search(r"Corrective Actions:\s*([\s\S]*?)(?://|$)", block, re.IGNORECASE)
             ca_text = ca_match.group(1).strip() if ca_match else ""
             is_repeat = "CONSECUTIVE VIOLATION" in block.upper()
@@ -252,8 +326,16 @@ def fetch_gnr_permit_history(page, item):
             "grade": grade,
             "inspection_type": insp_type,
             "violation_count": len(violations),
-            "summary_ko": f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다." if violations else "해당 점검에서 지적된 위반 사항이 없습니다.",
-            "summary_en": f"Inspectors cited {len(violations)} violation(s)." if violations else "No violations cited.",
+            "summary_ko": (
+                f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다."
+                if violations
+                else ("해당 점검에서 지적된 위반 사항이 없습니다." if score >= 100 else "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.")
+            ),
+            "summary_en": (
+                f"{len(violations)} violation(s) cited."
+                if violations
+                else ("No violations cited during this inspection." if score >= 100 else "Detailed violation notes could not be auto-extracted; please check the official report below.")
+            ),
             "violations": violations,
         })
 
@@ -428,8 +510,16 @@ def fetch_dph_permit_history(page, item):
             "grade": gr,
             "inspection_type": insp_type,
             "violation_count": len(violations),
-            "summary_ko": f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다." if violations else "해당 점검에서 지적된 위반 사항이 없습니다.",
-            "summary_en": f"{len(violations)} violation(s) cited.",
+            "summary_ko": (
+                f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다."
+                if violations
+                else ("해당 점검에서 지적된 위반 사항이 없습니다." if sc >= 100 else "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.")
+            ),
+            "summary_en": (
+                f"{len(violations)} violation(s) cited."
+                if violations
+                else ("No violations cited during this inspection." if sc >= 100 else "Detailed violation notes could not be auto-extracted; please check the official report below.")
+            ),
             "violations": violations,
         })
 
