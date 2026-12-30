@@ -436,10 +436,20 @@ def fetch_dph_permit_history(page, item):
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     return entries[:MAX_HISTORY_PER_ITEM]
 
+def has_detailed_history(history, rest_id):
+    entries = history.get(rest_id, [])
+    if not entries:
+        return False
+    if len(entries) >= 2:
+        return True
+    return any("violations" in e for e in entries)
+
 def main():
-    gnr_limit = 1
-    dph_limit = 1
+    gnr_limit = 10
+    dph_limit = 5
     target_id = ""
+    missing_only = "--missing-only" in sys.argv
+
     for arg in sys.argv:
         if arg.startswith("--gnr="):
             gnr_limit = int(arg.split("=")[1])
@@ -462,21 +472,27 @@ def main():
             if r.get("county", "").lower() == "gwinnett"
             and UUID_RE.match(to_clean_str(r.get("permit_number")))
             and "/" in str(r.get("score_or_grade", ""))
+            and (not missing_only or not has_detailed_history(history, r.get("id")))
         ]
-        gnr_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith("100") else 1)
+        # 89점 이하(감점 사유가 있는 업소)를 먼저 우선순위로 배치
+        gnr_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith(("100", "9")) else 1)
         gnr_samples = gnr_pool[:gnr_limit]
 
         dph_pool = [
             r for r in restaurants
             if r.get("county", "").lower() != "gwinnett"
-            and r.get("health_exact_name")
+            and to_clean_str(r.get("permit_number"))
             and "/" in str(r.get("score_or_grade", ""))
             and "GDA" not in str(r.get("score_or_grade", ""))
+            and (not missing_only or not has_detailed_history(history, r.get("id")))
         ]
-        dph_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith("100") else 1)
+        dph_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith(("100", "9")) else 1)
         dph_samples = dph_pool[:dph_limit]
 
-    print(f"🔎 상세 이력·위반 내역 실제 수집 시작 (GNR: {len(gnr_samples)}곳 / DPH: {len(dph_samples)}곳)")
+        if missing_only:
+            print(f"📊 미수집 잔여 대기열: GNR {len(gnr_pool)}곳 / DPH {len(dph_pool)}곳")
+
+    print(f"🔎 상세 이력·위반 내역 수집 시작 (GNR: {len(gnr_samples)}곳 / DPH: {len(dph_samples)}곳)")
     updated = 0
 
     with sync_playwright() as p:
@@ -487,38 +503,42 @@ def main():
         )
         page = context.new_page()
 
-        for item in gnr_samples:
+        for idx, item in enumerate(gnr_samples, 1):
             try:
+                print(f"\n[GNR {idx}/{len(gnr_samples)}] {item['ko_name']} ({item['id']})")
                 entries = fetch_gnr_permit_history(page, item)
                 if entries:
                     history[item["id"]] = entries
                     save_inspection_history(history)
                     updated += 1
                     v_cnt = sum(len(e.get("violations", [])) for e in entries)
-                    print(f"✅ [GNR] {item['ko_name']} ({item['id']}) -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
+                    print(f"✅ [GNR] {item['ko_name']} -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
                 else:
                     print(f"⏭️ [GNR] {item['ko_name']} -> 상세 이력 없음")
+                page.wait_for_timeout(random.randint(3000, 5000))
             except RuntimeError as e:
                 if "403_FORBIDDEN" in str(e):
-                    print("🛑 [GNR] 403 차단 감지 -> 즉시 중단합니다.")
+                    print("🛑 [GNR] 403 차단 감지 -> 안전을 위해 즉시 중단합니다.")
                     break
             except Exception as e:
                 print(f"⚠️ [GNR] {item['ko_name']} 오류: {e}")
 
-        for item in dph_samples:
+        for idx, item in enumerate(dph_samples, 1):
             try:
+                print(f"\n[DPH {idx}/{len(dph_samples)}] {item['ko_name']} ({item['id']})")
                 entries = fetch_dph_permit_history(page, item)
                 if entries:
                     history[item["id"]] = entries
                     save_inspection_history(history)
                     updated += 1
                     v_cnt = sum(len(e.get("violations", [])) for e in entries)
-                    print(f"✅ [DPH] {item['ko_name']} ({item['id']}) -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
+                    print(f"✅ [DPH] {item['ko_name']} -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
                 else:
                     print(f"⏭️ [DPH] {item['ko_name']} -> 상세 이력 없음")
+                page.wait_for_timeout(random.randint(3000, 5000))
             except RuntimeError as e:
                 if "403_FORBIDDEN" in str(e):
-                    print("🛑 [DPH] 403 차단 감지 -> 즉시 중단합니다.")
+                    print("🛑 [DPH] 403 차단 감지 -> 안전을 위해 즉시 중단합니다.")
                     break
             except Exception as e:
                 print(f"⚠️ [DPH] {item['ko_name']} 오류: {e}")
@@ -530,9 +550,10 @@ def main():
             [sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync_all_restaurants.py"), "--sync-only"],
             check=True,
         )
-        print(f"\n🎉 실제 수집 {updated}곳 완료 및 restaurants.json 평균/통계 동기화 완료!")
+        print(f"\n🎉 이번 배치 {updated}곳 상세 이력 수집 및 restaurants.json 평균/통계 동기화 완료!")
     else:
-        print("\nℹ️ 새로 업데이트된 샘플 상세 이력이 없습니다.")
+        print("\nℹ️ 새로 업데이트된 상세 이력이 없습니다.")
 
 if __name__ == "__main__":
     main()
+

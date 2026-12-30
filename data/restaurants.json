@@ -92,10 +92,14 @@
     "health_exact_name": "ORA ORA",
     "permit_number": "EC92EEC9-B54E-496B-AFE1-FC1C9766BF0D",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=ec92eec9-b54e-496b-afe1-fc1c9766bf0d",
-    "inspection_count": 1,
-    "avg_score": 82.0,
+    "inspection_count": 4,
+    "avg_score": 84.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "위생 점검 항목 (2-2D)",
+      "냉장 보관 온도(41°F 이하) 유지"
+    ]
   },
   {
     "id": "dph-rest-smyrna-003",
@@ -186,10 +190,14 @@
     "health_exact_name": "TOKYO BAY",
     "permit_number": "FSP-060-008548",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 87.0,
+    "inspection_count": 4,
+    "avg_score": 82.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "식재료 분리 보관 및 교차오염 방지",
+      "위생 점검 항목 (13A)"
+    ]
   },
   {
     "id": "dph-rest-suwanee-006",
@@ -484,25 +492,25 @@
     "search_keyword": "Dan Moo Ji",
     "phone": "770-814-2310",
     "address": "3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
-    "status_color": "yellow",
-    "updated_date": "2026-06-15",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
+    "status_color": "green",
+    "updated_date": "2026-12-28",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
+      "history": "정기점검 · 최신 91점 (A등급)",
       "deduction": "Gwinnett 보건국 공식 검증",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Latest Inspection: 89 (B)",
+      "history": "Latest Inspection: 91 (A)",
       "deduction": "Verified by Gwinnett Health Dept",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2026-06-15\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-814-2310\n• 등록 주소: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-28\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-814-2310\n• 등록 주소: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
@@ -514,10 +522,13 @@
     "health_exact_name": "DAN MOO JI",
     "permit_number": "1B28F1EB-6649-4E43-84BE-39D6AB74EDAD",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=1b28f1eb-6649-4e43-84be-39d6ab74edad",
-    "inspection_count": 1,
-    "avg_score": 89.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 80.6,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+    ]
   },
   {
     "id": "dph-rest-duluth-013",
@@ -749,10 +760,14 @@
     "health_exact_name": "KUKGA TOPOKKI",
     "permit_number": "8F5CA870-D6EA-4498-BEBD-E5500049D00B",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=8f5ca870-d6ea-4498-bebd-e5500049d00b",
-    "inspection_count": 1,
-    "avg_score": 82.0,
+    "inspection_count": 4,
+    "avg_score": 93.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 6건의 위반/시정 사항이 기록되었습니다.",
+      "위생 점검 항목 (2-2D)",
+      "조리 후 냉각 속도 및 온도 기준"
+    ]
   },
   {
     "id": "dph-rest-duluth-018",
@@ -1357,10 +1372,14 @@
     },
     "raw_details": "CHEF LEE'S PEKING RESTAURANT | 6100 Bradley Park Dr. Columbus GA 31904 | 70 / C",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 70.0,
+    "inspection_count": 5,
+    "avg_score": 84.6,
     "has_recent_fail": true,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 9건의 위반/시정 사항이 기록되었습니다.",
+      "손 씻기 및 위생 수칙 준수",
+      "위생 점검 항목 (4-2A) [반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-suwanee-039",
@@ -1929,7 +1948,7 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "Arirang K",
+    "en_name": "Arirang",
     "ko_name": "아리랑 K",
     "search_keyword": "Arirang",
     "phone": "678-694-8832",
@@ -2436,10 +2455,14 @@
     "health_exact_name": "WF GROUP INC DBA KIKU JAPANESE STEAK AND SEAFOOD HOUSE",
     "permit_number": "FSP-056-001252",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 87.0,
+    "inspection_count": 4,
+    "avg_score": 82.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 7건의 위반/시정 사항이 기록되었습니다.",
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "식품 용기 라벨링 및 원재료 표기"
+    ]
   },
   {
     "id": "dph-rest-eastpoint-070",
