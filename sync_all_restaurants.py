@@ -203,6 +203,55 @@ def record_score_history(history, item_id, score, grade, insp_date, violations=N
     history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
     return history[item_id]
 
+def build_report_url(county, permit_number, is_gda=False):
+    if is_gda:
+        return "https://agr.georgia" + ".gov/LicenseSearch"
+    p = str(permit_number or "").strip()
+    if str(county or "").strip().lower() == "gwinnett":
+        base_gnr = "https://inspections.myhealthdepartment" + ".com/gwinnett-ga"
+        if re.match(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$", p):
+            return f"{base_gnr}/permit/?permitID={p.lower()}"
+        return base_gnr
+    return "https://ga.healthinspections" + ".us/stateofgeorgia/"
+
+def enrich_restaurant_metrics(item, history=None):
+    is_gda = "GDA" in str(item.get("score_or_grade", "")) or str(item.get("status_color", "")) == "blue"
+    item["report_url"] = build_report_url(item.get("county"), item.get("permit_number"), is_gda=is_gda)
+
+    entries = list((history or {}).get(item.get("id"), []))
+    cur_sc, cur_gr = parse_score_grade(item.get("score_or_grade", ""))
+    cur_dt = str(item.get("updated_date", "")).strip()
+
+    if cur_sc is not None and not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
+        entries.insert(0, {"date": cur_dt, "score": cur_sc, "grade": cur_gr or "A"})
+
+    valid_scores = [int(e["score"]) for e in entries if isinstance(e.get("score"), int)]
+    item["inspection_count"] = len(valid_scores)
+    item["avg_score"] = round(sum(valid_scores) / len(valid_scores), 1) if valid_scores else None
+
+    one_year_ago = datetime.now().year - 1
+    cutoff_prefix = f"{one_year_ago}-{datetime.now().strftime('%m-%d')}"
+    item["has_recent_fail"] = any(
+        isinstance(e.get("score"), int)
+        and e["score"] <= 79
+        and str(e.get("date", "")) >= cutoff_prefix
+        for e in entries
+    )
+
+    latest_summary = []
+    if entries:
+        latest = entries[0]
+        if latest.get("summary_ko"):
+            latest_summary.append(str(latest["summary_ko"]))
+        for v in latest.get("violations") or []:
+            if isinstance(v, dict):
+                t = v.get("title_ko") or v.get("title_en") or ""
+                if t:
+                    latest_summary.append(str(t))
+            elif isinstance(v, str) and v.strip():
+                latest_summary.append(v.strip())
+    item["latest_violations_summary"] = latest_summary[:3]
+
 def apply_score_update(item, score, grade, insp_date, raw_text, history=None, violations=None):
     if isinstance(raw_text, list):
         raw_text = "\n".join(str(x) for x in raw_text if x is not None)
@@ -303,6 +352,7 @@ def apply_score_update(item, score, grade, insp_date, raw_text, history=None, vi
         f"{spec_line_en}"
         f"• Address: {item['address']}"
     )
+    enrich_restaurant_metrics(item, history=history)
     return True
 
 
@@ -322,6 +372,7 @@ def load_or_sync_restaurants():
                 existing_by_ko[(old.get("ko_name", "").strip(), snum)] = old
                 existing_by_en[(old.get("en_name", "").strip().lower(), snum)] = old
 
+    history = load_inspection_history()
     restaurants = []
     ym_now = default_ym()
     for idx, row in enumerate(records, 1):
@@ -362,6 +413,7 @@ def load_or_sync_restaurants():
             prev["health_exact_name"] = exact_name or prev.get("health_exact_name", "")
             prev["permit_number"] = permit_num or prev.get("permit_number", "")
             prev["phone"] = phone
+            enrich_restaurant_metrics(prev, history=history)
             restaurants.append(prev)
             continue
 
@@ -439,6 +491,7 @@ def load_or_sync_restaurants():
         if not is_gda and sc is not None and gr:
             apply_score_update(item, sc, gr, v_date or ym_now, f"{exact_name or en_name} | {addr} | {v_score}")
 
+        enrich_restaurant_metrics(item, history=history)
         restaurants.append(item)
     return restaurants
 def crawl_gwinnett(page, targets, restaurants, history=None):

@@ -1,0 +1,536 @@
+from io import BytesIO
+import json
+import os
+import random
+import re
+import subprocess
+import sys
+from playwright.sync_api import sync_playwright
+from pypdf import PdfReader
+from sync_all_restaurants import (
+    MAX_HISTORY_PER_ITEM,
+    OUT_REST_JSON,
+    extract_num,
+    load_inspection_history,
+    save_inspection_history,
+    to_clean_str,
+    to_iso_date,
+)
+
+GNR_BASE_URL = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
+GA_BASE_URL = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
+UUID_RE = re.compile(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$")
+
+GNR_ITEM_TITLES_KO = {
+    "1-2A": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
+    "1-2B": "공인 식품안전 관리자 자격증 게시",
+    "2-1B": "손 씻기 및 위생 수칙 준수",
+    "2-2A": "직원 건강 상태 관리 및 보고",
+    "2-2B": "음식 섭취, 시식, 음주 및 흡연 구역 준수",
+    "3-1C": "식재료 출처 및 안전성 기준",
+    "4-1A": "식재료 분리 보관 및 교차오염 방지",
+    "4-2B": "조리 기구 및 식품 접촉면 세척·소독",
+    "5-1A": "적정 조리 온도 및 재가열 온도 준수",
+    "6-1A": "냉장 보관 온도(41°F 이하) 유지",
+    "6-1B": "온장 보관 온도(135°F 이상) 유지",
+    "6-1C": "조리 후 냉각 속도 및 온도 기준",
+    "6-1D": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+    "6-2": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+    "10D": "식품 용기 라벨링 및 원재료 표기",
+    "11A": "적정 냉각 및 해동 방법 준수",
+    "12A": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+    "12B": "개인 위생 및 복장·장갑 착용",
+    "14A": "조리·배식 도구(국자·스쿱) 위생적 보관",
+    "15A": "조리 기구 및 시설 청결 유지",
+    "17C": "바닥·벽·천장 등 시설 청결 및 보수",
+}
+
+def extract_text_from_report_url(context, page, url):
+    if "myhealthdepartment.com" in url:
+        dp = context.new_page()
+        try:
+            dp.goto(url, timeout=30000, wait_until="domcontentloaded")
+            dp.wait_for_timeout(3500)
+            txt = dp.inner_text("body")
+            if "403 Forbidden" in txt:
+                raise RuntimeError("403_FORBIDDEN")
+            return txt
+        finally:
+            dp.close()
+
+    resp = context.request.get(url, timeout=25000)
+    if resp.status == 403:
+        raise RuntimeError("403_FORBIDDEN")
+    ctype = (resp.headers.get("content-type") or "").lower()
+    raw_bytes = resp.body()
+
+    if "pdf" in ctype or raw_bytes[:5] == b"%PDF-":
+        reader = PdfReader(BytesIO(raw_bytes))
+        return "\n".join(p.extract_text() or "" for p in reader.pages)
+
+    dp = context.new_page()
+    try:
+        dp.goto(url, timeout=25000, wait_until="domcontentloaded")
+        dp.wait_for_timeout(2500)
+        txt = dp.inner_text("body")
+        if "403 Forbidden" in txt:
+            raise RuntimeError("403_FORBIDDEN")
+        return txt
+    finally:
+        dp.close()
+
+GNR_ITEM_TITLES_KO = {
+    "1-2A": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
+    "1-2B": "공인 식품안전 관리자 자격증 게시",
+    "2-1B": "손 씻기 및 위생 수칙 준수",
+    "2-2A": "직원 건강 상태 관리 및 보고",
+    "2-2B": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+    "3-1C": "식재료 출처 및 안전성 기준",
+    "4-1A": "식재료 분리 보관 및 교차오염 방지",
+    "4-2A": "덮어서 보관한 음식 (교차오염 방지)",
+    "4-2B": "조리 기구 및 식품 접촉면 세척·소독",
+    "5-1A": "적정 조리 온도 및 재가열 온도 준수",
+    "6-1A": "냉장 보관 온도(41°F 이하) 유지",
+    "6-1B": "온장 보관 온도(135°F 이상) 유지",
+    "6-1C": "조리 후 냉각 속도 및 온도 기준",
+    "6-1D": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+    "6-2": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+    "10D": "식품 용기 라벨링 및 원재료 표기",
+    "11A": "적정 냉각 및 해동 방법 준수",
+    "12A": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+    "12B": "개인 위생 및 복장·장갑 착용",
+    "13A": "필수 안내문 및 허가증 게시 미흡",
+    "14A": "조리·배식 도구(국자·스쿱) 위생적 보관",
+    "15A": "조리 기구 및 시설 청결 유지",
+    "17C": "바닥·벽·천장 등 시설 청결 및 보수",
+}
+
+def parse_violations_from_report_text(text):
+    violations = []
+    clean_txt = re.sub(r"&nbsp;", " ", str(text or ""))
+
+    # 패턴 A: 주정부 DPH (_report_full.cfm) 포맷
+    # 예: 2-2B Violation of Code: [511-6-1.03(5)(k)1&2] Observed ... (CA) ...
+    dph_pattern = re.compile(
+        r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s+Violation\s+of\s+Code:\s*\[([^\]]+)\]\s*([\s\S]*?)(?=\b\d{1,2}(?:-\d{1,2})?[A-Z]?\s+Violation\s+of\s+Code:|\bRemarks\b|\bPerson in Charge\b|\Z)",
+        re.IGNORECASE,
+    )
+    dph_matches = list(dph_pattern.finditer(clean_txt))
+    if dph_matches:
+        for m in dph_matches:
+            item_no = m.group(1).upper().strip()
+            code = m.group(2).strip()
+            block = " ".join(m.group(3).split())
+
+            is_repeat = "REPEAT VIOLATION" in block.upper()
+            is_critical = item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-"))
+            pts = 4 if is_critical else (2 if item_no.startswith(("10", "11", "12")) else 1)
+
+            # 현장 관찰(Observed ...) 및 시정조치((CA) ...) 분리
+            obs_split = re.split(r"\(CA\)", block, maxsplit=1, flags=re.IGNORECASE)
+            obs_part = obs_split[0].strip()
+            ca_part = re.split(r"(?:New Violation\.|Repeat Violation\.|Correct By:)", obs_split[1], maxsplit=1, flags=re.IGNORECASE)[0].strip() if len(obs_split) > 1 else ""
+
+            title_ko = GNR_ITEM_TITLES_KO.get(item_no, f"위생 점검 항목 ({item_no})")
+            if is_repeat:
+                title_ko += " [반복 위반]"
+
+            comment_en = obs_part + (f" (CA) {ca_part}" if ca_part else "")
+            comment_ko = obs_part
+            if ca_part:
+                comment_ko += f"\n• 현장 시정 조치: {ca_part}"
+
+            violations.append({
+                "code": code,
+                "points_deducted": pts,
+                "is_critical": is_critical,
+                "is_repeat": is_repeat,
+                "title_en": f"{item_no} ({code})",
+                "title_ko": title_ko,
+                "comment_en": comment_en[:600],
+                "comment_ko": comment_ko[:600],
+            })
+        return violations
+
+    # 패턴 B: 귀넷 보건국(GNR) 리포트 포맷
+    gnr_pattern = re.compile(
+        r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s*:\s*(\.\d+(?:\([a-zA-Z0-9]+\))+)\s*(Observed[\s\S]*?)(?=\n\s*\d{1,2}(?:-\d{1,2})?[A-Z]?\s*:\s*\.\d+|\n\s*Inspection Comments|\Z)",
+        re.IGNORECASE,
+    )
+    gnr_matches = list(gnr_pattern.finditer(clean_txt))
+    if gnr_matches:
+        for m in gnr_matches:
+            item_no = m.group(1).upper().strip()
+            sub_code = m.group(2).strip()
+            full_code = f"511-6-1{sub_code}"
+            block = m.group(3).strip()
+
+            obs_part = block.split("//")[0].strip()
+            ca_match = re.search(r"Corrective Actions:\s*([\s\S]*?)(?://|$)", block, re.IGNORECASE)
+            ca_text = ca_match.group(1).strip() if ca_match else ""
+            is_repeat = "CONSECUTIVE VIOLATION" in block.upper()
+            is_critical = "(P)" in block or "(C)" in block or item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-"))
+            pts = 4 if item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-")) else (2 if item_no.startswith(("10", "11", "12")) else 1)
+
+            title_ko = GNR_ITEM_TITLES_KO.get(item_no, f"위생 점검 항목 ({item_no})")
+            if is_repeat:
+                title_ko += " [연속 반복 위반]"
+
+            comment_en = obs_part + (f" | Corrective Actions: {ca_text}" if ca_text else "")
+            comment_ko = obs_part
+            if ca_text:
+                comment_ko += f"\n• 현장 시정 조치: {ca_text}"
+
+            violations.append({
+                "code": f"{item_no} ({full_code})",
+                "points_deducted": pts,
+                "is_critical": is_critical,
+                "is_repeat": is_repeat,
+                "title_en": f"{item_no}: {sub_code}",
+                "title_ko": title_ko,
+                "comment_en": comment_en[:600],
+                "comment_ko": comment_ko[:600],
+            })
+        return violations
+
+    return violations
+
+def fetch_gnr_permit_history(page, item):
+    permit_id = to_clean_str(item.get("permit_number")).lower()
+    if not UUID_RE.match(permit_id):
+        return []
+
+    permit_url = f"{GNR_BASE_URL}/permit/?permitID={permit_id}"
+    print(f"  -> [GNR] 접속 중: {permit_url}")
+    page.goto(permit_url, timeout=30000, wait_until="domcontentloaded")
+    try:
+        page.wait_for_selector("text=/View Inspection/i", timeout=12000)
+    except Exception:
+        pass
+    page.wait_for_timeout(2000)
+
+    body = page.inner_text("body")
+    if "403 Forbidden" in body:
+        raise RuntimeError("403_FORBIDDEN")
+
+    links = page.locator("a:has-text('View Inspection'), button:has-text('View Inspection')")
+    cnt = links.count()
+    print(f"  -> [GNR] 감지된 검사 리포트 링크: {cnt}개")
+    entries = []
+
+    for idx in range(min(cnt, 5)):
+        link = links.nth(idx)
+        href = link.get_attribute("href") or ""
+        card_text = ""
+        for depth in (1, 2, 3):
+            try:
+                t = link.locator(f"xpath=ancestor::*[self::div or self::tr][{depth}]").inner_text()
+                if re.search(r"[A-Za-z]+\s+\d{1,2},\s+\d{4}", t) and re.search(r"\b\d{2,3}\s*[ABCU]\b", t):
+                    card_text = t
+                    break
+            except Exception:
+                pass
+
+        flat_text = " ".join(card_text.split())
+        m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|?\s*(\d{2,3})\s*([ABCU])\b", flat_text)
+        if not m:
+            continue
+
+        insp_date = to_iso_date(m.group(1))
+        score = int(m.group(2))
+        grade = m.group(3)
+        insp_type = "Follow-Up" if "follow" in card_text.lower() else "Routine"
+
+        violations = []
+        if href:
+            full_href = href if href.startswith("http") else ("https://inspections.myhealthdepartment" + ".com" + href)
+            print(f"     · {insp_date} ({score}/{grade}) 상세 리포트 파싱 중...")
+            rep_text = extract_text_from_report_url(page.context, page, full_href)
+            violations = parse_violations_from_report_text(rep_text)
+
+        entries.append({
+            "date": insp_date,
+            "score": score,
+            "grade": grade,
+            "inspection_type": insp_type,
+            "violation_count": len(violations),
+            "summary_ko": f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다." if violations else "해당 점검에서 지적된 위반 사항이 없습니다.",
+            "summary_en": f"Inspectors cited {len(violations)} violation(s)." if violations else "No violations cited.",
+            "violations": violations,
+        })
+
+    entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
+    return entries[:MAX_HISTORY_PER_ITEM]
+
+from urllib.parse import urljoin
+
+def fetch_dph_permit_history(page, item):
+    city = to_clean_str(item.get("city"))
+    city_norm = city.upper()
+    snum = extract_num(item.get("address"))
+    exact_name = to_clean_str(item.get("health_exact_name"))
+    permit_num = to_clean_str(item.get("permit_number"))
+    base_kw = exact_name or to_clean_str(item.get("search_keyword")) or to_clean_str(item.get("en_name"))
+
+    page.goto(GA_BASE_URL, timeout=30000, wait_until="domcontentloaded")
+    page.wait_for_timeout(2500)
+    if "403 Forbidden" in page.inner_text("body"):
+        raise RuntimeError("403_FORBIDDEN")
+
+    cnt = 0
+    core_word = re.split(r"[\s-]+", exact_name or base_kw)[0]
+
+    # 1순위: 허가번호(permit_number)가 있으면 Additional Search Filters 열어서 허가번호로 직접 검색
+    if permit_num:
+        try:
+            print(f"  -> [DPH] 1순위 허가번호 검색 시도: '{permit_num}'")
+            toggle = page.locator("text=/Additional Search Filters/i").first
+            if toggle.count() > 0:
+                toggle.click()
+                page.wait_for_timeout(1200)
+            p_inp = page.locator("#permit_number, input[name*='permit' i], input[id*='permit' i]").first
+            p_inp.wait_for(state="visible", timeout=5000)
+            p_inp.fill("")
+            p_inp.fill(permit_num)
+            page.get_by_role("button", name="Search").first.click()
+            page.wait_for_timeout(random.randint(4500, 6500))
+
+            if "403 Forbidden" in page.inner_text("body"):
+                raise RuntimeError("403_FORBIDDEN")
+
+            name_targets = page.locator(f"text=/{re.escape(core_word)}/i")
+            cnt = name_targets.count()
+            print(f"  -> [DPH] 허가번호 검색 결과 매칭 요소: {cnt}개")
+        except RuntimeError:
+            raise
+        except Exception as e:
+            print(f"  -> [DPH] 허가번호 필터 입력 생략 ({e})")
+
+    # 2순위 (폴백): 허가번호로 못 찾은 경우 기존 도시 + 상호명 검색
+    if cnt == 0:
+        search_candidates = []
+        for cand_q in [
+            exact_name,
+            exact_name.replace(" ", "-") if " " in exact_name else "",
+            base_kw.split()[0] if base_kw else "",
+        ]:
+            if cand_q and cand_q not in search_candidates:
+                search_candidates.append(cand_q)
+
+        if city_norm:
+            try:
+                city_sel = page.locator("#city")
+                opts = city_sel.locator("option").all_inner_texts()
+                matched_opt = next((o for o in opts if o.strip().upper() == city_norm), None)
+                if matched_opt:
+                    city_sel.select_option(label=matched_opt)
+                    page.wait_for_timeout(1000)
+            except Exception:
+                pass
+
+        for q_try in search_candidates:
+            print(f"  -> [DPH] 2순위 상호명 검색 시도: '{q_try}' ({city})")
+            inp = page.get_by_placeholder("Name or zip code of establishment")
+            inp.wait_for(state="visible", timeout=10000)
+            inp.fill("")
+            inp.fill(q_try)
+            page.get_by_role("button", name="Search").first.click()
+            page.wait_for_timeout(random.randint(4500, 6500))
+
+            if "403 Forbidden" in page.inner_text("body"):
+                raise RuntimeError("403_FORBIDDEN")
+
+            name_targets = page.locator(f"text=/{re.escape(core_word)}/i")
+            cnt = name_targets.count()
+            print(f"  -> [DPH] 상호명 검색 결과 매칭 요소: {cnt}개")
+            if cnt > 0:
+                break
+
+    if cnt == 0:
+        return []
+
+    for i in range(min(cnt, 10)):
+        el = name_targets.nth(i)
+        try:
+            box_txt = el.locator("xpath=ancestor::*[self::div or self::tr or self::li][2]").inner_text()
+        except Exception:
+            box_txt = ""
+        if (snum and snum in box_txt) or (city and city.lower() in box_txt.lower()) or (permit_num and permit_num in box_txt) or cnt == 1:
+            try:
+                el.click(timeout=5000)
+                page.wait_for_timeout(3500)
+                print("  -> [DPH] 해당 업소 상세 이력 펼침 완료")
+                break
+            except Exception:
+                pass
+
+    rep_links = page.locator("a[href*='_report_full'], a[href*='inspection'], a:has-text('Inspection Report')")
+    r_cnt = rep_links.count()
+    print(f"  -> [DPH] 감지된 검사 리포트 링크: {r_cnt}개")
+
+    entries = []
+    seen_urls = set()
+
+    for i in range(min(r_cnt, 5)):
+        rl = rep_links.nth(i)
+        href = rl.get_attribute("href") or ""
+        if not href:
+            continue
+        full_href = urljoin(page.url, href)
+        if full_href in seen_urls:
+            continue
+        seen_urls.add(full_href)
+
+        # 링크 주변 조상(최대 4단계)에서 날짜/점수 탐색
+        row_txt = ""
+        for depth in (1, 2, 3, 4):
+            try:
+                t = rl.locator(f"xpath=ancestor::*[self::tr or self::div or self::li][{depth}]").inner_text()
+                if re.search(r"\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2}", t) and len(t) < 600:
+                    row_txt = t
+                    break
+            except Exception:
+                pass
+
+        print(f"     · 리포트 #{i+1} 추출 중: {full_href[:75]}...")
+        try:
+            rep_text = extract_text_from_report_url(page.context, page, full_href)
+        except RuntimeError:
+            raise
+        except Exception as e:
+            print(f"       (리포트 접속 실패: {e})")
+            continue
+
+        combined_src = f"{row_txt}\n{rep_text[:1800]}"
+        m_dt = re.search(r"(?:Inspection\s*Date|Date)[:\s]*(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})", combined_src, re.IGNORECASE)
+        if not m_dt:
+            m_dt = re.search(r"\b(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})\b", combined_src)
+
+        m_sc = re.search(r"(?:Current\s*Score|Final\s*Score|Score)[:\s]*\b([5-9]\d|100)\b", combined_src, re.IGNORECASE)
+        if not m_sc:
+            m_sc = re.search(r"\b([5-9]\d|100)\s*(?:/\s*)?([ABCU])\b", combined_src)
+
+        if not (m_dt and m_sc):
+            print("       (날짜/점수 파싱 불가 -> 건너뜀)")
+            continue
+
+        insp_date = to_iso_date(m_dt.group(1).replace("/", "-"))
+        sc = int(m_sc.group(1))
+        gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
+        insp_type = "Follow-Up" if "follow" in combined_src.lower() else "Routine"
+
+        violations = parse_violations_from_report_text(rep_text)
+        entries.append({
+            "date": insp_date,
+            "score": sc,
+            "grade": gr,
+            "inspection_type": insp_type,
+            "violation_count": len(violations),
+            "summary_ko": f"정기 점검 결과 총 {len(violations)}건의 위반/시정 사항이 기록되었습니다." if violations else "해당 점검에서 지적된 위반 사항이 없습니다.",
+            "summary_en": f"{len(violations)} violation(s) cited.",
+            "violations": violations,
+        })
+
+    entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
+    return entries[:MAX_HISTORY_PER_ITEM]
+
+def main():
+    gnr_limit = 1
+    dph_limit = 1
+    target_id = ""
+    for arg in sys.argv:
+        if arg.startswith("--gnr="):
+            gnr_limit = int(arg.split("=")[1])
+        elif arg.startswith("--dph="):
+            dph_limit = int(arg.split("=")[1])
+        elif arg.startswith("--id="):
+            target_id = arg.split("=", 1)[1].strip()
+
+    with open(OUT_REST_JSON, "r", encoding="utf-8") as f:
+        restaurants = json.load(f)
+
+    history = load_inspection_history()
+
+    if target_id:
+        gnr_samples = [r for r in restaurants if r.get("id") == target_id and r.get("county", "").lower() == "gwinnett"]
+        dph_samples = [r for r in restaurants if r.get("id") == target_id and r.get("county", "").lower() != "gwinnett"]
+    else:
+        gnr_pool = [
+            r for r in restaurants
+            if r.get("county", "").lower() == "gwinnett"
+            and UUID_RE.match(to_clean_str(r.get("permit_number")))
+            and "/" in str(r.get("score_or_grade", ""))
+        ]
+        gnr_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith("100") else 1)
+        gnr_samples = gnr_pool[:gnr_limit]
+
+        dph_pool = [
+            r for r in restaurants
+            if r.get("county", "").lower() != "gwinnett"
+            and r.get("health_exact_name")
+            and "/" in str(r.get("score_or_grade", ""))
+            and "GDA" not in str(r.get("score_or_grade", ""))
+        ]
+        dph_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith("100") else 1)
+        dph_samples = dph_pool[:dph_limit]
+
+    print(f"🔎 상세 이력·위반 내역 실제 수집 시작 (GNR: {len(gnr_samples)}곳 / DPH: {len(dph_samples)}곳)")
+    updated = 0
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            ignore_https_errors=True,
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        )
+        page = context.new_page()
+
+        for item in gnr_samples:
+            try:
+                entries = fetch_gnr_permit_history(page, item)
+                if entries:
+                    history[item["id"]] = entries
+                    save_inspection_history(history)
+                    updated += 1
+                    v_cnt = sum(len(e.get("violations", [])) for e in entries)
+                    print(f"✅ [GNR] {item['ko_name']} ({item['id']}) -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
+                else:
+                    print(f"⏭️ [GNR] {item['ko_name']} -> 상세 이력 없음")
+            except RuntimeError as e:
+                if "403_FORBIDDEN" in str(e):
+                    print("🛑 [GNR] 403 차단 감지 -> 즉시 중단합니다.")
+                    break
+            except Exception as e:
+                print(f"⚠️ [GNR] {item['ko_name']} 오류: {e}")
+
+        for item in dph_samples:
+            try:
+                entries = fetch_dph_permit_history(page, item)
+                if entries:
+                    history[item["id"]] = entries
+                    save_inspection_history(history)
+                    updated += 1
+                    v_cnt = sum(len(e.get("violations", [])) for e in entries)
+                    print(f"✅ [DPH] {item['ko_name']} ({item['id']}) -> {len(entries)}회 이력 / 누적 위반 {v_cnt}건 확보")
+                else:
+                    print(f"⏭️ [DPH] {item['ko_name']} -> 상세 이력 없음")
+            except RuntimeError as e:
+                if "403_FORBIDDEN" in str(e):
+                    print("🛑 [DPH] 403 차단 감지 -> 즉시 중단합니다.")
+                    break
+            except Exception as e:
+                print(f"⚠️ [DPH] {item['ko_name']} 오류: {e}")
+
+        browser.close()
+
+    if updated > 0:
+        subprocess.run(
+            [sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync_all_restaurants.py"), "--sync-only"],
+            check=True,
+        )
+        print(f"\n🎉 실제 수집 {updated}곳 완료 및 restaurants.json 평균/통계 동기화 완료!")
+    else:
+        print("\nℹ️ 새로 업데이트된 샘플 상세 이력이 없습니다.")
+
+if __name__ == "__main__":
+    main()

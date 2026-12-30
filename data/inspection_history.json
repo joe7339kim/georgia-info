@@ -3,7 +3,186 @@
     {
       "date": "2026-07-27",
       "score": 81,
-      "grade": "B"
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "Inspectors cited 4 violation(s).",
+      "violations": [
+        {
+          "code": "6-1D (511-6-1.04(6)(i))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1D: .04(6)(i)",
+          "title_ko": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+          "comment_en": "Observed foods on buffet line intended to be on time control without being labeled with their start and discard time (chicken, beef, shrimp, cooked vegetables, rice, melon, sushi, etc.). | Corrective Actions: Person in charge labeled all foods with their start and discard time.",
+          "comment_ko": "Observed foods on buffet line intended to be on time control without being labeled with their start and discard time (chicken, beef, shrimp, cooked vegetables, rice, melon, sushi, etc.).\n• 현장 시정 조치: Person in charge labeled all foods with their start and discard time."
+        },
+        {
+          "code": "12A (511-6-1.04(4)(u))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "12A: .04(4)(u)",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]",
+          "comment_en": "Observed wonton strips, green onions, and croutons on display for consumer self-service not protected from contamination (such as with a sneeze shield). ***SECOND CONSECUTIVE VIOLATION*** | Corrective Actions: Food was placed under sneeze shield.",
+          "comment_ko": "Observed wonton strips, green onions, and croutons on display for consumer self-service not protected from contamination (such as with a sneeze shield). ***SECOND CONSECUTIVE VIOLATION***\n• 현장 시정 조치: Food was placed under sneeze shield."
+        },
+        {
+          "code": "14A (511-6-1.04(4)(k))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14A: .04(4)(k)",
+          "title_ko": "조리·배식 도구(국자·스쿱) 위생적 보관",
+          "comment_en": "Observed scoop for rice stored in room temperature water between uses. | Corrective Actions: Scoop was washed, rinsed, and sanitized and will be stored dry.",
+          "comment_ko": "Observed scoop for rice stored in room temperature water between uses.\n• 현장 시정 조치: Scoop was washed, rinsed, and sanitized and will be stored dry."
+        },
+        {
+          "code": "15A (511-6-1.05(6)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "15A: .05(6)(a)",
+          "title_ko": "조리 기구 및 시설 청결 유지 [연속 반복 위반]",
+          "comment_en": "Observed standing cooler across from fryer unable to maintain proper cold holding temperatures. Minimum ambient temperature was 48.4F.",
+          "comment_ko": "Observed standing cooler across from fryer unable to maintain proper cold holding temperatures. Minimum ambient temperature was 48.4F."
+        }
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "score": 90,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 5,
+      "summary_ko": "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "Inspectors cited 5 violation(s).",
+      "violations": [
+        {
+          "code": "12A (511-6-1.04(4)(q))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "12A: .04(4)(q)",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "Observed ice accumulation on a box of edamame pods coming from pipe in walk-in freezer. | Corrective Actions: Edamame pods were moved to a clean location and a new box.",
+          "comment_ko": "Observed ice accumulation on a box of edamame pods coming from pipe in walk-in freezer.\n• 현장 시정 조치: Edamame pods were moved to a clean location and a new box."
+        },
+        {
+          "code": "12A (511-6-1.04(4)(u))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "12A: .04(4)(u)",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "Observed a container of wonton strips for consumer self-service with no protection from contamination (such as with a sneeze guard). | Corrective Actions: Food was moved underneath a sneeze guard.",
+          "comment_ko": "Observed a container of wonton strips for consumer self-service with no protection from contamination (such as with a sneeze guard).\n• 현장 시정 조치: Food was moved underneath a sneeze guard."
+        },
+        {
+          "code": "12D (511-6-1.04(4)(g))",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12D: .04(4)(g)",
+          "title_ko": "위생 점검 항목 (12D)",
+          "comment_en": "Observed several avocadoes in sushi cooler that were washed without the stickers being removed first. | Corrective Actions: Stickers were removed and avocadoes were washed again.",
+          "comment_ko": "Observed several avocadoes in sushi cooler that were washed without the stickers being removed first.\n• 현장 시정 조치: Stickers were removed and avocadoes were washed again."
+        },
+        {
+          "code": "17D (511-6-1.07(5)(d))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17D: .07(5)(d)",
+          "title_ko": "위생 점검 항목 (17D)",
+          "comment_en": "Observed accumulation of grease residue on vent hood filters above cooking area.",
+          "comment_ko": "Observed accumulation of grease residue on vent hood filters above cooking area."
+        },
+        {
+          "code": "17D (511-6-1.07(3)(h))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "17D: .07(3)(h)",
+          "title_ko": "위생 점검 항목 (17D) [연속 반복 위반]",
+          "comment_en": "Observed several employees' personal cell phones stored in prep areas. Observed an employee's personal bag stored above clean plastic containers. | Corrective Actions: Personal items were relocated to a designated area.",
+          "comment_ko": "Observed several employees' personal cell phones stored in prep areas. Observed an employee's personal bag stored above clean plastic containers.\n• 현장 시정 조치: Personal items were relocated to a designated area."
+        }
+      ]
+    },
+    {
+      "date": "2025-08-13",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "Inspectors cited 4 violation(s).",
+      "violations": [
+        {
+          "code": "14A (511-6-1.04(4)(k))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14A: .04(4)(k)",
+          "title_ko": "조리·배식 도구(국자·스쿱) 위생적 보관",
+          "comment_en": "Observed scoop for rice at buffet stored in stagnant room temperature water. | Corrective Actions: Scoop was washed, rinsed, and sanitized. A new scoop was placed next to rice in a dry container.",
+          "comment_ko": "Observed scoop for rice at buffet stored in stagnant room temperature water.\n• 현장 시정 조치: Scoop was washed, rinsed, and sanitized. A new scoop was placed next to rice in a dry container."
+        },
+        {
+          "code": "14C (511-6-1.05(6)(r))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14C: .05(6)(r)",
+          "title_ko": "위생 점검 항목 (14C)",
+          "comment_en": "Observed facility reusing single-use food packaging to store food such as pickled radish and crab sticks in chest freezer at sushi area.",
+          "comment_ko": "Observed facility reusing single-use food packaging to store food such as pickled radish and crab sticks in chest freezer at sushi area."
+        },
+        {
+          "code": "15A (511-6-1.05(6)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15A: .05(6)(a)",
+          "title_ko": "조리 기구 및 시설 청결 유지",
+          "comment_en": "Observed standing freezer across from oven not maintaining a temperaure of 41F or below.",
+          "comment_ko": "Observed standing freezer across from oven not maintaining a temperaure of 41F or below."
+        },
+        {
+          "code": "17A (511-6-1.06(5)(h))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17A: .06(5)(h)",
+          "title_ko": "위생 점검 항목 (17A)",
+          "comment_en": "Observed no covered trash can in women's restroom.",
+          "comment_ko": "Observed no covered trash can in women's restroom."
+        }
+      ]
+    },
+    {
+      "date": "2025-01-30",
+      "score": 87,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "Inspectors cited 1 violation(s).",
+      "violations": [
+        {
+          "code": "4-2B (511-6-1.05(6)(n))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(6)(n)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed chemical warewashing machine actively being used dispensing 0ppm chlorine. A chemical sanitizer used in a sanitizing solution for a manual or mechanical operations must meet a specified minimum concentration (for chlorine sanitizer it must be 50-100 ppm; for quat ammonia, it must be used according to the manufacturer's specifications). (P)\nCorrective Actions: Warewashing machine was repaired during inspection.\n\n\n\nAdditional Comments\n\nNote: Ensure that all foods in walk-in cooler (such as cooked noodles) that are not actively cooling are stored covered.\n\nNote: Ensure that soy sauce buc",
+          "comment_ko": "Observed chemical warewashing machine actively being used dispensing 0ppm chlorine. A chemical sanitizer used in a sanitizing solution for a manual or mechanical operations must meet a specified minimum concentration (for chlorine sanitizer it must be 50-100 ppm; for quat ammonia, it must be used according to the manufacturer's specifications). (P)\nCorrective Actions: Warewashing machine was repaired during inspection.\n\n\n\nAdditional Comments\n\nNote: Ensure that all foods in walk-in cooler (such as cooked noodles) that are not actively cooling are stored covered.\n\nNote: Ensure that soy sauce buc"
+        }
+      ]
     }
   ],
   "dph-rest-duluth-002": [
@@ -162,9 +341,179 @@
   ],
   "dph-rest-johnscreek-055": [
     {
-      "date": "2026-06-23",
+      "date": "2026-12-28",
       "score": 85,
-      "grade": "B"
+      "grade": "B",
+      "inspection_type": "Follow-Up",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(5)(k)1&2",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2B (511-6-1.03(5)(k)1&2)",
+          "title_ko": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+          "comment_en": "Observed employee drink stored in a RIC above customer food. (CA) Advised the PIC that employee food and drinks must be stored in designated areas away from customer food and food prep areas. drinking from a single service beverage cup with a secure lid and straw that is handled to prevent contamination of the employee’s hands, the container, exposed food, clean equipment, utensils and linens, unwrapped single-service and single-use articles will be allowed.",
+          "comment_ko": "Observed employee drink stored in a RIC above customer food.\n• 현장 시정 조치: Advised the PIC that employee food and drinks must be stored in designated areas away from customer food and food prep areas. drinking from a single service beverage cup with a secure lid and straw that is handled to prevent contamination of the employee’s hands, the container, exposed food, clean equipment, utensils and linens, unwrapped single-service and single-use articles will be allowed."
+        },
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "덮어서 보관한 음식 (교차오염 방지)",
+          "comment_en": "Observed food items stored in RIC’s in the kitchen area without coverage. (CA) Advised the PIC that food must be covered when stored. storing the food in packages, covered containers, or wrappings, except for loosely covered or uncovered containers in which food is being cooled if protected from overhead contamination;",
+          "comment_ko": "Observed food items stored in RIC’s in the kitchen area without coverage.\n• 현장 시정 조치: Advised the PIC that food must be covered when stored. storing the food in packages, covered containers, or wrappings, except for loosely covered or uncovered containers in which food is being cooled if protected from overhead contamination;"
+        },
+        {
+          "code": "511-6-1.02(1)(f)(1)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "13A (511-6-1.02(1)(f)(1))",
+          "title_ko": "필수 안내문 및 허가증 게시 미흡",
+          "comment_en": "Observed the current permit has expired. (CA) Advised the PIC to pay for the current permit and post the permit in a conspicuous area for the consumers. Post the permit in a location in the food service establishment that is conspicuous to consumers",
+          "comment_ko": "Observed the current permit has expired.\n• 현장 시정 조치: Advised the PIC to pay for the current permit and post the permit in a conspicuous area for the consumers. Post the permit in a location in the food service establishment that is conspicuous to consumers"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "score": 87,
+      "grade": "B",
+      "inspection_type": "Follow-Up",
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(c))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "Observed an expired CFSM certificate posted. (CA) advised the PIC that a current CFSM certificate must be posted in public view. A CFSM certificate which has expired, been revoked or suspended shall not be posted in the food service establishment.",
+          "comment_ko": "Observed an expired CFSM certificate posted.\n• 현장 시정 조치: advised the PIC that a current CFSM certificate must be posted in public view. A CFSM certificate which has expired, been revoked or suspended shall not be posted in the food service establishment."
+        },
+        {
+          "code": "511-6-1.04(6)(f)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "6-1A (511-6-1.04(6)(f))",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지 [반복 위반]",
+          "comment_en": "Observed several TCS foods in a RIC at the sushi bar with internal temps above 41F. (CA) Advised the PIC that TCS foods must be kept at 41f or lower. Except during preparation, cooking, or cooling, or when time is used as the public health control, time/temperature control for safety food shall be maintained at 41°F (5°C) or below",
+          "comment_ko": "Observed several TCS foods in a RIC at the sushi bar with internal temps above 41F.\n• 현장 시정 조치: Advised the PIC that TCS foods must be kept at 41f or lower. Except during preparation, cooking, or cooling, or when time is used as the public health control, time/temperature control for safety food shall be maintained at 41°F (5°C) or below"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-16",
+      "score": 90,
+      "grade": "A",
+      "inspection_type": "Follow-Up",
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(c))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "Observed an expired CFSM certificate posted. (CA) Advised the PIC that a current VFSM certificate must be posted in public view. A CFSM certificate which has expired, been revoked or suspended shall not be posted in the food service establishment.",
+          "comment_ko": "Observed an expired CFSM certificate posted.\n• 현장 시정 조치: Advised the PIC that a current VFSM certificate must be posted in public view. A CFSM certificate which has expired, been revoked or suspended shall not be posted in the food service establishment."
+        },
+        {
+          "code": "511-6-1.04(6)(f)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1A (511-6-1.04(6)(f))",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지",
+          "comment_en": "Observed several TCS foods in the RIC at the sushi bar with internal temps above 41F. (CA) Advised the PIC that TCS foods must be kept at 41F or lower. Except during preparation, cooking, or cooling, or when time is used as the public health control, time/temperature control for safety food shall be maintained at 41°F (5°C) or below",
+          "comment_ko": "Observed several TCS foods in the RIC at the sushi bar with internal temps above 41F.\n• 현장 시정 조치: Advised the PIC that TCS foods must be kept at 41F or lower. Except during preparation, cooking, or cooling, or when time is used as the public health control, time/temperature control for safety food shall be maintained at 41°F (5°C) or below"
+        }
+      ]
+    },
+    {
+      "date": "2025-07-01",
+      "score": 95,
+      "grade": "A",
+      "inspection_type": "Follow-Up",
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.05(7)(a)1",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "4-2B (511-6-1.05(7)(a)1)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독 [반복 위반]",
+          "comment_en": "Observed build up of mold like residue along the interior of ice machine. CA: Advised PIC equipment food-contact surfaces and utensils shall be clean to sight and touch. Pf. Repeat Violation.",
+          "comment_ko": "Observed build up of mold like residue along the interior of ice machine. CA: Advised PIC equipment food-contact surfaces and utensils shall be clean to sight and touch. Pf. Repeat Violation."
+        },
+        {
+          "code": "511-6-1.05(2)(v)2",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "9-2 (511-6-1.05(2)(v)2)",
+          "title_ko": "위생 점검 항목 (9-2)",
+          "comment_en": "Observed life support display tank used to store molluscan shellfish (clams) offered for human consumption inside of food service establishment without an approved variance granted by the health authority. CA: Advised PIC Molluscan shellfish life-support system display tanks that are used to store or display shellfish that are offered for human consumption shall be operated and maintained in accordance with a variance granted by the Health Authority and a HACCP plan that is submitted by the permit holder and deemed by the Health Authority as being in satisfactory conformance with the specifica",
+          "comment_ko": "Observed life support display tank used to store molluscan shellfish (clams) offered for human consumption inside of food service establishment without an approved variance granted by the health authority. CA: Advised PIC Molluscan shellfish life-support system display tanks that are used to store or display shellfish that are offered for human consumption shall be operated and maintained in accordance with a variance granted by the Health Authority and a HACCP plan that is submitted by the permit holder and deemed by the Health Authority as being in satisfactory conformance with the specifica"
+        }
+      ]
+    },
+    {
+      "date": "2024-06-27",
+      "score": 75,
+      "grade": "C",
+      "inspection_type": "Follow-Up",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "덮어서 보관한 음식 (교차오염 방지)",
+          "comment_en": "Observed several food items stored throughout kitchen area without coverage. CA: Advised PIC food shall be stored in packages, covered containers, or wrappings, except for loosely covered or uncovered containers in which food is being cooled if protected from overhead contamination. New Violation.",
+          "comment_ko": "Observed several food items stored throughout kitchen area without coverage. CA: Advised PIC food shall be stored in packages, covered containers, or wrappings, except for loosely covered or uncovered containers in which food is being cooled if protected from overhead contamination. New Violation."
+        },
+        {
+          "code": "511-6-1.05(7)(a)1",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B (511-6-1.05(7)(a)1)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed build up of mold-like residue inside of Ice machine. CA: Advised PIC Equipment food-contact surfaces and utensils shall be clean to sight and touch. Pf New Violation. Correct By: 07/07/2024",
+          "comment_ko": "Observed build up of mold-like residue inside of Ice machine. CA: Advised PIC Equipment food-contact surfaces and utensils shall be clean to sight and touch. Pf New Violation. Correct By: 07/07/2024"
+        },
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱) 위생적 보관",
+          "comment_en": "Observed several between storage utensils placed inside of containers with handle stored within food content. CA: Advised PIC during pauses in food preparation or dispensing, food preparation and dispensing utensils shall be stored in the food with their handles above the top of the food and the container. New Violation.",
+          "comment_ko": "Observed several between storage utensils placed inside of containers with handle stored within food content. CA: Advised PIC during pauses in food preparation or dispensing, food preparation and dispensing utensils shall be stored in the food with their handles above the top of the food and the container. New Violation."
+        }
+      ]
     }
   ],
   "dph-rest-duluth-058": [
