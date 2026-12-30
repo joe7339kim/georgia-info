@@ -222,6 +222,30 @@ def enrich_restaurant_metrics(item, history=None):
     cur_sc, cur_gr = parse_score_grade(item.get("score_or_grade", ""))
     cur_dt = str(item.get("updated_date", "")).strip()
 
+    if not is_gda and entries:
+        top_e = entries[0]
+        top_dt = str(top_e.get("date", "")).strip()
+        top_sc = top_e.get("score")
+        top_gr = str(top_e.get("grade", "")).strip()
+        if isinstance(top_sc, int) and top_gr and re.match(r"^\d{4}-\d{2}-\d{2}$", top_dt):
+            if not re.match(r"^\d{4}-\d{2}-\d{2}$", cur_dt) or top_dt > cur_dt or (top_dt == cur_dt and cur_sc != top_sc):
+                item["score_or_grade"] = f"{top_sc} / {top_gr}"
+                item["score_or_grade_en"] = f"{top_sc} / {top_gr}"
+                item["status_color"] = "green" if top_sc >= 90 else ("yellow" if top_sc >= 80 else "red")
+                item["updated_date"] = top_dt
+                if isinstance(item.get("dining_metrics"), dict):
+                    item["dining_metrics"]["history"] = f"정기점검 · 최신 {top_sc}점 ({top_gr}등급)"
+                if isinstance(item.get("dining_metrics_en"), dict):
+                    item["dining_metrics_en"]["history"] = f"Latest Inspection: {top_sc} ({top_gr})"
+                if isinstance(item.get("ai_summary"), dict) and "detailed_report" in item["ai_summary"]:
+                    item["ai_summary"]["detailed_report"] = re.sub(
+                        r"• 최신 검사 점수:.*?\n• 검사 일자:.*?\n",
+                        f"• 최신 검사 점수: {top_sc} / {top_gr}\n• 검사 일자: {top_dt}\n",
+                        item["ai_summary"]["detailed_report"],
+                        count=1,
+                    )
+                cur_sc, cur_gr, cur_dt = top_sc, top_gr, top_dt
+
     if cur_sc is not None and not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
         entries.insert(0, {"date": cur_dt, "score": cur_sc, "grade": cur_gr or "A"})
 
@@ -494,20 +518,23 @@ def load_or_sync_restaurants():
         enrich_restaurant_metrics(item, history=history)
         restaurants.append(item)
     return restaurants
+
 def crawl_gwinnett(page, targets, restaurants, history=None):
     if not targets:
         return 0
     url = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
-    page.goto(url, timeout=30000, wait_until="networkidle")
+    page.goto(url, timeout=30000, wait_until="domcontentloaded")
     page.wait_for_timeout(3000)
 
     if "403 Forbidden" in page.inner_text("body"):
         print("🛑 [GNR] 403 Forbidden 방화벽 차단이 감지되었습니다. 차단 연장을 막기 위해 귀넷 조회를 즉시 중단합니다.")
         return 0
 
+    uuid_re = re.compile(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$")
     count = 0
     consecutive_403 = 0
     max_consecutive_403 = 3
+
     for idx, item in enumerate(targets, 1):
         city, snum = item["city"], extract_num(item["address"])
         exact_name = to_clean_str(item.get("health_exact_name"))
@@ -517,53 +544,80 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
         matched = False
         hit_403 = False
 
-        for attempt in range(2):
+        # 1순위: 귀넷 UUID 허가번호 직링크 조회
+        if uuid_re.match(permit_num):
             try:
-                if "403 Forbidden" in page.inner_text("body"):
+                permit_url = f"{url}/permit/?permitID={permit_num.lower()}"
+                page.goto(permit_url, timeout=30000, wait_until="domcontentloaded")
+                page.wait_for_timeout(random.randint(2500, 4000))
+                p_body = page.inner_text("body")
+                if "403 Forbidden" in p_body:
                     hit_403 = True
-                    if consecutive_403 + 1 >= max_consecutive_403:
-                        break
-                    print(f"⏸️ [GNR {idx}/{len(targets)}] 403 일시 제한 감지 -> 60초 대기 후 복구...")
-                    page.wait_for_timeout(60000)
-                    page.goto(url, timeout=30000, wait_until="networkidle")
-                    page.wait_for_timeout(3000)
+                else:
+                    consecutive_403 = 0
+                    m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])\b", " ".join(p_body.split()))
+                    if m and 50 <= int(m.group(2)) <= 100:
+                        changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), p_body[:500], history=history)
+                        matched = True
+                        if changed:
+                            count += 1
+                            safe_write_json(OUT_REST_JSON, restaurants)
+                            if history is not None:
+                                save_inspection_history(history)
+                            print(f"[GNR {idx}/{len(targets)}] ✅(허가ID) {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
+                        else:
+                            print(f"[GNR {idx}/{len(targets)}] ✓(허가ID) {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (변동 없음)")
+            except Exception as e:
+                print(f"⚠️ [GNR {idx}/{len(targets)}] 허가ID 직조회 지연 -> 상호명 폴백: {e}")
+
+        # 2순위 (폴백): UUID 미보유 또는 직조회 미매칭 시 상호명 검색
+        if not matched and not hit_403 and kw:
+            for attempt in range(2):
+                try:
+                    page.goto(url, timeout=30000, wait_until="domcontentloaded")
+                    page.wait_for_timeout(2500)
                     if "403 Forbidden" in page.inner_text("body"):
+                        hit_403 = True
+                        if consecutive_403 + 1 >= max_consecutive_403:
+                            break
+                        print(f"⏸️ [GNR {idx}/{len(targets)}] 403 일시 제한 감지 -> 60초 대기 후 복구...")
+                        page.wait_for_timeout(60000)
                         continue
 
-                inp = page.get_by_placeholder("Search...").first
-                inp.fill("")
-                inp.fill(kw)
-                page.get_by_role("button", name="Search").first.click()
-                page.wait_for_timeout(random.randint(4500, 7500))
+                    inp = page.get_by_placeholder("Search...").first
+                    inp.fill("")
+                    inp.fill(kw)
+                    page.get_by_role("button", name="Search").first.click()
+                    page.wait_for_timeout(random.randint(4500, 7500))
 
-                body_text = page.inner_text("body")
-                if "403 Forbidden" in body_text:
-                    hit_403 = True
-                    continue
+                    body_text = page.inner_text("body")
+                    if "403 Forbidden" in body_text:
+                        hit_403 = True
+                        continue
 
-                hit_403 = False
-                consecutive_403 = 0
-                cards = body_text.split("View Inspection")
-                for card in cards[:-1]:
-                    chunk = card[-600:]
-                    if is_verified_match(chunk, city, snum, kw, exact_name=exact_name, permit_num=permit_num):
-                        m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
-                        if m and 50 <= int(m.group(2)) <= 100:
-                            changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk, history=history)
-                            matched = True
-                            if changed:
-                                count += 1
-                                safe_write_json(OUT_REST_JSON, restaurants)
-                                if history is not None:
-                                    save_inspection_history(history)
-                                print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
-                            else:
-                                print(f"[GNR {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (변동 없음)")
-                            break
-                break
-            except Exception as e:
-                print(f"⚠️ [GNR {idx}/{len(targets)}] 일시 지연 재시도: {e}")
-                page.wait_for_timeout(5000)
+                    hit_403 = False
+                    consecutive_403 = 0
+                    cards = body_text.split("View Inspection")
+                    for card in cards[:-1]:
+                        chunk = card[-600:]
+                        if is_verified_match(chunk, city, snum, kw, exact_name=exact_name, permit_num=permit_num):
+                            m = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})\s*\|\s*(\d{2,3})\s*([ABCU])", chunk)
+                            if m and 50 <= int(m.group(2)) <= 100:
+                                changed = apply_score_update(item, int(m.group(2)), m.group(3), m.group(1), chunk, history=history)
+                                matched = True
+                                if changed:
+                                    count += 1
+                                    safe_write_json(OUT_REST_JSON, restaurants)
+                                    if history is not None:
+                                        save_inspection_history(history)
+                                    print(f"[GNR {idx}/{len(targets)}] ✅ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (갱신)")
+                                else:
+                                    print(f"[GNR {idx}/{len(targets)}] ✓ {item['ko_name']} ({city}) -> {item['score_or_grade']} [{m.group(1)}] (변동 없음)")
+                                break
+                    break
+                except Exception as e:
+                    print(f"⚠️ [GNR {idx}/{len(targets)}] 일시 지연 재시도: {e}")
+                    page.wait_for_timeout(5000)
 
         if hit_403:
             consecutive_403 += 1
@@ -577,12 +631,11 @@ def crawl_gwinnett(page, targets, restaurants, history=None):
             print(f"[GNR {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
 
-
 def crawl_state_ga(page, targets, restaurants, history=None):
     if not targets:
         return 0
     url = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
-    page.goto(url, timeout=30000, wait_until="networkidle")
+    page.goto(url, timeout=30000, wait_until="domcontentloaded")
     page.wait_for_timeout(3000)
 
     if "403 Forbidden" in page.inner_text("body"):
@@ -599,21 +652,44 @@ def crawl_state_ga(page, targets, restaurants, history=None):
         matched = False
 
         try:
-            body_before = page.inner_text("body")
-            if "403 Forbidden" in body_before:
+            page.goto(url, timeout=30000, wait_until="domcontentloaded")
+            page.wait_for_timeout(2000)
+            if "403 Forbidden" in page.inner_text("body"):
                 print(f"🛑 [GA {idx}/{len(targets)}] 조회 중 403 차단 감지 -> 즉시 중단합니다.")
                 break
 
-            inp = page.get_by_placeholder("Name or zip code of establishment")
-            inp.fill("")
-            inp.fill(kw)
-            inp.press("Enter")
-            page.wait_for_timeout(random.randint(5500, 8500))
+            body_after = ""
+            # 1순위: 허가번호(permit_number)가 있으면 Additional Search Filters 열어서 직접 검색
+            if permit_num:
+                try:
+                    toggle = page.locator("text=/Additional Search Filters/i").first
+                    if toggle.count() > 0:
+                        toggle.click()
+                        page.wait_for_timeout(1000)
+                    p_inp = page.locator("#permit_number, input[name*='permit' i], input[id*='permit' i]").first
+                    p_inp.wait_for(state="visible", timeout=4000)
+                    p_inp.fill("")
+                    p_inp.fill(permit_num)
+                    page.get_by_role("button", name="Search").first.click()
+                    page.wait_for_timeout(random.randint(4500, 6500))
+                    body_after = page.inner_text("body")
+                    if "403 Forbidden" in body_after:
+                        print(f"🛑 [GA {idx}/{len(targets)}] 허가번호 검색 직후 403 차단 감지 -> 즉시 중단합니다.")
+                        break
+                except Exception:
+                    body_after = ""
 
-            body_after = page.inner_text("body")
-            if "403 Forbidden" in body_after:
-                print(f"🛑 [GA {idx}/{len(targets)}] 검색 직후 403 차단 감지 -> 즉시 중단합니다.")
-                break
+            # 2순위 (폴백): 허가번호 검색 결과 없으면 기존 상호명 검색
+            if "Last Inspection Score:" not in body_after and kw:
+                inp = page.get_by_placeholder("Name or zip code of establishment")
+                inp.fill("")
+                inp.fill(kw)
+                page.get_by_role("button", name="Search").first.click()
+                page.wait_for_timeout(random.randint(5500, 8500))
+                body_after = page.inner_text("body")
+                if "403 Forbidden" in body_after:
+                    print(f"🛑 [GA {idx}/{len(targets)}] 상호명 검색 직후 403 차단 감지 -> 즉시 중단합니다.")
+                    break
 
             blocks = body_after.split("Last Inspection Score:")
             for b_idx in range(len(blocks) - 1):
@@ -643,6 +719,7 @@ def crawl_state_ga(page, targets, restaurants, history=None):
         if not matched:
             print(f"[GA {idx}/{len(targets)}] ⏭️ 미매칭 건너뜀: {item['ko_name']} ({kw})")
     return count
+
 def main():
     only_new = "--only-new" in sys.argv
     only_exact = "--only-exact" in sys.argv

@@ -3,20 +3,24 @@
 import React from "react";
 import { POPULAR_CITIES, getBadgeStyle } from "../lib/infoHelpers";
 
+export type QuickThemeFilter = "all" | "scored" | "perfect" | "gda" | "caution";
+
 interface HomeDashboardProps {
   lang: string;
   stats: {
-    total: number;
     diningTotal: number;
     diningScored: number;
-    hospitalTotal: number;
-    schoolTotal: number;
-    recentScored: any[];
+    avgScore: number | null;
+    perfectCount: number;
+    gdaCount: number;
+    cautionCount: number;
+    recentGood: any[];
+    recentCaution: any[];
+    latestSyncDate: string;
   };
   favoritesCount: number;
-  onSelectCategory: (cat: string) => void;
+  onSelectTheme: (theme: QuickThemeFilter) => void;
   onSelectCity: (city: string) => void;
-  onSelectScoredDining: () => void;
   onSelectFavorites: () => void;
   onBrowseAll: () => void;
   onSelectItem: (item: any) => void;
@@ -27,9 +31,8 @@ export default function HomeDashboard({
   lang,
   stats,
   favoritesCount,
-  onSelectCategory,
+  onSelectTheme,
   onSelectCity,
-  onSelectScoredDining,
   onSelectFavorites,
   onBrowseAll,
   onSelectItem,
@@ -39,104 +42,145 @@ export default function HomeDashboard({
 
   return (
     <div className="space-y-6">
-      {/* 1. 카테고리별 바로찾기 */}
-      <section>
-        <div className="flex items-center justify-between mb-2.5">
-          <h2 className="text-sm font-extrabold text-gray-800">
-            {isKo ? "📌 카테고리별 바로찾기" : "📌 Browse by Category"}
-          </h2>
-          <div className="flex items-center gap-2">
-            {favoritesCount > 0 && (
-              <button
-                onClick={onSelectFavorites}
-                className="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold hover:bg-amber-100 transition"
-              >
-                {isKo ? `★ 내 찜 (${favoritesCount})` : `★ Saved (${favoritesCount})`}
-              </button>
-            )}
-            <button
-              onClick={onBrowseAll}
-              className="text-xs font-bold text-emerald-700 hover:text-emerald-900 underline underline-offset-2"
-            >
-              {isKo ? `전체 ${stats.total.toLocaleString()}곳 보기 →` : `View all ${stats.total.toLocaleString()} →`}
-            </button>
-          </div>
-        </div>
+      {/* 1. 신뢰 요약 지표 바 (4칸 미니 카드) */}
+      <section className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+        <button
+          onClick={onBrowseAll}
+          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-slate-300 transition"
+        >
+          <p className="text-[11px] font-semibold text-slate-500">
+            {isKo ? "등록 한인 업소" : "Tracked Spots"}
+          </p>
+          <p className="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums mt-0.5">
+            {stats.diningTotal.toLocaleString()}
+            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+              {isKo ? "곳" : ""}
+            </span>
+          </p>
+          <p className="text-[11px] text-emerald-700 font-medium mt-1">
+            {isKo ? `점수 확보 ${stats.diningScored}곳` : `${stats.diningScored} scored`}
+          </p>
+        </button>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <button
-            onClick={() => onSelectCategory("restaurant")}
-            className="text-left bg-white rounded-2xl p-4 border border-emerald-200/80 shadow-sm hover:shadow-md hover:border-emerald-400 transition group"
-          >
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-2xl">🍽️</span>
-              <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 text-[11px] font-bold">
-                {isKo ? `점수 공개 ${stats.diningScored}곳` : `${stats.diningScored} Scored`}
-              </span>
-            </div>
-            <h3 className="text-base font-extrabold text-gray-900 group-hover:text-emerald-800">
-              {isKo ? "식당 위생점수" : "Dining Inspections"}
-            </h3>
-            <p className="text-xs text-gray-500 mt-1 leading-relaxed">
-              {isKo
-                ? `조지아 한인 식당·카페 ${stats.diningTotal}곳의 공식 보건국 등급 조회`
-                : `Official health inspection scores for ${stats.diningTotal} local spots`}
-            </p>
-          </button>
+        <button
+          onClick={() => onSelectTheme("scored")}
+          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+        >
+          <p className="text-[11px] font-semibold text-slate-500">
+            {isKo ? "전체 평균 위생점수" : "Avg. Health Score"}
+          </p>
+          <p className="text-xl sm:text-2xl font-extrabold text-emerald-700 tabular-nums mt-0.5">
+            {stats.avgScore !== null ? stats.avgScore.toFixed(1) : "-"}
+            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+              {isKo ? "점" : "pts"}
+            </span>
+          </p>
+          <p className="text-[11px] text-slate-400 font-medium mt-1">
+            {isKo ? "100점 만점 기준" : "Out of 100"}
+          </p>
+        </button>
 
-          <button
-            onClick={() => onSelectCategory("hospital")}
-            className="text-left bg-white rounded-2xl p-4 border border-purple-200/80 shadow-sm hover:shadow-md hover:border-purple-400 transition group"
-          >
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-2xl">🏥</span>
-              <span className="px-2 py-0.5 rounded-full bg-purple-50 text-purple-700 text-[11px] font-bold">
-                {isKo ? `총 ${stats.hospitalTotal}곳` : `${stats.hospitalTotal} Clinics`}
-              </span>
-            </div>
-            <h3 className="text-base font-extrabold text-gray-900 group-hover:text-purple-800">
-              {isKo ? "한인 병원·의료" : "Korean Clinics & ER"}
-            </h3>
-            <p className="text-xs text-gray-500 mt-1 leading-relaxed">
-              {isKo
-                ? "내과 · 치과 · 한의원 · 척추재활 · 종합병원 진료과별 찾기"
-                : "Find Korean-speaking doctors, dental, acupuncture & hospitals"}
-            </p>
-          </button>
+        <button
+          onClick={() => onSelectTheme("perfect")}
+          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+        >
+          <p className="text-[11px] font-semibold text-slate-500">
+            {isKo ? "100점 만점 클린 업소" : "100-Point Clean"}
+          </p>
+          <p className="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums mt-0.5">
+            {stats.perfectCount}
+            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+              {isKo ? "곳" : ""}
+            </span>
+          </p>
+          <p className="text-[11px] text-emerald-700 font-medium mt-1">
+            {isKo ? "감점 0건 통과 →" : "Zero violations →"}
+          </p>
+        </button>
 
-          <button
-            onClick={() => onSelectCategory("school")}
-            className="text-left bg-white rounded-2xl p-4 border border-blue-200/80 shadow-sm hover:shadow-md hover:border-blue-400 transition group"
-          >
-            <div className="flex items-center justify-between mb-2">
-              <span className="text-2xl">🏫</span>
-              <span className="px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 text-[11px] font-bold">
-                {isKo ? `총 ${stats.schoolTotal}개교` : `${stats.schoolTotal} Schools`}
-              </span>
-            </div>
-            <h3 className="text-base font-extrabold text-gray-900 group-hover:text-blue-800">
-              {isKo ? "공립학교·학군" : "Public Schools"}
-            </h3>
-            <p className="text-xs text-gray-500 mt-1 leading-relaxed">
-              {isKo
-                ? "귀넷 · 풀턴 · 포사이스 초·중·고 클러스터 및 학업 성취도"
-                : "Gwinnett, Fulton & Forsyth school clusters and ratings"}
-            </p>
-          </button>
-        </div>
+        <button
+          onClick={() => onSelectTheme("gda")}
+          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-indigo-300 transition"
+        >
+          <p className="text-[11px] font-semibold text-slate-500">
+            {isKo ? "농무부(GDA) 인허가" : "GDA Licensed"}
+          </p>
+          <p className="text-xl sm:text-2xl font-extrabold text-indigo-700 tabular-nums mt-0.5">
+            {stats.gdaCount}
+            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+              {isKo ? "곳" : ""}
+            </span>
+          </p>
+          <p className="text-[11px] text-slate-400 font-medium mt-1">
+            {isKo ? "떡집·베이커리·마트 →" : "Bakeries & Markets →"}
+          </p>
+        </button>
       </section>
 
-      {/* 2. 주요 한인 생활권 도시 바로가기 */}
-      <section className="bg-white rounded-2xl p-4 sm:p-5 border border-gray-200/80 shadow-sm">
-        <h2 className="text-sm font-extrabold text-gray-800 mb-3">
-          {isKo ? "📍 주요 한인 생활권 도시별 보기" : "📍 Explore by Popular City"}
-        </h2>
+      {/* 2. 상황별 빠른 필터 칩 */}
+      <section className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <button
+            onClick={() => onSelectTheme("scored")}
+            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
+          >
+            {isKo ? "✅ 위생점수 공개 전체" : "✅ All Scored"}
+          </button>
+          <button
+            onClick={() => onSelectTheme("perfect")}
+            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
+          >
+            {isKo ? "🏆 100점 만점" : "🏆 100 Score"}
+          </button>
+          <button
+            onClick={() => onSelectTheme("gda")}
+            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-sm"
+          >
+            {isKo ? "🌾 농무부(GDA) 인증" : "🌾 GDA Licensed"}
+          </button>
+          <button
+            onClick={() => onSelectTheme("caution")}
+            className="px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-amber-50 hover:border-amber-300 hover:text-amber-900 transition shadow-sm"
+          >
+            {isKo
+              ? `⚠️ 89점 이하 주의 (${stats.cautionCount})`
+              : `⚠️ Below 90 (${stats.cautionCount})`}
+          </button>
+          {favoritesCount > 0 && (
+            <button
+              onClick={onSelectFavorites}
+              className="px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold hover:bg-amber-100 transition shadow-sm"
+            >
+              {isKo ? `★ 내 찜 (${favoritesCount})` : `★ Saved (${favoritesCount})`}
+            </button>
+          )}
+        </div>
+
+        <button
+          onClick={onBrowseAll}
+          className="text-xs font-bold text-slate-700 hover:text-emerald-700 underline underline-offset-2"
+        >
+          {isKo
+            ? `전체 ${stats.diningTotal.toLocaleString()}곳 목록 보기 →`
+            : `Browse all ${stats.diningTotal.toLocaleString()} →`}
+        </button>
+      </section>
+      {/* 3. 주요 한인 생활권 도시 바로가기 */}
+      <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm">
+        <div className="flex items-center justify-between mb-3">
+          <h2 className="text-sm font-extrabold text-slate-900">
+            {isKo ? "📍 한인 주요 상권·도시별 조회" : "📍 Browse by Korean Hub City"}
+          </h2>
+          <span className="text-[11px] text-slate-400">
+            {isKo ? "도시 선택 시 즉시 필터링" : "Tap a city to filter"}
+          </span>
+        </div>
         <div className="flex flex-wrap gap-2">
           {POPULAR_CITIES.map((c) => (
             <button
               key={c.id}
               onClick={() => onSelectCity(c.id)}
-              className="px-3.5 py-2 rounded-xl bg-[#F9F8F4] border border-gray-200 text-xs font-bold text-gray-800 hover:bg-emerald-700 hover:text-white hover:border-emerald-700 transition"
+              className="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
             >
               {isKo ? `${c.ko} (${c.en})` : c.en}
             </button>
@@ -144,42 +188,37 @@ export default function HomeDashboard({
         </div>
       </section>
 
-      {/* 3. 최근 보건국 위생점수 하이라이트 */}
-      {stats.recentScored.length > 0 && (
-        <section>
-          <div className="flex items-center justify-between mb-2.5">
-            <h2 className="text-sm font-extrabold text-gray-800">
-              {isKo ? "✨ 최근 위생점수 공개 업소" : "✨ Latest Health Inspection Scores"}
+      {/* 4. 오늘의 하이라이트 큐레이션 (2열: 최근 우수 vs 최근 주의) */}
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm space-y-2.5">
+          <div className="flex items-center justify-between">
+            <h2 className="text-sm font-extrabold text-slate-900">
+              {isKo ? "✨ 최근 점검 우수 (95~100점)" : "✨ Recent Top Scores (95–100)"}
             </h2>
             <button
-              onClick={onSelectScoredDining}
-              className="text-xs font-semibold text-gray-500 hover:text-emerald-700"
+              onClick={() => onSelectTheme("scored")}
+              className="text-[11px] font-semibold text-emerald-700 hover:underline"
             >
-              {isKo ? "점수 공개 전체보기 →" : "All scored →"}
+              {isKo ? "더보기 →" : "More →"}
             </button>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-            {stats.recentScored.map((item, idx) => (
+          <div className="space-y-2">
+            {stats.recentGood.map((item, idx) => (
               <div
-                key={`highlight-${item.id}-${idx}`}
+                key={`good-${item.id}-${idx}`}
                 onClick={() => onSelectItem(item)}
-                className="bg-white rounded-xl p-3.5 border border-gray-200/80 shadow-sm hover:shadow-md transition cursor-pointer flex items-center justify-between gap-2"
+                className="p-3 rounded-xl bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-100 hover:border-emerald-200 transition cursor-pointer flex items-center justify-between gap-2"
               >
                 <div className="min-w-0">
-                  <p className="text-[11px] font-medium text-emerald-700">
-                    {isKo
-                      ? `${item.city_ko} · 검사일 ${item.updated_date}`
-                      : `${item.city} · Inspected ${item.updated_date}`}
-                  </p>
-                  <p className="text-sm font-bold text-gray-900 truncate mt-0.5">
+                  <p className="text-sm font-bold text-slate-900 truncate">
                     {isKo ? item.ko_name : item.en_name}
                   </p>
-                  <p className="text-[11px] text-gray-400 truncate">
-                    {isKo ? item.en_name : item.ko_name}
+                  <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                    {isKo ? item.city_ko : item.city} · {item.updated_date}
                   </p>
                 </div>
                 <span
-                  className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(
+                  className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border tabular-nums ${getBadgeStyle(
                     item.status_color
                   )}`}
                 >
@@ -188,30 +227,74 @@ export default function HomeDashboard({
               </div>
             ))}
           </div>
-        </section>
-      )}
+        </div>
 
-      {/* 4. 데이터 신뢰도 배너 & 제보 버튼 */}
-      <section className="bg-emerald-50/70 border border-emerald-200/70 rounded-2xl p-4 text-center space-y-2.5">
-        <p className="text-xs font-semibold text-emerald-900">
+        <div className="bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm space-y-2.5">
+          <div className="flex items-center justify-between">
+            <h2 className="text-sm font-extrabold text-slate-900">
+              {isKo ? "⚠️ 최근 점검 주의 (89점 이하)" : "⚠️ Recent Below 90 (B/C/U)"}
+            </h2>
+            <button
+              onClick={() => onSelectTheme("caution")}
+              className="text-[11px] font-semibold text-amber-800 hover:underline"
+            >
+              {isKo ? "전체보기 →" : "All →"}
+            </button>
+          </div>
+          <div className="space-y-2">
+            {stats.recentCaution.map((item, idx) => (
+              <div
+                key={`caution-${item.id}-${idx}`}
+                onClick={() => onSelectItem(item)}
+                className="p-3 rounded-xl bg-slate-50/70 hover:bg-amber-50/50 border border-slate-100 hover:border-amber-200 transition cursor-pointer flex items-center justify-between gap-2"
+              >
+                <div className="min-w-0">
+                  <p className="text-sm font-bold text-slate-900 truncate">
+                    {isKo ? item.ko_name : item.en_name}
+                  </p>
+                  <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                    {isKo ? item.city_ko : item.city} · {item.updated_date}
+                  </p>
+                </div>
+                <span
+                  className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border tabular-nums ${getBadgeStyle(
+                    item.status_color
+                  )}`}
+                >
+                  {isKo ? item.score_or_grade : item.score_or_grade_en}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. 공공데이터 출처 신뢰도 배너 & 제보 버튼 */}
+      <section className="bg-white border border-slate-200/90 rounded-2xl p-5 text-center space-y-2.5 shadow-sm">
+        <p className="text-xs font-bold text-slate-800">
           {isKo
-            ? "🏛️ 조지아 주정부 보건국(GA DPH) · 귀넷 보건국(GNR) 공식 데이터 매주 일요일 자동 갱신"
-            : "🏛️ Official GA DPH & Gwinnett Health inspection data updated automatically every Sunday"}
+            ? "🏛️ 조지아 주정부 보건국(GA DPH) · 귀넷 보건국(GNR) · 농무부(GDA) 공식 기록 연동"
+            : "🏛️ Official GA DPH, Gwinnett Health (GNR) & Dept. of Agriculture (GDA) Records"}
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-2 pt-0.5">
+        <p className="text-[11px] text-slate-500 max-w-xl mx-auto leading-relaxed">
+          {isKo
+            ? `모든 점수와 인허가 정보는 주정부 및 카운티 공식 데이터베이스를 기반으로 제공됩니다. (최근 동기화: ${stats.latestSyncDate})`
+            : `All inspection scores and license records are sourced directly from official state and county portals. (Last synced: ${stats.latestSyncDate})`}
+        </p>
+        <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
           <button
             onClick={onBrowseAll}
-            className="px-4 py-2 rounded-full bg-gray-900 text-white text-xs font-bold hover:bg-gray-800 transition shadow-sm"
+            className="px-4 py-2 rounded-full bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition shadow-sm"
           >
             {isKo
-              ? `📋 전체 ${stats.total.toLocaleString()}곳 한눈에 보기`
-              : `📋 Browse All ${stats.total.toLocaleString()} Places`}
+              ? `📋 전체 ${stats.diningTotal.toLocaleString()}곳 한눈에 보기`
+              : `📋 Browse All ${stats.diningTotal.toLocaleString()} Spots`}
           </button>
           <button
             onClick={onOpenReport}
-            className="px-4 py-2 rounded-full bg-white border border-gray-300 shadow-sm text-xs font-semibold text-gray-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
+            className="px-4 py-2 rounded-full bg-white border border-slate-300 shadow-sm text-xs font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
           >
-            {isKo ? "✍️ 신규 업소·정보 제보하기" : "✍️ Submit New Place / Feedback"}
+            {isKo ? "✍️ 신규 식당·정보 제보하기" : "✍️ Submit New Place / Edit"}
           </button>
         </div>
       </section>

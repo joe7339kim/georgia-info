@@ -17,6 +17,26 @@ from sync_all_restaurants import (
     to_iso_date,
 )
 
+import urllib.parse
+import urllib.request
+
+def translate_to_ko(text):
+    s = str(text or "").strip()
+    if not s:
+        return s
+    try:
+        q = urllib.parse.quote(s[:500])
+        base = "https://" + "translate.googleapis" + ".com/translate_a/single"
+        api_url = f"{base}?client=gtx&sl=en&tl=ko&dt=t&q={q}"
+        req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            translated = "".join(part[0] for part in data[0] if part and part[0])
+            return translated.strip() or s
+    except Exception as e:
+        print(f"       (번역 참고: {e})")
+        return s
+
 GNR_BASE_URL = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
 GA_BASE_URL = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
 UUID_RE = re.compile(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$")
@@ -79,32 +99,6 @@ def extract_text_from_report_url(context, page, url):
     finally:
         dp.close()
 
-GNR_ITEM_TITLES_KO = {
-    "1-2A": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
-    "1-2B": "공인 식품안전 관리자 자격증 게시",
-    "2-1B": "손 씻기 및 위생 수칙 준수",
-    "2-2A": "직원 건강 상태 관리 및 보고",
-    "2-2B": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-    "3-1C": "식재료 출처 및 안전성 기준",
-    "4-1A": "식재료 분리 보관 및 교차오염 방지",
-    "4-2A": "덮어서 보관한 음식 (교차오염 방지)",
-    "4-2B": "조리 기구 및 식품 접촉면 세척·소독",
-    "5-1A": "적정 조리 온도 및 재가열 온도 준수",
-    "6-1A": "냉장 보관 온도(41°F 이하) 유지",
-    "6-1B": "온장 보관 온도(135°F 이상) 유지",
-    "6-1C": "조리 후 냉각 속도 및 온도 기준",
-    "6-1D": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-    "6-2": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
-    "10D": "식품 용기 라벨링 및 원재료 표기",
-    "11A": "적정 냉각 및 해동 방법 준수",
-    "12A": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
-    "12B": "개인 위생 및 복장·장갑 착용",
-    "13A": "필수 안내문 및 허가증 게시 미흡",
-    "14A": "조리·배식 도구(국자·스쿱) 위생적 보관",
-    "15A": "조리 기구 및 시설 청결 유지",
-    "17C": "바닥·벽·천장 등 시설 청결 및 보수",
-}
-
 def parse_violations_from_report_text(text):
     violations = []
     clean_txt = re.sub(r"&nbsp;", " ", str(text or ""))
@@ -136,9 +130,11 @@ def parse_violations_from_report_text(text):
                 title_ko += " [반복 위반]"
 
             comment_en = obs_part + (f" (CA) {ca_part}" if ca_part else "")
-            comment_ko = obs_part
-            if ca_part:
-                comment_ko += f"\n• 현장 시정 조치: {ca_part}"
+            obs_ko = translate_to_ko(obs_part)
+            ca_ko = translate_to_ko(ca_part) if ca_part else ""
+            comment_ko = obs_ko
+            if ca_ko:
+                comment_ko += f"\n• 현장 시정 조치: {ca_ko}"
 
             violations.append({
                 "code": code,
@@ -177,9 +173,11 @@ def parse_violations_from_report_text(text):
                 title_ko += " [연속 반복 위반]"
 
             comment_en = obs_part + (f" | Corrective Actions: {ca_text}" if ca_text else "")
-            comment_ko = obs_part
-            if ca_text:
-                comment_ko += f"\n• 현장 시정 조치: {ca_text}"
+            obs_ko = translate_to_ko(obs_part)
+            ca_ko = translate_to_ko(ca_text) if ca_text else ""
+            comment_ko = obs_ko
+            if ca_ko:
+                comment_ko += f"\n• 현장 시정 조치: {ca_ko}"
 
             violations.append({
                 "code": f"{item_no} ({full_code})",
@@ -401,14 +399,16 @@ def fetch_dph_permit_history(page, item):
             print(f"       (리포트 접속 실패: {e})")
             continue
 
-        combined_src = f"{row_txt}\n{rep_text[:1800]}"
-        m_dt = re.search(r"(?:Inspection\s*Date|Date)[:\s]*(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})", combined_src, re.IGNORECASE)
+        clean_rep = " ".join(re.sub(r"&nbsp;", " ", rep_text).split())
+        m_dt = re.search(r"Inspection\s*Date[:\s]*(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})", clean_rep, re.IGNORECASE)
         if not m_dt:
-            m_dt = re.search(r"\b(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})\b", combined_src)
+            m_dt = re.search(r"\b(\d{1,2}[-/]\d{1,2}[-/]\d{4}|\d{4}-\d{2}-\d{2})\b", f"{row_txt} {clean_rep[:1500]}")
 
-        m_sc = re.search(r"(?:Current\s*Score|Final\s*Score|Score)[:\s]*\b([5-9]\d|100)\b", combined_src, re.IGNORECASE)
+        # 'CURRENT SCORE CURRENT GRADE 91 A' 패턴 최우선 추출
+        m_sc = re.search(r"CURRENT\s*SCORE(?:\s*CURRENT\s*GRADE)?\s*[:\-]?\s*\b([5-9]\d|100)\b", clean_rep, re.IGNORECASE)
         if not m_sc:
-            m_sc = re.search(r"\b([5-9]\d|100)\s*(?:/\s*)?([ABCU])\b", combined_src)
+            no_prev = re.sub(r"(?:Last|Prior|Previous)\s*Score\s*\d{2,3}", "", clean_rep[:2500], flags=re.IGNORECASE)
+            m_sc = re.search(r"\b([5-9]\d|100)\s+([ABCU])\b", no_prev)
 
         if not (m_dt and m_sc):
             print("       (날짜/점수 파싱 불가 -> 건너뜀)")
@@ -417,7 +417,9 @@ def fetch_dph_permit_history(page, item):
         insp_date = to_iso_date(m_dt.group(1).replace("/", "-"))
         sc = int(m_sc.group(1))
         gr = "A" if sc >= 90 else ("B" if sc >= 80 else "C")
-        insp_type = "Follow-Up" if "follow" in combined_src.lower() else "Routine"
+        # 체크박스 라벨('Routine Followup Initial') 오탐 방지: row_txt에 명시된 경우만 Follow-Up
+        insp_type = "Follow-Up" if "follow" in row_txt.lower() else "Routine"
+
 
         violations = parse_violations_from_report_text(rep_text)
         entries.append({

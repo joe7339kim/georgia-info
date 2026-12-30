@@ -3,50 +3,50 @@ import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://georgia-info.vercel.app"),
+  metadataBase: new URL("https://vercel.app"),
   title: {
-    default: "조지아 한인 생활정보 | 식당 위생·학군·병원 통합 조회",
-    template: "%s | 조지아 한인 생활정보",
+    default: "조지아 한인 식당 위생·인허가 조회 | 보건국 위생점수 & 농무부 GDA",
+    template: "%s | 조지아 한인 식당 위생조회",
   },
   description:
-    "둘루스·존스크릭·스와니·뷰포드·알파레타의 식당 위생점수, 공립학교 학군(CCRPI), 한인 병원·의료 정보를 한곳에서 검색합니다.",
+    "둘루스·스와니·존스크릭·도라빌·뷰포드 한인 식당의 조지아 보건국(GNR·DPH) 최신 위생점수, 감점 사유, 농무부(GDA) 정식 인허가 정보를 한곳에서 확인하세요.",
   keywords: [
-    "조지아 한인",
-    "애틀랜타 한인",
+    "조지아 한인 식당",
+    "애틀랜타 한인 식당",
     "둘루스 식당 위생점수",
     "스와니 식당 위생",
-    "조지아 공립학교 학군",
-    "애틀랜타 한인 병원",
-    "귀넷 보건국",
+    "존스크릭 식당 위생점수",
+    "귀넷 보건국 위생점수",
+    "조지아 농무부 GDA",
     "조지아 한인 생활정보",
   ],
   openGraph: {
     type: "website",
     locale: "ko_KR",
-    url: "https://georgia-info.vercel.app",
-    siteName: "조지아 한인 생활정보",
-    title: "조지아 한인 생활정보 | 식당 위생·학군·병원 한눈에 보기",
+    url: "https://vercel.app",
+    siteName: "조지아 한인 식당 위생·인허가 조회",
+    title: "조지아 한인 식당 위생·인허가 조회 | 보건국 점수 & 감점 내역",
     description:
-      "둘루스·존스크릭·스와니 한인 식당 최신 위생점수, 공립학교 학군, 한인 병원 정보를 한 화면에서 무료로 확인하세요.",
+      "둘루스·스와니·존스크릭 한인 식당의 최신 위생점수, 과거 점검 이력, 농무부(GDA) 식품영업 인허가를 무료로 조회하세요.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "조지아 한인 생활정보 | 식당 위생·학군·병원",
+    title: "조지아 한인 식당 위생·인허가 조회",
     description:
-      "둘루스·존스크릭·스와니의 식당 위생, 학교·학군, 병원·의료 정보를 한곳에서 검색합니다.",
+      "조지아 한인 식당·베이커리·떡집의 공식 보건국 위생점수와 농무부 인허가 현황을 한눈에 확인하세요.",
   },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#f3eee4",
+  themeColor: "#F8FAFC",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko" className="h-full antialiased">
-      <body className="min-h-full">
+      <body className="min-h-full bg-[#F8FAFC] text-slate-900">
         {children}
         <Analytics />
       </body>

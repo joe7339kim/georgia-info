@@ -46,12 +46,21 @@ export const CATEGORIES = [
   
   export function getBadgeStyle(color?: string) {
     if (color === "green") return "bg-emerald-50 text-emerald-700 border-emerald-200";
-    if (color === "yellow") return "bg-amber-50 text-amber-700 border-amber-200";
-    if (color === "blue") return "bg-blue-50 text-blue-700 border-blue-200";
+    if (color === "yellow") return "bg-amber-50 text-amber-800 border-amber-200";
+    if (color === "red") return "bg-rose-50 text-rose-700 border-rose-200";
+    if (color === "blue") return "bg-indigo-50 text-indigo-700 border-indigo-200";
     if (color === "purple") return "bg-purple-50 text-purple-700 border-purple-200";
-    return "bg-gray-100 text-gray-700 border-gray-200";
+    return "bg-slate-100 text-slate-700 border-slate-200";
   }
-  
+
+  export function isGdaItem(item: any): boolean {
+    return (
+      String(item?.regulator || "").toUpperCase() === "GDA" ||
+      /GDA/i.test(String(item?.score_or_grade || "")) ||
+      String(item?.status_color || "") === "blue"
+    );
+  }
+    
   export function getCategoryLabel(cat: string, defaultKo: string, lang: string) {
     if (lang === "ko") return defaultKo;
     if (cat === "restaurant") return "Dining Health";
@@ -117,7 +126,9 @@ export const CATEGORIES = [
   
   export function buildShareText(item: any, lang: string): string {
     const isKo = lang === "ko";
-    const siteUrl = "https://georgia-info.vercel.app";
+    const siteUrl = item?.id
+      ? `https://georgia-info.vercel.app{item.id}`
+      : "https://georgia-info.vercel.app";    
     const mapQuery = encodeURIComponent(
       `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
     );

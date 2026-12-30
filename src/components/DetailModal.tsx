@@ -1,17 +1,12 @@
 "use client";
 
-import React from "react";
-import { getBadgeStyle, getCategoryLabel } from "../lib/infoHelpers";
+import React, { useState } from "react";
+import Link from "next/link";
+import { getBadgeStyle, isGdaItem } from "../lib/infoHelpers";
 import { inspectionHistory } from "../../data";
+import type { InspectionRecord, ViolationDetail } from "../lib/types";
 
-type HistoryEntry = {
-  date: string;
-  score: number;
-  grade: string;
-  violations?: string[];
-};
-
-const historyMap = inspectionHistory as Record<string, HistoryEntry[]>;
+const historyMap = inspectionHistory as Record<string, InspectionRecord[]>;
 
 interface DetailModalProps {
   item: any;
@@ -34,65 +29,81 @@ export default function DetailModal({
   onShareItem,
   onOpenReport,
 }: DetailModalProps) {
+  const [openIdx, setOpenIdx] = useState<number>(0);
+
   if (!item) return null;
   const isKo = lang === "ko";
-  const m = isKo ? item.school_metrics : item.school_metrics_en;
-  const dm = isKo ? item.dining_metrics : item.dining_metrics_en;
-  const hm = isKo ? item.hospital_metrics : item.hospital_metrics_en;
   const s = isKo ? item.ai_summary : item.ai_summary_en;
   const bText = isKo ? item.score_or_grade : item.score_or_grade_en;
   const hasScore = /\d{2,3}/.test(String(item.score_or_grade || ""));
-  const isGda =
-    String(item.regulator || "").toUpperCase() === "GDA" ||
-    /GDA/i.test(String(item.score_or_grade || ""));
+  const isGda = isGdaItem(item);
+
   const [rawGdaNum, gdaExpiry] = String(item.permit_number || "").split("|");
-  const gdaLicenseNum = String(rawGdaNum || "")
+  const cleanPermit = String(rawGdaNum || "")
     .replace(/^GDA-/i, "")
     .trim();
 
-  // 점수 미확보 식당일 경우 detailed_report 내 '검사 일자' 관련 줄 숨김 처리
-  const cleanDetailedReport = React.useMemo(() => {
-    if (!s?.detailed_report) return "";
-    if (item.category !== "restaurant" || hasScore) return s.detailed_report;
+  const entries = historyMap[item.id] || [];
+  const avgScore =
+    typeof item.avg_score === "number" ? item.avg_score.toFixed(1) : null;
+  const inspCount =
+    typeof item.inspection_count === "number" ? item.inspection_count : entries.length;
 
-    return s.detailed_report
-      .split("\n")
-      .filter(
-        (line: string) =>
-          !/검사\s*일자|최근\s*검사일|Inspection\s*Date|Last\s*Inspected/i.test(
-            line
-          )
-      )
-      .join("\n")
-      .trim();
-  }, [s?.detailed_report, item.category, hasScore]);
+  const officialUrl =
+    item.report_url ||
+    (isGda
+      ? ["https://forms.agr" + ".georgia.gov", "LicenseSearch"].join("/")
+      : item.county === "Gwinnett"
+      ? ["https://inspections" + ".myhealthdepartment.com", "gwinnett-ga"].join("/")
+      : ["https://ga.healthinspections" + ".us", "stateofgeorgia", ""].join("/"));
+
+    const mapUrl = [
+      "https://www" + ".google.com",
+      "maps",
+      "search",
+      "?api=1&query=" +
+        encodeURIComponent(
+          `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+        ),
+    ].join("/");
 
   return (
     <div
       onClick={onClose}
-      className="fixed inset-0 bg-black/40 flex items-center justify-center p-4 z-50"
+      className="fixed inset-0 bg-slate-950/50 backdrop-blur-[1px] flex items-center justify-center p-3 sm:p-4 z-50"
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl space-y-4 max-h-[88vh] overflow-y-auto"
+        className="bg-white rounded-2xl max-w-xl w-full shadow-2xl border border-slate-200 flex flex-col max-h-[88vh] overflow-hidden"
       >
-        {/* 모달 헤더: 카테고리, 상호명, 주소, 등급 뱃지, 찜 버튼 */}
-        <div className="flex justify-between items-start gap-2">
-          <div>
-            <span className="text-xs font-semibold text-emerald-700">
-              {`${getCategoryLabel(item.category, item.category_label, lang)} · ${
-                isKo ? item.city_ko : item.city
-              } (${item.county})`}
-            </span>
-            <h3 className="text-xl font-bold text-gray-900 mt-0.5">
+        {/* 모달 헤더 */}
+        <div className="p-4 sm:p-5 border-b border-slate-100 flex justify-between items-start gap-3 shrink-0">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
+              <span className="font-bold text-emerald-700">
+                {isKo ? item.city_ko : item.city} ({item.county})
+              </span>
+              {cleanPermit && (
+                <>
+                  <span>·</span>
+                  <span className="font-mono text-[11px] text-slate-500">
+                    Permit #{cleanPermit.length > 16 ? `${cleanPermit.slice(0, 8)}...` : cleanPermit}
+                  </span>
+                </>
+              )}
+            </div>
+            <h3 className="text-xl font-extrabold text-slate-900 mt-0.5 leading-snug">
               {isKo ? item.ko_name : item.en_name}
             </h3>
-            <p className="text-xs text-gray-500 mt-0.5">{item.address}</p>
+            <p className="text-xs text-slate-400">
+              {isKo ? item.en_name : item.ko_name}
+            </p>
+            <p className="text-xs text-slate-600 mt-1">{item.address}</p>
           </div>
 
           <div className="flex items-center gap-1.5 shrink-0">
             <span
-              className={`px-3 py-1 rounded-full text-xs font-bold border ${getBadgeStyle(
+              className={`px-3 py-1 rounded-full text-xs font-extrabold border tabular-nums ${getBadgeStyle(
                 item.status_color
               )}`}
             >
@@ -103,7 +114,7 @@ export default function DetailModal({
               className={`w-8 h-8 rounded-full border flex items-center justify-center text-base transition ${
                 isFav
                   ? "bg-amber-50 border-amber-300 text-amber-500"
-                  : "bg-gray-50 border-gray-200 text-gray-400 hover:text-amber-500"
+                  : "bg-slate-50 border-slate-200 text-slate-400 hover:text-amber-500"
               }`}
             >
               {isFav ? "★" : "☆"}
@@ -111,150 +122,271 @@ export default function DetailModal({
           </div>
         </div>
 
-        {/* 학교·학군 지표 */}
-        {m && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-blue-50/60 border border-blue-100 rounded-xl p-3.5 text-xs">
-            <div className="bg-white p-2.5 rounded-lg border border-blue-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🏫 초·중·고 클러스터" : "🏫 School Cluster"}
-              </p>
-              <p className="font-bold text-gray-800">{m.cluster}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-blue-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "📊 주정부 학업 성취도" : "📊 Academic Proficiency"}
-              </p>
-              <p className="font-bold text-blue-800">{m.academics}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-blue-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🎓 대입·특화 지표" : "🎓 College & Programs"}
-              </p>
-              <p className="font-bold text-gray-800">{m.college_prep}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-blue-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🌏 재학생 구성" : "🌏 Student Demographics"}
-              </p>
-              <p className="font-bold text-gray-800">{m.demographics}</p>
-            </div>
-          </div>
-        )}
+        <div className="p-4 sm:p-5 overflow-y-auto flex-1 space-y-4">
+        {/* 상단 핵심 통계 요약 카드 (최신 점수 강조 + 평균/횟수 서브 표시) */}
+        {hasScore && (() => {
+          const [scNumStr, grStr] = String(item.score_or_grade || "").split("/").map((v) => v.trim());
+          const scNum = Number(scNumStr) || 0;
+          const gradeLetter = grStr || (scNum >= 90 ? "A" : scNum >= 80 ? "B" : "C");
+          const gradeBoxCls =
+            scNum >= 90
+              ? "bg-emerald-600 text-white"
+              : scNum >= 80
+              ? "bg-amber-500 text-white"
+              : "bg-rose-600 text-white";
+          const statusLabel = isKo
+            ? scNum >= 95
+              ? "매우 우수"
+              : scNum >= 90
+              ? "우수 (A등급)"
+              : scNum >= 80
+              ? "양호 (B등급)"
+              : "주의 필요"
+            : scNum >= 90
+            ? "Excellent"
+            : scNum >= 80
+            ? "Satisfactory"
+            : "Needs Improvement";
 
-        {/* 식당 위생 지표: 점수 확보 시에만 상세 4칸 및 검사 이력 노출 */}
-        {dm && hasScore && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-emerald-50/60 border border-emerald-100 rounded-xl p-3.5 text-xs">
-            <div className="bg-white p-2.5 rounded-lg border border-emerald-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "📋 검사 유형 · 추이" : "📋 Type & Score History"}
-              </p>
-              <p className="font-bold text-gray-800">{dm.history}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-emerald-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "⚠️ 주요 감점 내역" : "⚠️ Key Deduction"}
-              </p>
-              <p className="font-bold text-amber-800">{dm.deduction}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-emerald-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "✅ 현장 시정 여부" : "✅ Corrected On-Site"}
-              </p>
-              <p className="font-bold text-emerald-700">{dm.cos}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-emerald-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🔁 반복 위반 여부" : "🔁 Repeat Violation"}
-              </p>
-              <p className="font-bold text-gray-800">{dm.repeat}</p>
-            </div>
-          </div>
-        )}
+          const latestViolationsCount =
+            entries.length > 0
+              ? typeof entries[0].violation_count === "number"
+                ? entries[0].violation_count
+                : Array.isArray(entries[0].violations)
+                ? entries[0].violations.length
+                : 0
+              : null;
 
-        {/* 식당 위생점수 변동 추이 */}
-        {item.category === "restaurant" && hasScore && (() => {
-          const entries = historyMap[item.id] || [];
-          if (entries.length === 0) return null;
+          const totalViolationsCount = entries.reduce((sum, e) => {
+            const c =
+              typeof e.violation_count === "number"
+                ? e.violation_count
+                : Array.isArray(e.violations)
+                ? e.violations.length
+                : 0;
+            return sum + c;
+          }, 0);
+
           return (
-            <div className="bg-white border border-gray-200/80 rounded-xl p-3.5 text-xs space-y-2">
-              <div className="flex items-center justify-between">
-                <p className="font-bold text-gray-800">
-                  {isKo ? "📈 위생점수 변동 추이" : "📈 Inspection Score History"}
-                </p>
-                <span className="text-[11px] text-gray-400">
-                  {isKo ? `총 ${entries.length}회 기록` : `${entries.length} record${entries.length > 1 ? "s" : ""}`}
-                </span>
-              </div>
-              <div className="space-y-1.5">
-                {entries.slice(0, 5).map((entry, idx) => {
-                  const prev = entries[idx + 1];
-                  const diff = prev ? entry.score - prev.score : null;
-                  return (
-                    <div
-                      key={`${entry.date}-${entry.score}-${idx}`}
-                      className="flex flex-col gap-1 bg-gray-50/80 border border-gray-100 rounded-lg px-2.5 py-2"
-                    >
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-gray-500 font-medium">{entry.date}</span>
-                        <div className="flex items-center gap-1.5">
-                          <span className="font-bold text-gray-900">
-                            {entry.score} / {entry.grade}
-                          </span>
-                          {diff !== null && (
-                            <span
-                              className={`text-[11px] font-bold ${
-                                diff > 0
-                                  ? "text-emerald-600"
-                                  : diff < 0
-                                  ? "text-rose-600"
-                                  : "text-gray-400"
-                              }`}
-                            >
-                              {diff > 0 ? `▲ +${diff}` : diff < 0 ? `▼ ${diff}` : "―"}
-                            </span>
-                          )}
-                        </div>
-                      </div>
-                      {entry.violations && entry.violations.length > 0 && (
-                        <div className="flex flex-wrap gap-1 pt-0.5">
-                          {entry.violations.map((v, vIdx) => (
-                            <span
-                              key={vIdx}
-                              className="px-1.5 py-0.5 rounded bg-amber-50 border border-amber-200/80 text-amber-800 text-[10px] font-medium"
-                            >
-                              {v}
-                            </span>
-                          ))}
-                        </div>
-                      )}
+            <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 space-y-3">
+              {/* 상단 행: 최신 점수 + 최종 점검일 + 최근 위반 건수 */}
+              <div className="flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3.5 min-w-0">
+                  <div
+                    className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center text-2xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
+                  >
+                    {gradeLetter}
+                  </div>
+                  <div className="min-w-0">
+                    <div className="flex items-baseline gap-1.5 flex-wrap">
+                      <span className="text-2xl sm:text-3xl font-black text-slate-900 tabular-nums tracking-tight">
+                        {scNum}
+                        <span className="text-base font-bold text-slate-400">/100</span>
+                      </span>
+                      <span className="text-xs sm:text-sm font-extrabold text-emerald-700">
+                        · {statusLabel}
+                      </span>
                     </div>
-                  );
-                })}
+                    <p className="text-xs text-slate-500 mt-0.5 tabular-nums">
+                      {isKo ? `최종 점검일: ${item.updated_date}` : `Last Inspected: ${item.updated_date}`}
+                    </p>
+                  </div>
+                </div>
+
+                {latestViolationsCount !== null && (
+                  <span className="shrink-0 text-[11px] font-medium text-slate-500 tabular-nums">
+                    {isKo
+                      ? `최근 위반 ${latestViolationsCount}건`
+                      : `Latest ${latestViolationsCount} violation${latestViolationsCount === 1 ? "" : "s"}`}
+                  </span>
+                )}
+
               </div>
-              {entries.length === 1 && (
-                <p className="text-[11px] text-gray-400">
+
+              {/* 하단 행: 전체 누적 기록 · 평균 점수 + 전체 누적 위반 건수 */}
+              <div className="pt-2.5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 tabular-nums">
+                <span>
                   {isKo
-                    ? "다음 정기 검사에서 점수가 변동되면 이전 기록과 비교해 추이가 자동 표시됩니다."
-                    : "Score trends will appear automatically once a newer inspection is recorded."}
-                </p>
-              )}
+                    ? `총 ${Math.max(1, inspCount)}건의 검사 기록`
+                    : `${Math.max(1, inspCount)} total inspection(s)`}
+                  {avgScore && (
+                    <>
+                      {" · "}
+                      <strong className="font-bold text-slate-700">
+                        {isKo ? `평균 점수: ${avgScore}점` : `Avg: ${avgScore} pts`}
+                      </strong>
+                    </>
+                  )}
+                </span>
+                {entries.length > 0 && (
+                  <span className="text-[11px] font-medium text-slate-500">
+                    {isKo
+                      ? `전체 누적 위반 ${totalViolationsCount}건`
+                      : `Total ${totalViolationsCount} violation(s)`}
+                  </span>
+                )}
+              </div>
             </div>
           );
         })()}
 
+        {/* KrudAlert 스타일 회차별 검사 이력 & 위반 조항 아코디언 */}
+        {hasScore && entries.length > 0 && (
+          <div className="space-y-2">
+            <div className="flex items-center justify-between">
+              <p className="text-xs font-extrabold text-slate-900">
+                {isKo ? "📋 점검 이력 및 감점 사유 상세" : "📋 Inspection History & Violations"}
+              </p>
+              <span className="text-[11px] text-slate-400">
+                {isKo ? "항목을 눌러 상세 내용 확인" : "Tap an entry to expand"}
+              </span>
+            </div>
+
+            <div className="space-y-2">
+              {entries.slice(0, 5).map((entry, idx) => {
+                const isOpen = openIdx === idx;
+                const violations = Array.isArray(entry.violations) ? entry.violations : [];
+                const vCount =
+                  typeof entry.violation_count === "number"
+                    ? entry.violation_count
+                    : violations.length;
+                const badgeCls =
+                  entry.score >= 90
+                    ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+                    : entry.score >= 80
+                    ? "bg-amber-50 text-amber-800 border-amber-200"
+                    : "bg-rose-50 text-rose-700 border-rose-200";
+
+                return (
+                  <div
+                    key={`${entry.date}-${entry.score}-${idx}`}
+                    className="rounded-xl border border-slate-200/90 bg-white overflow-hidden"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setOpenIdx(isOpen ? -1 : idx)}
+                      className="w-full px-3.5 py-2.5 flex items-center justify-between gap-2 text-left hover:bg-slate-50 transition"
+                    >
+                      <div className="flex items-center gap-2.5 min-w-0">
+                        <span
+                          className={`px-2 py-0.5 rounded-lg text-xs font-extrabold border tabular-nums ${badgeCls}`}
+                        >
+                          {entry.grade} / {entry.score}
+                        </span>
+                        <div className="min-w-0">
+                          <p className="text-xs font-bold text-slate-800 tabular-nums">
+                            {entry.date}
+                            {entry.inspection_type && (
+                              <span className="ml-1.5 font-normal text-slate-400">
+                                · {entry.inspection_type === "Follow-Up" ? (isKo ? "재검" : "Follow-Up") : (isKo ? "정기점검" : "Routine")}
+                              </span>
+                            )}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-2 shrink-0">
+                        <span
+                          className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
+                            vCount > 0
+                              ? "bg-amber-50 text-amber-800 border border-amber-200/80"
+                              : "bg-slate-100 text-slate-500"
+                          }`}
+                        >
+                          {isKo ? `위반 ${vCount}건` : `${vCount} violation${vCount === 1 ? "" : "s"}`}
+                        </span>
+                        <span className="text-[10px] text-slate-400">
+                          {isOpen ? "▲" : "▼"}
+                        </span>
+                      </div>
+                    </button>
+
+                    {isOpen && (
+                      <div className="px-3.5 pb-3 pt-1 border-t border-slate-100 bg-slate-50/50 space-y-2 text-xs">
+                        {entry.summary_ko && (
+                          <p className="text-slate-600 leading-relaxed pt-1">
+                            {isKo ? entry.summary_ko : entry.summary_en || entry.summary_ko}
+                          </p>
+                        )}
+
+                        {violations.length > 0 ? (
+                          <div className="space-y-2 pt-1">
+                            {violations.map((v, vIdx) => {
+                              if (typeof v === "string") {
+                                return (
+                                  <div
+                                    key={vIdx}
+                                    className="p-2.5 rounded-lg bg-white border border-slate-200/80 text-slate-700"
+                                  >
+                                    {v}
+                                  </div>
+                                );
+                              }
+                              const vd = v as ViolationDetail;
+                              return (
+                                <div
+                                  key={vIdx}
+                                  className="p-3 rounded-lg bg-white border border-slate-200/90 space-y-1.5"
+                                >
+                                  <div className="flex items-start justify-between gap-2">
+                                    <p className="font-bold text-slate-900 leading-snug">
+                                      {isKo ? vd.title_ko : vd.title_en}
+                                    </p>
+                                    <div className="flex items-center gap-1 shrink-0">
+                                      {vd.is_critical && (
+                                        <span className="px-1.5 py-0.5 rounded bg-rose-50 border border-rose-200 text-rose-700 text-[10px] font-bold">
+                                          {isKo ? "위험" : "Critical"}
+                                        </span>
+                                      )}
+                                      {vd.points_deducted > 0 && (
+                                        <span className="px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-bold tabular-nums">
+                                          -{vd.points_deducted}점
+                                        </span>
+                                      )}
+                                    </div>
+                                  </div>
+                                  {(vd.comment_ko || vd.comment_en) && (
+                                    <p className="text-[11px] text-slate-600 whitespace-pre-line leading-relaxed">
+                                      {isKo ? vd.comment_ko : vd.comment_en}
+                                    </p>
+                                  )}
+                                  {vd.code && (
+                                    <p className="text-[10px] font-mono text-slate-400">
+                                      {isKo ? `조항 코드: ${vd.code}` : `Code: ${vd.code}`}
+                                    </p>
+                                  )}
+                                </div>
+                              );
+                            })}
+                          </div>
+                        ) : (
+                          <p className="text-[11px] text-slate-400 py-1">
+                            {isKo
+                              ? "기록된 세부 위반 조항이 없습니다."
+                              : "No detailed violation items recorded."}
+                          </p>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
         {/* 농무부(GDA) 관할 공식 라이선스 안내 */}
-        {item.category === "restaurant" && !hasScore && isGda && (
-          <div className="bg-indigo-50/70 border border-indigo-200/80 rounded-xl p-3.5 text-xs text-indigo-950 space-y-1">
+        {!hasScore && isGda && (
+          <div className="bg-indigo-50/70 border border-indigo-200/80 rounded-xl p-3.5 text-xs text-indigo-950 space-y-1.5">
             <div className="flex flex-wrap items-center justify-between gap-1.5">
               <span className="font-bold text-indigo-900">
                 {isKo
                   ? "🌾 조지아주 농무부(GDA) 정식 식품영업 허가 업소"
                   : "🌾 Licensed by Georgia Dept. of Agriculture (GDA)"}
               </span>
-              {gdaLicenseNum && (
+              {cleanPermit && (
                 <div className="flex flex-wrap items-center gap-1.5">
                   <span className="px-2 py-0.5 rounded bg-white border border-indigo-200 text-[11px] font-bold text-indigo-800">
-                    {isKo ? `허가번호 #${gdaLicenseNum}` : `License #${gdaLicenseNum}`}
+                    {isKo ? `허가번호 #${cleanPermit}` : `License #${cleanPermit}`}
                   </span>
                   {gdaExpiry && (
                     <span className="px-2 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-[11px] font-bold text-emerald-800">
@@ -267,138 +399,103 @@ export default function DetailModal({
             <p className="text-indigo-900/90 leading-relaxed">
               {isKo
                 ? "떡집·베이커리·반찬·정육·마트 등은 보건국(DPH) 숫자 점수제 대신 조지아 농무부(GDA) 정기 위생점검 기준을 적용받습니다."
-                : "Bakeries, rice cake shops, and food markets are regulated and inspected by the Georgia Department of Agriculture (GDA) rather than DPH numeric scores."}
+                : "Bakeries, rice cake shops, banchan, and food markets are regulated by the Georgia Department of Agriculture (GDA)."}
             </p>
           </div>
         )}
 
-        {/* 식당 위생점수 미확보 안내 (검사 일자 숨김 처리) */}
-        {item.category === "restaurant" && !hasScore && !isGda && (
-          <div className="bg-gray-50 border border-gray-200/80 rounded-xl p-3.5 text-xs text-gray-600 flex items-center justify-between gap-2">
-            <span>
-              {isKo
-                ? "ℹ️ 공식 위생점수 데이터가 아직 연동되지 않은 업소입니다. 하단 '보건국 조회'에서 직접 확인하실 수 있습니다."
-                : "ℹ️ Official health inspection score is not yet linked. Check directly via 'Health Report' below."}
-            </span>
-          </div>
-        )}
-        {/* 병원·의료 지표 */}
-        {hm && (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 bg-purple-50/60 border border-purple-100 rounded-xl p-3.5 text-xs">
-            <div className="bg-white p-2.5 rounded-lg border border-purple-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🚨 응급 · 외상 등급" : "🚨 ER & Trauma Level"}
-              </p>
-              <p className="font-bold text-purple-900">{hm.emergency}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-purple-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🏥 주요 특화 진료" : "🏥 Specialized Centers"}
-              </p>
-              <p className="font-bold text-gray-800">{hm.specialties}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-purple-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "🗣️ 한국어 지원" : "🗣️ Korean Support"}
-              </p>
-              <p className="font-bold text-emerald-700">{hm.korean_support}</p>
-            </div>
-            <div className="bg-white p-2.5 rounded-lg border border-purple-100/80">
-              <p className="text-gray-400 font-medium mb-0.5">
-                {isKo ? "⭐ 연방 평가 · 보험" : "⭐ Rating & Insurance"}
-              </p>
-              <p className="font-bold text-gray-800">{hm.rating_insurance}</p>
-            </div>
+        {/* 점수 미확보 일반 안내 */}
+        {!hasScore && !isGda && (
+          <div className="bg-slate-50 border border-slate-200/80 rounded-xl p-3.5 text-xs text-slate-600">
+            {isKo
+              ? "ℹ️ 공식 위생점수 데이터가 아직 연동되지 않은 업소입니다. 하단 '공식 리포트 조회'에서 직접 확인하실 수 있습니다."
+              : "ℹ️ Official health inspection score is not yet linked. Check directly via 'Official Report' below."}
           </div>
         )}
 
-        {/* 상세 리포트 및 지역 팁 */}
+        {/* 업소 기본 정보 및 지역 팁 */}
         {s && (
-          <div className="bg-gray-50 rounded-xl p-4 space-y-2 text-sm text-gray-800 whitespace-pre-line">
-            <div className="flex items-center justify-between gap-2">
-              <p className="font-bold text-gray-900">
-                {isKo ? "상세 리포트" : "Detailed Report"}
-              </p>
+          <div className="bg-slate-50 rounded-xl p-3.5 space-y-2 text-xs text-slate-700 border border-slate-200/70">
+            <div className="flex items-center justify-between">
+              <span className="font-bold text-slate-900">
+                {isKo ? "업소 안내" : "Location Info"}
+              </span>
               <button
                 onClick={() => onOpenReport(item)}
-                className="text-[11px] font-semibold text-gray-500 hover:text-emerald-700 underline underline-offset-2 transition"
+                className="text-[11px] font-semibold text-slate-500 hover:text-emerald-700 underline underline-offset-2"
               >
                 {isKo ? "✏️ 정보 수정·제보" : "✏️ Suggest Edit"}
               </button>
             </div>
-            <p className="leading-relaxed">{cleanDetailedReport}</p>
+            <p className="whitespace-pre-line leading-relaxed">{s.detailed_report}</p>
             {s.tip && (
-              <p className="pt-2 text-xs text-emerald-900 bg-emerald-50/90 p-3 rounded-lg leading-relaxed">
-                {isKo ? `💡 지역·정착 팁: ${s.tip}` : `💡 Local Tip: ${s.tip}`}
+              <p className="pt-1.5 text-[11px] text-emerald-900 bg-emerald-50/90 p-2.5 rounded-lg leading-relaxed">
+                {isKo ? `💡 안내: ${s.tip}` : `💡 Note: ${s.tip}`}
               </p>
             )}
           </div>
         )}
 
-        {/* 하단 액션 버튼 바 */}
-        <div className="flex items-center justify-between gap-1.5 pt-1">
-          <div className="flex items-center gap-1.5 min-w-0">
+        {/* 공공데이터 출처 및 비제휴 면책 조항 */}
+        <p className="text-[10px] text-slate-400 leading-relaxed">
+          {isKo
+            ? "※ 본 정보는 조지아주 보건국(GA DPH·GNR) 및 농무부(GDA)의 공개 검사 기록을 바탕으로 제공되며, 특정 점검 시점의 결과입니다. 본 사이트는 해당 기관이나 업소와 공식 제휴 관계가 아닙니다."
+            : "※ Sourced from public records of GA DPH, Gwinnett Health (GNR), and GA Dept. of Agriculture. Reflects point-in-time inspections; not affiliated with any agency or business."}
+        </p>
+        </div>
+
+        {/* 하단 액션 바 */}
+        <div className="px-4 sm:px-5 py-3 bg-slate-50 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-1.5 shrink-0">
+          <div className="flex flex-wrap items-center gap-1.5">
+            <Link
+              href={`/restaurants/${item.id}`}
+              onClick={onClose}
+              className="px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 whitespace-nowrap"
+            >
+              {isKo ? "📄 상세 페이지 ↗" : "📄 Full Page ↗"}
+            </Link>
             <a
-              href={[
-                "https://www" + ".google.com",
-                "maps",
-                "search",
-                "?api=1&query=" +
-                  encodeURIComponent(
-                    `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
-                  ),
-              ].join("/")}
+              href={officialUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-2.5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-semibold hover:bg-emerald-800 whitespace-nowrap"
+              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
             >
-              {isKo ? "📍 구글 맵" : "📍 Maps"}
+              {isGda
+                ? isKo
+                  ? "🌾 농무부 조회 ↗"
+                  : "🌾 GDA Lookup ↗"
+                : isKo
+                ? "🏛️ 보건국 원문 ↗"
+                : "🏛️ Official Report ↗"}
+            </a>
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
+            >
+              {isKo ? "📍 지도" : "📍 Map"}
             </a>
             <button
               onClick={() => onCopyAddress(item.address)}
-              className="hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap"
+              className="hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
             >
-              {isKo ? "📋 주소 복사" : "📋 Address"}
+              {isKo ? "📋 주소" : "📋 Copy"}
             </button>
             <button
               onClick={() => onShareItem(item)}
-              className="px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap"
+              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
             >
               {isKo ? "🔗 공유" : "🔗 Share"}
             </button>
-            {item.category === "restaurant" && (
-              <a
-                href={
-                  isGda
-                    ? ["https://forms.agr" + ".georgia.gov", "LicenseSearch"].join("/")
-                    : item.county === "Gwinnett"
-                    ? ["https://inspections" + ".myhealthdepartment.com", "gwinnett"].join("/")
-                    : ["https://dph" + ".georgia.gov", "environmental-health", "environmental-health-inspections"].join("/")
-                }
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`${
-                  hasScore ? "hidden sm:inline-flex" : "inline-flex"
-                } items-center px-2.5 py-2 rounded-xl bg-gray-100 text-gray-800 border border-gray-300 text-xs font-semibold hover:bg-gray-200 whitespace-nowrap`}
-              >
-                {isGda
-                  ? isKo
-                    ? "🌾 농무부(GDA) 조회"
-                    : "🌾 GDA License"
-                  : isKo
-                  ? "🏛️ 보건국 조회"
-                  : "🏛️ Health Report"}
-              </a>
-            )}
           </div>
 
           <button
             onClick={onClose}
             aria-label="Close modal"
-            className="shrink-0 px-2.5 sm:px-3.5 py-2 rounded-xl bg-gray-900 text-white text-xs font-semibold hover:bg-gray-800 whitespace-nowrap"
+            className="shrink-0 px-3 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800 whitespace-nowrap"
           >
-            <span className="sm:hidden">✕</span>
-            <span className="hidden sm:inline">{isKo ? "닫기" : "Close"}</span>
+            {isKo ? "닫기" : "Close"}
           </button>
         </div>
       </div>
