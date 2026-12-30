@@ -33,11 +33,16 @@ export default function ItemCard({
     typeof item.avg_score === "number" ? item.avg_score.toFixed(1) : null;
   const inspCount =
     typeof item.inspection_count === "number" ? item.inspection_count : 0;
-  const latestViolation =
-    Array.isArray(item.latest_violations_summary) &&
-    item.latest_violations_summary.length > 0
-      ? item.latest_violations_summary[0]
-      : null;
+
+  const violationKeywords: string[] = Array.isArray(item.latest_violations_summary)
+    ? item.latest_violations_summary.filter(
+        (v: string) =>
+          v &&
+          !v.includes("지적된 위반 사항이 없습니다") &&
+          !v.includes("원본 리포트에서 확인") &&
+          !v.startsWith("정기 점검 결과 총")
+      )
+    : [];
 
   const mapQuery = encodeURIComponent(
     `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
@@ -48,8 +53,8 @@ export default function ItemCard({
       onClick={() => onSelect(item)}
       className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition cursor-pointer flex justify-between items-start gap-3"
     >
-      <div className="space-y-1.5 min-w-0">
-        {/* 상단 메타: 도시 · 카운티 · 허가관할 */}
+      <div className="space-y-1.5 min-w-0 flex-1">
+        {/* 상단 메타: 도시 · 카운티 · 허가관할 · 1년 내 저점 경고 */}
         <div className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
           <span className="font-bold text-slate-700">
             {isKo ? item.city_ko : item.city}
@@ -66,7 +71,7 @@ export default function ItemCard({
           )}
           {item.has_recent_fail && (
             <span className="px-1.5 py-0.5 rounded bg-rose-50 border border-rose-200 text-rose-700 text-[10px] font-bold">
-              {isKo ? "⚠️ 최근 1년 내 79점 이하 이력" : "⚠️ Prior Score ≤79 (12m)"}
+              {isKo ? "🚨 최근 1년 내 79점↓ 이력" : "🚨 Prior Score ≤79 (12m)"}
             </span>
           )}
         </div>
@@ -81,27 +86,48 @@ export default function ItemCard({
           </p>
         </div>
 
-        {/* 요약 한줄 / 평균 점수 배지 */}
+        {/* 다회차 평균 점수 & 누적 점검 횟수 배지 */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-          {!gda && avgScore && inspCount >= 2 && (
-            <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-semibold tabular-nums">
+          {!gda && currentScore !== null && avgScore && (
+            <span
+              className={`px-2 py-0.5 rounded-md text-[11px] font-bold tabular-nums border ${
+                Number(avgScore) >= 95
+                  ? "bg-emerald-50/90 text-emerald-800 border-emerald-200/80"
+                  : Number(avgScore) >= 90
+                  ? "bg-slate-100 text-slate-700 border-slate-200/80"
+                  : "bg-amber-50/90 text-amber-800 border-amber-200/80"
+              }`}
+            >
               {isKo
-                ? `📊 평균 ${avgScore}점 (${inspCount}회 누적)`
-                : `📊 Avg ${avgScore} (${inspCount} records)`}
+                ? `📊 평균 ${avgScore}점 · ${Math.max(1, inspCount)}회 점검`
+                : `📊 Avg ${avgScore} · ${Math.max(1, inspCount)} insp.`}
             </span>
           )}
-          {dMetrics && (
-            <span className="px-2 py-0.5 rounded-md bg-emerald-50/80 text-emerald-800 text-[11px] font-medium">
+          {gda && dMetrics && (
+            <span className="px-2 py-0.5 rounded-md bg-indigo-50/70 text-indigo-800 text-[11px] font-medium">
               {dMetrics.history}
             </span>
           )}
         </div>
 
-        {/* 최신 위반 요약 또는 일반 소개 */}
-        {latestViolation ? (
-          <p className="text-xs text-amber-900 bg-amber-50/70 border border-amber-200/60 rounded-lg px-2.5 py-1.5 line-clamp-1">
-            ⚠️ {latestViolation}
-          </p>
+        {/* 최근 주요 감점 키워드 칩 또는 일반 소개 */}
+        {violationKeywords.length > 0 ? (
+          <div className="flex flex-wrap items-center gap-1 pt-0.5">
+            {violationKeywords.slice(0, 2).map((kw, i) => (
+              <span
+                key={i}
+                className="inline-flex items-center gap-1 text-[11px] text-amber-900 bg-amber-50/80 border border-amber-200/70 rounded-md px-2 py-0.5 max-w-full"
+              >
+                <span className="shrink-0">⚠️</span>
+                <span className="truncate">{kw}</span>
+              </span>
+            ))}
+            {violationKeywords.length > 2 && (
+              <span className="text-[10px] font-semibold text-slate-400">
+                +{violationKeywords.length - 2}
+              </span>
+            )}
+          </div>
         ) : summary ? (
           <p className="text-xs sm:text-sm text-slate-600 line-clamp-1">
             {summary.one_line}
@@ -116,7 +142,7 @@ export default function ItemCard({
                 ? "눌러서 상세 인허가 보기"
                 : "Tap for license details"
               : isKo
-              ? `검사일 ${item.updated_date}`
+              ? `최신 점검일 ${item.updated_date}`
               : `Inspected ${item.updated_date}`}
           </span>
           <span>·</span>

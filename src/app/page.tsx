@@ -14,10 +14,12 @@ import ItemCard from "../components/ItemCard";
 import DetailModal from "../components/DetailModal";
 import ReportModal from "../components/ReportModal";
 
+type ExtendedThemeFilter = QuickThemeFilter | "recent_fail";
+
 export default function Home() {
   const [lang, setLang] = useState("ko");
   const [selectedCities, setSelectedCities] = useState<string[]>([]);
-  const [themeFilter, setThemeFilter] = useState<QuickThemeFilter>("all");
+  const [themeFilter, setThemeFilter] = useState<ExtendedThemeFilter>("all");
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [sortBy, setSortBy] = useState("recent");
   const [searchQuery, setSearchQuery] = useState("");
@@ -127,7 +129,6 @@ export default function Home() {
     setOnlyFavorites(false);
     setBrowseAll(false);
   };
-
   const dashboardStats = useMemo(() => {
     let diningScored = 0;
     let scoreSum = 0;
@@ -184,14 +185,33 @@ export default function Home() {
     []
   );
 
-  const matchTheme = (item: any, theme: QuickThemeFilter) => {
+  const matchTheme = (item: any, theme: ExtendedThemeFilter) => {
     if (theme === "all") return true;
     if (theme === "gda") return isGdaItem(item);
+    if (theme === "recent_fail") return Boolean(item.has_recent_fail);
     const sc = extractNumericScore(item);
     if (theme === "scored") return sc !== null;
     if (theme === "perfect") return sc === 100;
     if (theme === "caution") return sc !== null && sc <= 89;
     return true;
+  };
+
+  const matchSearchQuery = (item: any, q: string) => {
+    if (!q) return true;
+    const violationsMatch =
+      Array.isArray(item.latest_violations_summary) &&
+      item.latest_violations_summary.some((v: string) =>
+        String(v).toLowerCase().includes(q)
+      );
+    return (
+      item.ko_name.toLowerCase().includes(q) ||
+      item.en_name.toLowerCase().includes(q) ||
+      item.city_ko.toLowerCase().includes(q) ||
+      item.city.toLowerCase().includes(q) ||
+      (item.address && item.address.toLowerCase().includes(q)) ||
+      (item.ai_summary?.one_line && item.ai_summary.one_line.toLowerCase().includes(q)) ||
+      violationsMatch
+    );
   };
 
   const cityCounts = useMemo(() => {
@@ -201,17 +221,7 @@ export default function Home() {
     for (const item of restaurantData) {
       if (onlyFavorites && !favorites.includes(item.id)) continue;
       if (!matchTheme(item, themeFilter)) continue;
-      if (
-        q &&
-        !item.ko_name.toLowerCase().includes(q) &&
-        !item.en_name.toLowerCase().includes(q) &&
-        !item.city_ko.toLowerCase().includes(q) &&
-        !item.city.toLowerCase().includes(q) &&
-        !(item.address && item.address.toLowerCase().includes(q)) &&
-        !(item.ai_summary?.one_line && item.ai_summary.one_line.toLowerCase().includes(q))
-      ) {
-        continue;
-      }
+      if (!matchSearchQuery(item, q)) continue;
 
       counts.ALL++;
       if (mainCityIds.has(item.city)) {
@@ -224,6 +234,7 @@ export default function Home() {
   }, [restaurantData, themeFilter, searchQuery, onlyFavorites, favorites, mainCityIds]);
 
   const filteredItems = useMemo(() => {
+    const q = searchQuery.toLowerCase().trim();
     const list = restaurantData.filter((item) => {
       if (onlyFavorites && !favorites.includes(item.id)) return false;
       if (!matchTheme(item, themeFilter)) return false;
@@ -231,16 +242,7 @@ export default function Home() {
         selectedCities.length === 0 ||
         selectedCities.includes(item.city) ||
         (selectedCities.includes("OTHER_OUTSIDE") && !mainCityIds.has(item.city));
-      const q = searchQuery.toLowerCase().trim();
-      const matchSearch =
-        !q ||
-        item.ko_name.toLowerCase().includes(q) ||
-        item.en_name.toLowerCase().includes(q) ||
-        item.city_ko.toLowerCase().includes(q) ||
-        item.city.toLowerCase().includes(q) ||
-        (item.address && item.address.toLowerCase().includes(q)) ||
-        (item.ai_summary?.one_line && item.ai_summary.one_line.toLowerCase().includes(q));
-      return matchCity && matchSearch;
+      return matchCity && matchSearchQuery(item, q);
     });
 
     return [...list].sort((a, b) => {
@@ -253,6 +255,20 @@ export default function Home() {
         if (sa === null) return 1;
         if (sb === null) return -1;
         return sortBy === "score_desc" ? sb - sa : sa - sb;
+      }
+      if (sortBy === "avg_desc") {
+        const aa = typeof a.avg_score === "number" ? a.avg_score : -1;
+        const ab = typeof b.avg_score === "number" ? b.avg_score : -1;
+        if (ab !== aa) return ab - aa;
+        return (b.inspection_count || 0) - (a.inspection_count || 0);
+      }
+      if (sortBy === "count_desc") {
+        const ca = typeof a.inspection_count === "number" ? a.inspection_count : 0;
+        const cb = typeof b.inspection_count === "number" ? b.inspection_count : 0;
+        if (cb !== ca) return cb - ca;
+        const aa = typeof a.avg_score === "number" ? a.avg_score : -1;
+        const ab = typeof b.avg_score === "number" ? b.avg_score : -1;
+        return ab - aa;
       }
       if (sortBy === "recent") {
         return parseDateTimestamp(b.updated_date) - parseDateTimestamp(a.updated_date);
@@ -277,12 +293,13 @@ export default function Home() {
   const hasActiveFilters = onlyFavorites || themeFilter !== "all" || selectedCities.length > 0;
   const isHomeDashboard = !browseAll && !searchQuery.trim() && !hasActiveFilters;
 
-  const themeLabels: Record<QuickThemeFilter, { ko: string; en: string }> = {
+  const themeLabels: Record<ExtendedThemeFilter, { ko: string; en: string }> = {
     all: { ko: "전체", en: "All" },
-    scored: { ko: "✅ 위생점수 공개만", en: "✅ Scored Only" },
+    scored: { ko: "✅ 점수 공개", en: "✅ Scored" },
     perfect: { ko: "🏆 100점 만점", en: "🏆 100 Score" },
-    gda: { ko: "🌾 농무부(GDA) 인증", en: "🌾 GDA Licensed" },
-    caution: { ko: "⚠️ 89점 이하 주의", en: "⚠️ Below 90" },
+    gda: { ko: "🌾 농무부(GDA)", en: "🌾 GDA" },
+    caution: { ko: "⚠️ 89점 이하", en: "⚠️ ≤89" },
+    recent_fail: { ko: "🚨 최근 1년 79점↓", en: "🚨 ≤79 (12m)" },
   };
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-20">
@@ -332,7 +349,6 @@ export default function Home() {
               English
             </button>
           </div>
-
         </div>
 
         <div className="text-center mb-4">
@@ -362,8 +378,8 @@ export default function Home() {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={
                   isKo
-                    ? "한글 상호명, 영문명, 도시, 플라자명으로 검색..."
-                    : "Search restaurant name, city, or plaza..."
+                    ? "상호명, 영문명, 도시, 감점 키워드(예: 온도, 손 씻기) 검색..."
+                    : "Search restaurant name, city, or violation keyword..."
                 }
                 className="w-full pl-3.5 pr-9 py-2.5 rounded-xl bg-white border border-slate-200 shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
               />
@@ -523,18 +539,23 @@ export default function Home() {
           />
         ) : (
           <>
-            <div className="flex flex-wrap items-center justify-between mb-3 gap-2">
+            <div className="space-y-2.5 mb-3">
+              {/* 빠른 상태/등급 필터 칩 */}
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="text-xs font-bold text-slate-500 mr-1">
                   {isKo ? `총 ${filteredItems.length}곳` : `${filteredItems.length} spots`}
                 </span>
-                {(["all", "scored", "perfect", "gda", "caution"] as QuickThemeFilter[]).map((t) => (
+                {(
+                  ["all", "scored", "perfect", "gda", "caution", "recent_fail"] as ExtendedThemeFilter[]
+                ).map((t) => (
                   <button
                     key={t}
                     onClick={() => setThemeFilter(t)}
                     className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
                       themeFilter === t
-                        ? "bg-slate-900 text-white border-slate-900"
+                        ? t === "recent_fail"
+                          ? "bg-rose-600 text-white border-rose-600"
+                          : "bg-slate-900 text-white border-slate-900"
                         : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                     }`}
                   >
@@ -553,28 +574,23 @@ export default function Home() {
                 </button>
               </div>
 
-              <div className="flex items-center gap-1 text-xs shrink-0">
+              {/* 고도화된 5종 정렬 바 */}
+              <div className="flex items-center justify-end gap-1 text-xs flex-wrap">
                 <button
                   onClick={() => setSortBy("recent")}
-                  className={`px-2 py-1 rounded-lg transition ${
-                    sortBy === "recent" ? "bg-slate-200 font-bold text-slate-900" : "text-slate-500"
+                  className={`px-2.5 py-1 rounded-lg transition ${
+                    sortBy === "recent"
+                      ? "bg-slate-200 font-bold text-slate-900"
+                      : "text-slate-500 hover:text-slate-800"
                   }`}
                 >
-                  {isKo ? "최신순" : "Recent"}
-                </button>
-                <button
-                  onClick={() => setSortBy("name")}
-                  className={`px-2 py-1 rounded-lg transition ${
-                    sortBy === "name" ? "bg-slate-200 font-bold text-slate-900" : "text-slate-500"
-                  }`}
-                >
-                  {isKo ? "이름순" : "Name"}
+                  {isKo ? "최신 점검일순" : "Recent"}
                 </button>
                 <button
                   onClick={() =>
                     setSortBy(sortBy === "score_desc" ? "score_asc" : "score_desc")
                   }
-                  className={`px-2 py-1 rounded-lg transition ${
+                  className={`px-2.5 py-1 rounded-lg transition ${
                     sortBy === "score_desc" || sortBy === "score_asc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -582,11 +598,41 @@ export default function Home() {
                 >
                   {sortBy === "score_asc"
                     ? isKo
-                      ? "점수 낮은순 ↑"
+                      ? "최신 점수 낮은순 ↑"
                       : "Score Low ↑"
                     : isKo
-                    ? "점수 높은순 ↓"
+                    ? "최신 점수 높은순 ↓"
                     : "Score High ↓"}
+                </button>
+                <button
+                  onClick={() => setSortBy("avg_desc")}
+                  className={`px-2.5 py-1 rounded-lg transition ${
+                    sortBy === "avg_desc"
+                      ? "bg-emerald-100 font-bold text-emerald-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {isKo ? "다회차 평균순" : "Avg Score"}
+                </button>
+                <button
+                  onClick={() => setSortBy("count_desc")}
+                  className={`px-2.5 py-1 rounded-lg transition ${
+                    sortBy === "count_desc"
+                      ? "bg-slate-200 font-bold text-slate-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {isKo ? "점검 횟수순" : "Most Inspected"}
+                </button>
+                <button
+                  onClick={() => setSortBy("name")}
+                  className={`px-2.5 py-1 rounded-lg transition ${
+                    sortBy === "name"
+                      ? "bg-slate-200 font-bold text-slate-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {isKo ? "이름순" : "Name"}
                 </button>
               </div>
             </div>

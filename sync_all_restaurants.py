@@ -183,21 +183,52 @@ def parse_score_grade(score_str):
         return None, None
     return int(m.group(1)), m.group(2)
 
+def build_default_summary(score, violations=None):
+    v_list = violations or []
+    if len(v_list) > 0:
+        return (
+            f"정기 점검 결과 총 {len(v_list)}건의 위반/시정 사항이 기록되었습니다.",
+            f"{len(v_list)} violation(s) cited.",
+        )
+    if isinstance(score, int) and score >= 100:
+        return (
+            "해당 점검에서 지적된 위반 사항이 없습니다.",
+            "No violations cited during this inspection.",
+        )
+    return (
+        "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+        "Detailed violation notes could not be auto-extracted; please check the official report below.",
+    )
 
 def record_score_history(history, item_id, score, grade, insp_date, violations=None):
     if history is None or not item_id:
         return []
     entries = list(history.get(item_id, []))
+    sum_ko, sum_en = build_default_summary(score, violations)
     for existing in entries:
         if existing.get("date") == insp_date and existing.get("score") == score:
             if violations and not existing.get("violations"):
                 existing["violations"] = violations
+            existing.setdefault("inspection_type", "Routine")
+            existing.setdefault("violation_count", len(existing.get("violations") or []))
+            if not existing.get("summary_ko"):
+                existing["summary_ko"] = sum_ko
+            if not existing.get("summary_en"):
+                existing["summary_en"] = sum_en
+            existing.setdefault("violations", [])
             history[item_id] = entries
             return entries
 
-    new_entry = {"date": insp_date, "score": score, "grade": grade}
-    if violations:
-        new_entry["violations"] = violations
+    new_entry = {
+        "date": insp_date,
+        "score": score,
+        "grade": grade,
+        "inspection_type": "Routine",
+        "violation_count": len(violations or []),
+        "summary_ko": sum_ko,
+        "summary_en": sum_en,
+        "violations": list(violations or []),
+    }
     entries.append(new_entry)
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
@@ -218,7 +249,8 @@ def enrich_restaurant_metrics(item, history=None):
     is_gda = "GDA" in str(item.get("score_or_grade", "")) or str(item.get("status_color", "")) == "blue"
     item["report_url"] = build_report_url(item.get("county"), item.get("permit_number"), is_gda=is_gda)
 
-    entries = list((history or {}).get(item.get("id"), []))
+    item_id = item.get("id")
+    entries = list((history or {}).get(item_id, []))
     cur_sc, cur_gr = parse_score_grade(item.get("score_or_grade", ""))
     cur_dt = str(item.get("updated_date", "")).strip()
 
@@ -246,8 +278,32 @@ def enrich_restaurant_metrics(item, history=None):
                     )
                 cur_sc, cur_gr, cur_dt = top_sc, top_gr, top_dt
 
-    if cur_sc is not None and not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
-        entries.insert(0, {"date": cur_dt, "score": cur_sc, "grade": cur_gr or "A"})
+    if not is_gda and cur_sc is not None and not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
+        sum_ko, sum_en = build_default_summary(cur_sc, [])
+        entries.insert(0, {
+            "date": cur_dt,
+            "score": cur_sc,
+            "grade": cur_gr or "A",
+            "inspection_type": "Routine",
+            "violation_count": 0,
+            "summary_ko": sum_ko,
+            "summary_en": sum_en,
+            "violations": [],
+        })
+
+    if not is_gda and entries:
+        for e in entries:
+            v_list = e.get("violations") if isinstance(e.get("violations"), list) else []
+            e.setdefault("inspection_type", "Routine")
+            e["violation_count"] = len(v_list)
+            sum_ko, sum_en = build_default_summary(e.get("score"), v_list)
+            if not e.get("summary_ko"):
+                e["summary_ko"] = sum_ko
+            if not e.get("summary_en"):
+                e["summary_en"] = sum_en
+            e.setdefault("violations", [])
+        if history is not None and item_id:
+            history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
 
     valid_scores = [int(e["score"]) for e in entries if isinstance(e.get("score"), int)]
     item["inspection_count"] = len(valid_scores)
@@ -265,8 +321,6 @@ def enrich_restaurant_metrics(item, history=None):
     latest_summary = []
     if entries:
         latest = entries[0]
-        if latest.get("summary_ko"):
-            latest_summary.append(str(latest["summary_ko"]))
         for v in latest.get("violations") or []:
             if isinstance(v, dict):
                 t = v.get("title_ko") or v.get("title_en") or ""
@@ -513,10 +567,12 @@ def load_or_sync_restaurants():
         v_date = str(row.get("verified_date") or "").strip()
         sc, gr = parse_score_grade(v_score)
         if not is_gda and sc is not None and gr:
-            apply_score_update(item, sc, gr, v_date or ym_now, f"{exact_name or en_name} | {addr} | {v_score}")
+            apply_score_update(item, sc, gr, v_date or ym_now, f"{exact_name or en_name} | {addr} | {v_score}", history=history)
 
         enrich_restaurant_metrics(item, history=history)
         restaurants.append(item)
+
+    save_inspection_history(history)
     return restaurants
 
 def crawl_gwinnett(page, targets, restaurants, history=None):

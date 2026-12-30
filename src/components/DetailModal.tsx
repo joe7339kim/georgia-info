@@ -80,8 +80,36 @@ export default function DetailModal({
     .replace(/^GDA-/i, "")
     .trim();
 
-  const entries = liveEntries;
-  const inspCount =
+    const parsedScoreNum = Number(String(liveScoreGrade).split("/")[0]?.trim());
+    const parsedGradeStr =
+      String(liveScoreGrade).split("/")[1]?.trim() ||
+      (parsedScoreNum >= 90 ? "A" : parsedScoreNum >= 80 ? "B" : "C");
+  
+    const entries: InspectionRecord[] =
+      liveEntries.length > 0
+        ? liveEntries
+        : hasScore && !Number.isNaN(parsedScoreNum) && parsedScoreNum > 0
+        ? [
+            {
+              date: liveUpdatedDate || item.updated_date || "",
+              score: parsedScoreNum,
+              grade: parsedGradeStr,
+              inspection_type: "Routine",
+              violation_count: 0,
+              summary_ko:
+                parsedScoreNum >= 100
+                  ? "해당 점검에서 지적된 위반 사항이 없습니다."
+                  : "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+              summary_en:
+                parsedScoreNum >= 100
+                  ? "No violations cited during this inspection."
+                  : "Detailed violation notes can be viewed in the official report below.",
+              violations: [],
+            },
+          ]
+        : [];
+
+    const inspCount =
     entries.length > 0
       ? Math.max(
           typeof item.inspection_count === "number" ? item.inspection_count : 0,
@@ -90,7 +118,7 @@ export default function DetailModal({
       : typeof item.inspection_count === "number"
       ? item.inspection_count
       : 0;
-
+    
   const avgScore =
     entries.length > 0
       ? (
@@ -384,13 +412,24 @@ export default function DetailModal({
 
                       {isOpen && (
                         <div className="px-3.5 pb-3 pt-1 border-t border-slate-100 bg-slate-50/50 space-y-2 text-xs">
-                          {entry.summary_ko && (
-                            <p className="text-slate-600 leading-relaxed pt-1">
-                              {isKo
-                                ? entry.summary_ko
-                                : entry.summary_en || entry.summary_ko}
-                            </p>
-                          )}
+                          {(() => {
+                            const resolvedSummaryKo =
+                              entry.summary_ko ||
+                              (entry.score >= 100 && violations.length === 0
+                                ? "해당 점검에서 지적된 위반 사항이 없습니다."
+                                : "");
+                            const resolvedSummaryEn =
+                              entry.summary_en ||
+                              (entry.score >= 100 && violations.length === 0
+                                ? "No violations cited during this inspection."
+                                : "");
+                            const textToShow = isKo
+                              ? resolvedSummaryKo
+                              : resolvedSummaryEn || resolvedSummaryKo;
+                            return textToShow ? (
+                              <p className="text-slate-600 leading-relaxed pt-1">{textToShow}</p>
+                            ) : null;
+                          })()}
 
                           {violations.length > 0 ? (
                             <div className="space-y-2 pt-1">

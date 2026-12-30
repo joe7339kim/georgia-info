@@ -45,9 +45,9 @@
     "avg_score": 88.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]"
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]",
+      "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
   },
   {
@@ -96,7 +96,6 @@
     "avg_score": 84.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
       "냉장 보관 온도(41°F 이하) 유지"
     ]
@@ -147,9 +146,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (4-2A)",
-      "식품 용기 라벨링 및 원재료 표기"
+      "식품 용기 라벨링 및 원재료 표기",
+      "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
   },
   {
@@ -198,9 +197,9 @@
     "avg_score": 82.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지",
-      "위생 점검 항목 (13A)"
+      "위생 점검 항목 (13A)",
+      "위생 점검 항목 (14C) [반복 위반]"
     ]
   },
   {
@@ -249,7 +248,6 @@
     "avg_score": 90.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
       "주방 조명 조도 및 환기 후드 설비 유지"
     ]
@@ -300,9 +298,9 @@
     "avg_score": 92.3,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리 후 냉각 속도 및 온도 기준 준수",
-      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+      "적정 냉각 및 해동 방법 준수"
     ]
   },
   {
@@ -397,9 +395,7 @@
     "inspection_count": 5,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-johnscreek-010",
@@ -446,9 +442,7 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-011",
@@ -542,7 +536,6 @@
     "avg_score": 80.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시"
     ]
   },
@@ -592,9 +585,9 @@
     "avg_score": 90.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
-      "화장실 위생 관리 및 환기·청결 유지"
+      "화장실 위생 관리 및 환기·청결 유지",
+      "기타 공중보건 및 식품위생 관련 규정 준수 [연속 반복 위반]"
     ]
   },
   {
@@ -642,9 +635,7 @@
     "inspection_count": 4,
     "avg_score": 81.0,
     "has_recent_fail": true,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-015",
@@ -786,9 +777,9 @@
     "avg_score": 93.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 6건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
-      "조리 후 냉각 속도 및 온도 기준"
+      "조리 후 냉각 속도 및 온도 기준",
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
     ]
   },
   {
@@ -837,9 +828,9 @@
     "avg_score": 87.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관 [연속 반복 위반]"
     ]
   },
   {
@@ -935,9 +926,9 @@
     "avg_score": 89.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "위생 점검 항목 (8-2B)"
+      "위생 점검 항목 (8-2B)",
+      "위생 점검 항목 (12C)"
     ]
   },
   {
@@ -1032,7 +1023,6 @@
     "avg_score": 92.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
@@ -1082,8 +1072,8 @@
     "avg_score": 95.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리·배식 도구(국자·스쿱) 위생적 보관",
+      "위생 점검 항목 (14C)",
       "위생 점검 항목 (14C)"
     ]
   },
@@ -1226,7 +1216,6 @@
     "avg_score": 97.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
@@ -1416,9 +1405,9 @@
     "avg_score": 84.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 9건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 및 위생 수칙 준수",
-      "위생 점검 항목 (4-2A) [반복 위반]"
+      "위생 점검 항목 (4-2A) [반복 위반]",
+      "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
   {
@@ -1512,9 +1501,7 @@
     "inspection_count": 3,
     "avg_score": 95.3,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-041",
@@ -1562,9 +1549,9 @@
     "avg_score": 80.4,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "공인 식품안전 관리자 자격증 게시",
-      "위생 점검 항목 (5-2)"
+      "위생 점검 항목 (5-2)",
+      "위생 점검 항목 (8-2B) [연속 반복 위반]"
     ]
   },
   {
@@ -1706,7 +1693,6 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (11C)"
     ]
   },
@@ -1848,9 +1834,9 @@
     "avg_score": 95.3,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "개인 위생, 머리망·모자 착용 및 청결한 복장",
-      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지"
     ]
   },
   {
@@ -1993,7 +1979,6 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (12C)"
     ]
   },
@@ -2043,9 +2028,9 @@
     "avg_score": 89.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "위생 점검 항목 (4-2A)"
+      "위생 점검 항목 (4-2A)",
+      "위생 점검 항목 (13A)"
     ]
   },
   {
@@ -2094,7 +2079,6 @@
     "avg_score": 96.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
       "위생 점검 항목 (11C)"
     ]
@@ -2145,7 +2129,6 @@
     "avg_score": 92.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독 [반복 위반]"
     ]
   },
@@ -2241,9 +2224,7 @@
     "inspection_count": 5,
     "avg_score": 85.4,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-060",
@@ -2337,7 +2318,6 @@
     "avg_score": 98.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (18)"
     ]
   },
@@ -2387,7 +2367,6 @@
     "avg_score": 84.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시"
     ]
   },
@@ -2482,9 +2461,7 @@
     "inspection_count": 2,
     "avg_score": 93.5,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-fayetteville-068",
@@ -2532,8 +2509,8 @@
     "avg_score": 82.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 7건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
+      "식품 용기 라벨링 및 원재료 표기",
       "식품 용기 라벨링 및 원재료 표기"
     ]
   },
@@ -2583,7 +2560,6 @@
     "avg_score": 96.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
     ]
   },
@@ -2633,7 +2609,6 @@
     "avg_score": 98.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 시설 청결 유지"
     ]
   },
@@ -2683,7 +2658,6 @@
     "avg_score": 85.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
       "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
@@ -2734,9 +2708,9 @@
     "avg_score": 96.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "공인 식품안전 관리자 자격증 게시",
-      "직원 건강 상태 관리 및 보고 절차"
+      "직원 건강 상태 관리 및 보고 절차",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
     ]
   },
   {
@@ -2785,7 +2759,6 @@
     "avg_score": 94.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
@@ -2835,7 +2808,6 @@
     "avg_score": 91.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지"
     ]
   },
@@ -2932,8 +2904,8 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
@@ -2982,9 +2954,7 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-083",
@@ -3078,9 +3048,7 @@
     "inspection_count": 5,
     "avg_score": 87.8,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-woodstock-085",
@@ -3128,9 +3096,9 @@
     "avg_score": 85.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "냉장 보관 온도(41°F 이하) 유지 [반복 위반]"
+      "냉장 보관 온도(41°F 이하) 유지 [반복 위반]",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
   {
@@ -3179,7 +3147,6 @@
     "avg_score": 98.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
   },
@@ -3322,7 +3289,6 @@
     "avg_score": 87.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지 [반복 위반]"
     ]
   },
@@ -3372,9 +3338,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지",
-      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+      "위생 점검 항목 (8-2B)"
     ]
   },
   {
@@ -3469,9 +3435,7 @@
     "inspection_count": 5,
     "avg_score": 84.4,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-lithonia-099",
@@ -3519,7 +3483,6 @@
     "avg_score": 92.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
     ]
   },
@@ -3616,7 +3579,7 @@
     "avg_score": 80.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 8건의 위반/시정 사항이 기록되었습니다.",
+      "식재료 분리 보관 및 교차오염 방지",
       "식재료 분리 보관 및 교차오염 방지",
       "식재료 분리 보관 및 교차오염 방지"
     ]
@@ -3808,7 +3771,6 @@
     "avg_score": 83.2,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 시설 청결 유지"
     ]
   },
@@ -3858,9 +3820,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
-      "식재료 분리 보관 및 교차오염 방지"
+      "식재료 분리 보관 및 교차오염 방지",
+      "위생 점검 항목 (11C)"
     ]
   },
   {
@@ -3909,9 +3871,9 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+      "위생 점검 항목 (18)"
     ]
   },
   {
@@ -3960,9 +3922,9 @@
     "avg_score": 78.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
-      "식품 용기 라벨링 및 원재료 표기 [연속 반복 위반]"
+      "식품 용기 라벨링 및 원재료 표기 [연속 반복 위반]",
+      "위생 점검 항목 (11C)"
     ]
   },
   {
@@ -4011,9 +3973,9 @@
     "avg_score": 89.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (12C)",
-      "위생 점검 항목 (14B)"
+      "위생 점검 항목 (14B)",
+      "위생 점검 항목 (15C)"
     ]
   },
   {
@@ -4062,7 +4024,6 @@
     "avg_score": 92.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
     ]
@@ -4113,8 +4074,8 @@
     "avg_score": 82.7,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "식재료 출처 및 안전성 기준",
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시"
     ]
   },
@@ -4256,9 +4217,9 @@
     "avg_score": 79.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "조리 후 냉각 속도 및 온도 기준 준수",
-      "적정 냉각 및 해동 방법 준수"
+      "적정 냉각 및 해동 방법 준수",
+      "바닥·벽·천장 등 시설 청결 및 보수"
     ]
   },
   {
@@ -4354,7 +4315,6 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "비식품 접촉면(선반·후드·외부 표면) 청결 유지 [반복 위반]"
     ]
   },
@@ -4404,7 +4364,6 @@
     "avg_score": 90.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
       "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
@@ -4548,9 +4507,7 @@
     "inspection_count": 4,
     "avg_score": 82.5,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-doraville-128",
@@ -4643,9 +4600,7 @@
     "inspection_count": 4,
     "avg_score": 83.2,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-peachtreecorners-130",
@@ -4693,9 +4648,9 @@
     "avg_score": 93.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "식품 용기 라벨링 및 원재료·알레르기 표기 [연속 반복 위반]"
+      "식품 용기 라벨링 및 원재료·알레르기 표기 [연속 반복 위반]",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
     ]
   },
   {
@@ -4743,9 +4698,7 @@
     "inspection_count": 5,
     "avg_score": 89.6,
     "has_recent_fail": true,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-133",
@@ -4840,9 +4793,9 @@
     "avg_score": 95.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ]
   },
   {
@@ -5031,8 +4984,8 @@
     "avg_score": 94.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "식재료 출처 및 안전성 기준",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
@@ -5129,9 +5082,9 @@
     "avg_score": 90.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (8-2B)",
-      "위생 점검 항목 (8-2B)"
+      "위생 점검 항목 (8-2B)",
+      "개인 위생 및 복장·장갑 착용"
     ]
   },
   {
@@ -5227,7 +5180,6 @@
     "avg_score": 76.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "온장 보관 온도(135°F 이상) 유지",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
     ]
@@ -5371,7 +5323,6 @@
     "avg_score": 76.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "위생 점검 항목 (16B)"
     ]
@@ -5422,9 +5373,9 @@
     "avg_score": 86.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
-      "위생 점검 항목 (12C)"
+      "위생 점검 항목 (12C)",
+      "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
   },
   {
@@ -5614,9 +5565,9 @@
     "avg_score": 98.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "일회용 식기·용기 위생적 보관 및 재사용 금지",
-      "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지"
+      "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
+      "바닥·벽·천장 등 시설 청결 및 보수"
     ]
   },
   {
@@ -5664,9 +5615,7 @@
     "inspection_count": 4,
     "avg_score": 87.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-155",
@@ -5714,9 +5663,9 @@
     "avg_score": 87.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "조리 후 냉각 속도 및 온도 기준 준수",
-      "적정 냉각 및 해동 방법 준수"
+      "적정 냉각 및 해동 방법 준수",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ]
   },
   {
@@ -5765,7 +5714,6 @@
     "avg_score": 90.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "즉석섭취식품(RTE) 맨손 접촉 금지 준수"
     ]
   },
@@ -5815,9 +5763,9 @@
     "avg_score": 82.0,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ]
   },
   {
@@ -5866,9 +5814,9 @@
     "avg_score": 82.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 7건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "식품 용기 라벨링 및 원재료·알레르기 표기"
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
   {
@@ -6011,7 +5959,6 @@
     "avg_score": 96.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지"
     ]
   },
@@ -6108,9 +6055,9 @@
     "avg_score": 84.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "냉장 보관 온도(41°F 이하) 유지"
+      "냉장 보관 온도(41°F 이하) 유지",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장"
     ]
   },
   {
@@ -6159,7 +6106,6 @@
     "avg_score": 79.7,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지"
     ]
   },
@@ -6209,9 +6155,9 @@
     "avg_score": 88.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+      "일회용 식기·용기 위생적 보관 및 재사용 금지",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지"
     ]
   },
   {
@@ -6260,9 +6206,9 @@
     "avg_score": 79.8,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독 [연속 반복 위반]",
-      "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]"
+      "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지 [연속 반복 위반]"
     ]
   },
   {
@@ -6311,9 +6257,9 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)"
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "주방 조명 조도 및 환기 후드 설비 유지"
     ]
   },
   {
@@ -6409,9 +6355,9 @@
     "avg_score": 81.8,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "구토·설사 발생 시 오염 제거 응급대응 절차 구비"
+      "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
     ]
   },
   {
@@ -6554,8 +6500,8 @@
     "avg_score": 96.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "농산물·식재료 세척 기준 준수",
+      "주방 조명 조도 및 환기 후드 설비 유지",
       "주방 조명 조도 및 환기 후드 설비 유지"
     ]
   },
@@ -6746,9 +6692,9 @@
     "avg_score": 82.2,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)"
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "조리 기구 및 식품 접촉면 세척·소독 [연속 반복 위반]"
     ]
   },
   {
@@ -6797,7 +6743,6 @@
     "avg_score": 96.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수"
     ]
   },
@@ -6847,9 +6792,9 @@
     "avg_score": 80.2,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성 [연속 반복 위반]"
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성 [연속 반복 위반]",
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준 [연속 반복 위반]"
     ]
   },
   {
@@ -6945,9 +6890,9 @@
     "avg_score": 93.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
     ]
   },
   {
@@ -7088,9 +7033,9 @@
     "avg_score": 93.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지"
+      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
   {
@@ -7185,9 +7130,9 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2E)",
-      "조리 기구 및 식품 접촉면 세척·소독"
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "위생 점검 항목 (9-2)"
     ]
   },
   {
@@ -7283,7 +7228,6 @@
     "avg_score": 91.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ]
   },
@@ -7379,7 +7323,6 @@
     "avg_score": 94.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "공인 식품안전 관리자 자격증 게시"
     ]
   },
@@ -7569,9 +7512,9 @@
     "avg_score": 81.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
-      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
     ]
   },
   {
@@ -7620,9 +7563,9 @@
     "avg_score": 85.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지",
-      "농산물·식재료 세척 기준 준수"
+      "농산물·식재료 세척 기준 준수",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
     ]
   },
   {
@@ -7671,9 +7614,9 @@
     "avg_score": 88.3,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지) [반복 위반]",
-      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지 [반복 위반]"
+      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지 [반복 위반]",
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
     ]
   },
   {
@@ -7769,9 +7712,9 @@
     "avg_score": 86.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
-      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
   },
   {
@@ -7820,9 +7763,9 @@
     "avg_score": 83.3,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지",
-      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지"
     ]
   },
   {
@@ -7871,9 +7814,9 @@
     "avg_score": 87.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)"
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "농산물·식재료 세척 기준 준수"
     ]
   },
   {
@@ -7968,9 +7911,9 @@
     "avg_score": 80.4,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
     ]
   },
   {
@@ -8019,9 +7962,9 @@
     "avg_score": 92.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "직원 건강 상태 관리 및 보고 절차",
-      "냉장 보관 온도(41°F 이하) 유지"
+      "냉장 보관 온도(41°F 이하) 유지",
+      "배수구·그리스 트랩 및 하수 설비 정상 작동"
     ]
   },
   {
@@ -8116,9 +8059,7 @@
     "inspection_count": 4,
     "avg_score": 92.5,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-221",
@@ -8212,9 +8153,7 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-224",
@@ -8308,9 +8247,7 @@
     "inspection_count": 2,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-231",
@@ -8450,9 +8387,7 @@
     "inspection_count": 5,
     "avg_score": 92.6,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-columbus-236",
@@ -8547,8 +8482,8 @@
     "avg_score": 92.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "직원 건강 상태 관리 및 보고 절차",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
     ]
   },
@@ -8691,9 +8626,9 @@
     "avg_score": 90.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "냉장 보관 온도(41°F 이하) 유지"
+      "냉장 보관 온도(41°F 이하) 유지",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
     ]
   },
   {
@@ -8741,9 +8676,7 @@
     "inspection_count": 2,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [
-      "해당 점검에서 지적된 위반 사항이 없습니다."
-    ]
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-247",
@@ -8932,7 +8865,6 @@
     "avg_score": 97.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
     ]
   },
@@ -9166,9 +9098,9 @@
     "avg_score": 86.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지",
-      "식품 용기 라벨링 및 원재료·알레르기 표기"
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지 [연속 반복 위반]"
     ]
   },
   {
@@ -9355,9 +9287,9 @@
     "avg_score": 86.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지",
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "과일·채소 세척 및 오염 방지 관리"
     ]
   },
   {
@@ -9591,9 +9523,9 @@
     "avg_score": 85.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "위생 점검 항목 (11D)"
     ]
   },
   {
@@ -9781,7 +9713,6 @@
     "avg_score": 88.0,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "주방 조명 조도 및 환기 후드 설비 유지"
     ]
   },
@@ -10569,7 +10500,6 @@
     "avg_score": 82.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지",
       "냉장 보관 온도(41°F 이하) 유지"
     ]
@@ -10714,9 +10644,9 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 9건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]"
     ]
   },
   {
@@ -10859,7 +10789,6 @@
     "avg_score": 84.0,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]"
     ]
   },
@@ -10909,8 +10838,8 @@
     "avg_score": 87.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
     ]
   },
@@ -10960,7 +10889,6 @@
     "avg_score": 94.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "온장 보관 온도(135°F 이상) 유지"
     ]
   },
@@ -11057,9 +10985,9 @@
     "avg_score": 80.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-      "식재료 분리 보관 및 교차오염 방지"
+      "식재료 분리 보관 및 교차오염 방지",
+      "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
   {
@@ -11108,7 +11036,6 @@
     "avg_score": 87.0,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구, 냉장고 및 주방 설비 청결 유지"
     ]
   },
@@ -11158,9 +11085,9 @@
     "avg_score": 92.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지",
-      "냉장 보관 온도(41°F 이하) 유지"
+      "냉장 보관 온도(41°F 이하) 유지",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지"
     ]
   },
   {
@@ -11209,7 +11136,6 @@
     "avg_score": 81.0,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지",
       "주방 조명 조도 및 환기 후드 설비 유지"
     ]
@@ -11354,9 +11280,9 @@
     "avg_score": 94.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 6건의 위반/시정 사항이 기록되었습니다.",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
     ]
   },
   {
@@ -11499,7 +11425,6 @@
     "avg_score": 91.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ]
@@ -11691,9 +11616,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "냉장 보관 온도(41°F 이하) 유지",
-      "온장 보관 온도(135°F 이상) 유지"
+      "온장 보관 온도(135°F 이상) 유지",
+      "식품 용기 라벨링 및 원재료 표기"
     ]
   },
   {
@@ -11742,9 +11667,9 @@
     "avg_score": 88.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지",
-      "위생 점검 항목 (13A)"
+      "위생 점검 항목 (13A)",
+      "위생 점검 항목 (15C) [반복 위반]"
     ]
   },
   {
@@ -11793,9 +11718,9 @@
     "avg_score": 87.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 9건의 위반/시정 사항이 기록되었습니다.",
       "위생 점검 항목 (2-2D)",
-      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+      "조리·배식 도구(국자·스쿱) 위생적 보관 [반복 위반]"
     ]
   },
   {
@@ -12078,7 +12003,6 @@
     "avg_score": 82.8,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
       "식재료 분리 보관 및 교차오염 방지 [연속 반복 위반]"
     ]
   },
@@ -12360,9 +12284,9 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "식재료 분리 보관 및 교차오염 방지"
+      "식재료 분리 보관 및 교차오염 방지",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
   },
   {

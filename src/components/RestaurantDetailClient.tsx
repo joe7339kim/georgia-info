@@ -37,9 +37,34 @@ export default function RestaurantDetailClient({
   const [updatedDate, setUpdatedDate] = useState<string>(
     item.updated_date || ""
   );
-  const [entries, setEntries] = useState<InspectionRecord[]>(
-    initialEntries || []
-  );
+  const [entries, setEntries] = useState<InspectionRecord[]>(() => {
+    if (initialEntries && initialEntries.length > 0) return initialEntries;
+    const scNum = extractNumericScore(item);
+    if ((hasScore || scNum !== null) && scNum !== null && scNum > 0) {
+      const grStr =
+        String(item.score_or_grade || "").split("/")[1]?.trim() ||
+        (scNum >= 90 ? "A" : scNum >= 80 ? "B" : "C");
+      return [
+        {
+          date: item.updated_date || "",
+          score: scNum,
+          grade: grStr,
+          inspection_type: "Routine",
+          violation_count: 0,
+          summary_ko:
+            scNum >= 100
+              ? "해당 점검에서 지적된 위반 사항이 없습니다."
+              : "세부 감점 조항은 상단 보건국 공식 리포트에서 확인하실 수 있습니다.",
+          summary_en:
+            scNum >= 100
+              ? "No violations cited during this inspection."
+              : "Detailed violation notes can be viewed in the official report above.",
+          violations: [],
+        },
+      ];
+    }
+    return [];
+  });
 
   // 백그라운드 실시간 조회에서 더 최신 점검이 감지되면 즉시 화면 상태 갱신
   const handleLiveUpdate = useCallback((payload: LiveUpdatePayload) => {

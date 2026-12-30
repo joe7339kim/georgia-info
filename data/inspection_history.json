@@ -1667,7 +1667,12 @@
     {
       "date": "2026-11-09",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-017": [
@@ -2120,14 +2125,24 @@
     {
       "date": "2026-09-21",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-031": [
     {
       "date": "2026-10-28",
       "score": 90,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-040": [
@@ -2366,14 +2381,24 @@
     {
       "date": "2026-08-04",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-buford-053": [
     {
       "date": "2026-10-28",
       "score": 94,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-054": [
@@ -2611,7 +2636,12 @@
     {
       "date": "2026-10-09",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-059": [
@@ -3481,7 +3511,12 @@
     {
       "date": "2026-10-01",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-cumming-079": [
@@ -3604,7 +3639,12 @@
     {
       "date": "2026-11-04",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-woodstock-085": [
@@ -3868,7 +3908,12 @@
     {
       "date": "2026-11-09",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-atlanta-090": [
@@ -4052,7 +4097,12 @@
     {
       "date": "2026-11-09",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-buford-097": [
@@ -4164,28 +4214,48 @@
     {
       "date": "2026-09-21",
       "score": 97,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-105": [
     {
       "date": "2026-10-09",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-106": [
     {
       "date": "2026-12-16",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-107": [
     {
       "date": "2026-09-14",
       "score": 90,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-108": [
@@ -4620,7 +4690,12 @@
     {
       "date": "2026-10-28",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-doraville-120": [
@@ -4907,7 +4982,12 @@
     {
       "date": "2026-08-28",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-127": [
@@ -5239,28 +5319,48 @@
     {
       "date": "2026-09-14",
       "score": 97,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-136": [
     {
       "date": "2026-12-07",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-137": [
     {
       "date": "2026-09-22",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-139": [
     {
       "date": "2026-08-13",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-141": [
@@ -5381,7 +5481,12 @@
     {
       "date": "2026-12-16",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-143": [
@@ -5695,7 +5800,12 @@
     {
       "date": "2026-12-18",
       "score": 99,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-doraville-147": [
@@ -6051,14 +6161,24 @@
     {
       "date": "2026-10-30",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-151": [
     {
       "date": "2026-12-11",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-atlanta-153": [
@@ -7117,21 +7237,36 @@
     {
       "date": "2026-10-01",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-161": [
     {
       "date": "2026-11-13",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-163": [
     {
       "date": "2026-10-09",
       "score": 99,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-164": [
@@ -7917,7 +8052,12 @@
     {
       "date": "2026-11-12",
       "score": 92,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-175": [
@@ -8049,14 +8189,24 @@
     {
       "date": "2026-10-29",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-177": [
     {
       "date": "2026-12-10",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-180": [
@@ -8413,17 +8563,37 @@
     {
       "date": "2026-12-08",
       "score": 90,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-201": [
     {
       "date": "2026-10-05",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-marietta-205": [
+    {
+      "date": "2026-12-11",
+      "score": 91,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    },
     {
       "date": "2026-06-05",
       "score": 92,
@@ -9044,7 +9214,12 @@
     {
       "date": "2026-12-17",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-211": [
@@ -10011,14 +10186,24 @@
     {
       "date": "2026-12-14",
       "score": 99,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-221": [
     {
       "date": "2026-11-24",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-columbus-222": [
@@ -10057,14 +10242,24 @@
     {
       "date": "2026-08-05",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-231": [
     {
       "date": "2026-10-22",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-234": [
@@ -10308,21 +10503,36 @@
     {
       "date": "2026-09-28",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-249": [
     {
       "date": "2026-10-29",
       "score": 92,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-250": [
     {
       "date": "2026-11-10",
       "score": 92,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-buford-252": [
@@ -10795,7 +11005,12 @@
     {
       "date": "2026-11-13",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-267": [
@@ -11194,14 +11409,24 @@
     {
       "date": "2026-12-18",
       "score": 92,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-peachtreecorners-291": [
     {
       "date": "2026-12-21",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-292": [
@@ -11241,14 +11466,24 @@
     {
       "date": "2026-09-17",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-294": [
     {
       "date": "2026-08-11",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-295": [
@@ -11440,14 +11675,24 @@
     {
       "date": "2026-11-23",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-297": [
     {
       "date": "2026-10-27",
       "score": 91,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-298": [
@@ -12000,7 +12245,12 @@
     {
       "date": "2026-09-29",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-302": [
@@ -12638,14 +12888,24 @@
     {
       "date": "2026-12-15",
       "score": 95,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-307": [
     {
       "date": "2026-12-16",
       "score": 94,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-308": [
@@ -12766,14 +13026,24 @@
     {
       "date": "2026-09-17",
       "score": 97,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-buford-310": [
     {
       "date": "2026-08-10",
       "score": 97,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-311": [
@@ -12901,6 +13171,16 @@
     }
   ],
   "dph-rest-suwanee-312": [
+    {
+      "date": "2026-06-25",
+      "score": 81,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    },
     {
       "date": "2026-06-08",
       "score": 93,
@@ -13049,14 +13329,24 @@
     {
       "date": "2026-06-08",
       "score": 93,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-314": [
     {
       "date": "2026-10-27",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-118": [
@@ -13430,14 +13720,24 @@
     {
       "date": "2026-08-04",
       "score": 96,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-464": [
     {
       "date": "2026-09-22",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-suwanee-056": [
@@ -19483,6 +19783,234 @@
           "comment_ko": "해당 시설에는 대중이 볼 수 있는 곳에 질식 포스터가 게시되어 있지 않은 것으로 확인되었습니다.\n• 현장 시정 조치: 담당자는 대중이 볼 수 있는 곳에 질식 포스터를 게시했습니다."
         }
       ]
+    }
+  ],
+  "dph-rest-suwanee-015": [
+    {
+      "date": "2026-11-19",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-019": [
+    {
+      "date": "2026-12-05",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-029": [
+    {
+      "date": "2026-10-14",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-mulberry-044": [
+    {
+      "date": "2026-11-12",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-126": [
+    {
+      "date": "2026-12-17",
+      "score": 93,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-152": [
+    {
+      "date": "2026-09-18",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-173": [
+    {
+      "date": "2026-07-31",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-174": [
+    {
+      "date": "2026-11-17",
+      "score": 95,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-178": [
+    {
+      "date": "2026-12-17",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-195": [
+    {
+      "date": "2026-12-21",
+      "score": 91,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-columbus-236": [
+    {
+      "date": "2026-12-23",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-241": [
+    {
+      "date": "2026-12-02",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-268": [
+    {
+      "date": "2026-10-21",
+      "score": 93,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-318": [
+    {
+      "date": "2026-11-02",
+      "score": 95,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-duluth-319": [
+    {
+      "date": "2026-10-21",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-buford-321": [
+    {
+      "date": "2026-10-16",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-atlanta-322": [
+    {
+      "date": "2026-07-14",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-327": [
+    {
+      "date": "2026-11-03",
+      "score": 99,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    }
+  ],
+  "dph-rest-suwanee-328": [
+    {
+      "date": "2026-11-12",
+      "score": 99,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
     }
   ]
 }
