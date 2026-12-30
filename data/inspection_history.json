@@ -4883,7 +4883,63 @@
     {
       "date": "2026-12-16",
       "score": 97,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.05(10)(e)1,2,4",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14B (511-6-1.05(10)(e)1,2,4)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed boxes of single-service items stored on the floor of the basement storage area and main kitchen. Observed single-service containers not inverted during storage to protect the food-contact surface. Corrective action - PIC advised to obtain racks or other means of storing goods 6 inches above the floor and invert single-service containers during storage. 511-6-1.05(10)(e)1,2,4 - Equipment, Utensil, Linens, stored 6\" off floor in clean, dry location (C) (e) Equipment, Utensils, Linens, and Single-Service and Single-Use Articles. 1. Except as specified in paragraph 4 of this subsection, c",
+          "comment_ko": "지하 창고 바닥과 메인 주방에 보관되어 있는 일회용품 상자를 관찰했습니다. 식품 접촉 표면을 보호하기 위해 보관 중에 일회용 용기를 뒤집지 않는 것이 관찰되었습니다. 시정 조치 - PIC는 바닥에서 6인치 높이의 물품을 보관할 수 있는 선반이나 기타 수단을 확보하고 보관 중에 일회용 용기를 뒤집을 것을 권고했습니다. 511-6-1.05(10)(e)1,2,4 - 깨끗하고 건조한 장소에 바닥에서 6인치 떨어진 곳에 보관된 장비, 기구, 린넨(C) (e) 장비, 기구, 린넨 및"
+        },
+        {
+          "code": "511-6-1.05(3)(h),(i),(j)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "15B (511-6-1.05(3)(h),(i),(j))",
+          "title_ko": "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
+          "comment_en": "Observed no sanitizer test strips available at the 3-compartment sink. Corrective action. - PIC advised to obtain chlorine test strips. 511-6-1.05(3)(h),(i),(j) - Temperature Measuring Device, Manual Warewashing; Sanitizing Solutions, Testing Device (Pf) (h) Temperature Measuring Devices, Manual and Mechanical Warewashing. 1. In manual warewashing operations, a temperature measuring device shall be provided and readily accessible for frequently measuring the washing and sanitizing temperatures. Pf 2. In hot water mechanical warewashing operations, an irreversible registering temperature indica",
+          "comment_ko": "3칸 싱크대에 소독제 테스트 스트립이 없는 것을 확인했습니다. 시정 조치. - PIC는 염소 테스트 스트립을 구하도록 권고했습니다. 511-6-1.05(3)(h),(i),(j) - 온도 측정 장치, 수동 세척; 살균 용액, 테스트 장치(Pf) (h) 온도 측정 장치, 수동 및 기계적 세척. 1. 수동 세척 작업 시 세척 및 소독 온도를 자주 측정할 수 있도록 온도 측정 장치를 제공하고 쉽게 접근할 수 있어야 합니다."
+        },
+        {
+          "code": "511-6-1.07(5)(a),(b)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17C (511-6-1.07(5)(a),(b))",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Observed debris on floor under storage racks in basement storage area. Corrective action - PIC advised to increase frequency of cleaning. 511-6-1.07(5)(a),(b) - Good Repair, physical facilities maintained; Cleaning, Frequency & Restrictions, cleaned often enough to keep them clean (C) (5) Maintenance and Operation. (a) Good Repair. All physical facilities shall be maintained in good repair. (b) Cleaning, Frequency and Restrictions. 1. The physical facilities shall be cleaned as often as necessary to keep them clean and by methods that prevent contamination of food products. 2. Except for clean",
+          "comment_ko": "지하 저장 공간의 저장 선반 아래 바닥에서 잔해가 관찰되었습니다. 시정 조치 - PIC는 청소 빈도를 높이도록 권고했습니다. 511-6-1.07(5)(a),(b) - 양호한 수리, 물리적 시설 유지; 청소, 빈도 및 제한 사항, 깨끗하게 유지할 수 있을 만큼 자주 청소합니다. (C) (5) 유지 관리 및 작동. (a) 수리가 잘 되었습니다. 모든 물리적 시설은 양호한 상태로 유지관리되어야 합니다. (b) 청소, 빈도 및 제한 사항. 1. 물리적 시설은 필요한 만큼 자주 청소되어야 합니다."
+        },
+        {
+          "code": "511-6-1.07(4)(b)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17D (511-6-1.07(4)(b))",
+          "title_ko": "주방 조명 조도 및 환기 후드 설비 유지",
+          "comment_en": "Observed employee personal food items stored on shelving in basement storage area and in reach-in cooler in main kitchen with food for service in restaurant. Corrective action. - PIC advised to store personal food items separately. 511-6-1.07(4)(b) - Designated Areas for Employee Activity, located to prevent contamination of food, equipment, utensils, linens, & single service articles (C) (b) Designated Areas for Employee Activity. 1. Areas designated for employees to eat, drink, use tobacco products and electronic devices shall be located so that food, equipment, linens, and single-service an",
+          "comment_ko": "지하 창고 선반에 보관된 직원 개인 식품과 레스토랑에서 서비스할 음식과 함께 주 주방의 조리대에 보관된 식품을 관찰했습니다. 시정 조치. - PIC는 개인 음식물을 별도로 보관할 것을 권고합니다. 511-6-1.07(4)(b) - 식품, 장비, 식기, 리넨 및 단일 서비스 물품의 오염을 방지하기 위해 위치한 직원 활동을 위한 지정 구역 (C) (b) 직원 활동을 위한 지정 구역. 1. 직원이 먹고, 마시고, 담배를 피우는 장소를 지정합니다."
+        }
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
     }
   ],
   "dph-rest-duluth-154": [
@@ -12549,6 +12605,466 @@
           "title_ko": "공인 식품안전 관리자 자격증 게시",
           "comment_en": "Observed the certified food safety manager (CFSM) certification has expired. All licenses, certificates, diplomas, or other similar credentials issued or granted to an owner or operator who has successfully completed an approved or accredited food safety certification course and exam shall expire on the expiration date determined by the credentialing organization. Within ninety days of the expiration of the CFSM certificate, the CFSM shall enroll in an approved food safety training course, pass an approved exam and obtain a new certificate. Provided",
           "comment_ko": "공인식품안전관리자(CFSM) 인증이 만료된 것으로 확인되었습니다. 승인되거나 공인된 식품 안전 인증 과정 및 시험을 성공적으로 이수한 소유자 또는 운영자에게 발급되거나 부여된 모든 면허증, 인증서, 졸업장 또는 기타 유사한 자격 증명은 자격 부여 조직이 결정한 만료일에 만료됩니다. CFSM 인증서 만료 후 90일 이내에 CFSM은 승인된 식품 안전 교육 과정에 등록하고 합격해야 합니다."
+        }
+      ]
+    }
+  ],
+  "dph-rest-johnscreek-087": [
+    {
+      "date": "2026-12-22",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.07(2)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "18 (511-6-1.07(2)(k))",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "Observed pest control devices above the veggie sink. PIC removed the traps. Corrected On-Site. New Violation.",
+          "comment_ko": "야채 싱크대 위에서 해충 방제 장치를 관찰했습니다. PIC는 트랩을 제거했습니다. 현장에서 수정되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2026-02-02",
+      "score": 99,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
+      "violations": []
+    },
+    {
+      "date": "2025-08-14",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    },
+    {
+      "date": "2024-08-28",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.06(2)(o)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D (511-6-1.06(2)(o))",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "Observed sanitizing buckets and cleaning supplies stored in both hand sinks in main kitchen area. COS: PIC removed items from sinks. A handwashing facility may not be used for purposes other than handwashing Corrected On-Site. New Violation.",
+          "comment_ko": "메인 주방 공간의 양손 싱크대에 보관된 소독용 양동이와 청소 용품을 관찰했습니다. COS: PIC가 싱크대에서 항목을 제거했습니다. 손 세척 시설은 현장에서 손을 씻는 것 이외의 목적으로 사용할 수 없습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2024-06-20",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-johnscreek-162": [
+    {
+      "date": "2026-04-21",
+      "score": 91,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(6)(f)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1A (511-6-1.04(6)(f))",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지",
+          "comment_en": "Inspector observed TCS foods above 41 degrees Fahrenheit. COS-discarded. Corrective Action: Except during preparation, cooking, or cooling, or when time is used as the public health control, time/temperature control for safety food shall be maintained at 41°F (5°C) or below. Corrected On-Site. New Violation.",
+          "comment_ko": "검사관은 화씨 41도 이상의 TCS 식품을 관찰했습니다. COS가 폐기되었습니다. 시정 조치: 준비, 조리, 냉각 중 또는 시간을 공중 보건 관리로 사용하는 경우를 제외하고 안전 식품의 시간/온도 관리는 41°F(5°C) 이하로 유지되어야 합니다. 현장에서 수정되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-05-22",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(t)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12A (511-6-1.04(4)(t))",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "EHS was unable to verify brand/certification for wok/cook pans. Advised PIC to purchase, ANSI, NSF, UL certified cookware. New Violation.",
+          "comment_ko": "EHS는 웍/쿡 팬에 대한 브랜드/인증을 확인할 수 없습니다. PIC에 ANSI, NSF, UL 인증 조리기구를 구매하도록 조언했습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2024-05-24",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-lagrange-184": [
+    {
+      "date": "2026-06-22",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.06(2)(o)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D (511-6-1.06(2)(o))",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "observed that handwashing sink was occupied with vegetables. New Violation.",
+          "comment_ko": "손을 씻는 싱크대가 야채로 가득 차 있는 것을 관찰했습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(4)(r)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12A (511-6-1.04(4)(r))",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "observed pot of soup and container of meat being stored on the ground New Violation.",
+          "comment_ko": "수프 냄비와 고기 용기가 땅에 보관되어 있는 것을 관찰했습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.05(7)(a)2,3",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "15C (511-6-1.05(7)(a)2,3)",
+          "title_ko": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
+          "comment_en": "observed buildup of black substance along shield of ice machine New Violation.",
+          "comment_ko": "제빙기 쉴드에 흑색 물질이 쌓이는 현상이 관찰됨 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-12-30",
+      "score": 88,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+          "comment_en": "observed several containers of beef, chicken, and vegetables being stored uncovered in the fridge. observed pots of soup being stored uncovered. New Violation.",
+          "comment_ko": "여러 개의 쇠고기, 닭고기, 야채 용기가 뚜껑을 덮지 않은 채 냉장고에 보관되어 있는 것을 발견했습니다. 수프 냄비가 뚜껑 없이 보관되는 것을 관찰했습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(6)(g)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-2 (511-6-1.04(6)(g))",
+          "title_ko": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+          "comment_en": "observed that majority of items in facility were dated. New Violation.",
+          "comment_ko": "시설에 있는 대부분의 물품이 날짜가 지난 것으로 나타났습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(4)(q)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12A (511-6-1.04(4)(q))",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "observed pot of soup being prepared and stored on the floor. New Violation.",
+          "comment_ko": "수프 냄비가 준비되어 바닥에 보관되는 것을 관찰했습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "observed knife being stored in between crevice of appliances. New Violation.",
+          "comment_ko": "칼이 가전제품 틈새 사이에 보관되어 있는 것이 관찰되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-06-25",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(6)(g)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-2 (511-6-1.04(6)(g))",
+          "title_ko": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+          "comment_en": "Did not observe date marking on items in coolers. Facility must have consistent date marking procedure for all opened and prepared food items. New Violation.",
+          "comment_ko": "쿨러에 있는 품목의 날짜 표시를 관찰하지 않았습니다. 시설에는 개봉 및 조리된 모든 식품에 대해 일관된 날짜 표시 절차가 있어야 합니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2024-12-23",
+      "score": 92,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(iv)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A (511-6-1.04(4)(c)1(iv))",
+          "title_ko": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+          "comment_en": "observed multiple pots of soup in walk in cooler being stored without a top observed buckets of fresh vegetables being stored without a top. New Violation.",
+          "comment_ko": "워크인 쿨러에 있는 여러 냄비의 수프가 뚜껑 없이 보관되는 것을 관찰했습니다. 신선한 야채가 담긴 양동이 뚜껑 없이 보관되는 것을 관찰했습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(6)(c)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "11C (511-6-1.04(6)(c))",
+          "title_ko": "농산물·식재료 세척 기준 준수",
+          "comment_en": "observed beef being thawed at room temperature New Violation.",
+          "comment_ko": "쇠고기가 실온에서 해동되는 것을 관찰한 새로운 위반."
+        },
+        {
+          "code": "511-6-1.05(7)(a)2,3",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "15C (511-6-1.05(7)(a)2,3)",
+          "title_ko": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
+          "comment_en": "observed buildup of black substance along shield of ice machine New Violation.",
+          "comment_ko": "제빙기 쉴드에 흑색 물질이 쌓이는 현상이 관찰됨 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2024-06-04",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    }
+  ],
+  "dph-rest-hinesville-196": [
+    {
+      "date": "2026-07-27",
+      "score": 99,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.05(10)(a)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14B (511-6-1.05(10)(a))",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed white bowls wet stacked on shelf in kitchen area. Equipment and utensils shall be allowed to completely air dry before stacking. COS: PIC separated bowls. Corrected On-Site. New Violation.",
+          "comment_ko": "부엌 선반에 젖은 흰색 그릇이 쌓여 있는 것을 관찰했습니다. 장비와 기구는 쌓기 전에 완전히 자연 건조되어야 합니다. COS: PIC 분리형 그릇. 현장에서 수정되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2026-01-23",
+      "score": 91,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(i)(ii)(iii)(v)(vi)(vii)(viii)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-1A (511-6-1.04(4)(c)1(i)(ii)(iii)(v)(vi)(vii)(viii))",
+          "title_ko": "식재료 분리 보관 및 교차오염 방지",
+          "comment_en": "Observed bowl of raw eggs stored on top of a container of cooked pork in the reach in cooler. Food shall be protected from contamination by arranging each type of food in equipment so that cross contamination of one type with another is prevented. COS: PIC placed raw eggs below cooked pork. Corrected On-Site. New Violation.",
+          "comment_ko": "쿨러의 손이 닿는 곳에 있는 익힌 돼지고기 용기 위에 보관된 날달걀 한 그릇을 관찰했습니다. 한 유형의 교차 오염이 방지되도록 장비에 각 유형의 식품을 배치하여 식품을 오염으로부터 보호해야 합니다. COS: PIC는 익힌 돼지고기 아래에 날달걀을 놓았습니다. 현장에서 수정되었습니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-07-09",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(6)(g)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-2 (511-6-1.04(6)(g))",
+          "title_ko": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+          "comment_en": "Observed multiple food items held in reach in cooler for more than 24 hours without date mark. Time/temperature control for safety food prepared and held in a food establishment for more than 24 hours shall be clearly marked to indicate the date or day by which the food shall be consumed on the premises, sold, or discarded, when held at a temperature of 41°F (5°C) or below for a maximum of 7 days. The day of preparation shall be counted as Day 1. New Violation.",
+          "comment_ko": "날짜 표시 없이 24시간 이상 쿨러에 보관된 여러 식품을 관찰했습니다. 식품 시설에서 준비하고 24시간 이상 보관하는 안전 식품에 대한 시간/온도 관리는 최대 7일 동안 41°F(5°C) 이하의 온도에서 보관할 때 해당 식품을 구내에서 소비, 판매 또는 폐기해야 하는 날짜 또는 날짜를 명확하게 표시해야 합니다. 준비일은 1일차로 간주됩니다. 새로운 위반."
+        }
+      ]
+    },
+    {
+      "date": "2025-05-09",
+      "score": 81,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 9,
+      "summary_ko": "정기 점검 결과 총 9건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "9 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.04(4)(c)1(i)(ii)(iii)(v)(vi)(vii)(viii)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-1A (511-6-1.04(4)(c)1(i)(ii)(iii)(v)(vi)(vii)(viii))",
+          "title_ko": "식재료 분리 보관 및 교차오염 방지",
+          "comment_en": "Observed raw chicken and raw pork stored above vegetables in reach in cooler. Food shall be protected from contamination by arranging each type of food in equipment so that cross contamination of one type with another is prevented. COS: PIC rearranged cooler based on cook temp. Corrected On-Site. New Violation.",
+          "comment_ko": "쿨러에 손이 닿는 야채 위에 보관된 생 닭고기와 생 돼지고기를 관찰했습니다. 한 유형의 교차 오염이 방지되도록 장비에 각 유형의 식품을 배치하여 식품을 오염으로부터 보호해야 합니다. COS: PIC는 조리 온도에 따라 쿨러를 재배치했습니다. 현장에서 수정되었습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(4)(q)",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12A (511-6-1.04(4)(q))",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "Observed multiple food items in buckets stored less than 6 inches off the floor. In a clean, dry location; where it is not exposed to splash, dust, or other contamination; and at least 6 inches (15 cm) above the floor. PIC must add shelving for these items or remove them from the floor. New Violation.",
+          "comment_ko": "바닥에서 6인치 미만 떨어진 곳에 보관된 양동이에 여러 식품이 들어 있는 것을 관찰했습니다. 깨끗하고 건조한 장소에서; 물 튀김, 먼지 또는 기타 오염 물질에 노출되지 않는 곳 바닥에서 최소 6인치(15cm) 떨어져 있어야 합니다. PIC는 이러한 품목을 위한 선반을 추가하거나 바닥에서 제거해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.04(4)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "14A (511-6-1.04(4)(k))",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "Observed scoop stored in sugar with handle touching the sugar. When stored in food that is not a time/temperature control for safety food, in use utensils shall be placed with their handles above the top of the food within containers or equipment that can be closed, such as bins of sugar, flour, or cinnamon. COS: PIC moved scoop. Corrected On-Site. New Violation.",
+          "comment_ko": "손잡이가 설탕에 닿은 상태에서 설탕에 담긴 국자가 관찰되었습니다. 안전 식품에 대한 시간/온도 제어가 되지 않는 식품에 보관할 경우, 사용 중인 기구는 설탕, 밀가루, 계피통과 같이 닫을 수 있는 용기 또는 장비 내에서 손잡이가 식품 상단 위에 위치하도록 해야 합니다. COS: PIC가 특종을 옮겼습니다. 현장에서 수정되었습니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.06(2)(d)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "16B (511-6-1.06(2)(d))",
+          "title_ko": "화장실 위생 관리 및 환기·청결 유지",
+          "comment_en": "Observed air gaps on three compartment sink and prep sink are not sufficient. An air gap between the water supply inlet and the flood level rim of the plumbing fixture, equipment or nonfood equipment shall be at least twice the diameter of the water supply inlet and may not be less than 1 inch (25 mm). PIC needs to have licensed plumber extend air gaps. New Violation.",
+          "comment_ko": "3칸 싱크와 준비 싱크에서 관찰된 공극은 충분하지 않습니다. 물 공급 입구와 배관 설비, 장비 또는 비식품 장비의 수위 가장자리 사이의 공극은 물 공급 입구 직경의 최소 2배이어야 하며 1인치(25mm) 이상이어야 합니다. PIC는 면허를 받은 배관공이 공극을 확장해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(5)(a),(b)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17C (511-6-1.07(5)(a),(b))",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Observed multiple holes in walls, floors, and ceilings throughout the facility including multiple holes near dry storage area, in the kitchen ceiling, and near the bathroom areas. Observed dirt and food debris on build up on the floor throughout the facility. All physical facilities shall be maintained in good repair. PIC needs to have holes repaired and clean thoroughly. New Violation.",
+          "comment_ko": "건조 보관 공간 근처, 주방 천장, 욕실 근처의 여러 구멍을 포함하여 시설 전체의 벽, 바닥 및 천장에서 여러 구멍을 관찰했습니다. 시설 전체 바닥에 쌓인 먼지와 음식 찌꺼기가 관찰되었습니다. 모든 물리적 시설은 양호한 상태로 유지관리되어야 합니다. PIC는 구멍을 수리하고 철저하게 청소해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(5)(n)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17C (511-6-1.07(5)(n))",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Observed facility has old propane cookers on the back porch and some smaller equipment that is no longer used in the facility.The premises shall be free of items that are unnecessary to the operation or maintenance of the establishment, such as litter or equipment that is nonfunctional or no longer used and litter. PIC needs to get rid of any equipment that is not in use. New Violation.",
+          "comment_ko": "관찰된 시설에는 뒷마당에 오래된 프로판 조리기가 있고 시설에서 더 이상 사용되지 않는 일부 소형 장비가 있습니다. 시설에는 쓰레기나 작동하지 않거나 더 이상 사용하지 않는 장비, 쓰레기 등 시설의 운영 또는 유지 관리에 불필요한 품목이 없어야 합니다. PIC는 사용하지 않는 모든 장비를 제거해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(2)(i)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "17D (511-6-1.07(2)(i))",
+          "title_ko": "주방 조명 조도 및 환기 후드 설비 유지",
+          "comment_en": "Observed light bulbs in kitchen did not have protective shielding. Light bulbs shall be shielded, coated, or otherwise shatter-resistant in areas where there is exposed food; clean equipment, utensils, and linens; or unwrapped single-service and single-use articles. PIC needs to get a cover for light bulbs. New Violation.",
+          "comment_ko": "관찰된 부엌의 전구에는 보호 차폐 장치가 없었습니다. 전구는 음식이 노출된 장소에서 차폐되거나 코팅되거나 부서지지 않도록 처리되어야 합니다. 깨끗한 장비, 기구, 리넨; 또는 포장되지 않은 단일 서비스 및 일회용 물품. PIC는 전구 덮개를 구해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(2)(m)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "18 (511-6-1.07(2)(m))",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "Observed back door is not tight fitting. Outer openings of a food service establishment shall be protected against the entry of insects and rodents by filling or closing holes and other gaps along floors, walls, and ceilings; closed, tight-fitting windows; and solid, self-closing, tight-fitting doors. PIC needs to have gaps around door repaired and ensure door is self-closing and tight fitting. New Violation.",
+          "comment_ko": "관찰된 뒷문은 꼭 맞지 않습니다. 요식업소의 외부 개구부는 바닥, 벽, 천장을 따라 있는 구멍과 기타 틈새를 채우거나 막아 곤충과 설치류의 침입을 방지해야 합니다. 닫혀 있고 꼭 맞는 창문; 단단하고 자동으로 닫히며 꼭 맞는 문. PIC는 문 주변의 틈을 수리해야 하며 문이 자동으로 닫히고 단단히 고정되어 있는지 확인해야 합니다. 새로운 위반."
+        },
+        {
+          "code": "511-6-1.07(5)(k)",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "18 (511-6-1.07(5)(k))",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "Observed a rat run through the kitchen. The presence of insects, rodents, and other pests shall be controlled to minimize their presence on the premises by: routinely inspecting incoming shipments of food and supplies; routinely inspecting the premises for evidence of pests; using methods, if pests are found, such as trapping devices or other means of pest control as specified under subsections (6)(e), (6)(m), and (6)(n) of this Rule; Pf and eliminating harborage conditions. PIC must call pest control specialist. New Violation.",
+          "comment_ko": "쥐가 부엌을 뛰어다니는 것을 관찰했습니다. 곤충, 설치류 및 기타 해충의 존재는 다음을 통해 사업장 내 존재를 최소화하도록 통제되어야 합니다. 들어오는 식품 및 공급품 선적을 정기적으로 검사합니다. 해충의 증거가 있는지 정기적으로 건물을 검사합니다. 해충이 발견된 경우 본 규칙의 하위 섹션 (6)(e), (6)(m) 및 (6)(n)에 명시된 대로 포획 장치 또는 기타 해충 방제 수단과 같은 방법을 사용합니다. Pf 및 항구 조건을 제거합니다. PIC는 pest c를 호출해야 합니다."
         }
       ]
     }

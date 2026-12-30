@@ -3153,10 +3153,13 @@
     },
     "raw_details": "SUSHI MOMO | 9775 Medlock Bridge Rd. Duluth GA 30097 | 97 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 5,
+    "avg_score": 98.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-buford-088",
@@ -5577,10 +5580,14 @@
     "health_exact_name": "HEXAGON KITCHEN INC",
     "permit_number": "FSP-060-014486",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 2,
+    "avg_score": 98.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지",
+      "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-154",
@@ -5967,10 +5974,13 @@
     },
     "raw_details": "WON MI CHAN BANG | 8020 McGinnis Ferry Rd Ste 104, Suwanee, GA 30024 | 91 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 91.0,
+    "inspection_count": 3,
+    "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "냉장 보관 온도(41°F 이하) 유지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-163",
@@ -6887,10 +6897,14 @@
     },
     "raw_details": "TOPKANGSAN, INC. | 1510 Lafayette Pkwy D-1, LaGrange, GA 30241 | 92 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 5,
+    "avg_score": 93.6,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+    ]
   },
   {
     "id": "dph-rest-johnscreek-185",
@@ -7217,10 +7231,13 @@
     },
     "raw_details": "KOREAN RESTAURANT | 844 Elma G Miles Pkwy, Hinesville, GA 31313 | 99 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 99.0,
+    "inspection_count": 4,
+    "avg_score": 91.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+    ]
   },
   {
     "id": "dph-rest-duluth-197",
