@@ -2899,80 +2899,6 @@
       ]
     }
   ],
-  "dph-rest-johnscreek-087": [
-    {
-      "date": "2026-12-22",
-      "score": 97,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 1,
-      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "1 violation(s) cited.",
-      "violations": [
-        {
-          "code": "511-6-1.07(2)(k)",
-          "points_deducted": 1,
-          "is_critical": false,
-          "is_repeat": false,
-          "title_en": "18 (511-6-1.07(2)(k))",
-          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
-          "comment_en": "Observed pest control devices above the veggie sink. PIC removed the traps. Corrected On-Site. New Violation.",
-          "comment_ko": "야채 싱크대 위에서 해충 방제 장치를 관찰했습니다. PIC는 트랩을 제거했습니다. 현장에서 수정되었습니다. 새로운 위반."
-        }
-      ]
-    },
-    {
-      "date": "2026-02-02",
-      "score": 99,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
-      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
-      "violations": []
-    },
-    {
-      "date": "2025-08-14",
-      "score": 100,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "No violations cited during this inspection.",
-      "violations": []
-    },
-    {
-      "date": "2024-08-28",
-      "score": 96,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 1,
-      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "1 violation(s) cited.",
-      "violations": [
-        {
-          "code": "511-6-1.06(2)(o)",
-          "points_deducted": 4,
-          "is_critical": true,
-          "is_repeat": false,
-          "title_en": "2-2D (511-6-1.06(2)(o))",
-          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-          "comment_en": "Observed sanitizing buckets and cleaning supplies stored in both hand sinks in main kitchen area. COS: PIC removed items from sinks. A handwashing facility may not be used for purposes other than handwashing Corrected On-Site. New Violation.",
-          "comment_ko": "메인 주방 공간의 양손 싱크대에 보관된 소독 양동이와 청소 용품을 관찰했습니다. COS: PIC가 싱크대에서 항목을 제거했습니다. 손 세척 시설은 현장에서 손을 씻는 것 이외의 목적으로 사용할 수 없습니다. 새로운 위반."
-        }
-      ]
-    },
-    {
-      "date": "2024-06-20",
-      "score": 100,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "No violations cited during this inspection.",
-      "violations": []
-    }
-  ],
   "dph-rest-buford-088": [
     {
       "date": "2026-11-09",
@@ -6648,13 +6574,6 @@
       "grade": "A"
     }
   ],
-  "dph-rest-duluth-178": [
-    {
-      "date": "2026-12-17",
-      "score": 92,
-      "grade": "A"
-    }
-  ],
   "dph-rest-duluth-180": [
     {
       "date": "2026-09-30",
@@ -6975,13 +6894,6 @@
       "grade": "A"
     }
   ],
-  "dph-rest-warnerrobins-198": [
-    {
-      "date": "2026-08-18",
-      "score": 94,
-      "grade": "A"
-    }
-  ],
   "dph-rest-duluth-201": [
     {
       "date": "2026-10-05",
@@ -7092,13 +7004,6 @@
       "date": "2026-10-08",
       "score": 100,
       "grade": "A"
-    }
-  ],
-  "dph-rest-suwanee-244": [
-    {
-      "date": "2026-12-18",
-      "score": 81,
-      "grade": "B"
     }
   ],
   "dph-rest-duluth-245": [
@@ -7350,7 +7255,367 @@
     {
       "date": "2026-10-05",
       "score": 80,
-      "grade": "B"
+      "grade": "B",
+      "inspection_type": "Follow-Up",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "6-1C (511-6-1.04(6)(d))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1C: .04(6)(d)",
+          "title_ko": "조리 후 냉각 속도 및 온도 기준 준수",
+          "comment_en": "Observed multiple containers of canned bamboo not cooling at a fast enough rate to cool to 41 F in 4 hours. REPEAT VIOLATION. TCS foods being cooled from 135°F to 70°F in 2 hours MUST cool 0.54°F per minute (roughly 32.5°F per hour). TCS foods being cooled from 70°F to 41°F MUST cool 7.25°F per hour (0.121°F per min or 29°F in 4 hours).\nCorrective Actions: Approved cooling methods were provided. | Corrective Actions: Approved cooling methods were provided.",
+          "comment_ko": "4시간 안에 41F까지 냉각될 만큼 빠른 속도로 냉각되지 않는 대나무 통조림 여러 용기가 관찰되었습니다. 반복적인 위반. 2시간 안에 135°F에서 70°F로 냉각되는 TCS 식품은 분당 0.54°F(시간당 약 32.5°F)로 냉각되어야 합니다. 70°F에서 41°F로 냉각되는 TCS 식품은 시간당 7.25°F(분당 0.121°F 또는 4시간 동안 29°F)로 냉각되어야 합니다.\n시정 조치: 승인된 냉각 방법이 제공되었습니다.\n• 현장 시정 조치: 승인된 냉각 방법이 제공되었습니다."
+        },
+        {
+          "code": "11A (511-6-1.04(6)(e))",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "11A: .04(6)(e)",
+          "title_ko": "적정 냉각 및 해동 방법 준수",
+          "comment_en": "Facility using improper methods to cool canned bamboo. Foods were cooling in deep metal containers while covered and stacked in the walk-in cooler. Foods shall be cooled using one or more methods approved by the health authority (e.g., smaller batches, thinner portions, using rapid cooling equipment, stirring food in containers placed in an ice water bath, using containers that facilitate heat transfer and ice as an ingredient; placing items in the walk-in cooler or walk-in freezer partially or completely uncovered as long as the food is protected from overhead contamination). (Pf, C)\nCorrecti",
+          "comment_ko": "대나무통조림을 부적절한 방법으로 식히는 시설 식품은 대형 냉각기에 덮어 쌓인 채 깊은 금속 용기에 담아 식혔습니다. 식품은 보건 당국이 승인한 하나 이상의 방법을 사용하여 냉각해야 합니다(예: 더 작은 배치, 더 얇은 부분, 급속 냉각 장비 사용, 얼음물 욕조에 담긴 용기에 담긴 식품 젓기, 열 전달을 촉진하는 용기와 얼음을 재료로 사용, 품목을 대형 냉각기 또는 대형 냉동고에 부분적으로 넣거나\n• 현장 시정 조치: 음식을 제대로 식힐 수 있도록 대나무 통조림에 얼음과 물을 첨가했습니다. 개봉 전날 밤에 대형 쿨러에 대나무 캔을 보관하는 것이 좋습니다."
+        },
+        {
+          "code": "17C (511-6-1.07(2)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17C: .07(2)(a)",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Facility has an outdoor trailer storing food and single use items. Floor, walls, ceilings are not cleanable (raw wood). Facility applied for a remodel with Gwinnett Environmental Health to ensure the materials of the outdoor storage unit is in compliance. Approved installations must be completed by 11/05/2026. Floors, floor coverings, walls, wall coverings, and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. (C)\nCorrective Actions: Remodel for outdoor trailer was approved on 10/21/26. | Corrective Actions: Remodel for outdoor trailer was approved",
+          "comment_ko": "시설에는 식품과 일회용 품목을 보관하는 야외 트레일러가 있습니다. 바닥, 벽, 천장은 청소할 수 없습니다(원목). 실외 저장 장치의 자재가 규정을 준수하는지 확인하기 위해 귀넷 환경 보건(Gwinnett Environmental Health)에 리모델링을 신청한 시설입니다. 승인된 설치는 2026년 11월 5일까지 완료되어야 합니다. 바닥, 바닥재, 벽, 벽지, 천장은 매끄럽고 쉽게 청소할 수 있도록 설계, 시공 및 설치되어야 합니다. (다)\n시정 조치: outd 리모델링\n• 현장 시정 조치: 실외 트레일러 리모델링이 26년 10월 21일 승인되었습니다."
+        },
+        {
+          "code": "18 (511-6-1.07(5)(k))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "18: .07(5)(k)",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "Observed multiple ants at the entry way of the outdoor storage unit. (Observed food debris at entry way attracting ants) The presence of insects, rodents, and other pests shall be controlled to minimize their presence on the premises by: 1. Routinely inspecting incoming shipments of food and supplies; (C) 2. Routinely inspecting the premises for evidence of pests; (C) 3. Using methods, if pests are found, such as trapping devices or other means of pest control as specified under Rule .07(6)(e),(m),(n); (Pf) and 4. Eliminating harborage conditions.(C)\nCorrective Actions: Ants and food debris di",
+          "comment_ko": "실외 창고 입구에서 여러 마리의 개미를 관찰했습니다. (개미를 유인하는 진입로에서 관찰된 음식 찌꺼기) 곤충, 설치류 및 기타 해충의 존재는 다음을 통해 사업장 내 존재를 최소화하도록 통제되어야 합니다. 1. 들어오는 음식 및 물품 배송을 정기적으로 검사합니다. (C) 2. 해충의 증거를 찾기 위해 구내를 정기적으로 검사합니다. (C) 3. 해충이 발견된 경우, 규칙 .07(6)(e)에 명시된 대로 포획 장치 또는 기타 해충 방제 수단과 같은 방법을 사용합니다.\n• 현장 시정 조치: 개미와 음식물 찌꺼기는 버려집니다."
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "score": 65,
+      "grade": "U",
+      "inspection_type": "Routine",
+      "violation_count": 13,
+      "summary_ko": "정기 점검 결과 총 13건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "13 violation(s) cited.",
+      "violations": [
+        {
+          "code": "1-2A (511-6-1.03(2)(a))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2A: .03(2)(a)",
+          "title_ko": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
+          "comment_en": "-(n),(p)Person in charge not demonstrating active managerial control of facility. Several public health interventions were made in today's inspection. It is the responsibility of the person in charge to ensure compliance with the food code by demonstrating active managerial control within their facility. (Pf)",
+          "comment_ko": "-(n),(p) 책임자가 시설에 대한 적극적인 관리 통제를 보여주지 않습니다. 오늘 검사에서는 여러 가지 공중 보건 개입이 이루어졌습니다. 시설 내에서 적극적인 관리 통제를 보여줌으로써 식품 규정 준수를 보장하는 것은 책임자의 책임입니다. (PF)"
+        },
+        {
+          "code": "1-2A (511-6-1.03(2))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "1-2A: .03(2)",
+          "title_ko": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행 [연속 반복 위반]",
+          "comment_en": "Person in charge (PIC) not present at the time of inspection. **SECOND CONSECUTIVE VIOLATION OF THE SAME COD PROVISION ON A ROUTINE INSPECTION.** There must be a person in charge on the premises of the food service establishment at all times. (Pf)\nCorrective Actions: PIC arrived during inspection. | Corrective Actions: PIC arrived during inspection.",
+          "comment_ko": "점검 당시 담당자(PIC)가 부재 중입니다. **정기 검사에서 동일한 COD 조항을 두 번째로 연속 위반했습니다.** 식품 서비스 시설 구내에는 항상 담당자가 있어야 합니다. (PF)\n시정 조치: 검사 중에 PIC가 도착했습니다.\n• 현장 시정 조치: 검사 중에 PIC가 도착했습니다."
+        },
+        {
+          "code": "2-2B (511-6-1.03(5)(k))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2B: .03(5)(k)",
+          "title_ko": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+          "comment_en": "Observed employee drinking from single use can in the kitchen near the dish machine. Observed an open employee single use water bottle stored on the dough prep cooler. Employees shall consume food and drink only in approved designated areas separate from food preparation and serving areas, equipment or utensil areas and food storage areas (unless drinking from a single service beverage cup with a secure lid and straw that is handled to prevent contamination of the employee's hands, the container, exposed food, clean equipment, utensils and linens, unwrapped single-service and single-use articl",
+          "comment_ko": "직원이 식기세척기 근처 주방에서 일회용 캔을 마시는 것을 관찰했습니다. 반죽 준비 냉각기에 보관되어 있는 개방된 직원 일회용 물병을 관찰했습니다. 직원은 음식 준비 및 서빙 구역, 장비 또는 기구 구역, 식품 보관 구역과 별도로 승인된 지정 구역에서만 음식과 음료를 섭취해야 합니다.\n• 현장 시정 조치: 직원 음료는 모두 폐기되었습니다. 직원들이 주방 시설에서 제공한 빨대와 함께 일회용 컵으로만 마실 수 있다는 점을 공인 식품 안전 관리자(CFSM)와 논의했습니다."
+        },
+        {
+          "code": "2-2D (511-6-1.06(2)(o))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "2-2D: .06(2)(o)",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성 [연속 반복 위반]",
+          "comment_en": "At time of inspection, observed food scissor and colander in back hand washing sink. **SECOND CONSECUTIVE VIOLATION OF THE SAME COD PROVISION ON A ROUTINE INSPECTION.** A handwashing sink shall be maintained so that it is accessible at all times for employee use and not used for purposes other than handwashing. An automatic handwashing facility shall be used in accordance with manufacturer's instructions. (Pf)\nCorrective Actions: Items were removed in hand washing sink. | Corrective Actions: Items were removed in hand washing sink.",
+          "comment_ko": "점검 당시 뒷편 세면대에 음식물 가위와 소쿠리가 발견되었습니다. **정기 검사에서 동일한 COD 조항을 두 번째로 연속 위반했습니다.** 손을 씻는 세면대는 직원이 항상 접근할 수 있도록 유지관리되어야 하며 손을 씻는 것 이외의 목적으로 사용해서는 안 됩니다. 제조업체의 지침에 따라 자동 손 세척 시설을 사용해야 합니다. (PF)\n시정 조치: 손 씻는 싱크대에서 물건을 제거했습니다.\n• 현장 시정 조치: 손세탁용 세면대에서 물건을 제거했습니다."
+        },
+        {
+          "code": "4-2B (511-6-1.05(6)(n))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(6)(n)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed employee washing dishes in dish machine with chlorine sanitizer concentration of 0ppm. A chemical sanitizer used in a sanitizing solution for a manual or mechanical operations must meet a specified minimum concentration (for chlorine sanitizer it must be 50-100 ppm; for quat ammonia, it must be used according to the manufacturer's specifications). (P)\nCorrective Actions: CFSM adjusted the chlorine concentration of dish machine and dish machine is dispensing chlorine sanitizer at 50-100ppm. Dishes were rewashed and sanitized. | Corrective Actions: CFSM adjusted the chlorine concentrati",
+          "comment_ko": "염소살균제 농도가 0ppm인 식기세척기에서 직원이 설거지를 하는 모습을 관찰했습니다. 수동 또는 기계 작업용 살균 용액에 사용되는 화학 살균제는 지정된 최소 농도를 충족해야 합니다(염소 살균제의 경우 50~100ppm, 4급 암모니아의 경우 제조업체 사양에 따라 사용해야 함). (피)\n시정 조치: CFSM은 식기세척기의 염소 농도를 조정했으며 식기세척기는 염소 소독제를 50-100p로 분배하고 있습니다.\n• 현장 시정 조치: CFSM에서는 식기세척기의 염소농도를 조정하였으며, 식기세척기에서는 염소살균제를 50~100ppm으로 도포하고 있습니다. 접시는 다시 세척하고 소독했습니다."
+        },
+        {
+          "code": "4-2B (511-6-1.05(7)(a))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(7)(a)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed food debris on the food contact surface of several plastic food containers stored as cleaned. Equipment food-contact surfaces and utensils shall be clean to sight and touch. (Pf)\nCorrective Actions: Containers were brought to dish machine to be washed and sanitized. | Corrective Actions: Containers were brought to dish machine to be washed and sanitized.",
+          "comment_ko": "세척된 상태로 보관된 여러 플라스틱 식품 용기의 식품 접촉 표면에서 식품 잔해가 관찰되었습니다. 장비의 식품 접촉 표면과 기구는 눈에 보이고 만질 때 깨끗해야 합니다. (PF)\n시정 조치: 용기를 식기세척기로 가져와 세척 및 소독했습니다.\n• 현장 시정 조치: 용기는 세척 및 소독을 위해 식기세척기로 가져왔습니다."
+        },
+        {
+          "code": "6-1C (511-6-1.04(6)(d))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1C: .04(6)(d)",
+          "title_ko": "조리 후 냉각 속도 및 온도 기준 준수",
+          "comment_en": "Multiple time/temperature control for safety (TCS) foods did not cool proper or not cooling at a fast enough rate (see temp log). TCS foods being cooled from 135°F to 70°F in 2 hours MUST cool 0.54°F per minute (roughly 32.5°F per hour). TCS foods being cooled from 70°F to 41°F MUST cool 7.25°F per hour (0.121°F per min or 29°F in 4 hours).\nCorrective Actions: Foods that did not cool properly were discarded. Approved cooling methods were provided for TCS foods still in the cooling process. | Corrective Actions: Foods that did not cool properly were discarded. Approved cooling methods were prov",
+          "comment_ko": "안전을 위한 다중 시간/온도 제어(TCS) 식품이 제대로 냉각되지 않았거나 충분히 빠른 속도로 냉각되지 않았습니다(온도 기록 참조). 2시간 안에 135°F에서 70°F로 냉각되는 TCS 식품은 분당 0.54°F(시간당 약 32.5°F)로 냉각되어야 합니다. 70°F에서 41°F로 냉각되는 TCS 식품은 시간당 7.25°F(분당 0.121°F 또는 4시간 동안 29°F)로 냉각되어야 합니다.\n시정 조치: 제대로 식지 않은 식품은 폐기했습니다. 아직 냉각 과정에 있는 TCS 식품에 대해 승인된 냉각 방법이 제공되었습니다.\n• 현장 시정 조치: 제대로 식지 않은 음식은 폐기했습니다. 아직 냉각 과정에 있는 TCS 식품에 대해 승인된 냉각 방법이 제공되었습니다."
+        },
+        {
+          "code": "11A (511-6-1.04(6)(e))",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "11A: .04(6)(e)",
+          "title_ko": "적정 냉각 및 해동 방법 준수",
+          "comment_en": "Facility used improper methods for cooling of TCS foods. Facility cooling foods at room temperature and in prep line cooler where high levels of employee activity are occurring. Food stored in cooler while covered and stacked. Facility does not monitor foods to ensure food is cooling properly. Foods shall be cooled using one or more methods approved by the health authority (e.g., smaller batches, thinner portions, using rapid cooling equipment, stirring food in containers placed in an ice water bath, using containers that facilitate heat transfer and ice as an ingredient; placing items in the ",
+          "comment_ko": "시설에서 TCS 식품 냉각에 부적절한 방법을 사용했습니다. 높은 수준의 직원 활동이 발생하는 실온 및 준비 라인 냉각기에서 식품을 냉각하는 시설입니다. 음식은 덮어서 쌓아둔 채로 쿨러에 보관됩니다. 시설에서는 식품이 적절하게 냉각되는지 확인하기 위해 식품을 모니터링하지 않습니다. 식품은 보건 당국이 승인한 하나 이상의 방법을 사용하여 냉각해야 합니다(예: 더 작은 배치, 더 얇은 부분, 급속 냉각 장비 사용, 얼음물에 담긴 용기에 있는 식품 저어주기)\n• 현장 시정 조치: 오염원이 발생하지 않는 한, 덮개를 덮지 않은 채 워크인 쿨러 상단 선반에 냉각 식품을 두는 것에 대해 논의했습니다. 식품이 적절하게 냉각되도록 냉각 기록을 보관하는 것이 좋습니다."
+        },
+        {
+          "code": "12A (511-6-1.04(4)(r))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "12A: .04(4)(r)",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "Observed boxes of frying oil stored outside the back door of facility. Food may not be stored in the following areas: 1) locker, toilet, or dressing rooms; (C) 2) garbage or mechanical rooms; (C) 3) under sewer linens that are not shielded to prevent potential drips; (C) 4) under leaking water lines, automatic sprinkler heads or lines which water has condensed; (C) 5) under open stairwells; (C) or 6) under other sources of contamination. (C)\nCorrective Actions: Food was placed in the kitchen. | Corrective Actions: Food was placed in the kitchen.",
+          "comment_ko": "시설 뒷문 밖에 보관된 튀김유 상자가 관찰되었습니다. 다음 구역에는 식품을 보관할 수 없습니다. 1) 사물함, 화장실, 탈의실 (C) 2) 쓰레기 또는 기계실; (C) 3) 잠재적인 물방울을 방지하기 위해 차폐되지 않은 하수구 아래 리넨; (C) 4) 물이 새는 배관, 자동 스프링클러 헤드 또는 물이 응축된 배관 아래; (C) 5) 열린 계단 아래; (C) 또는 6) 기타 오염원. (다)\n시정 조치: 음식이 주방에 놓여 있었습니다.\n• 현장 시정 조치: 음식은 부엌에 놓였습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지 [연속 반복 위반]",
+          "comment_en": "Observed several clean containers stacked while wet **SECOND CONSECUTIVE VIOLATION OF THE SAME COD PROVISION ON A ROUTINE INSPECTION.** Clean equipment and utensils shall be stored in a self-draining position that allows air drying and covered or inverted. (C)\nCorrective Actions: Containers were taken to the dish machine to be washed and sanitized. | Corrective Actions: Containers were taken to the dish machine to be washed and sanitized.",
+          "comment_ko": "젖은 상태에서 여러 개의 깨끗한 용기가 쌓여 있는 것이 관찰되었습니다. **정기 검사에서 동일한 COD 조항을 두 번째로 연속 위반했습니다.** 깨끗한 장비와 기구는 공기 건조가 가능하고 덮개를 덮거나 뒤집어서 자체 배수되는 위치에 보관해야 합니다. (다)\n시정 조치: 용기를 식기세척기로 가져가 세척 및 소독했습니다.\n• 현장 시정 조치: 용기는 세척 및 소독을 위해 식기세척기로 옮겨졌습니다."
+        },
+        {
+          "code": "15C (511-6-1.05(7)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15C: .05(7)(a)",
+          "title_ko": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
+          "comment_en": "Observed debris on the exterior of several food containers. Observed exterior and interior of prep coolers and prep freezers. The food-contact surfaces of cooking equipment and pans shall be kept free of encrusted grease deposits and other soil accumulations. (C)",
+          "comment_ko": "여러 개의 식품 용기 외부에서 잔해가 관찰되었습니다. Prep Cooler와 Prep Freezer의 외부와 내부를 관찰했습니다. 조리 장비와 팬의 식품 접촉 표면에는 기름 침전물과 기타 토양 축적물이 없어야 합니다. (기음)"
+        },
+        {
+          "code": "17C (511-6-1.07(5)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17C: .07(5)(a)",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": ",(b)1,2,3Observed lots of food debris on floor and walls of kitchen. All physical facilities shall be maintained in good repair and shall be cleaned as often as necessary to keep them clean and by methods that prevent contamination of food products. (C)",
+          "comment_ko": ",(b)1,2,3 주방 바닥과 벽에 음식물 찌꺼기가 많이 있는 것을 관찰했습니다. 모든 물리적 시설은 양호한 상태로 유지되어야 하며 청결을 유지하기 위해 필요한 만큼 자주 식품의 오염을 방지하는 방법으로 청소해야 합니다. (기음)"
+        },
+        {
+          "code": "17C (511-6-1.07(2)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17C: .07(2)(a)",
+          "title_ko": "바닥·벽·천장 등 시설 청결 및 보수",
+          "comment_en": "Facility has an outdoor trailer storing food and single use items. Floor, walls, ceilings are not cleanable (raw wood). Facility must apply for a remodel with Gwinnett County Environmental by 10/06/2026 or all items must be placed in the kitchen. Floors, floor coverings, walls, wall coverings, and ceilings shall be designed, constructed, and installed so they are smooth and easily cleanable. (C)",
+          "comment_ko": "시설에는 식품과 일회용 품목을 보관하는 야외 트레일러가 있습니다. 바닥, 벽, 천장은 청소할 수 없습니다(원목). 시설은 2026년 10월 6일까지 귀넷 카운티 환경청에 리모델링을 신청해야 하며, 그렇지 않으면 모든 품목을 주방에 배치해야 합니다. 바닥, 바닥재, 벽, 벽지, 천장은 매끄럽고 쉽게 청소할 수 있도록 설계, 시공 및 설치되어야 합니다. (기음)"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-04",
+      "score": 84,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 6,
+      "summary_ko": "정기 점검 결과 총 6건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "6 violation(s) cited.",
+      "violations": [
+        {
+          "code": "1-2A (511-6-1.03(2))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2A: .03(2)",
+          "title_ko": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
+          "comment_en": "Observed that at the beginning of the inspection there was no person in charge at the restaurant. | Corrective Actions: The owner showed up within the first twenty minutes in the inspection. The owner will designate a person in charge for the future.",
+          "comment_ko": "점검 초기에는 식당에 담당자가 없는 것을 확인했습니다.\n• 현장 시정 조치: 주인은 점검이 끝난 지 20분 만에 나타났습니다. 주인은 미래를 책임질 사람을 지정할 것입니다."
+        },
+        {
+          "code": "2-2A (511-6-1.03(2)(o))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2A: .03(2)(o)",
+          "title_ko": "직원 건강 상태 관리 및 보고 절차",
+          "comment_en": "Observed that two employees could not show in a verifiable manner that they were informed of their responsibilities to report symptoms and illnesses. | Corrective Actions: Person in charge had the two employees sign a health policy agreement.",
+          "comment_ko": "두 명의 직원이 증상과 질병을 보고할 책임에 대해 통보받았다는 사실을 검증 가능한 방식으로 표시할 수 없는 것으로 관찰되었습니다.\n• 현장 시정 조치: 담당자는 두 직원에게 건강정책 협약을 체결하게 했습니다."
+        },
+        {
+          "code": "2-2D (511-6-1.06(2)(o))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D: .06(2)(o)",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "Observed that the handwashing sink closest to the front service area had food in it. | Corrective Actions: Person in charge cleaned the food from the handwashing sink. The sink was cleaned and sanitized.",
+          "comment_ko": "프론트 서비스 구역과 가장 가까운 세면대에 음식이 들어 있는 것을 관찰했습니다.\n• 현장 시정 조치: 담당자가 손세척대에 있는 음식을 청소했습니다. 싱크대는 청소되고 소독되었습니다."
+        },
+        {
+          "code": "10D (511-6-1.04(7)(d))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "10D: .04(7)(d)",
+          "title_ko": "식품 용기 라벨링 및 원재료·알레르기 표기",
+          "comment_en": "Observed that there was no written consumer notification presented to the consumers for the allergens that are available in the restaurant. | Corrective Actions: The person in charge made a sign that states the written consumer notification concerning food allergens on-site.",
+          "comment_ko": "레스토랑에서 사용할 수 있는 알레르기 유발 물질에 대해 소비자에게 서면 소비자 통지가 제공되지 않은 것으로 관찰되었습니다.\n• 현장 시정 조치: 담당자는 현장에서 식품 알레르겐에 관한 서면 소비자 통지를 명시하는 표지판을 만들었습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed containers and cups that were identified as clean stacked wet. | Corrective Actions: Person in charge had the containers and the cups recleaned and sanitized.",
+          "comment_ko": "깨끗하게 쌓여 젖은 것으로 확인된 용기와 컵을 관찰했습니다.\n• 현장 시정 조치: 담당자가 용기와 컵을 다시 청소하고 소독했습니다."
+        },
+        {
+          "code": "18 (511-6-1.07(2)(m))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "18: .07(2)(m)",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수 [연속 반복 위반]",
+          "comment_en": "The in-use screen door had a large hole in the lower screen and the door has visible sunlight at the right corner when closed. ***SECOND CONSECUTIVE VIOLATION***",
+          "comment_ko": "사용중인 스크린도어는 하단 스크린에 큰 구멍이 있었고 문을 닫았을 때 오른쪽 모서리에 햇빛이 보입니다. ***두 번째 연속 위반***"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-17",
+      "score": 80,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "4-2A (511-6-1.04(4)(c))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2A: .04(4)(c)",
+          "title_ko": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+          "comment_en": "1(iv)Observed several food containers ( Pork, scallops, and snails) in the bottom of the open top prep cooler across from the grill that were not covered. | Corrective Actions: Person in charge had all the food containers covered.",
+          "comment_ko": "1(iv) 그릴 건너편의 개방형 준비 냉각기 바닥에서 덮지 않은 여러 식품 용기(돼지 고기, 가리비, 달팽이)를 관찰했습니다.\n• 현장 시정 조치: 담당자가 음식 용기를 모두 덮어두었습니다."
+        },
+        {
+          "code": "6-1A (511-6-1.04(6)(f))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "6-1A: .04(6)(f)",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]",
+          "comment_en": "Observed that there were multiple foods ( fully cooked snails, cooked shrimp, raw squid, scallops, black mussels) that were out of temperature ( above 41° F) in the open top prep cooler located across from the stove. Also observed prepped chicken ( bottom of open top prep cooler) and prepped shredded cabbage ( walk-in cooler) that were being held at a temperature higher than 41° F. ***SECOND CONSECUTIVE VIOLATION OF THE CODE PROVISION***( see temp log) | Corrective Actions: Person in charge communicated that the open top prep cooler had been stocked less than two hours ago. The foods were allo",
+          "comment_ko": "스토브 맞은편에 위치한 개방형 준비 냉각기에 온도(41°F 이상)에서 벗어난 여러 음식(완전히 익힌 달팽이, 익힌 새우, 생오징어, 가리비, 검은 홍합)이 있는 것을 관찰했습니다. 또한 41°F 이상의 온도에서 보관된 준비된 닭고기(상단 개방형 준비 쿨러 바닥)와 잘게 썬 양배추(워크인 쿨러)도 관찰되었습니다. ***두 번째로 규정 조항을 연속 위반했습니다***(임시 기록 참조)\n• 현장 시정 조치: 담당자는 오픈 탑 준비 쿨러가 2시간 이내에 재고가 확보되었다고 말했습니다. 식품을 41°F까지 다시 냉각할 수 있었습니다."
+        },
+        {
+          "code": "14A (511-6-1.04(4)(k))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "14A: .04(4)(k)",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관 [연속 반복 위반]",
+          "comment_en": "Observed that there were in-use utensils being stored in containers of food (flour, soy sauce, red pepper, and salt) with the handles touching the food.***SECOND CONSECUTIVE VIOLATION OF THE CODE PROVISION*** | Corrective Actions: The person in charge removed the utensils that had the handles touching the food. New utensils were replaced in the food containers with the handles up out of the food.",
+          "comment_ko": "사용 중인 도구가 식품(밀가루, 간장, 고추, 소금) 용기에 손잡이가 닿은 상태로 보관되어 있는 것이 관찰되었습니다.***2차 규정 위반***\n• 현장 시정 조치: 담당자는 손잡이가 음식에 닿는 기구를 제거했습니다. 음식 용기의 손잡이가 음식 밖으로 나온 상태로 새로운 식기로 교체되었습니다."
+        },
+        {
+          "code": "18 (511-6-1.07(2)(m))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "18: .07(2)(m)",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "The screen back door that was being used for ventilation while the door was open has large gaps around the frame, will not self close, and has a torn screen at the bottom.",
+          "comment_ko": "문이 열린 상태에서 환기용으로 사용되던 스크린 뒷문은 프레임 주위에 큰 틈이 있어 자동으로 닫히지 않고 하단 스크린이 찢어져 있습니다."
+        }
+      ]
+    },
+    {
+      "date": "2025-05-15",
+      "score": 89,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "6-1A (511-6-1.04(6)(f))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1A: .04(6)(f)",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지",
+          "comment_en": "Observed that there were multiple foods ( fully cooked clams, oysters, cooked shrimp, raw squid, raw shrimp) that were out of temperature ( above 41° F) in the open top prep cooler located across from the stove. ( see temp log) | Corrective Actions: The person in charge said that the foods had been in the open top cooler for less than two hours so the foods were allowed to be cooled back down to 41° F.",
+          "comment_ko": "스토브 맞은편에 위치한 개방형 준비 냉각기에 온도(41°F 이상)를 벗어난 여러 음식(완전히 익힌 조개, 굴, 익힌 새우, 생 오징어, 생 새우)이 있는 것을 관찰했습니다. (임시 로그 참조)\n• 현장 시정 조치: 담당자는 음식이 상단 개방형 냉각기에 2시간 미만 동안 있었기 때문에 음식을 다시 41°F까지 냉각할 수 있었다고 말했습니다."
+        },
+        {
+          "code": "14A (511-6-1.04(4)(k))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14A: .04(4)(k)",
+          "title_ko": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+          "comment_en": "Observed that there were in-use utensils being stored in containers of food (corn starch, flour, and rice) with the handles touching the food. | Corrective Actions: Person in charge removed the utensils from the containers of corn starch, flour, and rice. The utensils were cleaned and sanitized.",
+          "comment_ko": "사용 중인 도구가 음식 용기(옥수수 전분, 밀가루, 쌀)에 보관되어 손잡이가 음식에 닿는 것을 관찰했습니다.\n• 현장 시정 조치: 담당자는 옥수수 전분, 밀가루, 쌀이 담긴 용기에서 기구를 꺼냈습니다. 기구는 청소되고 소독되었습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed that the clean dishes that were stacked on the rack above the back handwashing sink were stacked wet. | Corrective Actions: Person in charge removed the wet stacked dishes and had them recleaned and sanitized. The dishes were then allowed to dry completely.",
+          "comment_ko": "뒷편 세면대 위쪽 선반에 쌓여 있던 깨끗한 접시들이 젖어 쌓여 있는 것을 관찰했습니다.\n• 현장 시정 조치: 담당자가 젖은 접시를 치우고 다시 세척하고 소독하도록 했습니다. 그런 다음 접시를 완전히 건조시켰습니다."
+        },
+        {
+          "code": "17D (511-6-1.07(4)(b))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17D: .07(4)(b)",
+          "title_ko": "주방 조명 조도 및 환기 후드 설비 유지",
+          "comment_en": "Observed that employee belongings were in a tub and next to the tub ( personal bag) that was stored above the meat prep station. | Corrective Actions: Person in charge relocated the tub and the belongings to be stored any food prep surface and away from customer food.",
+          "comment_ko": "직원 소지품이 욕조 안과 고기 준비 스테이션 위에 보관된 욕조(개인 가방) 옆에 있는 것을 관찰했습니다.\n• 현장 시정 조치: 담당자는 욕조와 소지품을 음식 준비 표면에 보관하고 고객 음식에서 멀리 옮겼습니다."
+        }
+      ]
     }
   ],
   "dph-rest-suwanee-008": [
@@ -11813,6 +12078,269 @@
           "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
           "comment_en": "EHS observed hand washing sink in main kitchen area being used for purposes other than hand washing (Liquid waste disposal). CA: Advised PIC a handwashing facility may not be used for purposes other than handwashing. Pf New Violation. Correct By: 09/28/2024",
           "comment_ko": "EHS는 메인 주방 구역의 손 씻는 싱크대가 손 씻기(액체 폐기물 처리) 이외의 목적으로 사용되는 것을 관찰했습니다. CA: PIC에 손 씻기 시설을 손 씻기 이외의 목적으로 사용할 수 없다고 권고했습니다. Pf 새로운 위반. 수정일: 2024년 9월 28일"
+        }
+      ]
+    }
+  ],
+  "dph-rest-suwanee-244": [
+    {
+      "date": "2026-12-18",
+      "score": 81,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 5,
+      "summary_ko": "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "5 violation(s) cited.",
+      "violations": [
+        {
+          "code": "4-2B (511-6-1.05(8)(a))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(8)(a)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed employee washing a metal pan upon arrival. Employee washed pan with soap and rinsed but did not sanitize prior to placing pan with other clean pans. Utensils and food-contact surfaces of equipment shall be sanitized before use after cleaning. (P)\nCorrective Actions: PIC (person in charge) had pan washed, rinsed and sanitized. | Corrective Actions: PIC (person in charge) had pan washed, rinsed and sanitized.",
+          "comment_ko": "직원이 도착 시 금속 팬을 세척하는 모습을 관찰했습니다. 직원은 팬을 비누로 씻고 헹구었지만 팬을 다른 깨끗한 팬과 함께 놓기 전에 소독하지 않았습니다. 기구와 장비의 식품 접촉 표면은 사용 전 세척 후 소독해야 합니다. (피)\n시정 조치: PIC(담당자)는 팬을 세척하고 헹구고 소독했습니다.\n• 현장 시정 조치: PIC(담당자)가 팬을 세척하고 헹구고 소독했습니다."
+        },
+        {
+          "code": "6-1A (511-6-1.04(6)(f))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1A: .04(6)(f)",
+          "title_ko": "냉장 보관 온도(41°F 이하) 유지",
+          "comment_en": "Observed multiple cakes, dacqouise and meringue rolls (filling made with heavy cream) that were holding above 41F in front display cooler. Time/temperature control for safety food shall be maintained at 41°F (5°C) or below. (P)\nCorrective Actions: PIC discarded items in front display cooler. | Corrective Actions: PIC discarded items in front display cooler.",
+          "comment_ko": "전면 디스플레이 냉각기에서 41F 이상을 유지하고 있는 여러 개의 케이크, 다쿠아즈 및 머랭 롤(헤비 크림으로 만든 속)을 관찰했습니다. 안전식품의 시간/온도 관리는 5°C(41°F) 이하로 유지되어야 합니다. (피)\n시정 조치: PIC가 전면 디스플레이 쿨러에 버려진 품목.\n• 현장 시정 조치: PIC 전면 디스플레이 쿨러에 버려진 품목."
+        },
+        {
+          "code": "8-2B (511-6-1.07(6)(g))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "8-2B: .07(6)(g)",
+          "title_ko": "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+          "comment_en": "Observed one sanitizer bucket and one spray bottle of chlorine sanitizer that exceeded 200ppm. Chemical sanitizers, including chemical sanitizing solutions generated on-site, and other chemical antimicrobials used on food contact surfaces shall not exceed stated concentrations as listed on the EPA-registered label, in 40 CFR 180.940 and 40 CFR 180.2020, (100 ppm for chlorine and 400 ppm for quaternary ammonia). (P)\nCorrective Actions: PIC diluted sanitizer to correct concentration. | Corrective Actions: PIC diluted sanitizer to correct concentration.",
+          "comment_ko": "200ppm을 초과하는 염소계 살균제통 1개와 스프레이병 1개가 관찰되었습니다. 현장에서 생성된 화학적 살균 용액과 식품 접촉 표면에 사용되는 기타 화학적 항균제를 포함한 화학적 살균제는 40 CFR 180.940 및 40 CFR 180.2020(염소의 경우 100ppm, 4차 암모니아의 경우 400ppm)에 따라 EPA 등록 라벨에 나열된 농도를 초과해서는 안 됩니다. (피)\n시정 조치: 농도를 교정하기 위해 PIC 희석 소독제.\n• 현장 시정 조치: 농도를 교정하기 위해 PIC 희석 소독제."
+        },
+        {
+          "code": "14C (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14C: .05(10)(e)",
+          "title_ko": "일회용 장갑 올바른 교체 및 사용",
+          "comment_en": "Observed 5 stacks of cup sleeves stored directly on the floor. There were also boxes of to go boxes and cup lids upstairs in the office that were stored directly on the floor. Single-service and single-use articles shall be stored: 1) in a clean, dry location; 2)where they are not exposed to splash, dust or other contamination; and 3) at least 6 inches above the floor. Single-service and single-use articles shall be kept in the original protective package or stored by using other means that afford protection from contamination until used. (C)\nCorrective Actions: Could not correct on-site. Plea",
+          "comment_ko": "바닥에 직접 보관된 컵 슬리브 5개 더미를 관찰했습니다. 사무실 위층에는 바닥에 직접 보관된 포장 상자와 컵 뚜껑 상자도 있었습니다. 일회용 및 일회용 품목은 다음과 같이 보관해야 합니다. 1) 깨끗하고 건조한 장소에 보관해야 합니다. 2) 물 튀김, 먼지 또는 기타 오염 물질에 노출되지 않는 곳 3) 바닥에서 최소 6인치 위에 위치합니다. 일회용 및 일회용 품목은 원래의 보호 포장에 보관하거나 다음과 같은 다른 방법을 사용하여 보관해야 합니다.\n• 현장 시정 조치: 현장에서 수정이 불가능합니다. 26/12/28까지 수정해주세요"
+        },
+        {
+          "code": "15A (511-6-1.05(6)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15A: .05(6)(a)",
+          "title_ko": "조리 기구, 냉장고 및 주방 설비 청결 유지",
+          "comment_en": "Front display cooler had an ambient air of 42F. Equipment shall be maintained in a state of repair and condition that meets the requirements specified under subsections .05(1) and .05(2) . (C)\nCorrective Actions: Could not correct on-site. Please correct by 12/28/26. | Corrective Actions: Could not correct on-site. Please correct by 12/28/26.",
+          "comment_ko": "전면 디스플레이 쿨러의 주변 공기는 42F였습니다. 장비는 하위 섹션 .05(1) 및 .05(2)에 명시된 요구 사항을 충족하는 수리 및 상태로 유지되어야 합니다. (다)\n시정 조치: 현장에서 수정할 수 없습니다. 26.12.28까지 수정해주세요.\n• 현장 시정 조치: 현장에서 수정이 불가능합니다. 26.12.28까지 수정해주세요."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "10D (511-6-1.04(4)(d))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "10D: .04(4)(d)",
+          "title_ko": "식품 용기 라벨링 및 원재료·알레르기 표기",
+          "comment_en": "Multiple bottles of oil did not contain labels. Except for containers holding food that can be readily and unmistakably recognized, such as dry pasta, working containers holding food or food ingredients that are removed from their original packages for use in the food establishment, such as cooking oils, flour, herbs, potato flakes, salt, spices, and sugar shall be clearly and legibly identified, in English, with the common name of the food. (C)\nCorrective Actions: Labels were added to shelves where oil always sits. | Corrective Actions: Labels were added to shelves where oil always sits.",
+          "comment_ko": "여러 병의 기름에는 라벨이 없습니다. 건조 파스타와 같이 쉽게 인식할 수 있는 식품을 담은 용기를 제외하고, 식용유, 밀가루, 허브, 감자 플레이크, 소금, 향신료, 설탕 등 요식업소에서 사용하기 위해 원래 포장에서 꺼낸 식품 또는 식품 성분을 담은 작업 용기에는 식품의 일반 명칭을 영어로 명확하고 읽기 쉽게 표시해야 합니다. (다)\n시정 조치: 라벨이 선반에 추가되었습니다.\n• 현장 시정 조치: 항상 기름이 놓여 있는 선반에 라벨을 추가했습니다."
+        }
+      ]
+    },
+    {
+      "date": "2025-12-23",
+      "score": 97,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "10D (511-6-1.04(7)(c))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "10D: .04(7)(c)",
+          "title_ko": "식품 용기 라벨링 및 원재료·알레르기 표기",
+          "comment_en": "Multiple bottles of oil (roughly 8-10) without labels. Except for containers holding food that can be readily and unmistakably recognized, such as dry pasta, working containers holding food or food ingredients that are removed from their original packages for use in the food establishment, such as cooking oils, flour, herbs, potato flakes, salt, spices, and sugar shall be clearly and legibly identified, in English, with the common name of the food. (C)\nCorrective Actions: Labels were added. | Corrective Actions: Labels were added.",
+          "comment_ko": "라벨이 없는 오일 여러 병(대략 8-10개). 건조 파스타와 같이 쉽게 인식할 수 있는 식품을 담은 용기를 제외하고, 식용유, 밀가루, 허브, 감자 플레이크, 소금, 향신료, 설탕 등 요식업소에서 사용하기 위해 원래 포장에서 꺼낸 식품 또는 식품 성분을 담은 작업 용기에는 식품의 일반 명칭을 영어로 명확하고 읽기 쉽게 표시해야 합니다. (다)\n시정 조치: 라벨이 추가되었습니다.\n• 현장 시정 조치: 라벨이 추가되었습니다."
+        }
+      ]
+    },
+    {
+      "date": "2025-01-02",
+      "score": 86,
+      "grade": "B",
+      "inspection_type": "Routine",
+      "violation_count": 4,
+      "summary_ko": "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "4 violation(s) cited.",
+      "violations": [
+        {
+          "code": "2-2B (511-6-1.03(5)(j))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2B: .03(5)(j)",
+          "title_ko": "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+          "comment_en": "Observed employee drink cups stored in unapproved cups on top of prep top table downstairs behind pastry machine and on top of prep top table upstairs. Active food prep occurring at both locations. Employees shall consume food and drink only in approved designated areas separate from food preparation and serving areas, equipment or utensil areas and food storage areas (unless drinking from a single service beverage cup with a secure lid and straw that is handled to prevent contamination of the employee's hands, the container, exposed food, clean equipment, utensils and linens, unwrapped single",
+          "comment_ko": "직원 음료 컵이 아래층 페이스트리 기계 뒤의 준비 상단 테이블 상단과 위층 준비 상단 테이블 위에 승인되지 않은 컵에 보관되어 있는 것을 관찰했습니다. 두 위치 모두에서 활발한 음식 준비가 진행됩니다. 직원은 음식 준비 및 서빙 구역, 장비 또는 기구 구역, 식품 보관 구역과 별도로 승인된 지정된 구역에서만 음식과 음료를 섭취해야 합니다(전자 제품의 오염을 방지하기 위해 취급되는 안전한 뚜껑과 빨대가 있는 단일 서비스 음료 컵으로 마시는 경우는 제외).\n• 현장 시정 조치: PIC(담당자)는 승인되지 않은 음료에 담긴 직원 음료를 지정된 직원 구역으로 옮겼습니다."
+        },
+        {
+          "code": "4-2B (511-6-1.05(6)(m))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(6)(m)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Dishwasher in upstairs kitchen unable to reach min 50 ppm chlorine. Ensure unit is repaired by 1/06/2025. Facility to use dishwasher as wash and rinse and use 3 compartment sink for sanitizing step. After being cleaned, equipment food-contact surfaces and utensils shall be sanitized properly. (P)",
+          "comment_ko": "위층 주방의 식기세척기는 최소 50ppm 염소에 도달할 수 없습니다. 2025년 1월 6일까지 장치가 수리되었는지 확인하세요. 식기 세척기를 사용하여 세탁 및 헹굼을 할 수 있으며, 살균 단계를 위해 3칸 싱크대를 사용할 수 있는 시설입니다. 청소한 후에는 장비의 식품 접촉 표면과 기구를 적절하게 소독해야 합니다. (피)"
+        },
+        {
+          "code": "8-2B (511-6-1.07(6)(b))",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "8-2B: .07(6)(b)",
+          "title_ko": "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+          "comment_en": "Observed 2 spray bottles filled with sanitizer missing labels. Working containers used for storing poisonous or toxic materials such as cleaners and sanitizers taken from bulk supplies shall be clearly and individually identified with the common name of the material. (Pf)\nCorrective Actions: PIC (Person in Charge) added label \"sanitizer\" | Corrective Actions: PIC (Person in Charge) added label \"sanitizer\"",
+          "comment_ko": "소독제 라벨이 없는 스프레이 병 2개를 발견했습니다. 대량 공급에서 가져온 세척제 및 소독제와 같은 유독성 또는 유독성 물질을 보관하는 데 사용되는 작업 용기에는 해당 물질의 일반 이름을 사용하여 명확하고 개별적으로 식별해야 합니다. (PF)\n시정 조치: PIC(담당자)가 라벨 \"소독제\"를 추가했습니다.\n• 현장 시정 조치: PIC(Person in Charge) 라벨에 '소독제' 추가"
+        },
+        {
+          "code": "17D (511-6-1.07(4)(b))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "17D: .07(4)(b)",
+          "title_ko": "주방 조명 조도 및 환기 후드 설비 유지",
+          "comment_en": "Personal employee items stored in unapproved areas: Unapproved employee drink cups on prep top tables, phones and ear buds above prep top table, keys on prep top shelf above table. Lockers or other suitable facilities shall be located in a designated room or area where contamination of food, equipment, utensils, linens and single-service and single-use articles cannot occur. (C)\nCorrective Actions: PIC relocated personal items into designated employee area. | Corrective Actions: PIC relocated personal items into designated employee area.",
+          "comment_ko": "승인되지 않은 구역에 보관된 직원 개인 물품: 프렙 탑 테이블 위의 승인되지 않은 직원 음료 컵, 프렙 탑 테이블 위의 전화기 및 이어폰, 테이블 위 프렙 탑 선반에 열쇠. 사물함 또는 기타 적절한 시설은 식품, 장비, 기구, 린넨, 일회용품 및 일회용품의 오염이 발생하지 않는 지정된 방이나 구역에 위치해야 합니다. (다)\n시정 조치: PIC는 개인 물품을 지정된 직원 구역으로 옮겼습니다.\n• 현장 시정 조치: PIC는 개인 물품을 지정된 직원 구역으로 옮겼습니다."
+        }
+      ]
+    }
+  ],
+  "dph-rest-warnerrobins-198": [
+    {
+      "date": "2026-08-18",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(a)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(a))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "Observed no certified food safety manager employed at the facility. Food service establishments shall have in its employ a Certified Food Safety Manager (CFSM) as specified in paragraph (b) of this subsection to ensure food safety is being managed within the food service establishment during all hours of operation as specified within paragraph (d) of this subsection.",
+          "comment_ko": "시설에 인증된 식품 안전 관리자가 고용되어 있지 않은 것으로 확인되었습니다. 식품 서비스 시설은 본 하위 섹션 (d)에 명시된 모든 운영 시간 동안 식품 서비스 시설 내에서 식품 안전이 관리되고 있는지 확인하기 위해 본 하위 섹션 (b)에 명시된 공인 식품 안전 관리자(CFSM)를 고용해야 합니다."
+        }
+      ]
+    },
+    {
+      "date": "2026-03-09",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(a)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(a))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "There is no certified food safety manager for this establishment. The",
+          "comment_ko": "이 시설에는 인증된 식품 안전 관리자가 없습니다. 그만큼"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-29",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(a)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(a))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "There is no certified food safety manager for this establishment. The",
+          "comment_ko": "이 시설에는 인증된 식품 안전 관리자가 없습니다. 그만큼"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-03",
+      "score": 94,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(a)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(a))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "There is no certified food safety manager for this establishment. The",
+          "comment_ko": "이 시설에는 인증된 식품 안전 관리자가 없습니다. 그만큼"
+        }
+      ]
+    },
+    {
+      "date": "2025-01-15",
+      "score": 96,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "511-6-1.03(3)(c)",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "1-2B (511-6-1.03(3)(c))",
+          "title_ko": "공인 식품안전 관리자 자격증 게시",
+          "comment_en": "Observed the certified food safety manager (CFSM) certification has expired. All licenses, certificates, diplomas, or other similar credentials issued or granted to an owner or operator who has successfully completed an approved or accredited food safety certification course and exam shall expire on the expiration date determined by the credentialing organization. Within ninety days of the expiration of the CFSM certificate, the CFSM shall enroll in an approved food safety training course, pass an approved exam and obtain a new certificate. Provided",
+          "comment_ko": "공인식품안전관리자(CFSM) 인증이 만료된 것으로 확인되었습니다. 승인되거나 공인된 식품 안전 인증 과정 및 시험을 성공적으로 이수한 소유자 또는 운영자에게 발급되거나 부여된 모든 면허증, 인증서, 졸업장 또는 기타 유사한 자격 증명은 자격 부여 조직이 결정한 만료일에 만료됩니다. CFSM 인증서 만료 후 90일 이내에 CFSM은 승인된 식품 안전 교육 과정에 등록하고 합격해야 합니다."
         }
       ]
     }

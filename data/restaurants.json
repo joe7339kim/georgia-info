@@ -3112,56 +3112,6 @@
     ]
   },
   {
-    "id": "dph-rest-johnscreek-087",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "Sushi Kashi",
-    "ko_name": "스시 카시",
-    "search_keyword": "Sushi Kashi",
-    "phone": "770-623-0566",
-    "address": "9775 Medlock Bridge Rd. Duluth GA 30097",
-    "score_or_grade": "97 / A",
-    "score_or_grade_en": "97 / A",
-    "status_color": "green",
-    "updated_date": "2026-12-22",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 97점 (A등급)",
-      "deduction": "Fulton 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 97 (A)",
-      "deduction": "Verified by Fulton Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 최신 검사 점수: 97 / A\n• 검사 일자: 2026-12-22\n• 업종: 일식 · 스시\n• 전화번호: 770-623-0566\n• 등록 주소: 9775 Medlock Bridge Rd. Duluth GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Latest Score: 97 / A\n• Inspection Date: 2026-12-22\n• Category: 일식 · 스시\n• Address: 9775 Medlock Bridge Rd. Duluth GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "ELD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nSUSHI MOMO\n9775 MEDLOCK BRIDGE RD UNIT M JOHNS CREEK, GA 30097\nPhone Number: (678) 241-9937\nPermit Type: Food Service\nPermit Number: FSP-060-012502 | Last Inspection Score:97\nLast Inspection Date: 12-22-2026\nFor More Information Call: (770) 520-7500 ext.\nPOWERED BY TYLER TECHNOLOGIES, INC.",
-    "health_exact_name": "SUSHI MOMO",
-    "permit_number": "FSP-060-012502",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 5,
-    "avg_score": 98.4,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "기타 공중보건 및 식품위생 관련 규정 준수"
-    ]
-  },
-  {
     "id": "dph-rest-buford-088",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -4199,7 +4149,7 @@
     "ko_name": "중국집 스와니",
     "search_keyword": "ZOONG GUK JIB",
     "health_exact_name": "ZOONG GUK JIB",
-    "permit_number": "",
+    "permit_number": "EB2CADCD-35C5-4BEF-943B-D96553E9B376",
     "phone": "770-622-6022",
     "address": "1291 Old Peachtree Rd NW #103, Suwanee, GA 30024",
     "score_or_grade": "80 / B",
@@ -4229,11 +4179,15 @@
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "raw_details": "ZOONG GUK JIB 1291 Old Peachtree Rd NW Suite 103 Suwanee, GA 30024 Food 2025 | Follow-up October 5, 2026 | 80 B",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
-    "inspection_count": 1,
-    "avg_score": 80.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=eb2cadcd-35c5-4bef-943b-d96553e9b376",
+    "inspection_count": 5,
+    "avg_score": 79.6,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "정기 점검 결과 총 4건의 위반/시정 사항이 기록되었습니다.",
+      "조리 후 냉각 속도 및 온도 기준 준수",
+      "적정 냉각 및 해동 방법 준수"
+    ]
   },
   {
     "id": "dph-rest-duluth-119",
@@ -6641,9 +6595,9 @@
     },
     "raw_details": "Jok Ga A Dong Chim | 1291 Old Peachtree Rd NW Ste 202 Suwanee, GA 30024 | December 17, 2026 | 92 A",
     "health_exact_name": "Jok Ga A Dong Chim",
-    "permit_number": "B9DA4ECE-558E-4187-B4E6-F39A080A335A",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=b9da4ece-558e-4187-b4e6-f39a080a335a",
-    "inspection_count": 1,
+    "permit_number": "",
+    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
+    "inspection_count": 0,
     "avg_score": 92.0,
     "has_recent_fail": false,
     "latest_violations_summary": []
@@ -7305,14 +7259,17 @@
       "detailed_report": "• Latest Score: 94 / A\n• Inspection Date: 2026-08-18\n• Category: 한식 · 고기구이\n• Address: 128 Manor Ct. Warner Robins GA 31093",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "WHITFIELD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nSEOUL HOUSE KOREAN RESTAURANT\n128 MANOR CT WARNER ROBINS, GA 31093\nPhone Number: (478) 236-8110\nPermit Type: Food Service\nPermit Number: 2026 | Last Inspection Score:94\nLast Inspection Date: 08-18-2026\nFor More Information Call: (478) 218-2020\nPOWERED BY TYLER TECHNOLOGIES, INC.",
+    "raw_details": "",
     "health_exact_name": "SEOUL HOUSE KOREAN RESTAURANT",
     "permit_number": "236-8110",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 94.0,
+    "inspection_count": 5,
+    "avg_score": 94.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "공인 식품안전 관리자 자격증 게시"
+    ]
   },
   {
     "id": "dph-rest-duluth-201",
@@ -8578,10 +8535,14 @@
     "health_exact_name": "ARTE",
     "permit_number": "F4232D37-8E08-4AC1-9B68-27E1845B236F",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=f4232d37-8e08-4ac1-9b68-27e1845b236f",
-    "inspection_count": 1,
-    "avg_score": 81.0,
+    "inspection_count": 4,
+    "avg_score": 90.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "정기 점검 결과 총 5건의 위반/시정 사항이 기록되었습니다.",
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "냉장 보관 온도(41°F 이하) 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-245",
