@@ -528,6 +528,9 @@ def fetch_dph_permit_history(page, item):
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     return entries[:MAX_HISTORY_PER_ITEM]
 
+from collections import Counter
+from datetime import timedelta
+
 def has_detailed_history(history, rest_id):
     entries = history.get(rest_id, [])
     if not entries:
@@ -536,11 +539,127 @@ def has_detailed_history(history, rest_id):
         return True
     return any("violations" in e for e in entries)
 
+def get_priority_tier(score_str):
+    s = str(score_str or "").strip()
+    if s.startswith(("100", "9")):
+        return 2  # A등급 (90점 이상): 일반 정기점검 주기
+    if s.startswith("8"):
+        return 1  # B등급 (80~89점): 자발적 재검 가능성 높음
+    return 0      # C·U등급 (79점 이하): 강제 재검 최우선 대상
+
+def build_dynamic_targets(restaurants):
+    gnr_cities = set()
+    gnr_by_permit = {}
+    dph_zips = Counter()
+
+    for r in restaurants:
+        if "GDA" in str(r.get("score_or_grade", "")):
+            continue
+        county = str(r.get("county") or "").strip().lower()
+        city = str(r.get("city") or "").strip().upper()
+        permit = to_clean_str(r.get("permit_number")).upper()
+        addr = str(r.get("address") or "")
+
+        if county == "gwinnett":
+            if city:
+                gnr_cities.add(city)
+            if UUID_RE.match(permit):
+                gnr_by_permit[permit] = r
+        else:
+            m_zip = re.search(r"\b(3\d{4})\b", addr)
+            if m_zip:
+                dph_zips[m_zip.group(1)] += 1
+
+    ordered_dph_zips = [z for z, _ in dph_zips.most_common()]
+    return gnr_cities, gnr_by_permit, ordered_dph_zips
+
+def scan_recent_gnr_feed(page, gnr_cities, gnr_by_permit, days=10, max_pages=6):
+    if not gnr_by_permit:
+        return []
+    cutoff_date = (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%d")
+    print(f"📡 [GNR 피드 스캔] 최근 {days}일({cutoff_date} 이후) 신규 점검 피드 탐색 (동적 도시 {len(gnr_cities)}곳 / 대상 허가ID {len(gnr_by_permit)}곳)")
+
+    try:
+        page.goto(GNR_BASE_URL, timeout=30000, wait_until="domcontentloaded")
+        page.wait_for_timeout(3500)
+        if "403 Forbidden" in page.inner_text("body"):
+            print("🛑 [GNR 피드 스캔] 403 차단 감지 -> 피드 스캔 건너뜀")
+            return []
+    except Exception as e:
+        print(f"⚠️ [GNR 피드 스캔] 초기 접속 지연 -> 건너뜀: {e}")
+        return []
+
+    matched_items = []
+    seen_ids = set()
+    uuid_href_re = re.compile(
+        r"permitID=([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})",
+        re.IGNORECASE,
+    )
+
+    for p_idx in range(1, max_pages + 1):
+        links = page.locator("a:has-text('View Inspection')")
+        cnt = links.count()
+        if cnt == 0:
+            break
+
+        oldest_on_page = "9999-99-99"
+        for i in range(cnt):
+            link = links.nth(i)
+            href = link.get_attribute("href") or ""
+            card_text = ""
+            for depth in (1, 2, 3):
+                try:
+                    t = link.locator(f"xpath=ancestor::*[self::div or self::tr][{depth}]").inner_text()
+                    if re.search(r"[A-Za-z]+\s+\d{1,2},\s+\d{4}", t):
+                        card_text = t
+                        break
+                except Exception:
+                    pass
+
+            flat = " ".join(card_text.split())
+            m_dt = re.search(r"([A-Za-z]+\s+\d{1,2},\s+\d{4})", flat)
+            if m_dt:
+                iso_dt = to_iso_date(m_dt.group(1))
+                if iso_dt < oldest_on_page:
+                    oldest_on_page = iso_dt
+                if iso_dt < cutoff_date:
+                    continue
+
+            # 1차: 동적 등록 도시 필터링으로 타 지역 빠른 스킵
+            flat_up = flat.upper()
+            if gnr_cities and not any(c in flat_up for c in gnr_cities):
+                continue
+
+            # 2차: 우리 DB의 고유 permitID 매칭 확인
+            m_pid = uuid_href_re.search(href)
+            if m_pid:
+                pid = m_pid.group(1).upper()
+                if pid in gnr_by_permit:
+                    rest = gnr_by_permit[pid]
+                    if rest["id"] not in seen_ids:
+                        seen_ids.add(rest["id"])
+                        matched_items.append(rest)
+                        print(f"  🎯 [피드 포착] {rest['ko_name']} ({rest['city']}) 신규 점검 감지!")
+
+        if oldest_on_page < cutoff_date:
+            print(f"  ⏹️ 기준일({cutoff_date}) 이전 항목 도달 (페이지 {p_idx}) -> 피드 스캔 종료")
+            break
+
+        next_btn = page.locator("button:has-text('Next'), a:has-text('Next'), button:has-text('Load More')").first
+        if next_btn.count() > 0 and next_btn.is_enabled():
+            next_btn.click()
+            page.wait_for_timeout(random.randint(2500, 4000))
+        else:
+            break
+
+    print(f"  -> 피드 스캔 결과: 최근 {days}일 내 신규 점검 포착 {len(matched_items)}곳")
+    return matched_items
 def main():
     gnr_limit = 10
     dph_limit = 5
     target_id = ""
     missing_only = "--missing-only" in sys.argv
+    skip_feed = "--no-feed" in sys.argv
 
     for arg in sys.argv:
         if arg.startswith("--gnr="):
@@ -554,37 +673,44 @@ def main():
         restaurants = json.load(f)
 
     history = load_inspection_history()
+    gnr_cities, gnr_by_permit, ordered_dph_zips = build_dynamic_targets(restaurants)
 
     if target_id:
         gnr_samples = [r for r in restaurants if r.get("id") == target_id and r.get("county", "").lower() == "gwinnett"]
         dph_samples = [r for r in restaurants if r.get("id") == target_id and r.get("county", "").lower() != "gwinnett"]
     else:
-        gnr_pool = [
+        gnr_all = [
             r for r in restaurants
             if r.get("county", "").lower() == "gwinnett"
             and UUID_RE.match(to_clean_str(r.get("permit_number")))
             and "/" in str(r.get("score_or_grade", ""))
-            and (not missing_only or not has_detailed_history(history, r.get("id")))
         ]
-        # 89점 이하(감점 사유가 있는 업소)를 먼저 우선순위로 배치
-        gnr_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith(("100", "9")) else 1)
-        gnr_samples = gnr_pool[:gnr_limit]
-
-        dph_pool = [
+        dph_all = [
             r for r in restaurants
             if r.get("county", "").lower() != "gwinnett"
             and to_clean_str(r.get("permit_number"))
             and "/" in str(r.get("score_or_grade", ""))
             and "GDA" not in str(r.get("score_or_grade", ""))
-            and (not missing_only or not has_detailed_history(history, r.get("id")))
         ]
-        dph_pool.sort(key=lambda r: 0 if not str(r.get("score_or_grade", "")).startswith(("100", "9")) else 1)
-        dph_samples = dph_pool[:dph_limit]
+
+        gnr_pool = [r for r in gnr_all if not missing_only or not has_detailed_history(history, r.get("id"))]
+        dph_pool = [r for r in dph_all if not missing_only or not has_detailed_history(history, r.get("id"))]
 
         if missing_only:
-            print(f"📊 미수집 잔여 대기열: GNR {len(gnr_pool)}곳 / DPH {len(dph_pool)}곳")
+            print(f"📊 미수집 잔여 대기열: GNR {len(gnr_pool)}곳 / DPH {len(dph_pool)}곳 (동적 DPH 주요 우편번호 {len(ordered_dph_zips)}개)")
 
-    print(f"🔎 상세 이력·위반 내역 수집 시작 (GNR: {len(gnr_samples)}곳 / DPH: {len(dph_samples)}곳)")
+        if missing_only and len(gnr_pool) == 0 and len(dph_pool) == 0:
+            print("🔄 미수집 대기열이 0곳입니다! 3단계 우선순위(79점↓ → 80~89점 → 90점↑) 및 오래된 점검일 순으로 자동 재조회합니다.")
+            gnr_pool = list(gnr_all)
+            dph_pool = list(dph_all)
+
+        gnr_pool.sort(key=lambda r: (get_priority_tier(r.get("score_or_grade")), str(r.get("updated_date") or "0000-00-00")))
+        dph_pool.sort(key=lambda r: (get_priority_tier(r.get("score_or_grade")), str(r.get("updated_date") or "0000-00-00")))
+
+        gnr_samples = gnr_pool[:gnr_limit]
+        dph_samples = dph_pool[:dph_limit]
+
+    print(f"🔎 상세 이력·위반 내역 수집 시작 (GNR 기본: {len(gnr_samples)}곳 / DPH: {len(dph_samples)}곳)")
     updated = 0
 
     with sync_playwright() as p:
@@ -594,6 +720,14 @@ def main():
             user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         )
         page = context.new_page()
+
+        # 1단계: 일반 배치 실행 시 최근 10일 귀넷 신규 점검 피드 우선 스캔 결합
+        if not target_id and not skip_feed and gnr_limit > 0:
+            feed_hits = scan_recent_gnr_feed(page, gnr_cities, gnr_by_permit, days=10, max_pages=6)
+            if feed_hits:
+                hit_ids = {r["id"] for r in feed_hits}
+                merged = feed_hits + [r for r in gnr_samples if r["id"] not in hit_ids]
+                gnr_samples = merged[:max(gnr_limit, len(feed_hits))]
 
         for idx, item in enumerate(gnr_samples, 1):
             try:
@@ -648,4 +782,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
