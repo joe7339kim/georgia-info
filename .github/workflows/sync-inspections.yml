@@ -9,7 +9,7 @@ on:
       gnr_limit:
         description: '귀넷(GNR) 수집 업소 수'
         required: false
-        default: '15'
+        default: '10'
       dph_limit:
         description: '비귀넷(DPH) 수집 업소 수'
         required: false
@@ -37,7 +37,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          cache: 'pip'
 
       - name: 3. Python 의존성 및 Playwright Chromium 설치
         run: |
