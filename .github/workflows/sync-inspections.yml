@@ -1,0 +1,75 @@
+name: Sync Georgia Health Inspections
+
+on:
+  schedule:
+    # 매주 화요일(2), 금요일(5) 09:00 UTC (조지아 EST 새벽 04:00)
+    - cron: '0 9 * * 2,5'
+  workflow_dispatch:
+    inputs:
+      gnr_limit:
+        description: '귀넷(GNR) 수집 업소 수'
+        required: false
+        default: '15'
+      dph_limit:
+        description: '비귀넷(DPH) 수집 업소 수'
+        required: false
+        default: '10'
+      missing_only:
+        description: '미수집 업소만 우선 수집 (true / false)'
+        required: false
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  sync-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: 1. 저장소 코드 체크아웃
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 2. Python 3.11 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 3. Python 의존성 및 Playwright Chromium 설치
+        run: |
+          python -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then
+            pip install -r requirements.txt
+          else
+            pip install playwright beautifulsoup4 requests google-genai
+          fi
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: 4. 조지아 보건국 상세 이력 수집 실행
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          GNR_CNT="${{ github.event.inputs.gnr_limit || '15' }}"
+          DPH_CNT="${{ github.event.inputs.dph_limit || '10' }}"
+          MISSING_FLAG=""
+          if [ "${{ github.event.inputs.missing_only || 'true' }}" = "true" ]; then
+            MISSING_FLAG="--missing-only"
+          fi
+          python fetch_detailed_inspections.py $MISSING_FLAG --gnr=$GNR_CNT --dph=$DPH_CNT
+
+      - name: 5. 변경된 JSON 데이터 자동 커밋 및 푸시
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "변경된 위생점수 데이터가 없습니다."
+          else
+            git commit -m "chore(data): auto-sync Georgia health inspection records ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
