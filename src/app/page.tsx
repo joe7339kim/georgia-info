@@ -314,7 +314,7 @@ export default function Home() {
             </span>
           )}
 
-          <div className="inline-flex rounded-full bg-white p-1 shadow-sm border border-slate-200">
+          <div className="hidden rounded-full bg-white p-1 shadow-sm border border-slate-200">
             <button
               onClick={() => setLang("ko")}
               className={`px-3 py-1 rounded-full text-xs font-semibold transition ${
@@ -332,6 +332,7 @@ export default function Home() {
               English
             </button>
           </div>
+
         </div>
 
         <div className="text-center mb-4">
