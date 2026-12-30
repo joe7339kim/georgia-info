@@ -54,7 +54,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          GNR_CNT="${{ github.event.inputs.gnr_limit || '15' }}"
+          GNR_CNT="${{ github.event.inputs.gnr_limit || '10' }}"
           DPH_CNT="${{ github.event.inputs.dph_limit || '10' }}"
           MISSING_FLAG=""
           if [ "${{ github.event.inputs.missing_only || 'true' }}" = "true" ]; then
@@ -64,12 +64,14 @@ jobs:
 
       - name: 5. 변경된 JSON 데이터 자동 커밋 및 푸시
         run: |
-          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/
+          git add data/restaurants.json data/inspection_history.json
           if git diff --staged --quiet; then
             echo "변경된 위생점수 데이터가 없습니다."
           else
-            git commit -m "chore(data): auto-sync Georgia health inspection records ($(date -u +'%Y-%m-%d'))"
+            git commit -m "chore(data): auto-sync detailed inspection records ($(date -u +'%Y-%m-%d'))"
+            git pull --rebase
             git push
           fi
+
