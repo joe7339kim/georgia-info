@@ -51,4 +51,4 @@ __pycache__/
 
 # raw_data 폴더 내 대용량 원본은 제외하되, 자동 업데이트용 마스터 CSV만 허용
 /raw_data/*
-!/raw_data/master_restaurants.csv
+!/raw_data/master_restaurants.json
