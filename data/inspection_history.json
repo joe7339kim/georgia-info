@@ -7003,7 +7003,215 @@
     {
       "date": "2026-10-08",
       "score": 100,
-      "grade": "A"
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    },
+    {
+      "date": "2026-06-24",
+      "score": 95,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 2,
+      "summary_ko": "정기 점검 결과 총 2건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "2 violation(s) cited.",
+      "violations": [
+        {
+          "code": "2-2D (511-6-1.06(2)(o))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D: .06(2)(o)",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "Observed dirty utensils stored in handwashing sink at front prep area. Also observed drainboard at the same handwashing sink being used as a location to store recently cleaned equipment and utensils that were air drying. | Corrective Actions: Items were removed from handwashing sink.",
+          "comment_ko": "앞쪽 준비 구역의 세면대에 더러운 식기가 보관되어 있는 것을 관찰했습니다. 또한 동일한 손 씻기 싱크대에 있는 배수판이 최근에 청소한 장비와 공기 건조된 기구를 보관하는 장소로 사용되는 것을 관찰했습니다.\n• 현장 시정 조치: 손세척대에서 물건을 치웠습니다."
+        },
+        {
+          "code": "15A (511-6-1.05(6)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15A: .05(6)(a)",
+          "title_ko": "조리 기구, 냉장고 및 주방 설비 청결 유지",
+          "comment_en": "Observed standing glass door cooler unable to maintain proper cold holding temperatures. Minimum ambient temperature was 42.7F.",
+          "comment_ko": "유리 도어 쿨러가 적절한 냉간 유지 온도를 유지할 수 없는 것으로 관찰되었습니다. 최소 주변 온도는 42.7F였습니다."
+        }
+      ]
+    },
+    {
+      "date": "2026-03-12",
+      "score": 95,
+      "grade": "A",
+      "inspection_type": "Routine",
+      "violation_count": 3,
+      "summary_ko": "정기 점검 결과 총 3건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "3 violation(s) cited.",
+      "violations": [
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지 [연속 반복 위반]",
+          "comment_en": "Observed several containers and bowls stored as clean and stacked wet. ***SECOND CONSECUTIVE VIOLATION*** | Corrective Actions: Containers were separated to air dry.",
+          "comment_ko": "여러 개의 용기와 그릇이 깨끗하고 젖은 상태로 쌓여 있는 것을 관찰했습니다. ***두 번째 연속 위반***\n• 현장 시정 조치: 용기를 분리하여 공기 건조시켰다."
+        },
+        {
+          "code": "14C (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "14C: .05(10)(e)",
+          "title_ko": "일회용 장갑 올바른 교체 및 사용 [연속 반복 위반]",
+          "comment_en": "Observed clean utensils stored on drainboard directly next to handwashing sink under paper towel dispenser (no splash guard present.) ***SECOND CONSECUTIVE VIOLATION***. | Corrective Actions: Items were moved to a clean location.",
+          "comment_ko": "깨끗한 식기가 종이 타월 디스펜서 아래 세면대 바로 옆 배수판에 보관되어 있는 것을 관찰했습니다(스플래시 가드 없음). ***두 번째 연속 위반***.\n• 현장 시정 조치: 물건은 깨끗한 곳으로 옮겨졌습니다."
+        },
+        {
+          "code": "18 (511-6-1.07(2)(m))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "18: .07(2)(m)",
+          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
+          "comment_en": "Observed back door open during inspection. A screen door was present but there is a hole in the bottom of the screen. | Corrective Actions: Solid doors were closed. Please ensure that screen doors are in good repair if solid doors are kept open.",
+          "comment_ko": "점검 중 뒷문이 열려 있는 모습이 관찰되었습니다. 스크린 도어가 있었지만 스크린 하단에 구멍이 있습니다.\n• 현장 시정 조치: 단단한 문이 닫혔습니다. 단단한 문이 열려 있는 경우 스크린 도어가 제대로 수리되었는지 확인하십시오."
+        }
+      ]
+    },
+    {
+      "date": "2025-10-02",
+      "score": 100,
+      "grade": "A",
+      "inspection_type": "Follow-Up",
+      "violation_count": 0,
+      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
+      "summary_en": "No violations cited during this inspection.",
+      "violations": []
+    },
+    {
+      "date": "2025-09-22",
+      "score": 73,
+      "grade": "C",
+      "inspection_type": "Routine",
+      "violation_count": 11,
+      "summary_ko": "정기 점검 결과 총 11건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "11 violation(s) cited.",
+      "violations": [
+        {
+          "code": "2-2D (511-6-1.07(3)(a))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "2-2D: .07(3)(a)",
+          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+          "comment_en": "Observed handwashing sink across from meat sink with no soap supplied. | Corrective Actions: Soap was supplied during inspection.",
+          "comment_ko": "비누가 제공되지 않은 고기 싱크대 건너편에 손을 씻는 싱크대가 관찰되었습니다.\n• 현장 시정 조치: 점검 중에 비누가 제공되었습니다."
+        },
+        {
+          "code": "4-2B (511-6-1.05(6)(n))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "4-2B: .05(6)(n)",
+          "title_ko": "조리 기구 및 식품 접촉면 세척·소독",
+          "comment_en": "Observed chemical warewashing machine actively being used dispensing 0ppm chlorine sanitizer. | Corrective Actions: Warewashing machine was adjusted during inspection. Chlorine sanitizer is now dispensing at the proper concentration.",
+          "comment_ko": "0ppm 염소살균제를 디스펜싱하는 화학세척기가 활발히 사용되고 있는 모습이 관찰되었습니다.\n• 현장 시정 조치: 검사 중에 식기세척기가 조정되었습니다. 이제 염소 소독제가 적절한 농도로 분배됩니다."
+        },
+        {
+          "code": "6-1D (511-6-1.04(6)(i))",
+          "points_deducted": 4,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "6-1D: .04(6)(i)",
+          "title_ko": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+          "comment_en": "Observed seasoned bean sprouts and two containers of cabbage kimchi intended to be on 4-hour time control with no label to indicate when the time control period started. Facility does not have cabbage kimchi on approved written time control procedures. | Corrective Actions: Foods were discarded. Cabbage kimchi was added to written time control procedures.",
+          "comment_ko": "4시간 조절을 위한 양념 콩나물과 배추김치 2개 용기를 관찰하고, 시간 조절 기간이 언제 시작되었는지 표시하는 라벨은 없습니다. 시설에는 승인된 서면 시간 관리 절차에 따라 배추 김치가 없습니다.\n• 현장 시정 조치: 음식은 폐기되었습니다. 서면 시간관리 절차에 배추김치가 추가되었습니다."
+        },
+        {
+          "code": "11C (511-6-1.04(6)(c))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "11C: .04(6)(c)",
+          "title_ko": "농산물·식재료 세척 기준 준수 [연속 반복 위반]",
+          "comment_en": "Observed several packages of raw beef intestine thawing without being fully submerged in running water. Water was running over packaging but it was not fully submerged. Also observed running water was 76 degrees F. ***SECOND CONSECUTIVE VIOLATION ON ROUTINE INSPECTION*** | Corrective Actions: Intestine was placed in walk-in cooler to continue thawing.",
+          "comment_ko": "흐르는 물에 완전히 담그지 않은 채 여러 봉지의 생 쇠고기 내장이 해동되는 것을 관찰했습니다. 물이 포장재 위로 흘러내렸지만 완전히 잠기지 않았습니다. 또한 흐르는 물의 온도는 화씨 76도였습니다. ***정기 검사에 대한 두 번째 연속 위반***\n• 현장 시정 조치: 해동을 계속하기 위해 내장을 워크인 쿨러에 넣었습니다."
+        },
+        {
+          "code": "12A (511-6-1.04(4)(q))",
+          "points_deducted": 2,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "12A: .04(4)(q)",
+          "title_ko": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+          "comment_en": "Observed several buckets of soy sauce and other house-made sauces stored directly on the floor in the walk-in cooler. | Corrective Actions: Buckets of sauce were moved at least 6 inches off the floor.",
+          "comment_ko": "워크인 쿨러의 바닥에 직접 보관된 여러 통의 간장 및 기타 집에서 만든 소스를 관찰했습니다.\n• 현장 시정 조치: 소스통을 바닥에서 최소 6인치 떨어진 위치로 옮겼습니다."
+        },
+        {
+          "code": "12D (511-6-1.04(4)(g))",
+          "points_deducted": 2,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "12D: .04(4)(g)",
+          "title_ko": "과일·채소 세척 및 오염 방지 관리",
+          "comment_en": "Observed raw beef intestine thawing in vegetable sink. | Corrective Actions: Beef intestine was moved to meat sink. Vegetable sink was cleaned and sanitized.",
+          "comment_ko": "야채 싱크대에서 생 쇠고기 내장이 녹는 것을 관찰했습니다.\n• 현장 시정 조치: 쇠고기 내장을 고기 싱크대로 옮겼습니다. 야채 싱크대는 청소되고 소독되었습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed clean utensils stored on drainboard directly next to handwashing sink (no splash guard present.) | Corrective Actions: Items were moved to a clean area.",
+          "comment_ko": "세면대 바로 옆 배수판에 깨끗한 식기가 보관되어 있음을 관찰했습니다(물튀김 방지 장치 없음).\n• 현장 시정 조치: 물품은 깨끗한 곳으로 옮겨졌습니다."
+        },
+        {
+          "code": "14B (511-6-1.05(10)(e))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "14B: .05(10)(e)",
+          "title_ko": "일회용 식기·용기 위생적 보관 및 재사용 금지",
+          "comment_en": "Observed several metal cups stored as clean and stacked wet. | Corrective Actions: Cups were separated to air dry, as they had just been washed, rinsed, and sanitized.",
+          "comment_ko": "여러 개의 금속 컵이 깨끗하고 젖은 상태로 쌓여 있는 것을 관찰했습니다.\n• 현장 시정 조치: 컵은 방금 세척, 헹굼 및 소독되었으므로 공기 건조를 위해 분리되었습니다."
+        },
+        {
+          "code": "15A (511-6-1.05(6)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": true,
+          "title_en": "15A: .05(6)(a)",
+          "title_ko": "조리 기구, 냉장고 및 주방 설비 청결 유지 [연속 반복 위반]",
+          "comment_en": "Observed prep cooler across from grill maintaining a minimum ambient temperature of 44.1 degrees F. Observed prep cooler next to ice machine maintaining a minimum ambient temperature of 52.6 degrees F. **SECOND CONSECUTIVE VIOLATION ON ROUTINE INSPECTION***",
+          "comment_ko": "그릴 건너편에서 관찰된 예비 냉각기는 최소 주변 온도인 화씨 44.1도를 유지합니다. 제빙기 옆에 있는 예비 냉각기는 최소 주변 온도인 화씨 52.6도를 유지하는 것으로 관찰되었습니다. **정기 검사에서 두 번째 연속 위반***"
+        },
+        {
+          "code": "15A (511-6-1.05(1)(i))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15A: .05(1)(i)",
+          "title_ko": "조리 기구, 냉장고 및 주방 설비 청결 유지",
+          "comment_en": "Observed two wire shelves for storing clean equipment and utensils lined with foam mats that are not durable or easily cleanable. Observed a metal shelf used for storing clean bowls with heavily torn plastic wrap lining the shelf. Observed a hot holding cabinet with original plastic wrapping still present on outside and interior shelving. Plastic wrapping was torn in some areas. | Corrective Actions: Foam mats and plastic wraps were removed from shelving.",
+          "comment_ko": "내구성이 없거나 쉽게 청소할 수 없는 폼 매트가 늘어선 깨끗한 장비와 기구를 보관하기 위한 두 개의 와이어 선반을 관찰했습니다. 선반 안감이 심하게 찢어진 플라스틱 랩으로 깨끗한 그릇을 보관하는 데 사용되는 금속 선반을 관찰했습니다. 원래의 플라스틱 포장이 그대로 남아 있는 뜨거운 보관 캐비닛이 외부 및 내부 선반에 있는 것을 관찰했습니다. 비닐 포장이 일부 찢어졌습니다.\n• 현장 시정 조치: 폼 매트와 플라스틱 랩을 선반에서 제거했습니다."
+        },
+        {
+          "code": "15C (511-6-1.05(7)(a))",
+          "points_deducted": 1,
+          "is_critical": true,
+          "is_repeat": false,
+          "title_en": "15C: .05(7)(a)",
+          "title_ko": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
+          "comment_en": "Observed plastic mats lining wire shelves where clean utensils are stored with accumulation of black residue. Observed drainboard next to handwashing sink in front prep area with accumulation of black residue. | Corrective Actions: Mats were discarded and drainboard was cleaned.",
+          "comment_ko": "검은색 잔여물이 쌓인 깨끗한 식기가 보관되어 있는 철선 선반 안의 플라스틱 매트가 관찰되었습니다. 검정색 잔여물이 쌓인 전면 준비 구역의 손세척대 옆 배수판을 관찰했습니다.\n• 현장 시정 조치: 매트를 버리고 배수판을 청소했습니다."
+        }
+      ]
     }
   ],
   "dph-rest-duluth-245": [

@@ -3112,6 +3112,53 @@
     ]
   },
   {
+    "id": "dph-rest-johnscreek-087",
+    "category": "restaurant",
+    "category_label": "식당 위생",
+    "city": "Johns Creek",
+    "city_ko": "존스크릭",
+    "county": "Fulton",
+    "en_name": "Sushi Kashi",
+    "ko_name": "스시 카시",
+    "search_keyword": "Sushi Kashi",
+    "health_exact_name": "SUSHI MOMO",
+    "permit_number": "FSP-060-012502",
+    "phone": "770-623-0566",
+    "address": "9775 Medlock Bridge Rd. Duluth GA 30097",
+    "score_or_grade": "97 / A",
+    "score_or_grade_en": "97 / A",
+    "status_color": "green",
+    "updated_date": "2026-12-22",
+    "dining_metrics": {
+      "history": "정기점검 · 최신 97점 (A등급)",
+      "deduction": "Fulton 보건국 공식 검증",
+      "cos": "해당 없음",
+      "repeat": "해당 없음"
+    },
+    "dining_metrics_en": {
+      "history": "Latest Inspection: 97 (A)",
+      "deduction": "Verified by Fulton Health Dept",
+      "cos": "N/A",
+      "repeat": "N/A"
+    },
+    "ai_summary": {
+      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
+      "detailed_report": "• 최신 검사 점수: 97 / A\n• 검사 일자: 2026-12-22\n• 업종: 일식 · 스시\n• 전화번호: 770-623-0566\n• 등록 주소: 9775 Medlock Bridge Rd. Duluth GA 30097",
+      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
+    },
+    "ai_summary_en": {
+      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
+      "detailed_report": "• Latest Score: 97 / A\n• Inspection Date: 2026-12-22\n• Category: 일식 · 스시\n• Address: 9775 Medlock Bridge Rd. Duluth GA 30097",
+      "tip": "Click Official Health Report below for the latest inspection score."
+    },
+    "raw_details": "SUSHI MOMO | 9775 Medlock Bridge Rd. Duluth GA 30097 | 97 / A",
+    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
+    "inspection_count": 1,
+    "avg_score": 97.0,
+    "has_recent_fail": false,
+    "latest_violations_summary": []
+  },
+  {
     "id": "dph-rest-buford-088",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -6595,9 +6642,9 @@
     },
     "raw_details": "Jok Ga A Dong Chim | 1291 Old Peachtree Rd NW Ste 202 Suwanee, GA 30024 | December 17, 2026 | 92 A",
     "health_exact_name": "Jok Ga A Dong Chim",
-    "permit_number": "",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
-    "inspection_count": 0,
+    "permit_number": "B9DA4ECE-558E-4187-B4E6-F39A080A335A",
+    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=b9da4ece-558e-4187-b4e6-f39a080a335a",
+    "inspection_count": 1,
     "avg_score": 92.0,
     "has_recent_fail": false,
     "latest_violations_summary": []
@@ -8301,10 +8348,12 @@
     "health_exact_name": "HWANGSO GOPCHANG",
     "permit_number": "129-130",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
-    "inspection_count": 1,
-    "avg_score": 100.0,
+    "inspection_count": 5,
+    "avg_score": 92.6,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "해당 점검에서 지적된 위반 사항이 없습니다."
+    ]
   },
   {
     "id": "dph-rest-columbus-236",
