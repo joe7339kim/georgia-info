@@ -140,22 +140,64 @@ export default function ReportModal({
             </label>
             <div className="grid grid-cols-2 gap-1.5">
               {[
-                { id: "new", ko: "🆕 신규 업소 등록", en: "🆕 New Place" },
-                { id: "update", ko: "✏️ 정보·주소 수정", en: "✏️ Update Info" },
-                { id: "score", ko: "🏅 위생점수 제보", en: "🏅 Health Score" },
-                { id: "closed", ko: "🚫 폐업·영업종료", en: "🚫 Closed" },
+                {
+                  id: "new",
+                  ko: "신규 업소 등록",
+                  en: "New Place",
+                  icon: (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="M8 12h8" />
+                      <path d="M12 8v8" />
+                    </svg>
+                  ),
+                },
+                {
+                  id: "update",
+                  ko: "정보·주소 수정",
+                  en: "Update Info",
+                  icon: (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+                      <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
+                      <path d="m15 5 4 4" />
+                    </svg>
+                  ),
+                },
+                {
+                  id: "score",
+                  ko: "위생점수 제보",
+                  en: "Health Score",
+                  icon: (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                  ),
+                },
+                {
+                  id: "closed",
+                  ko: "폐업·영업종료",
+                  en: "Closed",
+                  icon: (
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+                      <circle cx="12" cy="12" r="10" />
+                      <path d="m4.9 4.9 14.2 14.2" />
+                    </svg>
+                  ),
+                },
               ].map((t) => (
                 <button
                   type="button"
                   key={t.id}
                   onClick={() => setReportType(t.id)}
-                  className={`px-2.5 py-2 rounded-xl border text-xs font-semibold text-left transition ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border text-xs font-semibold text-left transition ${
                     reportType === t.id
                       ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
                       : "bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100"
                   }`}
                 >
-                  {isKo ? t.ko : t.en}
+                  {t.icon}
+                  <span>{isKo ? t.ko : t.en}</span>
                 </button>
               ))}
             </div>
@@ -163,7 +205,7 @@ export default function ReportModal({
 
           <div>
             <label className="block text-xs font-bold text-gray-700 mb-1">
-              {isKo ? "업소 · 병원 · 학교명 *" : "Place / School Name *"}
+              {isKo ? "업소명 *" : "Place Name *"}
             </label>
             <input
               type="text"

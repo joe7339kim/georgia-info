@@ -45,9 +45,9 @@
     "avg_score": 88.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]",
-      "조리·배식 도구(국자·스쿱) 위생적 보관"
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]"
     ]
   },
   {
@@ -96,8 +96,9 @@
     "avg_score": 84.2,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
-      "냉장 보관 온도(41°F 이하) 유지"
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "냉장 보관 온도(41°F 이하) 유지",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
     ]
   },
   {
@@ -146,9 +147,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (4-2A)",
-      "식품 용기 라벨링 및 원재료 표기",
-      "조리·배식 도구(국자·스쿱) 위생적 보관"
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
     ]
   },
   {
@@ -198,8 +199,8 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지",
-      "위생 점검 항목 (13A)",
-      "위생 점검 항목 (14C) [반복 위반]"
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "일회용 장갑 올바른 교체 및 사용 [반복 위반]"
     ]
   },
   {
@@ -500,6 +501,8 @@
     "en_name": "Dan Moo Ji",
     "ko_name": "단무지",
     "search_keyword": "Dan Moo Ji",
+    "health_exact_name": "DAN MOO JI",
+    "permit_number": "1B28F1EB-6649-4E43-84BE-39D6AB74EDAD",
     "phone": "770-814-2310",
     "address": "3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
     "score_or_grade": "91 / A",
@@ -508,35 +511,33 @@
     "updated_date": "2026-12-28",
     "dining_metrics": {
       "history": "정기점검 · 최신 91점 (A등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
       "history": "Latest Inspection: 91 (A)",
-      "deduction": "Verified by Gwinnett Health Dept",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 분식 · 떡볶이",
-      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-28\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-814-2310\n• 등록 주소: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
+      "detailed_report": "• 업소명: 단무지\n• 업종: 분식 · 떡볶이\n• 전화번호: 770-814-2310\n• 등록 주소: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 분식 · 떡볶이",
-      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2026-06-15\n• Category: 분식 · 떡볶이\n• Address: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
+      "detailed_report": "• Name: Dan Moo Ji\n• Category: 분식 · 떡볶이\n• Address: 3230 Steve Reynolds Blvd. #214 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "9\n88\n87\n86\n85\n84\n83\n82\n81\n80\n79\n78\n77\n76\n75\n74\n73\n72\n71\n70\n69\n68\n67\n66\n65\n64\n63\n62\n61\n60\n59\n58\n57\n56\n55\n54\n53\n52\n51\n50\n49\n48\n47\n46\n45\n44\n43\n42\n41\n40\n39\n38\n37\n36\n35\n34\n33\n32\n31\n30\n29\n28\n27\n26\n25\n24\n23\n22\n21\n20\n19\n18\n17\n16\n15\n14\n13\n12\n11\n10\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nLetter Grade \nAny Letter Grade\nA\nB\nC\nU\nInspections List\nDAN MOO JI\n3230 Steve Reynolds Blvd Suite 106 & 107 Duluth, GA 30096\nMOST RECENT INSPECTION\nFood 2025 | Follow-up\nJune 15, 2026 | 89 B",
-    "health_exact_name": "DAN MOO JI",
-    "permit_number": "1B28F1EB-6649-4E43-84BE-39D6AB74EDAD",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=1b28f1eb-6649-4e43-84be-39d6ab74edad",
     "inspection_count": 5,
     "avg_score": 80.6,
     "has_recent_fail": true,
     "latest_violations_summary": [
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
     ]
   },
   {
@@ -777,8 +778,8 @@
     "avg_score": 93.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
-      "조리 후 냉각 속도 및 온도 기준",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "조리 후 냉각 속도 및 온도 기준 준수",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
     ]
   },
@@ -927,8 +928,8 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "조리 기구 및 식품 접촉면 세척·소독",
-      "위생 점검 항목 (8-2B)",
-      "위생 점검 항목 (12C)"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "행주·물수건 소독액 농도 및 위생적 보관"
     ]
   },
   {
@@ -1073,8 +1074,8 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "조리·배식 도구(국자·스쿱) 위생적 보관",
-      "위생 점검 항목 (14C)",
-      "위생 점검 항목 (14C)"
+      "일회용 장갑 올바른 교체 및 사용",
+      "일회용 장갑 올바른 교체 및 사용"
     ]
   },
   {
@@ -1406,7 +1407,7 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "손 씻기 및 위생 수칙 준수",
-      "위생 점검 항목 (4-2A) [반복 위반]",
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지) [반복 위반]",
       "조리 기구 및 식품 접촉면 세척·소독"
     ]
   },
@@ -1550,8 +1551,8 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "공인 식품안전 관리자 자격증 게시",
-      "위생 점검 항목 (5-2)",
-      "위생 점검 항목 (8-2B) [연속 반복 위반]"
+      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시 [연속 반복 위반]"
     ]
   },
   {
@@ -1693,7 +1694,7 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (11C)"
+      "농산물·식재료 세척 기준 준수"
     ]
   },
   {
@@ -1979,7 +1980,8 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (12C)"
+      "식재료 분리 보관 및 교차오염 방지",
+      "행주·물수건 소독액 농도 및 위생적 보관"
     ]
   },
   {
@@ -2028,9 +2030,9 @@
     "avg_score": 89.6,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "음식 섭취, 시식, 음주 및 흡연 구역 준수",
-      "위생 점검 항목 (4-2A)",
-      "위생 점검 항목 (13A)"
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
     ]
   },
   {
@@ -2079,8 +2081,8 @@
     "avg_score": 96.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
-      "위생 점검 항목 (11C)"
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "농산물·식재료 세척 기준 준수"
     ]
   },
   {
@@ -2224,7 +2226,11 @@
     "inspection_count": 5,
     "avg_score": 85.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "냉장 보관 온도(41°F 이하) 유지",
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
+    ]
   },
   {
     "id": "dph-rest-duluth-060",
@@ -2318,7 +2324,7 @@
     "avg_score": 98.4,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (18)"
+      "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
   },
   {
@@ -2367,7 +2373,9 @@
     "avg_score": 84.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+      "냉장 보관 온도(41°F 이하) 유지",
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지 [연속 반복 위반]"
     ]
   },
   {
@@ -2658,7 +2666,7 @@
     "avg_score": 85.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
   },
@@ -3048,7 +3056,11 @@
     "inspection_count": 5,
     "avg_score": 87.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "식재료 분리 보관 및 교차오염 방지",
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+    ]
   },
   {
     "id": "dph-rest-woodstock-085",
@@ -3340,7 +3352,7 @@
     "latest_violations_summary": [
       "냉장 보관 온도(41°F 이하) 유지",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "위생 점검 항목 (8-2B)"
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
     ]
   },
   {
@@ -3435,7 +3447,11 @@
     "inspection_count": 5,
     "avg_score": 84.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "냉장 보관 온도(41°F 이하) 유지",
+      "조리 후 냉각 속도 및 온도 기준 준수",
+      "적정 냉각 및 해동 방법 준수"
+    ]
   },
   {
     "id": "dph-rest-lithonia-099",
@@ -3820,9 +3836,9 @@
     "avg_score": 87.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "식재료 분리 보관 및 교차오염 방지",
-      "위생 점검 항목 (11C)"
+      "농산물·식재료 세척 기준 준수"
     ]
   },
   {
@@ -3873,7 +3889,7 @@
     "latest_violations_summary": [
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
-      "위생 점검 항목 (18)"
+      "기타 공중보건 및 식품위생 관련 규정 준수"
     ]
   },
   {
@@ -3924,7 +3940,7 @@
     "latest_violations_summary": [
       "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
       "식품 용기 라벨링 및 원재료 표기 [연속 반복 위반]",
-      "위생 점검 항목 (11C)"
+      "농산물·식재료 세척 기준 준수"
     ]
   },
   {
@@ -3973,9 +3989,9 @@
     "avg_score": 89.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (12C)",
-      "위생 점검 항목 (14B)",
-      "위생 점검 항목 (15C)"
+      "행주·물수건 소독액 농도 및 위생적 보관",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
     ]
   },
   {
@@ -4507,7 +4523,10 @@
     "inspection_count": 4,
     "avg_score": 82.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 후 냉각 속도 및 온도 기준 준수 [연속 반복 위반]",
+      "적정 냉각 및 해동 방법 준수 [연속 반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-doraville-128",
@@ -4565,42 +4584,43 @@
     "en_name": "bb.q",
     "ko_name": "비비큐 치킨 스와니",
     "search_keyword": "bb.q",
+    "health_exact_name": "ALL THAT KOREAN BBQ",
+    "permit_number": "468E0511-049B-418E-AA1E-2EEEECF120BB",
     "phone": "678-541-5310",
     "address": "2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
-    "score_or_grade": "80 / B",
-    "score_or_grade_en": "80 / B",
+    "score_or_grade": "82 / B",
+    "score_or_grade_en": "82 / B",
     "status_color": "yellow",
-    "updated_date": "2026-12-18",
+    "updated_date": "2025-12-04",
     "dining_metrics": {
-      "history": "정기점검 · 최신 80점 (B등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
+      "history": "정기점검 · 최신 82점 (B등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Latest Inspection: 80 (B)",
-      "deduction": "Verified by Gwinnett Health Dept",
+      "history": "Latest Inspection: 82 (B)",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 최신 검사 점수: 80 / B\n• 검사 일자: 2026-12-18\n• 업종: 치킨 · 펍\n• 전화번호: 678-541-5310\n• 등록 주소: 2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
+      "detailed_report": "• 업소명: 비비큐 치킨 스와니\n• 업종: 치킨 · 펍\n• 전화번호: 678-541-5310\n• 등록 주소: 2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Latest Score: 80 / B\n• Inspection Date: 2026-12-18\n• Category: 치킨 · 펍\n• Address: 2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
+      "detailed_report": "• Name: bb.q\n• Category: 치킨 · 펍\n• Address: 2850 LAWRENCEVILLE SUWANEE RD. #D1 suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "ALL THAT KOREAN BBQ\n2850 Lawrenceville-Suwanee Rd Suite G1 Suwanee, GA 30024\nFood 2025 | Routine\nDecember 18, 2026 | 80 B",
-    "health_exact_name": "ALL THAT KOREAN BBQ",
-    "permit_number": "468E0511-049B-418E-AA1E-2EEEECF120BB",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=468e0511-049b-418e-aa1e-2eeeecf120bb",
-    "inspection_count": 4,
-    "avg_score": 83.2,
+    "inspection_count": 1,
+    "avg_score": 82.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
+    ]
   },
   {
     "id": "dph-rest-peachtreecorners-130",
@@ -4663,40 +4683,39 @@
     "en_name": "bb.q",
     "ko_name": "비비큐 치킨 뷰포드",
     "search_keyword": "bb.q",
+    "health_exact_name": "BBQ CHICKEN",
+    "permit_number": "BA14BFB1-0AC5-42F1-B689-D194AA4983B9",
     "phone": "678-926-3668",
     "address": "3320 Hamilton Mill Rd ste 101 Buford GA 30519",
-    "score_or_grade": "89 / B",
-    "score_or_grade_en": "89 / B",
-    "status_color": "yellow",
-    "updated_date": "2026-11-09",
+    "score_or_grade": "100 / A",
+    "score_or_grade_en": "100 / A",
+    "status_color": "green",
+    "updated_date": "2026-01-23",
     "dining_metrics": {
-      "history": "정기점검 · 최신 89점 (B등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
+      "history": "정기점검 · 최신 100점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Latest Inspection: 89 (B)",
-      "deduction": "Verified by Gwinnett Health Dept",
+      "history": "Latest Inspection: 100 (A)",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "뷰포드(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2026-11-09\n• 업종: 치킨 · 펍\n• 전화번호: 678-926-3668\n• 등록 주소: 3320 Hamilton Mill Rd ste 101 Buford GA 30519",
+      "detailed_report": "• 업소명: 비비큐 치킨 뷰포드\n• 업종: 치킨 · 펍\n• 전화번호: 678-926-3668\n• 등록 주소: 3320 Hamilton Mill Rd ste 101 Buford GA 30519",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Buford (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2026-11-09\n• Category: 치킨 · 펍\n• Address: 3320 Hamilton Mill Rd ste 101 Buford GA 30519",
+      "detailed_report": "• Name: bb.q\n• Category: 치킨 · 펍\n• Address: 3320 Hamilton Mill Rd ste 101 Buford GA 30519",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "BBQ CHICKEN\n3320 Hamilton Mill Rd Suite 101 Buford, GA 30519\nFood 2025 | Routine\nNovember 9, 2026 | 89 B",
-    "health_exact_name": "BBQ CHICKEN",
-    "permit_number": "BA14BFB1-0AC5-42F1-B689-D194AA4983B9",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=ba14bfb1-0ac5-42f1-b689-d194aa4983b9",
-    "inspection_count": 5,
-    "avg_score": 89.6,
+    "inspection_count": 2,
+    "avg_score": 89.0,
     "has_recent_fail": true,
     "latest_violations_summary": []
   },
@@ -5082,8 +5101,8 @@
     "avg_score": 90.8,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (8-2B)",
-      "위생 점검 항목 (8-2B)",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "개인 위생 및 복장·장갑 착용"
     ]
   },
@@ -5324,7 +5343,7 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
-      "위생 점검 항목 (16B)"
+      "화장실 위생 관리 및 환기·청결 유지"
     ]
   },
   {
@@ -5373,8 +5392,8 @@
     "avg_score": 86.5,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
-      "위생 점검 항목 (12C)",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "행주·물수건 소독액 농도 및 위생적 보관",
       "조리·배식 도구(국자·스쿱) 위생적 보관"
     ]
   },
@@ -5580,42 +5599,43 @@
     "en_name": "9292",
     "ko_name": "9292(구이구이) 바베큐 2호점",
     "search_keyword": "9292",
+    "health_exact_name": "9292 GOPCHANG",
+    "permit_number": "18C41B31-691B-499D-93C7-DC798489481C",
     "phone": "470-395-2655",
     "address": "3500 Gwinnett Place Dr. #1 Duluth GA 30096",
-    "score_or_grade": "83 / B",
-    "score_or_grade_en": "83 / B",
-    "status_color": "yellow",
-    "updated_date": "2026-12-15",
+    "score_or_grade": "91 / A",
+    "score_or_grade_en": "91 / A",
+    "status_color": "green",
+    "updated_date": "2026-06-16",
     "dining_metrics": {
-      "history": "정기점검 · 최신 83점 (B등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
+      "history": "정기점검 · 최신 91점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Latest Inspection: 83 (B)",
-      "deduction": "Verified by Gwinnett Health Dept",
+      "history": "Latest Inspection: 91 (A)",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 83 / B\n• 검사 일자: 2026-12-15\n• 업종: 한식 · 고기구이\n• 전화번호: 470-395-2655\n• 등록 주소: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
+      "detailed_report": "• 업소명: 9292(구이구이) 바베큐 2호점\n• 업종: 한식 · 고기구이\n• 전화번호: 470-395-2655\n• 등록 주소: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 83 / B\n• Inspection Date: 2026-12-15\n• Category: 한식 · 고기구이\n• Address: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
+      "detailed_report": "• Name: 9292\n• Category: 한식 · 고기구이\n• Address: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "9292 GOPCHANG\n3500 Gwinnett Pl Dr NW SUITE 1 Duluth, GA 30096\nFood 2025 | Routine\nDecember 15, 2026 | 83 B",
-    "health_exact_name": "9292 GOPCHANG",
-    "permit_number": "18C41B31-691B-499D-93C7-DC798489481C",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=18c41b31-691b-499d-93c7-dc798489481c",
-    "inspection_count": 4,
+    "inspection_count": 2,
     "avg_score": 87.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
+    ]
   },
   {
     "id": "dph-rest-duluth-155",
@@ -7130,9 +7150,9 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2E)",
+      "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
       "조리 기구 및 식품 접촉면 세척·소독",
-      "위생 점검 항목 (9-2)"
+      "진공포장·훈제·초밥 산도 조절 등 특별 공정 계획 준수"
     ]
   },
   {
@@ -11439,42 +11459,44 @@
     "en_name": "Confection Artisan Bakery",
     "ko_name": "컨펙션 베이커리 & 카페 (스와니점)",
     "search_keyword": "Confection Artisan",
+    "health_exact_name": "CONFECTION ARTISAN BAKERY",
+    "permit_number": "703490A0-763D-4450-8D86-5348C85BCCC8",
     "phone": "",
     "address": "80 Horizon Dr Ste 502, Suwanee, GA 30024",
-    "score_or_grade": "81 / B",
-    "score_or_grade_en": "81 / B",
-    "status_color": "yellow",
-    "updated_date": "2026-06-25",
+    "score_or_grade": "93 / A",
+    "score_or_grade_en": "93 / A",
+    "status_color": "green",
+    "updated_date": "2026-06-08",
     "dining_metrics": {
-      "history": "정기점검 · 최신 81점 (B등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
+      "history": "정기점검 · 최신 93점 (A등급)",
+      "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "Latest Inspection: 81 (B)",
-      "deduction": "Verified by Gwinnett Health Dept",
+      "history": "Latest Inspection: 93 (A)",
+      "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 제과점 · 카페",
-      "detailed_report": "• 최신 검사 점수: 81 / B\n• 검사 일자: 2026-06-25\n• 업종: 제과점 · 카페\n• 등록 주소: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
+      "detailed_report": "• 업소명: 컨펙션 베이커리 & 카페 (스와니점)\n• 업종: 제과점 · 카페\n• 등록 주소: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 제과점 · 카페",
-      "detailed_report": "• Latest Score: 81 / B\n• Inspection Date: 2026-06-25\n• Category: 제과점 · 카페\n• Address: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
+      "detailed_report": "• Name: Confection Artisan Bakery\n• Category: 제과점 · 카페\n• Address: 80 Horizon Dr Ste 502, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "CONFECTION ARTISAN BAKERY | 80 Horizon Dr Suite 501 & 502 Suwanee, GA 30024 | June 25, 2026 | 81 B",
-    "health_exact_name": "CONFECTION ARTISAN BAKERY",
-    "permit_number": "703490A0-763D-4450-8D86-5348C85BCCC8",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=703490a0-763d-4450-8d86-5348c85bccc8",
-    "inspection_count": 4,
-    "avg_score": 87.2,
+    "inspection_count": 3,
+    "avg_score": 89.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장"
+    ]
   },
   {
     "id": "dph-rest-duluth-313",
@@ -11668,8 +11690,8 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지",
-      "위생 점검 항목 (13A)",
-      "위생 점검 항목 (15C) [반복 위반]"
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지 [반복 위반]"
     ]
   },
   {
@@ -11718,7 +11740,7 @@
     "avg_score": 87.7,
     "has_recent_fail": false,
     "latest_violations_summary": [
-      "위생 점검 항목 (2-2D)",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
       "조리·배식 도구(국자·스쿱) 위생적 보관 [반복 위반]"
     ]
@@ -11952,10 +11974,14 @@
     },
     "raw_details": "KRAVE | 1170 Collier Rd NW, Atlanta, GA 30318 | 94 / A",
     "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 94.0,
+    "inspection_count": 3,
+    "avg_score": 92.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "바닥·벽·천장 등 시설 청결 및 보수"
+    ]
   },
   {
     "id": "dph-rest-peachtreecorners-323",

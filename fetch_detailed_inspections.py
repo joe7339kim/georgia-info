@@ -1,3 +1,5 @@
+from collections import Counter
+from datetime import datetime, timedelta
 from io import BytesIO
 import json
 import os
@@ -5,6 +7,9 @@ import random
 import re
 import subprocess
 import sys
+import urllib.parse
+import urllib.request
+from urllib.parse import urljoin
 from playwright.sync_api import sync_playwright
 from pypdf import PdfReader
 from sync_all_restaurants import (
@@ -17,36 +22,98 @@ from sync_all_restaurants import (
     to_iso_date,
 )
 
-import urllib.parse
-import urllib.request
+def split_sentences_safely(text):
+    s = str(text or "").strip()
+    if not s:
+        return []
+    protected = re.sub(
+        r"\b(deg|approx|max|min|hrs|hr|no|vs|etc|dept|inc|llc|mr|ms|dr|st|ave|rd|blvd)\.\s+",
+        r"\1<DOT> ",
+        s,
+        flags=re.IGNORECASE,
+    )
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-Z0-9])", protected)
+    return [p.replace("<DOT>", ".").strip() for p in parts if p.strip()]
 
 def translate_to_ko(text):
     s = str(text or "").strip()
     if not s:
         return s
-    try:
-        q = urllib.parse.quote(s[:500])
-        base = "https://" + "translate.googleapis" + ".com/translate_a/single"
-        api_url = f"{base}?client=gtx&sl=en&tl=ko&dt=t&q={q}"
-        req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=8) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            translated = "".join(part[0] for part in data[0] if part and part[0])
-            return translated.strip() or s
-    except Exception as e:
-        print(f"       (번역 참고: {e})")
+
+    chunks = []
+    current = ""
+    for sentence in split_sentences_safely(s):
+        if len(current) + len(sentence) + 1 <= 800:
+            current = f"{current} {sentence}".strip()
+        else:
+            if current:
+                chunks.append(current)
+            current = sentence
+    if current:
+        chunks.append(current)
+
+    translated_parts = []
+    base = "https://" + "translate.googleapis" + ".com/translate_a/single"
+    for chunk in chunks:
+        try:
+            q = urllib.parse.quote(chunk)
+            api_url = f"{base}?client=gtx&sl=en&tl=ko&dt=t&q={q}"
+            req = urllib.request.Request(api_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                part_ko = "".join(part[0] for part in data[0] if part and part[0]).strip()
+                translated_parts.append(part_ko or chunk)
+        except Exception as e:
+            print(f"       (번역 참고: {e})")
+            translated_parts.append(chunk)
+
+    return " ".join(translated_parts).strip() or s
+
+def sanitize_for_translation(text):
+    s = str(text or "").strip()
+    if not s:
+        return ""
+    # 1) 선행 서브 조항 번호 제거: '(b)1,2,3', '(a)(1)', '1,2,3 &' 등
+    s = re.sub(r"^(?:,?\s*\([a-zA-Z0-9]+\)|[\d,\s&-]+)+(?=[A-Z])", "", s).strip()
+    # 2) 'COS-removed...' / 'COS-discarded...' -> 'Removed...' / 'Discarded...'로 자연화
+    s = re.sub(r"\bCOS\s*[-:]\s*([a-zA-Z]+)", lambda m: m.group(1).capitalize(), s, flags=re.IGNORECASE)
+    # 3) 문장 중간/끝의 DPH·GNR 행정 꼬리표 및 등급 기호 제거
+    s = re.sub(
+        r"(?:\b(?:COS|Corrected On Site|New Violation|Repeat Violation|Consecutive Violation|Verified On Site)\b\.?|Correct(?:ed)?\s*By\s*:[^\n.]*|\((?:Pf|P|C)\)\.?)",
+        " ",
+        s,
+        flags=re.IGNORECASE,
+    )
+    s = re.sub(r"\s{2,}", " ", s)
+    s = re.sub(r"\s+\.", ".", s).strip(" .-")
+    return s
+
+def clean_translated_ko(text):
+    s = str(text or "").strip()
+    if not s:
         return s
+    s = re.sub(r"^(?:,?\s*\([a-zA-Z0-9]+\)|[\d,\s&-]+)+", "", s).strip()
+    s = re.sub(r"\s*\((?:PF|Pf|P|C|피|기음)\)\s*\.?", " ", s)
+    s = re.sub(r"(?:\s*COS\b[\s:-]*|\s*새로운\s*위반\.?|\s*반복\s*위반\.?|\s*코레\b\.?)+", " ", s)
+    lines = [ln.strip() for ln in s.splitlines() if ln.strip()]
+    if len(lines) >= 2 and lines[-1].startswith("• 현장 시정 조치:"):
+        ca_body = lines[-1].replace("• 현장 시정 조치:", "").strip()
+        prev_joined = "\n".join(lines[:-1])
+        prev_joined = re.sub(r"시정\s*조치\s*:\s*.*$", "", prev_joined).strip()
+        s = f"{prev_joined}\n• 현장 시정 조치: {ca_body}" if prev_joined else f"• 현장 시정 조치: {ca_body}"
+    else:
+        s = "\n".join(lines)
+    s = re.sub(r"[ \t]{2,}", " ", s)
+    s = re.sub(r"\s+\.", ".", s).strip()
+    return s
 
 GNR_BASE_URL = "https://" + "inspections.myhealthdepartment" + ".com/gwinnett-ga"
 GA_BASE_URL = "https://" + "ga.healthinspections" + ".us/stateofgeorgia/"
 UUID_RE = re.compile(r"^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$")
 
 GNR_ITEM_TITLES_KO = {
-    # 1. 관리 감독 (Supervision)
     "1-2A": "공인 식품안전 관리자(CFSM) 배치 및 의무 이행",
     "1-2B": "공인 식품안전 관리자 자격증 게시",
-
-    # 2. 직원 건강 및 개인 위생 (Employee Health & Good Hygienic Practices)
     "2-1A": "질환·증상 직원의 업무 제한 및 배제 수칙 준수",
     "2-1B": "손 씻기 및 위생 수칙 준수",
     "2-1C": "즉석섭취식품(RTE) 맨손 접촉 금지 준수",
@@ -55,84 +122,52 @@ GNR_ITEM_TITLES_KO = {
     "2-2C": "눈·코·입 분비물 관리 및 위생 수칙",
     "2-2D": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
     "2-2E": "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
-
-    # 3. 승인된 식재료 출처 (Approved Source)
     "3-1A": "승인된 출처의 안전한 식재료 사용",
     "3-1B": "식재료 입고 시 적정 온도 준수",
     "3-1C": "식재료 상태 양호 및 변질·오염 방지",
     "3-1D": "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지",
-
-    # 4. 오염 방지 (Protection From Contamination)
     "4-1A": "식재료 분리 보관 및 교차오염 방지",
     "4-1B": "반품·재사용 또는 오염된 음식의 적법한 폐기",
     "4-2A": "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
     "4-2B": "조리 기구 및 식품 접촉면 세척·소독",
-
-    # 5. 조리 및 재가열 온도 (Cooking and Reheating)
     "5-1A": "적정 조리 온도 및 재가열 온도 준수",
     "5-1B": "가열·조리 후 적정 온도 유지 기준",
     "5-2": "생식·덜 익힌 동물성 식품 소비자 주의문구 고지",
-
-    # 6. 온도 및 시간 관리 (Holding / Cooling / Date Marking)
     "6-1A": "냉장 보관 온도(41°F 이하) 유지",
     "6-1B": "온장 보관 온도(135°F 이상) 유지",
     "6-1C": "조리 후 냉각 속도 및 온도 기준 준수",
     "6-1D": "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
     "6-2": "조리 완료 식품(RTE) 7일 보관 날짜 표시",
-
-    # 7. 고위험군 대상 식품 (Highly Susceptible Populations)
     "7-1": "노약자·병원 등 고위험군 대상 식품 안전 기준",
-
-    # 8. 화학물질 관리 (Chemicals)
     "8-2A": "승인된 식품첨가물만 적정량 사용",
     "8-2B": "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
-
-    # 9. 특별 공정 및 HACCP (Conformance with Approved Procedures)
     "9-2": "진공포장·훈제·초밥 산도 조절 등 특별 공정 계획 준수",
-
-    # 10. 안전한 물, 온도계 및 표시 (Safe Food and Water, Identification)
     "10A": "승인된 식수 사용 및 수질 기준 준수",
     "10B": "음용수·비음용수 배관 분리 및 역류 방지",
     "10C": "온수·냉수 적정 수압 및 공급 유지",
     "10D": "식품 용기 라벨링 및 원재료·알레르기 표기",
-
-    # 11. 식품 온도 및 해동 관리 (Food Temperature Control)
     "11A": "적정 냉각 및 해동 방법 준수",
     "11B": "조리·보관 온도 확인용 탐침 온도계 구비 및 영점 조정",
     "11C": "농산물·식재료 세척 기준 준수",
-
-    # 12. 진열·배식 오염 방지 및 개인 복장 (Prevention of Food Contamination)
     "12A": "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
     "12B": "개인 위생, 머리망·모자 착용 및 청결한 복장",
     "12C": "행주·물수건 소독액 농도 및 위생적 보관",
     "12D": "과일·채소 세척 및 오염 방지 관리",
-
-    # 13. 허가증 및 안내문 게시 (Posted Documents)
     "13A": "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
-
-    # 14. 조리 기구 및 식기 보관 (Proper Use of Utensils)
     "14A": "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
     "14B": "일회용 식기·용기 위생적 보관 및 재사용 금지",
     "14C": "일회용 장갑 올바른 교체 및 사용",
     "14D": "식기류·조리도구 건조 및 청결 보관",
-
-    # 15. 설비 및 식기세척기 관리 (Food and Nonfood-Contact Surfaces)
     "15A": "조리 기구, 냉장고 및 주방 설비 청결 유지",
     "15B": "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
     "15C": "비식품 접촉면(선반·후드·외부 표면) 청결 유지",
-
-    # 16. 급수, 배수 및 폐기물 (Water, Plumbing and Waste)
     "16A": "배수구·그리스 트랩 및 하수 설비 정상 작동",
     "16B": "화장실 위생 관리 및 환기·청결 유지",
     "16C": "쓰레기통 덮개 밀폐 및 외부 폐기물 구역 청결",
-
-    # 17. 시설 구조 및 해충 방제 (Physical Facilities)
     "17A": "해충·설치류 유입 차단 및 방제 관리",
     "17B": "불필요한 물품 적치 금지 및 정리정돈",
     "17C": "바닥·벽·천장 등 시설 청결 및 보수",
     "17D": "주방 조명 조도 및 환기 후드 설비 유지",
-
-    # 18. 기타 공중보건 규정 (Other Operations)
     "18": "기타 공중보건 및 식품위생 관련 규정 준수",
 }
 
@@ -175,7 +210,6 @@ def parse_violations_from_report_text(text):
     clean_txt = re.sub(r"&nbsp;", " ", str(text or ""))
 
     # 패턴 A: 주정부 DPH (_report_full.cfm) 포맷
-    # 예: 2-2B Violation of Code: [511-6-1.03(5)(k)1&2] Observed ... (CA) ...
     dph_pattern = re.compile(
         r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s+Violation\s+of\s+Code:\s*\[([^\]]+)\]\s*([\s\S]*?)(?=\b\d{1,2}(?:-\d{1,2})?[A-Z]?\s+Violation\s+of\s+Code:|\bRemarks\b|\bPerson in Charge\b|\Z)",
         re.IGNORECASE,
@@ -191,21 +225,24 @@ def parse_violations_from_report_text(text):
             is_critical = item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-"))
             pts = 4 if is_critical else (2 if item_no.startswith(("10", "11", "12")) else 1)
 
-            # 현장 관찰(Observed ...) 및 시정조치((CA) ...) 분리
-            obs_split = re.split(r"\(CA\)", block, maxsplit=1, flags=re.IGNORECASE)
-            obs_part = obs_split[0].strip()
-            ca_part = re.split(r"(?:New Violation\.|Repeat Violation\.|Correct By:)", obs_split[1], maxsplit=1, flags=re.IGNORECASE)[0].strip() if len(obs_split) > 1 else ""
+            ca_split = re.split(r"Corrective\s*Action\s*:|\(CA\)", block, maxsplit=1, flags=re.IGNORECASE)
+            raw_obs = ca_split[0].strip()
+            raw_ca = ca_split[1].strip() if len(ca_split) > 1 else ""
+            comment_en = raw_obs + (f"\nCorrective Action: {raw_ca}" if raw_ca else "")
+
+            clean_obs = sanitize_for_translation(raw_obs)
+            clean_ca = sanitize_for_translation(raw_ca)
 
             title_ko = GNR_ITEM_TITLES_KO.get(item_no, f"위생 점검 항목 ({item_no})")
             if is_repeat:
                 title_ko += " [반복 위반]"
 
-            comment_en = obs_part + (f" (CA) {ca_part}" if ca_part else "")
-            obs_ko = translate_to_ko(obs_part)
-            ca_ko = translate_to_ko(ca_part) if ca_part else ""
+            obs_ko = translate_to_ko(clean_obs)
+            ca_ko = translate_to_ko(clean_ca) if clean_ca else ""
             comment_ko = obs_ko
             if ca_ko:
                 comment_ko += f"\n• 현장 시정 조치: {ca_ko}"
+            comment_ko = clean_translated_ko(comment_ko)
 
             violations.append({
                 "code": code,
@@ -214,12 +251,12 @@ def parse_violations_from_report_text(text):
                 "is_repeat": is_repeat,
                 "title_en": f"{item_no} ({code})",
                 "title_ko": title_ko,
-                "comment_en": comment_en[:600],
-                "comment_ko": comment_ko[:600],
+                "comment_en": comment_en,
+                "comment_ko": comment_ko,
             })
         return violations
 
-    # 패턴 B: 귀넷 보건국(GNR) 리포트 포맷 (Observed 유무 관계없이 모든 항목 포착)
+    # 패턴 B: 귀넷 보건국(GNR) 리포트 포맷
     gnr_pattern = re.compile(
         r"\b(\d{1,2}(?:-\d{1,2})?[A-Z]?)\s*:\s*(\.\d+(?:\([a-zA-Z0-9]+\))+)\s*([\s\S]*?)(?=\n\s*\d{1,2}(?:-\d{1,2})?[A-Z]?\s*:\s*\.\d+|\n\s*(?:Inspection Comments|Additional Comments)|\Z)",
         re.IGNORECASE,
@@ -232,12 +269,16 @@ def parse_violations_from_report_text(text):
             full_code = f"511-6-1{sub_code}"
             block = m.group(3).strip()
 
-            # 서브 번호(예: '1,2,3')가 본문 앞에 붙은 경우 정리
             obs_raw = block.split("//")[0].strip()
-            obs_part = re.sub(r"^[\d,\s&-]+(?=[A-Z])", "", obs_raw).strip()
-
+            obs_no_ca = re.split(r"Corrective\s*Actions\s*:", obs_raw, maxsplit=1, flags=re.IGNORECASE)[0].strip()
             ca_match = re.search(r"Corrective Actions:\s*([\s\S]*?)(?://|$)", block, re.IGNORECASE)
-            ca_text = ca_match.group(1).strip() if ca_match else ""
+            ca_raw = ca_match.group(1).strip() if ca_match else ""
+
+            comment_en = obs_no_ca + (f"\nCorrective Actions: {ca_raw}" if ca_raw else "")
+
+            clean_obs = sanitize_for_translation(obs_no_ca)
+            clean_ca = sanitize_for_translation(ca_raw)
+
             is_repeat = "CONSECUTIVE VIOLATION" in block.upper()
             is_critical = "(P)" in block or "(C)" in block or item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-"))
             pts = 4 if item_no.startswith(("1-", "2-", "3-", "4-", "5-", "6-")) else (2 if item_no.startswith(("10", "11", "12")) else 1)
@@ -246,12 +287,12 @@ def parse_violations_from_report_text(text):
             if is_repeat:
                 title_ko += " [연속 반복 위반]"
 
-            comment_en = obs_part + (f" | Corrective Actions: {ca_text}" if ca_text else "")
-            obs_ko = translate_to_ko(obs_part)
-            ca_ko = translate_to_ko(ca_text) if ca_text else ""
+            obs_ko = translate_to_ko(clean_obs)
+            ca_ko = translate_to_ko(clean_ca) if clean_ca else ""
             comment_ko = obs_ko
             if ca_ko:
                 comment_ko += f"\n• 현장 시정 조치: {ca_ko}"
+            comment_ko = clean_translated_ko(comment_ko)
 
             violations.append({
                 "code": f"{item_no} ({full_code})",
@@ -260,8 +301,8 @@ def parse_violations_from_report_text(text):
                 "is_repeat": is_repeat,
                 "title_en": f"{item_no}: {sub_code}",
                 "title_ko": title_ko,
-                "comment_en": comment_en[:600],
-                "comment_ko": comment_ko[:600],
+                "comment_en": comment_en,
+                "comment_ko": comment_ko,
             })
         return violations
 
@@ -342,11 +383,8 @@ def fetch_gnr_permit_history(page, item):
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     return entries[:MAX_HISTORY_PER_ITEM]
 
-from urllib.parse import urljoin
-
 def fetch_dph_permit_history(page, item):
     city = to_clean_str(item.get("city"))
-    city_norm = city.upper()
     snum = extract_num(item.get("address"))
     exact_name = to_clean_str(item.get("health_exact_name"))
     permit_num = to_clean_str(item.get("permit_number"))
@@ -362,7 +400,6 @@ def fetch_dph_permit_history(page, item):
     permit_matched = False
     name_targets = None
 
-    # 1순위: 허가번호(permit_number) 검색 (Enter 키 제출 적용)
     if permit_num:
         try:
             print(f"  -> [DPH] 1순위 허가번호 검색 시도: '{permit_num}'")
@@ -397,7 +434,6 @@ def fetch_dph_permit_history(page, item):
             print(f"  -> [DPH] 허가번호 필터 입력 생략 ({e})")
             cnt = 0
 
-    # 2순위 (폴백): 페이지 새로고침 후 깔끔한 상태에서 상호명 + Enter 키 제출
     if not permit_matched:
         page.goto(GA_BASE_URL, timeout=30000, wait_until="domcontentloaded")
         page.wait_for_timeout(2000)
@@ -431,7 +467,6 @@ def fetch_dph_permit_history(page, item):
             if 1 <= cnt <= 15:
                 break
             cnt = 0
-
     if cnt == 0 or name_targets is None:
         return []
 
@@ -528,12 +563,12 @@ def fetch_dph_permit_history(page, item):
     entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
     return entries[:MAX_HISTORY_PER_ITEM]
 
-from collections import Counter
-from datetime import timedelta
-
 def has_detailed_history(history, rest_id):
     entries = history.get(rest_id, [])
     if not entries:
+        return False
+    top = entries[0]
+    if isinstance(top.get("score"), int) and top["score"] < 100 and len(top.get("violations") or []) == 0:
         return False
     if len(entries) >= 2:
         return True
@@ -542,10 +577,10 @@ def has_detailed_history(history, rest_id):
 def get_priority_tier(score_str):
     s = str(score_str or "").strip()
     if s.startswith(("100", "9")):
-        return 2  # A등급 (90점 이상): 일반 정기점검 주기
+        return 2
     if s.startswith("8"):
-        return 1  # B등급 (80~89점): 자발적 재검 가능성 높음
-    return 0      # C·U등급 (79점 이하): 강제 재검 최우선 대상
+        return 1
+    return 0
 
 def build_dynamic_targets(restaurants):
     gnr_cities = set()
@@ -625,12 +660,10 @@ def scan_recent_gnr_feed(page, gnr_cities, gnr_by_permit, days=10, max_pages=6):
                 if iso_dt < cutoff_date:
                     continue
 
-            # 1차: 동적 등록 도시 필터링으로 타 지역 빠른 스킵
             flat_up = flat.upper()
             if gnr_cities and not any(c in flat_up for c in gnr_cities):
                 continue
 
-            # 2차: 우리 DB의 고유 permitID 매칭 확인
             m_pid = uuid_href_re.search(href)
             if m_pid:
                 pid = m_pid.group(1).upper()
@@ -654,7 +687,41 @@ def scan_recent_gnr_feed(page, gnr_cities, gnr_by_permit, days=10, max_pages=6):
 
     print(f"  -> 피드 스캔 결과: 최근 {days}일 내 신규 점검 포착 {len(matched_items)}곳")
     return matched_items
+def clean_existing_history_file():
+    history = load_inspection_history()
+    fixed = 0
+    for entries in history.values():
+        if not isinstance(entries, list):
+            continue
+        for entry in entries:
+            for v in entry.get("violations") or []:
+                if not isinstance(v, dict):
+                    continue
+                t_ko = str(v.get("title_ko") or "")
+                m_item = re.search(r"위생\s*점검\s*항목\s*\(([0-9A-Z-]+)\)", t_ko)
+                if m_item and m_item.group(1) in GNR_ITEM_TITLES_KO:
+                    new_t = GNR_ITEM_TITLES_KO[m_item.group(1)]
+                    if "[반복 위반]" in t_ko:
+                        new_t += " [반복 위반]"
+                    v["title_ko"] = new_t
+                    fixed += 1
+                old_c = str(v.get("comment_ko") or "")
+                new_c = clean_translated_ko(old_c)
+                if new_c != old_c:
+                    v["comment_ko"] = new_c
+                    fixed += 1
+    save_inspection_history(history)
+    print(f"✅ 기존 inspection_history.json 잔여 노이즈 {fixed}건 정제 완료!")
+    subprocess.run(
+        [sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sync_all_restaurants.py"), "--sync-only"],
+        check=True,
+    )
+
 def main():
+    if "--clean-existing" in sys.argv:
+        clean_existing_history_file()
+        return
+
     gnr_limit = 10
     dph_limit = 5
     target_id = ""
@@ -721,7 +788,6 @@ def main():
         )
         page = context.new_page()
 
-        # 1단계: 일반 배치 실행 시 최근 10일 귀넷 신규 점검 피드 우선 스캔 결합
         if not target_id and not skip_feed and gnr_limit > 0:
             feed_hits = scan_recent_gnr_feed(page, gnr_cities, gnr_by_permit, days=10, max_pages=6)
             if feed_hits:

@@ -33,6 +33,9 @@ export default function DetailModal({
   onOpenReport,
 }: DetailModalProps) {
   const [openIdx, setOpenIdx] = useState<number>(0);
+  const [expandedEnKeys, setExpandedEnKeys] = useState<Record<string, boolean>>(
+    {}
+  );
 
   const initialEntries = item ? historyMap[item.id] || [] : [];
   const [liveScoreGrade, setLiveScoreGrade] = useState<string>(
@@ -50,11 +53,16 @@ export default function DetailModal({
   useEffect(() => {
     if (!item) return;
     setOpenIdx(0);
+    setExpandedEnKeys({});
     setLiveScoreGrade(item.score_or_grade || "");
     setLiveScoreGradeEn(item.score_or_grade_en || item.score_or_grade || "");
     setLiveUpdatedDate(item.updated_date || "");
     setLiveEntries(historyMap[item.id] || []);
   }, [item]);
+
+  const toggleEnOriginal = (key: string) => {
+    setExpandedEnKeys((prev) => ({ ...prev, [key]: !prev[key] }));
+  };
 
   const handleLiveUpdate = useCallback((payload: LiveUpdatePayload) => {
     setLiveScoreGrade(payload.score_or_grade);
@@ -80,36 +88,36 @@ export default function DetailModal({
     .replace(/^GDA-/i, "")
     .trim();
 
-    const parsedScoreNum = Number(String(liveScoreGrade).split("/")[0]?.trim());
-    const parsedGradeStr =
-      String(liveScoreGrade).split("/")[1]?.trim() ||
-      (parsedScoreNum >= 90 ? "A" : parsedScoreNum >= 80 ? "B" : "C");
-  
-    const entries: InspectionRecord[] =
-      liveEntries.length > 0
-        ? liveEntries
-        : hasScore && !Number.isNaN(parsedScoreNum) && parsedScoreNum > 0
-        ? [
-            {
-              date: liveUpdatedDate || item.updated_date || "",
-              score: parsedScoreNum,
-              grade: parsedGradeStr,
-              inspection_type: "Routine",
-              violation_count: 0,
-              summary_ko:
-                parsedScoreNum >= 100
-                  ? "해당 점검에서 지적된 위반 사항이 없습니다."
-                  : "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
-              summary_en:
-                parsedScoreNum >= 100
-                  ? "No violations cited during this inspection."
-                  : "Detailed violation notes can be viewed in the official report below.",
-              violations: [],
-            },
-          ]
-        : [];
+  const parsedScoreNum = Number(String(liveScoreGrade).split("/")[0]?.trim());
+  const parsedGradeStr =
+    String(liveScoreGrade).split("/")[1]?.trim() ||
+    (parsedScoreNum >= 90 ? "A" : parsedScoreNum >= 80 ? "B" : "C");
 
-    const inspCount =
+  const entries: InspectionRecord[] =
+    liveEntries.length > 0
+      ? liveEntries
+      : hasScore && !Number.isNaN(parsedScoreNum) && parsedScoreNum > 0
+      ? [
+          {
+            date: liveUpdatedDate || item.updated_date || "",
+            score: parsedScoreNum,
+            grade: parsedGradeStr,
+            inspection_type: "Routine",
+            violation_count: 0,
+            summary_ko:
+              parsedScoreNum >= 100
+                ? "해당 점검에서 지적된 위반 사항이 없습니다."
+                : "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
+            summary_en:
+              parsedScoreNum >= 100
+                ? "No violations cited during this inspection."
+                : "Detailed violation notes can be viewed in the official report below.",
+            violations: [],
+          },
+        ]
+      : [];
+
+  const inspCount =
     entries.length > 0
       ? Math.max(
           typeof item.inspection_count === "number" ? item.inspection_count : 0,
@@ -118,7 +126,7 @@ export default function DetailModal({
       : typeof item.inspection_count === "number"
       ? item.inspection_count
       : 0;
-    
+
   const avgScore =
     entries.length > 0
       ? (
@@ -156,7 +164,7 @@ export default function DetailModal({
         `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
       ),
   ].join("/");
-
+  
   return (
     <div
       onClick={onClose}
@@ -173,14 +181,6 @@ export default function DetailModal({
               <span className="font-bold text-emerald-700">
                 {isKo ? item.city_ko : item.city} ({item.county})
               </span>
-              {cleanPermit && (
-                <>
-                  <span>·</span>
-                  <span className="font-mono text-[11px] text-slate-500">
-                    Permit #{cleanPermit.length > 16 ? `${cleanPermit.slice(0, 8)}...` : cleanPermit}
-                  </span>
-                </>
-              )}
             </div>
             <h3 className="text-xl font-extrabold text-slate-900 mt-0.5 leading-snug">
               {isKo ? item.ko_name : item.en_name}
@@ -188,7 +188,59 @@ export default function DetailModal({
             <p className="text-xs text-slate-400">
               {isKo ? item.en_name : item.ko_name}
             </p>
-            <p className="text-xs text-slate-600 mt-1">{item.address}</p>
+            {item.address && (
+              <a
+                href={mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={isKo ? "구글 지도에서 보기" : "View on Google Maps"}
+                className="inline-flex items-center gap-1.5 text-xs text-slate-600 hover:text-emerald-700 mt-1.5 group transition"
+              >
+                <span className="w-6 h-6 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-3.5 h-3.5"
+                  >
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </span>
+                <span className="group-hover:underline underline-offset-2">
+                  {item.address}
+                </span>
+              </a>
+            )}
+            {item.phone && (
+              <div className="mt-1">
+                <a
+                  href={`tel:${String(item.phone).replace(/[^0-9+]/g, "")}`}
+                  title={isKo ? "전화 걸기" : "Call"}
+                  className="inline-flex items-center gap-1.5 text-xs text-slate-600 hover:text-emerald-700 group transition"
+                >
+                  <span className="w-6 h-6 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="w-3.5 h-3.5"
+                    >
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </span>
+                  <span className="group-hover:underline underline-offset-2 tabular-nums">
+                    {item.phone}
+                  </span>
+                </a>
+              </div>
+            )}            
           </div>
 
           <div className="flex items-center gap-1.5 shrink-0">
@@ -211,8 +263,9 @@ export default function DetailModal({
             </button>
           </div>
         </div>
+
         <div className="p-4 sm:p-5 overflow-y-auto flex-1 space-y-4">
-          {/* KrudAlert 스타일 백그라운드 최신 검사 체크 배너 */}
+          {/* 백그라운드 최신 검사 체크 배너 */}
           {!isGda && (
             <LiveInspectionChecker
               restaurantId={String(item.id)}
@@ -223,120 +276,150 @@ export default function DetailModal({
             />
           )}
 
-          {/* 상단 핵심 통계 요약 카드 (최신 점수 강조 + 평균/횟수 서브 표시) */}
-          {hasScore && (() => {
-            const [scNumStr, grStr] = String(liveScoreGrade || "").split("/").map((v) => v.trim());
-            const scNum = Number(scNumStr) || 0;
-            const gradeLetter = grStr || (scNum >= 90 ? "A" : scNum >= 80 ? "B" : "C");
-            const gradeBoxCls =
-              scNum >= 90
-                ? "bg-emerald-600 text-white"
-                : scNum >= 80
-                ? "bg-amber-500 text-white"
-                : "bg-rose-600 text-white";
-            const statusLabel = isKo
-              ? scNum >= 95
-                ? "매우 우수"
+          {/* 상단 핵심 통계 요약 카드 */}
+          {hasScore &&
+            (() => {
+              const [scNumStr, grStr] = String(liveScoreGrade || "")
+                .split("/")
+                .map((v) => v.trim());
+              const scNum = Number(scNumStr) || 0;
+              const gradeLetter =
+                grStr || (scNum >= 90 ? "A" : scNum >= 80 ? "B" : "C");
+              const gradeBoxCls =
+                scNum >= 90
+                  ? "bg-emerald-600 text-white"
+                  : scNum >= 80
+                  ? "bg-amber-500 text-white"
+                  : "bg-rose-600 text-white";
+              const statusLabel = isKo
+                ? scNum >= 95
+                  ? "매우 우수"
+                  : scNum >= 90
+                  ? "우수 (A등급)"
+                  : scNum >= 80
+                  ? "양호 (B등급)"
+                  : "주의 필요"
                 : scNum >= 90
-                ? "우수 (A등급)"
+                ? "Excellent"
                 : scNum >= 80
-                ? "양호 (B등급)"
-                : "주의 필요"
-              : scNum >= 90
-              ? "Excellent"
-              : scNum >= 80
-              ? "Satisfactory"
-              : "Needs Improvement";
+                ? "Satisfactory"
+                : "Needs Improvement";
 
-            const latestViolationsCount =
-              entries.length > 0
-                ? typeof entries[0].violation_count === "number"
-                  ? entries[0].violation_count
-                  : Array.isArray(entries[0].violations)
-                  ? entries[0].violations.length
-                  : 0
-                : null;
+              const isTopUnparsed =
+                entries.length > 0 &&
+                entries[0].score < 100 &&
+                (!Array.isArray(entries[0].violations) ||
+                  entries[0].violations.length === 0);
 
-            const totalViolationsCount = entries.reduce((sum, e) => {
-              const c =
-                typeof e.violation_count === "number"
-                  ? e.violation_count
-                  : Array.isArray(e.violations)
-                  ? e.violations.length
-                  : 0;
-              return sum + c;
-            }, 0);
+              const latestViolationsCount =
+                entries.length > 0 && !isTopUnparsed
+                  ? typeof entries[0].violation_count === "number"
+                    ? entries[0].violation_count
+                    : Array.isArray(entries[0].violations)
+                    ? entries[0].violations.length
+                    : 0
+                  : null;
 
-            return (
-              <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 space-y-3">
-                <div className="flex items-center justify-between gap-3">
-                  <div className="flex items-center gap-3.5 min-w-0">
-                    <div
-                      className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center text-2xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
-                    >
-                      {gradeLetter}
-                    </div>
-                    <div className="min-w-0">
-                      <div className="flex items-baseline gap-1.5 flex-wrap">
-                        <span className="text-2xl sm:text-3xl font-black text-slate-900 tabular-nums tracking-tight">
-                          {scNum}
-                          <span className="text-base font-bold text-slate-400">/100</span>
-                        </span>
-                        <span className="text-xs sm:text-sm font-extrabold text-emerald-700">
-                          · {statusLabel}
-                        </span>
+              const totalViolationsCount = entries.reduce((sum, e) => {
+                const c =
+                  typeof e.violation_count === "number"
+                    ? e.violation_count
+                    : Array.isArray(e.violations)
+                    ? e.violations.length
+                    : 0;
+                return sum + c;
+              }, 0);
+
+              return (
+                <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 space-y-3">
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3.5 min-w-0">
+                      <div
+                        className={`w-13 h-13 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center text-2xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
+                      >
+                        {gradeLetter}
                       </div>
-                      <p className="text-xs text-slate-500 mt-0.5 tabular-nums">
-                        {isKo ? `최종 점검일: ${liveUpdatedDate}` : `Last Inspected: ${liveUpdatedDate}`}
-                      </p>
+                      <div className="min-w-0">
+                        <div className="flex items-baseline gap-1.5 flex-wrap">
+                          <span className="text-2xl sm:text-3xl font-black text-slate-900 tabular-nums tracking-tight">
+                            {scNum}
+                            <span className="text-base font-bold text-slate-400">
+                              /100
+                            </span>
+                          </span>
+                          <span className="text-xs sm:text-sm font-extrabold text-emerald-700">
+                            · {statusLabel}
+                          </span>
+                        </div>
+                        <p className="text-xs text-slate-500 mt-0.5 tabular-nums">
+                          {isKo
+                            ? `최종 점검일: ${liveUpdatedDate}`
+                            : `Last Inspected: ${liveUpdatedDate}`}
+                        </p>
+                      </div>
                     </div>
+
+                    {latestViolationsCount !== null && (
+                      <span className="shrink-0 text-[11px] font-medium text-slate-500 tabular-nums">
+                        {isKo
+                          ? `최근 위반 ${latestViolationsCount}건`
+                          : `Latest ${latestViolationsCount} violation${
+                              latestViolationsCount === 1 ? "" : "s"
+                            }`}
+                      </span>
+                    )}
                   </div>
 
-                  {latestViolationsCount !== null && (
-                    <span className="shrink-0 text-[11px] font-medium text-slate-500 tabular-nums">
+                  <div className="pt-2.5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 tabular-nums">
+                    <span>
                       {isKo
-                        ? `최근 위반 ${latestViolationsCount}건`
-                        : `Latest ${latestViolationsCount} violation${latestViolationsCount === 1 ? "" : "s"}`}
+                        ? `총 ${Math.max(1, inspCount)}건의 검사 기록`
+                        : `${Math.max(1, inspCount)} total inspection(s)`}
+                      {avgScore && (
+                        <>
+                          {" · "}
+                          <strong className="font-bold text-slate-700">
+                            {isKo
+                              ? `평균 점수: ${avgScore}점`
+                              : `Avg: ${avgScore} pts`}
+                          </strong>
+                        </>
+                      )}
                     </span>
-                  )}
-                </div>
-
-                <div className="pt-2.5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 tabular-nums">
-                  <span>
-                    {isKo
-                      ? `총 ${Math.max(1, inspCount)}건의 검사 기록`
-                      : `${Math.max(1, inspCount)} total inspection(s)`}
-                    {avgScore && (
-                      <>
-                        {" · "}
-                        <strong className="font-bold text-slate-700">
-                          {isKo ? `평균 점수: ${avgScore}점` : `Avg: ${avgScore} pts`}
-                        </strong>
-                      </>
+                    {entries.length > 0 && (
+                      <span className="text-[11px] font-medium text-slate-500">
+                        {isKo
+                          ? `전체 누적 위반 ${totalViolationsCount}건`
+                          : `Total ${totalViolationsCount} violation(s)`}
+                      </span>
                     )}
-                  </span>
-                  {entries.length > 0 && (
-                    <span className="text-[11px] font-medium text-slate-500">
-                      {isKo
-                        ? `전체 누적 위반 ${totalViolationsCount}건`
-                        : `Total ${totalViolationsCount} violation(s)`}
-                    </span>
-                  )}
+                  </div>
                 </div>
-              </div>
-            );
-          })()}
-          {/* KrudAlert 스타일 회차별 검사 이력 & 위반 조항 아코디언 */}
+              );
+            })()}
+          {/* 회차별 검사 이력 & 위반 조항 아코디언 */}
           {hasScore && entries.length > 0 && (
             <div className="space-y-2">
               <div className="flex items-center justify-between">
-                <p className="text-xs font-extrabold text-slate-900">
-                  {isKo
-                    ? "📋 점검 이력 및 감점 사유 상세"
-                    : "📋 Inspection History & Violations"}
+              <p className="text-xs font-extrabold text-slate-900 inline-flex items-center gap-1.5">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                    <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+                    <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                    <path d="M12 11h4" />
+                    <path d="M12 16h4" />
+                    <path d="M8 11h.01" />
+                    <path d="M8 16h.01" />
+                  </svg>
+                  <span>
+                    {isKo
+                      ? " 검사 내역 상세"
+                      : " Inspection History & Violations"}
+                  </span>
                 </p>
                 <span className="text-[11px] text-slate-400">
-                  {isKo ? "항목을 눌러 상세 내용 확인" : "Tap an entry to expand"}
+                  {isKo
+                    ? "항목을 눌러 상세 내용 확인"
+                    : "Tap an entry to expand"}
                 </span>
               </div>
 
@@ -350,6 +433,8 @@ export default function DetailModal({
                     typeof entry.violation_count === "number"
                       ? entry.violation_count
                       : violations.length;
+                  const isUnparsedDeduction =
+                    entry.score < 100 && violations.length === 0;
                   const badgeCls =
                     entry.score >= 90
                       ? "bg-emerald-50 text-emerald-700 border-emerald-200"
@@ -397,10 +482,16 @@ export default function DetailModal({
                             className={`px-2 py-0.5 rounded-full text-[11px] font-semibold ${
                               vCount > 0
                                 ? "bg-amber-50 text-amber-800 border border-amber-200/80"
+                                : isUnparsedDeduction
+                                ? "bg-slate-100 text-slate-600 border border-slate-200"
                                 : "bg-slate-100 text-slate-500"
                             }`}
                           >
-                            {isKo
+                            {isUnparsedDeduction
+                              ? isKo
+                                ? "세부내역 미수집"
+                                : "Details pending"
+                              : isKo
                               ? `위반 ${vCount}건`
                               : `${vCount} violation${vCount === 1 ? "" : "s"}`}
                           </span>
@@ -409,7 +500,6 @@ export default function DetailModal({
                           </span>
                         </div>
                       </button>
-
                       {isOpen && (
                         <div className="px-3.5 pb-3 pt-1 border-t border-slate-100 bg-slate-50/50 space-y-2 text-xs">
                           {(() => {
@@ -427,7 +517,9 @@ export default function DetailModal({
                               ? resolvedSummaryKo
                               : resolvedSummaryEn || resolvedSummaryKo;
                             return textToShow ? (
-                              <p className="text-slate-600 leading-relaxed pt-1">{textToShow}</p>
+                              <p className="text-slate-600 leading-relaxed pt-1">
+                                {textToShow}
+                              </p>
                             ) : null;
                           })()}
 
@@ -445,6 +537,10 @@ export default function DetailModal({
                                   );
                                 }
                                 const vd = v as ViolationDetail;
+                                const toggleKey = `${idx}-${vIdx}`;
+                                const showEn = Boolean(
+                                  expandedEnKeys[toggleKey]
+                                );
                                 return (
                                   <div
                                     key={vIdx}
@@ -472,13 +568,45 @@ export default function DetailModal({
                                         {isKo ? vd.comment_ko : vd.comment_en}
                                       </p>
                                     )}
-                                    {vd.code && (
-                                      <p className="text-[10px] font-mono text-slate-400">
-                                        {isKo
-                                          ? `조항 코드: ${vd.code}`
-                                          : `Code: ${vd.code}`}
-                                      </p>
+                                    {isKo && showEn && vd.comment_en && (
+                                      <div className="mt-1 p-2 rounded bg-slate-50 border border-slate-200/80 text-[10px] text-slate-600 whitespace-pre-line leading-relaxed">
+                                        <p className="text-[9px] font-bold text-slate-400 uppercase mb-0.5">
+                                          Official English Record
+                                        </p>
+                                        {vd.comment_en}
+                                      </div>
                                     )}
+                                    <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                                      {vd.code ? (
+                                        <p className="text-[10px] font-mono text-slate-400">
+                                          {isKo
+                                            ? `조항 코드: ${vd.code}`
+                                            : `Code: ${vd.code}`}
+                                        </p>
+                                      ) : (
+                                        <span />
+                                      )}
+                                      {isKo && vd.comment_en && (
+                                        <button
+                                          type="button"
+                                          onClick={() =>
+                                            toggleEnOriginal(toggleKey)
+                                          }
+                                          className="inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-700 hover:underline"
+                                        >
+                                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3 shrink-0">
+                                            <circle cx="12" cy="12" r="10" />
+                                            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                                            <path d="M2 12h20" />
+                                          </svg>
+                                          <span>
+                                            {showEn
+                                              ? "영문 원문 접기 ▲"
+                                              : "영문 원문 보기 ▼"}
+                                          </span>
+                                        </button>
+                                      )}
+                                    </div>
                                   </div>
                                 );
                               })}
@@ -550,9 +678,13 @@ export default function DetailModal({
                 </span>
                 <button
                   onClick={() => onOpenReport(item)}
-                  className="text-[11px] font-semibold text-slate-500 hover:text-emerald-700 underline underline-offset-2"
+                  className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-emerald-700 underline underline-offset-2"
                 >
-                  {isKo ? "✏️ 정보 수정·제보" : "✏️ Suggest Edit"}
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3 shrink-0">
+                    <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
+                    <path d="m15 5 4 4" />
+                  </svg>
+                  <span>{isKo ? "정보 수정·제보" : "Suggest Edit"}</span>
                 </button>
               </div>
               <p className="whitespace-pre-line leading-relaxed">
@@ -566,10 +698,10 @@ export default function DetailModal({
             </div>
           )}
 
-          {/* 공공데이터 출처 및 비제휴 면책 조항 */}
+          {/* 공공데이터 출처 및 번역 면책 통합 고지 */}
           <p className="text-[10px] text-slate-400 leading-relaxed">
             {isKo
-              ? "※ 본 정보는 조지아주 보건국(GA DPH·GNR) 및 농무부(GDA)의 공개 검사 기록을 바탕으로 제공되며, 특정 점검 시점의 결과입니다. 본 사이트는 해당 기관이나 업소와 공식 제휴 관계가 아닙니다."
+              ? "※ 본 페이지의 위생점수 및 인허가 정보는 조지아주 공중보건국(GA DPH·GNR) 및 조지아 농무부(GDA)가 공개한 공식 기록을 바탕으로 제공되며, 특정 점검 시점의 상태를 반영하며 현재 상황을 정확하게 나타내지 않을 수 있습니다. 한국어 요약 및 위반 조항 번역은 이용자 편의를 위한 자동 번역 참고 자료로, 번역 과정의 표현 차이나 오역에 대해 법적 효력을 갖지 않으며 모든 공식 사실 확인은 각 항목의 ‘영문 원문’ 및 ‘보건국 공식 원본 리포트’를 기준으로 합니다. 본 사이트는 독립적인 앱이며 해당 정부 기관 또는 기타 정부 기관이나 개별 업소와 공식 제휴·보증·승인 또는 운영 관계가 아닙니다."
               : "※ Sourced from public records of GA DPH, Gwinnett Health (GNR), and GA Dept. of Agriculture. Reflects point-in-time inspections; not affiliated with any agency or business."}
           </p>
         </div>
@@ -577,49 +709,65 @@ export default function DetailModal({
         {/* 하단 액션 바 */}
         <div className="px-4 sm:px-5 py-3 bg-slate-50 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-1.5 shrink-0">
           <div className="flex flex-wrap items-center gap-1.5">
-            <Link
-              href={`/restaurants/${item.id}`}
-              onClick={onClose}
-              className="px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 whitespace-nowrap"
-            >
-              {isKo ? "📄 상세 페이지 ↗" : "📄 Full Page ↗"}
-            </Link>
-            <a
-              href={officialUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
-            >
-              {isGda
-                ? isKo
-                  ? "🌾 농무부 조회 ↗"
-                  : "🌾 GDA Lookup ↗"
-                : isKo
-                ? "🏛️ 보건국 원문 ↗"
-                : "🏛️ Official Report ↗"}
-            </a>
-            <a
-              href={mapUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
-            >
-              {isKo ? "📍 지도" : "📍 Map"}
-            </a>
-            <button
-              onClick={() => onCopyAddress(item.address)}
-              className="hidden sm:inline-flex items-center px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
-            >
-              {isKo ? "📋 주소" : "📋 Copy"}
-            </button>
-            <button
-              onClick={() => onShareItem(item)}
-              className="px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
-            >
-              {isKo ? "🔗 공유" : "🔗 Share"}
-            </button>
-          </div>
-
+              <Link
+                href={`/restaurants/${item.id}`}
+                onClick={onClose}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 whitespace-nowrap"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+                  <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+                  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+                </svg>
+                <span>{isKo ? "상세 페이지 ↗" : "Full Page ↗"}</span>
+              </Link>
+              <a
+                href={officialUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                  <line x1="3" x2="21" y1="22" y2="22" />
+                  <line x1="6" x2="6" y1="18" y2="11" />
+                  <line x1="10" x2="10" y1="18" y2="11" />
+                  <line x1="14" x2="14" y1="18" y2="11" />
+                  <line x1="18" x2="18" y1="18" y2="11" />
+                  <polygon points="12 2 20 7 4 7" />
+                </svg>
+                <span>
+                  {isGda
+                    ? isKo
+                      ? "농무부 조회 ↗"
+                      : "GDA Lookup ↗"
+                    : isKo
+                    ? "보건국 원문 ↗"
+                    : "Official Report ↗"}
+                </span>
+              </a>
+              <button
+                onClick={() => onCopyAddress(item.address)}
+                className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>{isKo ? "주소" : "Copy"}</span>
+              </button>
+              <button
+                onClick={() => onShareItem(item)}
+                className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs font-semibold hover:bg-slate-200 whitespace-nowrap"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                  <circle cx="18" cy="5" r="3" />
+                  <circle cx="6" cy="12" r="3" />
+                  <circle cx="18" cy="19" r="3" />
+                  <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+                  <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+                </svg>
+                <span>{isKo ? "공유" : "Share"}</span>
+              </button>
+            </div>
           <button
             onClick={onClose}
             aria-label="Close modal"

@@ -295,12 +295,62 @@ export default function Home() {
 
   const themeLabels: Record<ExtendedThemeFilter, { ko: string; en: string }> = {
     all: { ko: "전체", en: "All" },
-    scored: { ko: "✅ 점수 공개", en: "✅ Scored" },
-    perfect: { ko: "🏆 100점 만점", en: "🏆 100 Score" },
-    gda: { ko: "🌾 농무부(GDA)", en: "🌾 GDA" },
-    caution: { ko: "⚠️ 89점 이하", en: "⚠️ ≤89" },
-    recent_fail: { ko: "🚨 최근 1년 79점↓", en: "🚨 ≤79 (12m)" },
+    scored: { ko: "점수 공개", en: "Scored" },
+    perfect: { ko: "100점 만점", en: "100 Score" },
+    gda: { ko: "농무부(GDA)", en: "GDA" },
+    caution: { ko: "89점 이하", en: "≤89" },
+    recent_fail: { ko: "최근 1년 79점↓", en: "≤79 (12m)" },
   };
+  const renderThemeIcon = (t: ExtendedThemeFilter) => {
+    if (t === "scored") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+          <path d="m9 11 3 3L22 4" />
+        </svg>
+      );
+    }
+    if (t === "perfect") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+          <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+          <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+          <path d="M4 22h16" />
+          <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+          <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+          <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+        </svg>
+      );
+    }
+    if (t === "gda") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+          <path d="m9 12 2 2 4-4" />
+        </svg>
+      );
+    }
+    if (t === "caution") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+          <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
+          <path d="M12 9v4" />
+          <path d="M12 17h.01" />
+        </svg>
+      );
+    }
+    if (t === "recent_fail") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="12" x2="12" y1="8" y2="12" />
+          <line x1="12" x2="12.01" y1="16" y2="16" />
+        </svg>
+      );
+    }
+    return null;
+  };
+
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-20">
       {openDropdown && (
@@ -494,7 +544,8 @@ export default function Home() {
                   onClick={() => setThemeFilter("all")}
                   className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-700 text-white text-[11px] font-semibold hover:bg-emerald-800"
                 >
-                  {isKo ? themeLabels[themeFilter].ko : themeLabels[themeFilter].en}
+                  {renderThemeIcon(themeFilter)}
+                  <span>{isKo ? themeLabels[themeFilter].ko : themeLabels[themeFilter].en}</span>
                   <span className="text-emerald-200 ml-0.5">×</span>
                 </button>
               )}
@@ -551,7 +602,7 @@ export default function Home() {
                   <button
                     key={t}
                     onClick={() => setThemeFilter(t)}
-                    className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
+                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
                       themeFilter === t
                         ? t === "recent_fail"
                           ? "bg-rose-600 text-white border-rose-600"
@@ -559,7 +610,8 @@ export default function Home() {
                         : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                     }`}
                   >
-                    {isKo ? themeLabels[t].ko : themeLabels[t].en}
+                    {renderThemeIcon(t)}
+                    <span>{isKo ? themeLabels[t].ko : themeLabels[t].en}</span>
                   </button>
                 ))}
                 <button
@@ -692,7 +744,11 @@ export default function Home() {
                 }}
                 className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white border border-slate-300 shadow-sm text-xs font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
               >
-                {isKo ? "✍️ 신규 식당·정보 제보하기" : "✍️ Submit New Place / Feedback"}
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                  <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
+                  <path d="m15 5 4 4" />
+                </svg>
+                <span>{isKo ? "신규 식당·정보 제보하기" : "Submit New Place / Feedback"}</span>
               </button>
             </div>
           </>

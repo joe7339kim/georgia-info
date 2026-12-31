@@ -4,10 +4,23 @@ import glob
 import json
 import os
 import shutil
+import time
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 BACKUP_DIR = os.path.join(BASE_DIR, "raw_data", "_backups")
 MAX_BACKUPS_PER_FILE = 15
+
+
+def _atomic_replace(tmp_path, filepath, retries=6):
+    """Windows 파일 감시(Next.js 등)로 인한 일시적 파일 잠금을 최대 6회 재시도하며 교체"""
+    for attempt in range(retries):
+        try:
+            os.replace(tmp_path, filepath)
+            return
+        except PermissionError:
+            if attempt == retries - 1:
+                raise
+            time.sleep(0.15 * (attempt + 1))
 
 
 def backup_file(filepath):
@@ -39,7 +52,7 @@ def safe_write_json(filepath, data):
     tmp_path = f"{filepath}.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    os.replace(tmp_path, filepath)
+    _atomic_replace(tmp_path, filepath)
 
 
 def safe_write_csv(filepath, fieldnames, rows, encoding="utf-8-sig"):
@@ -51,4 +64,4 @@ def safe_write_csv(filepath, fieldnames, rows, encoding="utf-8-sig"):
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
-    os.replace(tmp_path, filepath)
+    _atomic_replace(tmp_path, filepath)
