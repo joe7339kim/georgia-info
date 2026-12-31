@@ -43,88 +43,88 @@ export default function HomeDashboard({
   return (
     <div className="space-y-6">
       {/* 1. 신뢰 요약 지표 바 (4칸 미니 카드) */}
-      <section className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+      <section className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <button
           onClick={onBrowseAll}
-          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-slate-300 transition"
+          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-slate-300 transition"
         >
-          <p className="text-[11px] font-semibold text-slate-500">
+          <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "등록 한인 업소" : "Tracked Spots"}
           </p>
-          <p className="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums mt-0.5">
+          <p className="text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums mt-1">
             {stats.diningTotal.toLocaleString()}
-            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+            <span className="text-sm font-semibold text-slate-400 ml-0.5">
               {isKo ? "곳" : ""}
             </span>
           </p>
-          <p className="text-[11px] text-emerald-700 font-medium mt-1">
+          <p className="text-xs sm:text-sm text-emerald-700 font-semibold mt-1">
             {isKo ? `점수 확보 ${stats.diningScored}곳` : `${stats.diningScored} scored`}
           </p>
         </button>
 
         <button
           onClick={() => onSelectTheme("scored")}
-          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
         >
-          <p className="text-[11px] font-semibold text-slate-500">
+          <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "전체 평균 위생점수" : "Avg. Health Score"}
           </p>
-          <p className="text-xl sm:text-2xl font-extrabold text-emerald-700 tabular-nums mt-0.5">
+          <p className="text-2xl sm:text-3xl font-extrabold text-emerald-700 tabular-nums mt-1">
             {stats.avgScore !== null ? stats.avgScore.toFixed(1) : "-"}
-            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+            <span className="text-sm font-semibold text-slate-400 ml-0.5">
               {isKo ? "점" : "pts"}
             </span>
           </p>
-          <p className="text-[11px] text-slate-400 font-medium mt-1">
+          <p className="text-xs sm:text-sm text-slate-500 font-medium mt-1">
             {isKo ? "100점 만점 기준" : "Out of 100"}
           </p>
         </button>
 
         <button
           onClick={() => onSelectTheme("perfect")}
-          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
         >
-          <p className="text-[11px] font-semibold text-slate-500">
+          <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "100점 만점 클린 업소" : "100-Point Clean"}
           </p>
-          <p className="text-xl sm:text-2xl font-extrabold text-slate-900 tabular-nums mt-0.5">
+          <p className="text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums mt-1">
             {stats.perfectCount}
-            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+            <span className="text-sm font-semibold text-slate-400 ml-0.5">
               {isKo ? "곳" : ""}
             </span>
           </p>
-          <p className="text-[11px] text-emerald-700 font-medium mt-1">
+          <p className="text-xs sm:text-sm text-emerald-700 font-semibold mt-1">
             {isKo ? "감점 0건 통과 →" : "Zero violations →"}
           </p>
         </button>
 
         <button
           onClick={() => onSelectTheme("gda")}
-          className="text-left bg-white rounded-2xl p-3.5 border border-slate-200/90 shadow-sm hover:border-indigo-300 transition"
+          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-indigo-300 transition"
         >
-          <p className="text-[11px] font-semibold text-slate-500">
+          <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "농무부(GDA) 인허가" : "GDA Licensed"}
           </p>
-          <p className="text-xl sm:text-2xl font-extrabold text-indigo-700 tabular-nums mt-0.5">
+          <p className="text-2xl sm:text-3xl font-extrabold text-indigo-700 tabular-nums mt-1">
             {stats.gdaCount}
-            <span className="text-xs font-semibold text-slate-400 ml-0.5">
+            <span className="text-sm font-semibold text-slate-400 ml-0.5">
               {isKo ? "곳" : ""}
             </span>
           </p>
-          <p className="text-[11px] text-slate-400 font-medium mt-1">
+          <p className="text-xs sm:text-sm text-slate-500 font-medium mt-1">
             {isKo ? "떡집·베이커리·마트 →" : "Bakeries & Markets →"}
           </p>
         </button>
       </section>
 
       {/* 2. 상황별 빠른 필터 칩 */}
-      <section className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-1.5">
+      <section className="flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             onClick={() => onSelectTheme("scored")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-emerald-600 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-600 shrink-0">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <path d="m9 11 3 3L22 4" />
             </svg>
@@ -132,9 +132,9 @@ export default function HomeDashboard({
           </button>
           <button
             onClick={() => onSelectTheme("perfect")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-amber-500 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-500 shrink-0">
               <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
               <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
               <path d="M4 22h16" />
@@ -146,9 +146,9 @@ export default function HomeDashboard({
           </button>
           <button
             onClick={() => onSelectTheme("gda")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-sm"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-indigo-600 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-indigo-600 shrink-0">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
               <path d="m9 12 2 2 4-4" />
             </svg>
@@ -156,9 +156,9 @@ export default function HomeDashboard({
           </button>
           <button
             onClick={() => onSelectTheme("caution")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs font-bold text-slate-800 hover:bg-amber-50 hover:border-amber-300 hover:text-amber-900 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-amber-50 hover:border-amber-300 hover:text-amber-900 transition shadow-sm"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-amber-600 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-600 shrink-0">
               <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
               <path d="M12 9v4" />
               <path d="M12 17h.01" />
@@ -172,7 +172,7 @@ export default function HomeDashboard({
           {favoritesCount > 0 && (
             <button
               onClick={onSelectFavorites}
-              className="px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold hover:bg-amber-100 transition shadow-sm"
+              className="px-3.5 py-2 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-sm font-bold hover:bg-amber-100 transition shadow-sm"
             >
               {isKo ? `★ 내 찜 (${favoritesCount})` : `★ Saved (${favoritesCount})`}
             </button>
@@ -181,24 +181,25 @@ export default function HomeDashboard({
 
         <button
           onClick={onBrowseAll}
-          className="text-xs font-bold text-slate-700 hover:text-emerald-700 underline underline-offset-2"
+          className="text-sm font-bold text-slate-700 hover:text-emerald-700 underline underline-offset-2 py-1"
         >
           {isKo
             ? `전체 ${stats.diningTotal.toLocaleString()}곳 목록 보기 →`
             : `Browse all ${stats.diningTotal.toLocaleString()} →`}
         </button>
       </section>
+
       {/* 3. 주요 한인 생활권 도시 바로가기 */}
       <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm">
         <div className="flex items-center justify-between mb-3">
-          <h2 className="text-sm font-extrabold text-slate-900 inline-flex items-center gap-1.5">
+          <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-700 shrink-0">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
             <span>{isKo ? "한인 주요 상권·도시별 조회" : "Browse by Korean Hub City"}</span>
           </h2>
-          <span className="text-[11px] text-slate-400">
+          <span className="text-xs text-slate-500">
             {isKo ? "도시 선택 시 즉시 필터링" : "Tap a city to filter"}
           </span>
         </div>
@@ -207,19 +208,18 @@ export default function HomeDashboard({
             <button
               key={c.id}
               onClick={() => onSelectCity(c.id)}
-              className="px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200/90 text-xs font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
+              className="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200/90 text-sm font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
             >
               {isKo ? `${c.ko} (${c.en})` : c.en}
             </button>
           ))}
         </div>
       </section>
-
       {/* 4. 오늘의 하이라이트 큐레이션 (2열: 최근 우수 vs 최근 주의) */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm space-y-2.5">
+        <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-extrabold text-slate-900 inline-flex items-center gap-1.5">
+            <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-600 shrink-0">
                 <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
                 <path d="m9 11 3 3L22 4" />
@@ -228,28 +228,28 @@ export default function HomeDashboard({
             </h2>
             <button
               onClick={() => onSelectTheme("scored")}
-              className="text-[11px] font-semibold text-emerald-700 hover:underline"
+              className="text-xs sm:text-sm font-semibold text-emerald-700 hover:underline"
             >
               {isKo ? "더보기 →" : "More →"}
             </button>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {stats.recentGood.map((item, idx) => (
               <div
                 key={`good-${item.id}-${idx}`}
                 onClick={() => onSelectItem(item)}
-                className="p-3 rounded-xl bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-100 hover:border-emerald-200 transition cursor-pointer flex items-center justify-between gap-2"
+                className="p-3.5 rounded-xl bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-100 hover:border-emerald-200 transition cursor-pointer flex items-center justify-between gap-2.5"
               >
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-slate-900 truncate">
+                  <p className="text-base font-bold text-slate-900 truncate">
                     {isKo ? item.ko_name : item.en_name}
                   </p>
-                  <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                  <p className="text-xs sm:text-sm text-slate-500 truncate mt-0.5">
                     {isKo ? item.city_ko : item.city} · {item.updated_date}
                   </p>
                 </div>
                 <span
-                  className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border tabular-nums ${getBadgeStyle(
+                  className={`shrink-0 px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
                     item.status_color
                   )}`}
                 >
@@ -260,9 +260,9 @@ export default function HomeDashboard({
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm space-y-2.5">
+        <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-extrabold text-slate-900 inline-flex items-center gap-1.5">
+            <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-600 shrink-0">
                 <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
                 <path d="M12 9v4" />
@@ -272,28 +272,28 @@ export default function HomeDashboard({
             </h2>
             <button
               onClick={() => onSelectTheme("caution")}
-              className="text-[11px] font-semibold text-amber-800 hover:underline"
+              className="text-xs sm:text-sm font-semibold text-amber-800 hover:underline"
             >
               {isKo ? "전체보기 →" : "All →"}
             </button>
           </div>
-          <div className="space-y-2">
+          <div className="space-y-2.5">
             {stats.recentCaution.map((item, idx) => (
               <div
                 key={`caution-${item.id}-${idx}`}
                 onClick={() => onSelectItem(item)}
-                className="p-3 rounded-xl bg-slate-50/70 hover:bg-amber-50/50 border border-slate-100 hover:border-amber-200 transition cursor-pointer flex items-center justify-between gap-2"
+                className="p-3.5 rounded-xl bg-slate-50/70 hover:bg-amber-50/50 border border-slate-100 hover:border-amber-200 transition cursor-pointer flex items-center justify-between gap-2.5"
               >
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-slate-900 truncate">
+                  <p className="text-base font-bold text-slate-900 truncate">
                     {isKo ? item.ko_name : item.en_name}
                   </p>
-                  <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                  <p className="text-xs sm:text-sm text-slate-500 truncate mt-0.5">
                     {isKo ? item.city_ko : item.city} · {item.updated_date}
                   </p>
                 </div>
                 <span
-                  className={`shrink-0 px-2.5 py-1 rounded-full text-xs font-bold border tabular-nums ${getBadgeStyle(
+                  className={`shrink-0 px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
                     item.status_color
                   )}`}
                 >
@@ -306,8 +306,8 @@ export default function HomeDashboard({
       </section>
 
       {/* 5. 공공데이터 출처 신뢰도 배너 & 제보 버튼 */}
-      <section className="bg-white border border-slate-200/90 rounded-2xl p-5 text-center space-y-2.5 shadow-sm">
-        <p className="text-xs font-bold text-slate-800 inline-flex items-center justify-center gap-1.5">
+      <section className="bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-6 text-center space-y-3 shadow-sm">
+        <p className="text-sm font-bold text-slate-800 inline-flex items-center justify-center gap-1.5">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-600 shrink-0">
             <line x1="3" x2="21" y1="22" y2="22" />
             <line x1="6" x2="6" y1="18" y2="11" />
@@ -322,17 +322,17 @@ export default function HomeDashboard({
               : "Official GA DPH, Gwinnett Health (GNR) & Dept. of Agriculture (GDA) Records"}
           </span>
         </p>
-        <p className="text-[11px] text-slate-500 max-w-xl mx-auto leading-relaxed">
+        <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
           {isKo
             ? `모든 점수와 인허가 정보는 주정부 및 카운티 공식 데이터베이스를 기반으로 제공됩니다. (최근 동기화: ${stats.latestSyncDate})`
             : `All inspection scores and license records are sourced directly from official state and county portals. (Last synced: ${stats.latestSyncDate})`}
         </p>
-        <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+        <div className="flex flex-wrap items-center justify-center gap-2.5 pt-1">
           <button
             onClick={onBrowseAll}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-900 text-white text-sm font-bold hover:bg-slate-800 transition shadow-sm"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
               <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
               <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
               <path d="M12 11h4" />
@@ -348,9 +348,9 @@ export default function HomeDashboard({
           </button>
           <button
             onClick={onOpenReport}
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white border border-slate-300 shadow-sm text-xs font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
+            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white border border-slate-300 shadow-sm text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
               <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
               <path d="m15 5 4 4" />
             </svg>

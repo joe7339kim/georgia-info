@@ -95,14 +95,48 @@ def clean_translated_ko(text):
     s = re.sub(r"^(?:,?\s*\([a-zA-Z0-9]+\)|[\d,\s&-]+)+", "", s).strip()
     s = re.sub(r"\s*\((?:PF|Pf|P|C|피|기음)\)\s*\.?", " ", s)
     s = re.sub(r"(?:\s*COS\b[\s:-]*|\s*새로운\s*위반\.?|\s*반복\s*위반\.?|\s*코레\b\.?)+", " ", s)
+
+    ca_endings = [
+        (r"버려졌는데\.?$", "폐기 조치되었습니다."),
+        (r"폐기되었는데\.?$", "폐기 조치되었습니다."),
+        (r"수정되었는데\.?$", "시정 조치되었습니다."),
+        (r"교정되었는데\.?$", "시정 조치되었습니다."),
+        (r"청소되었는데\.?$", "청소 조치되었습니다."),
+        (r"제거되었는데\.?$", "제거 조치되었습니다."),
+        (r"이동되었는데\.?$", "이동 조치되었습니다."),
+        (r"보관되었는데\.?$", "재보관 조치되었습니다."),
+        (r"교육받았는데\.?$", "현장 위생 교육을 실시했습니다."),
+        (r"는데\.?$", "습니다."),
+    ]
+
     lines = [ln.strip() for ln in s.splitlines() if ln.strip()]
     if len(lines) >= 2 and lines[-1].startswith("• 현장 시정 조치:"):
         ca_body = lines[-1].replace("• 현장 시정 조치:", "").strip()
+        for pat, rep in ca_endings:
+            ca_body = re.sub(pat, rep, ca_body)
         prev_joined = "\n".join(lines[:-1])
         prev_joined = re.sub(r"시정\s*조치\s*:\s*.*$", "", prev_joined).strip()
         s = f"{prev_joined}\n• 현장 시정 조치: {ca_body}" if prev_joined else f"• 현장 시정 조치: {ca_body}"
     else:
-        s = "\n".join(lines)
+        fixed_lines = []
+        for ln in lines:
+            if ln.startswith("• 현장 시정 조치:"):
+                ca_body = ln.replace("• 현장 시정 조치:", "").strip()
+                for pat, rep in ca_endings:
+                    ca_body = re.sub(pat, rep, ca_body)
+                fixed_lines.append(f"• 현장 시정 조치: {ca_body}")
+            else:
+                fixed_lines.append(ln)
+        s = "\n".join(fixed_lines)
+
+    s = s.replace(
+        "안전 식품의 조리 시간/온도 조절은 다음과 같이 냉각되어야 합니다.",
+        "시간·온도 관리 대상 식품(TCS)은 조리 후 다음 기준에 따라 냉각해야 합니다.",
+    )
+    s = s.replace(
+        "안전 식품에 대한 시간/온도 관리는",
+        "시간·온도 관리 대상 식품(TCS)은",
+    )
     s = re.sub(r"[ \t]{2,}", " ", s)
     s = re.sub(r"\s+\.", ".", s).strip()
     return s

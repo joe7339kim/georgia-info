@@ -301,10 +301,11 @@ export default function Home() {
     caution: { ko: "89점 이하", en: "≤89" },
     recent_fail: { ko: "최근 1년 79점↓", en: "≤79 (12m)" },
   };
+
   const renderThemeIcon = (t: ExtendedThemeFilter) => {
     if (t === "scored") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
           <path d="m9 11 3 3L22 4" />
         </svg>
@@ -312,7 +313,7 @@ export default function Home() {
     }
     if (t === "perfect") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
           <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
           <path d="M4 22h16" />
@@ -324,7 +325,7 @@ export default function Home() {
     }
     if (t === "gda") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
           <path d="m9 12 2 2 4-4" />
         </svg>
@@ -332,7 +333,7 @@ export default function Home() {
     }
     if (t === "caution") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
           <path d="M12 9v4" />
           <path d="M12 17h.01" />
@@ -341,7 +342,7 @@ export default function Home() {
     }
     if (t === "recent_fail") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <circle cx="12" cy="12" r="10" />
           <line x1="12" x2="12" y1="8" y2="12" />
           <line x1="12" x2="12.01" y1="16" y2="16" />
@@ -350,7 +351,6 @@ export default function Home() {
     }
     return null;
   };
-
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-slate-900 pb-20">
       {openDropdown && (
@@ -361,7 +361,7 @@ export default function Home() {
       )}
 
       {copiedToast && (
-        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition">
+        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition">
           {copiedToast}
         </div>
       )}
@@ -371,12 +371,12 @@ export default function Home() {
           {!isHomeDashboard ? (
             <button
               onClick={resetAllFilters}
-              className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white border border-slate-200 shadow-sm text-xs font-semibold text-slate-700 hover:bg-slate-50 transition"
+              className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm text-sm font-semibold text-slate-700 hover:bg-slate-50 transition"
             >
               {isKo ? "← 홈으로" : "← Home"}
             </button>
           ) : (
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 text-[11px] font-bold text-emerald-800">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200/80 text-xs font-bold text-emerald-800">
               ● {isKo ? "조지아 공식 보건국·농무부 연동" : "Official GA Health & GDA"}
             </span>
           )}
@@ -384,7 +384,7 @@ export default function Home() {
           <div className="hidden rounded-full bg-white p-1 shadow-sm border border-slate-200">
             <button
               onClick={() => setLang("ko")}
-              className={`px-3 py-1 rounded-full text-xs font-semibold transition ${
+              className={`px-3.5 py-1 rounded-full text-sm font-semibold transition ${
                 isKo ? "bg-slate-900 text-white" : "text-slate-600"
               }`}
             >
@@ -392,7 +392,7 @@ export default function Home() {
             </button>
             <button
               onClick={() => setLang("en")}
-              className={`px-3 py-1 rounded-full text-xs font-semibold transition ${
+              className={`px-3.5 py-1 rounded-full text-sm font-semibold transition ${
                 !isKo ? "bg-slate-900 text-white" : "text-slate-600"
               }`}
             >
@@ -402,15 +402,15 @@ export default function Home() {
         </div>
 
         <div className="text-center mb-4">
-          <p className="text-xs font-bold tracking-widest text-emerald-700 mb-1">
+          <p className="text-xs sm:text-sm font-bold tracking-widest text-emerald-700 mb-1">
             GEORGIA KOREAN DINING & FOOD SAFETY
           </p>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             {isKo
-              ? "조지아 한인 식당 위생·인허가 조회"
+              ? "조지아 한인 식당 위생 점수 조회"
               : "Georgia Korean Dining Health Scores"}
           </h1>
-          <p className="text-sm text-slate-500 mt-1">
+          <p className="text-sm sm:text-base text-slate-500 mt-1.5">
             {isKo
               ? "조지아 보건국(GNR·DPH) 위생점수와 농무부(GDA) 정식 인허가를 한눈에 확인하세요."
               : "Verify official GA Health inspection scores, violations, and GDA food licenses."}
@@ -431,13 +431,13 @@ export default function Home() {
                     ? "상호명, 영문명, 도시, 감점 키워드(예: 온도, 손 씻기) 검색..."
                     : "Search restaurant name, city, or violation keyword..."
                 }
-                className="w-full pl-3.5 pr-9 py-2.5 rounded-xl bg-white border border-slate-200 shadow-sm text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"
+                className="w-full pl-4 pr-10 py-3 rounded-xl bg-white border border-slate-200 shadow-sm text-base focus:outline-none focus:ring-2 focus:ring-emerald-600"
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery("")}
                   aria-label="Clear search"
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 w-5 h-5 rounded-full bg-slate-200 text-slate-600 hover:bg-slate-300 flex items-center justify-center text-xs font-bold"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200 text-slate-600 hover:bg-slate-300 flex items-center justify-center text-sm font-bold"
                 >
                   ×
                 </button>
@@ -447,7 +447,7 @@ export default function Home() {
             <div className="relative shrink-0" data-dropdown-zone="true">
               <button
                 onClick={() => setOpenDropdown(openDropdown === "city" ? null : "city")}
-                className={`px-3.5 py-2.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 shadow-sm transition ${
+                className={`px-4 py-3 rounded-xl border text-sm font-semibold flex items-center gap-1.5 shadow-sm transition ${
                   selectedCities.length > 0
                     ? "bg-slate-900 text-white border-slate-900"
                     : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
@@ -455,18 +455,18 @@ export default function Home() {
               >
                 {isKo ? "도시·상권" : "Cities"}
                 {selectedCities.length > 0 && (
-                  <span className="bg-emerald-500 text-white text-[10px] px-1.5 py-0.2 rounded-full font-bold">
+                  <span className="bg-emerald-500 text-white text-xs px-1.5 py-0.2 rounded-full font-bold">
                     {selectedCities.length}
                   </span>
                 )}
-                <span className="text-[10px]">▼</span>
+                <span className="text-xs">▼</span>
               </button>
 
               {openDropdown === "city" && (
-                <div className="absolute right-0 mt-1.5 w-52 max-h-64 overflow-y-auto bg-white rounded-xl shadow-lg border border-slate-200 py-1.5 z-50">
+                <div className="absolute right-0 mt-1.5 w-56 max-h-72 overflow-y-auto bg-white rounded-xl shadow-lg border border-slate-200 py-1.5 z-50">
                   <button
                     onClick={() => setSelectedCities([])}
-                    className="w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-slate-50 border-b border-slate-100"
+                    className="w-full px-4 py-2.5 text-left text-sm flex items-center justify-between hover:bg-slate-50 border-b border-slate-100"
                   >
                     <span
                       className={
@@ -476,7 +476,7 @@ export default function Home() {
                       }
                     >
                       {isKo ? "전체 지역" : "All Areas"}{" "}
-                      <span className="text-[11px] font-normal text-slate-400">
+                      <span className="text-xs font-normal text-slate-400">
                         ({cityCounts.ALL || 0})
                       </span>
                     </span>
@@ -497,7 +497,7 @@ export default function Home() {
                       <button
                         key={city.id}
                         onClick={() => toggleCity(city.id)}
-                        className={`w-full px-3.5 py-2 text-left text-xs flex items-center justify-between hover:bg-slate-50 ${
+                        className={`w-full px-4 py-2.5 text-left text-sm flex items-center justify-between hover:bg-slate-50 ${
                           city.id === "OTHER_OUTSIDE" ? "border-t border-slate-100 mt-1 pt-2" : ""
                         }`}
                       >
@@ -511,7 +511,7 @@ export default function Home() {
                           }
                         >
                           {isKo ? city.ko : city.en}{" "}
-                          <span className="text-[11px] font-normal text-slate-400">
+                          <span className="text-xs font-normal text-slate-400">
                             ({count})
                           </span>
                         </span>
@@ -529,11 +529,11 @@ export default function Home() {
           </div>
 
           {hasActiveFilters && (
-            <div className="flex flex-wrap items-center gap-1.5 mt-2">
+            <div className="flex flex-wrap items-center gap-1.5 mt-2.5">
               {onlyFavorites && (
                 <button
                   onClick={() => setOnlyFavorites(false)}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-500 text-white text-[11px] font-semibold hover:bg-amber-600"
+                  className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500 text-white text-xs sm:text-sm font-semibold hover:bg-amber-600"
                 >
                   {isKo ? "★ 찜한 업소만" : "★ Saved only"}
                   <span className="text-amber-100 ml-0.5">×</span>
@@ -542,7 +542,7 @@ export default function Home() {
               {themeFilter !== "all" && (
                 <button
                   onClick={() => setThemeFilter("all")}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-700 text-white text-[11px] font-semibold hover:bg-emerald-800"
+                  className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-700 text-white text-xs sm:text-sm font-semibold hover:bg-emerald-800"
                 >
                   {renderThemeIcon(themeFilter)}
                   <span>{isKo ? themeLabels[themeFilter].ko : themeLabels[themeFilter].en}</span>
@@ -555,7 +555,7 @@ export default function Home() {
                   <button
                     key={cityId}
                     onClick={() => toggleCity(cityId)}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-800 text-white text-[11px] font-medium hover:bg-slate-700"
+                    className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-slate-800 text-white text-xs sm:text-sm font-medium hover:bg-slate-700"
                   >
                     {found ? (isKo ? found.ko : found.en) : cityId}
                     <span className="text-slate-400 ml-0.5">×</span>
@@ -564,7 +564,7 @@ export default function Home() {
               })}
               <button
                 onClick={resetAllFilters}
-                className="text-[11px] text-slate-500 underline ml-1 hover:text-slate-800"
+                className="text-xs sm:text-sm text-slate-500 underline ml-1 hover:text-slate-800"
               >
                 {isKo ? "전체 해제" : "Clear all"}
               </button>
@@ -590,10 +590,10 @@ export default function Home() {
           />
         ) : (
           <>
-            <div className="space-y-2.5 mb-3">
+            <div className="space-y-3 mb-4">
               {/* 빠른 상태/등급 필터 칩 */}
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="text-xs font-bold text-slate-500 mr-1">
+                <span className="text-xs sm:text-sm font-bold text-slate-600 mr-1">
                   {isKo ? `총 ${filteredItems.length}곳` : `${filteredItems.length} spots`}
                 </span>
                 {(
@@ -602,7 +602,7 @@ export default function Home() {
                   <button
                     key={t}
                     onClick={() => setThemeFilter(t)}
-                    className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ${
                       themeFilter === t
                         ? t === "recent_fail"
                           ? "bg-rose-600 text-white border-rose-600"
@@ -616,7 +616,7 @@ export default function Home() {
                 ))}
                 <button
                   onClick={() => setOnlyFavorites((prev) => !prev)}
-                  className={`px-2.5 py-1 rounded-full text-xs font-semibold border transition ${
+                  className={`px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ${
                     onlyFavorites
                       ? "bg-amber-500 text-white border-amber-500"
                       : "bg-white text-slate-700 border-slate-200 hover:bg-amber-50"
@@ -627,10 +627,10 @@ export default function Home() {
               </div>
 
               {/* 고도화된 5종 정렬 바 */}
-              <div className="flex items-center justify-end gap-1 text-xs flex-wrap">
+              <div className="flex items-center justify-end gap-1 text-xs sm:text-sm flex-wrap">
                 <button
                   onClick={() => setSortBy("recent")}
-                  className={`px-2.5 py-1 rounded-lg transition ${
+                  className={`px-3 py-1.5 rounded-lg transition ${
                     sortBy === "recent"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -642,7 +642,7 @@ export default function Home() {
                   onClick={() =>
                     setSortBy(sortBy === "score_desc" ? "score_asc" : "score_desc")
                   }
-                  className={`px-2.5 py-1 rounded-lg transition ${
+                  className={`px-3 py-1.5 rounded-lg transition ${
                     sortBy === "score_desc" || sortBy === "score_asc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -658,7 +658,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("avg_desc")}
-                  className={`px-2.5 py-1 rounded-lg transition ${
+                  className={`px-3 py-1.5 rounded-lg transition ${
                     sortBy === "avg_desc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -668,7 +668,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("count_desc")}
-                  className={`px-2.5 py-1 rounded-lg transition ${
+                  className={`px-3 py-1.5 rounded-lg transition ${
                     sortBy === "count_desc"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -678,7 +678,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("name")}
-                  className={`px-2.5 py-1 rounded-lg transition ${
+                  className={`px-3 py-1.5 rounded-lg transition ${
                     sortBy === "name"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -691,14 +691,14 @@ export default function Home() {
 
             {filteredItems.length === 0 ? (
               <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
-                <p className="text-sm font-semibold text-slate-700">
+                <p className="text-base font-semibold text-slate-700">
                   {isKo
                     ? "선택하신 조건에 맞는 한인 업소가 없습니다."
                     : "No matching restaurants found."}
                 </p>
                 <button
                   onClick={resetAllFilters}
-                  className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800 transition"
+                  className="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition"
                 >
                   {isKo ? "홈으로 돌아가기" : "Back to Home"}
                 </button>
@@ -722,7 +722,7 @@ export default function Home() {
               <div className="mt-6 text-center">
                 <button
                   onClick={() => setVisibleCount((prev) => prev + 12)}
-                  className="w-full sm:w-auto px-8 py-3 rounded-2xl bg-white border border-slate-300 shadow-sm text-sm font-bold text-slate-800 hover:bg-slate-50 transition"
+                  className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white border border-slate-300 shadow-sm text-base font-bold text-slate-800 hover:bg-slate-50 transition"
                 >
                   {isKo
                     ? `더 보기 (${visibleItems.length} / ${filteredItems.length})`
@@ -731,8 +731,8 @@ export default function Home() {
               </div>
             )}
 
-            <div className="mt-10 pt-6 border-t border-slate-200/80 text-center space-y-2">
-              <p className="text-xs text-slate-500">
+            <div className="mt-10 pt-6 border-t border-slate-200/80 text-center space-y-2.5">
+              <p className="text-xs sm:text-sm text-slate-500">
                 {isKo
                   ? "찾으시는 한인 식당이나 베이커리가 없나요? 정보를 알려주시면 검증 후 등록합니다."
                   : "Missing a Korean restaurant or bakery? Let us know!"}
@@ -742,9 +742,9 @@ export default function Home() {
                   setReportPresetItem(null);
                   setReportModalOpen(true);
                 }}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white border border-slate-300 shadow-sm text-xs font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white border border-slate-300 shadow-sm text-sm font-semibold text-slate-700 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition"
               >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-slate-500 shrink-0">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
                   <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z" />
                   <path d="m15 5 4 4" />
                 </svg>
@@ -758,7 +758,7 @@ export default function Home() {
       {showTopBtn && (
         <button
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          className="fixed bottom-6 right-6 w-11 h-11 rounded-full bg-slate-900 text-white shadow-lg flex items-center justify-center text-base font-bold hover:bg-slate-800 transition z-40"
+          className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-slate-900 text-white shadow-lg flex items-center justify-center text-lg font-bold hover:bg-slate-800 transition z-40"
           title="Top"
         >
           ↑

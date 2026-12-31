@@ -346,10 +346,12 @@
     },
     "raw_details": "POETREE CAFE 45 Old Peachtree Rd NE Suite 1500 Suwanee, GA 30024 MOST RECENT INSPECTION Food 2025 | Routine August 4, 2026 | 96 A View Inspection",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=d2e3762e-61c8-4a5e-bce8-2c0b45855b4d",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 3,
+    "avg_score": 94.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
+    ]
   },
   {
     "id": "dph-rest-johnscreek-009",
@@ -730,7 +732,9 @@
     "inspection_count": 1,
     "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수"
+    ]
   },
   {
     "id": "dph-rest-duluth-017",
@@ -876,10 +880,12 @@
     },
     "raw_details": "SIMFULL | 2855 lawrenceville-suwanee RD ste 910 suwanee GA 30024 | 97 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=16afe36f-e500-4ea0-891b-0c8e4f71f0ca",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 3,
+    "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-duluth-021",
@@ -1166,10 +1172,13 @@
     "health_exact_name": "MAMA S CRAWFISH AND WINGS",
     "permit_number": "42B6D785-DE8C-453E-BA77-45603A3CBA1C",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=42b6d785-de8c-453e-ba77-45603a3cba1c",
-    "inspection_count": 1,
-    "avg_score": 96.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 3,
+    "avg_score": 79.7,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-savannah-028",
@@ -1262,10 +1271,12 @@
     },
     "raw_details": "CAP'T LOUI | 3330 Satellite Blvd., Suite 4 Duluth GA 30096 | 96 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=475a60e7-89a7-4e6c-b08c-6bb2f3a985c2",
-    "inspection_count": 1,
+    "inspection_count": 5,
     "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
+    ]
   },
   {
     "id": "dph-rest-duluth-031",
@@ -1309,10 +1320,13 @@
     "health_exact_name": "IHOP",
     "permit_number": "202CAD13-507D-48D0-9353-64F6BE35F79E",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=202cad13-507d-48d0-9353-64f6be35f79e",
-    "inspection_count": 1,
-    "avg_score": 90.0,
+    "inspection_count": 3,
+    "avg_score": 96.7,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
+    ]
   },
   {
     "id": "dph-rest-suwanee-032",
@@ -1597,10 +1611,14 @@
     },
     "raw_details": "ATL SUSHI PHO | 1152 Auburn Rd. Suite 201 Mulberry GA 30019 | 92 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=cc0626ab-7d0b-4946-85a2-926c812272b1",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 5,
+    "avg_score": 87.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+      "일회용 장갑 올바른 교체 및 사용"
+    ]
   },
   {
     "id": "dph-rest-suwanee-046",
@@ -1929,10 +1947,13 @@
     "health_exact_name": "DAI SAKI SUSHI",
     "permit_number": "33113B47-A112-4504-AAC1-4A65E1079B35",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=33113b47-a112-4504-aac1-4a65e1079b35",
-    "inspection_count": 1,
-    "avg_score": 94.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 3,
+    "avg_score": 89.0,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "농산물·식재료 세척 기준 준수"
+    ]
   },
   {
     "id": "dph-rest-duluth-054",
@@ -2176,10 +2197,13 @@
     "health_exact_name": "Doshi Sushi",
     "permit_number": "AC43B29E-B919-4044-9533-5665635C2DA2",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=ac43b29e-b919-4044-9533-5665635c2da2",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 4,
+    "avg_score": 94.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구, 냉장고 및 주방 설비 청결 유지",
+      "주방 조명 조도 및 환기 후드 설비 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-059",
@@ -3204,10 +3228,13 @@
     "health_exact_name": "KANI HOUSE",
     "permit_number": "250E646A-B154-4882-894F-F6F03EB21253",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=250e646a-b154-4882-894f-f6f03eb21253",
-    "inspection_count": 1,
-    "avg_score": 93.0,
+    "inspection_count": 4,
+    "avg_score": 86.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+    ]
   },
   {
     "id": "dph-rest-atlanta-089",
@@ -3544,10 +3571,12 @@
     "health_exact_name": "KIRIN HOUSE",
     "permit_number": "E4CEFF22-6C78-4881-81A1-647B20C04810",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=e4ceff22-6c78-4881-81a1-647b20c04810",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 4,
+    "avg_score": 89.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
+    ]
   },
   {
     "id": "dph-rest-doraville-104",
@@ -3642,10 +3671,13 @@
     "health_exact_name": "ZOONG GUK JIB",
     "permit_number": "9555110D-070B-496D-B13F-4A984B41D08A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=9555110d-070b-496d-b13f-4a984b41d08a",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 2,
+    "avg_score": 89.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-106",
@@ -3689,10 +3721,13 @@
     "health_exact_name": "YUKI",
     "permit_number": "DBF35817-2333-426B-BF5E-DA1DCE38BE79",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=dbf35817-2333-426b-bf5e-da1dce38be79",
-    "inspection_count": 1,
-    "avg_score": 93.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 83.6,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-107",
@@ -3736,10 +3771,14 @@
     "health_exact_name": "YOUNG CHOW LOO",
     "permit_number": "B4C88AC7-ABCE-49B5-81E5-19EAD7A9294D",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=b4c88ac7-abce-49b5-81e5-19ead7a9294d",
-    "inspection_count": 1,
-    "avg_score": 90.0,
+    "inspection_count": 5,
+    "avg_score": 91.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]",
+      "주방 조명 조도 및 환기 후드 설비 유지 [연속 반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-duluth-108",
@@ -4280,10 +4319,12 @@
     "health_exact_name": "PAIK'S NOODLE",
     "permit_number": "F5EEE576-F65B-48D9-99B2-3FFA447439B8",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=f5eee576-f65b-48d9-99b2-3ffa447439b8",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 5,
+    "avg_score": 90.6,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-doraville-120",
@@ -4426,10 +4467,13 @@
     "health_exact_name": "GOLDEN BUDDHA RESTAURANT",
     "permit_number": "F698E2FD-3B53-4619-9432-A46FB17EA8AF",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=f698e2fd-3b53-4619-9432-a46fb17ea8af",
-    "inspection_count": 1,
-    "avg_score": 93.0,
+    "inspection_count": 4,
+    "avg_score": 95.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "과일·채소 세척 및 오염 방지 관리"
+    ]
   },
   {
     "id": "dph-rest-duluth-126",
@@ -4473,10 +4517,13 @@
     },
     "raw_details": "KOQUIO | 1290 Old Peachtree Rd NW Ste R101, Duluth, GA 30097 | 93 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=538080c7-ce6a-45c3-b487-f7770d6b9b7d",
-    "inspection_count": 1,
-    "avg_score": 93.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 86.4,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "과일·채소 세척 및 오염 방지 관리"
+    ]
   },
   {
     "id": "dph-rest-duluth-127",
@@ -4761,10 +4808,12 @@
     "health_exact_name": "PELICANA",
     "permit_number": "230E2190-FEC2-4BA3-B4BE-546EAF1F3ABC",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=230e2190-fec2-4ba3-b4be-546eaf1f3abc",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 4,
+    "avg_score": 96.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
+    ]
   },
   {
     "id": "dph-rest-johnscreek-134",
@@ -4905,10 +4954,14 @@
     "health_exact_name": "BON BON",
     "permit_number": "16A7D4F6-2CD6-450C-B9CD-C75F698B5717",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=16a7d4f6-2cd6-450c-b9cd-c75f698b5717",
-    "inspection_count": 1,
-    "avg_score": 91.0,
+    "inspection_count": 3,
+    "avg_score": 94.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "일회용 장갑 올바른 교체 및 사용"
+    ]
   },
   {
     "id": "dph-rest-duluth-137",
@@ -4952,10 +5005,14 @@
     "health_exact_name": "CHOONG MAN CHICKEN DULUTH",
     "permit_number": "A6F94402-0074-41B0-ACC3-A6EB1F049A65",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=a6f94402-0074-41b0-acc3-a6eb1f049a65",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 4,
+    "avg_score": 91.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구, 냉장고 및 주방 설비 청결 유지",
+      "화장실 위생 관리 및 환기·청결 유지",
+      "주방 조명 조도 및 환기 후드 설비 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-138",
@@ -5050,10 +5107,13 @@
     "health_exact_name": "HONEY PIG",
     "permit_number": "A99D70F9-A21E-4D57-BF0F-2A026C6E77F4",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=a99d70f9-a21e-4d57-bf0f-2a026c6e77f4",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 5,
+    "avg_score": 91.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "바닥·벽·천장 등 시설 청결 및 보수"
+    ]
   },
   {
     "id": "dph-rest-duluth-141",
@@ -5148,10 +5208,12 @@
     "health_exact_name": "Sambong Naengmyun",
     "permit_number": "BA16E81F-7D8B-4C8F-8A5B-3474B37060C3",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=ba16e81f-7d8b-4c8f-8a5b-3474b37060c3",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 5,
+    "avg_score": 86.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-duluth-143",
@@ -5245,10 +5307,13 @@
     "health_exact_name": "SAMBONG SUWANEE",
     "permit_number": "DFC117A7-E316-4732-B4F7-CDBF59287C62",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=dfc117a7-e316-4732-b4f7-cdbf59287c62",
-    "inspection_count": 1,
-    "avg_score": 99.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 78.8,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-145",
@@ -5439,10 +5504,12 @@
     "health_exact_name": "678 KOREAN BBQ",
     "permit_number": "4ADC9792-97C3-4B50-95D5-32D73C93DD99",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=4adc9792-97c3-4b50-95d5-32d73c93dd99",
-    "inspection_count": 1,
-    "avg_score": 91.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 85.8,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "식재료 분리 보관 및 교차오염 방지"
+    ]
   },
   {
     "id": "dph-rest-duluth-151",
@@ -5486,10 +5553,12 @@
     "health_exact_name": "DUBU GONG BANG",
     "permit_number": "857F2D3B-F048-409C-A44E-18B85915C0E1",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=857f2d3b-f048-409c-a44e-18b85915c0e1",
-    "inspection_count": 1,
-    "avg_score": 91.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 86.0,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "식재료 분리 보관 및 교차오염 방지"
+    ]
   },
   {
     "id": "dph-rest-duluth-152",
@@ -5881,10 +5950,12 @@
     "health_exact_name": "NAJU MYUNOK",
     "permit_number": "D079E0F0-3A39-43EB-949A-EC84F11DD19D",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=d079e0f0-3a39-43eb-949a-ec84f11dd19d",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 5,
+    "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-duluth-161",
@@ -5928,10 +5999,12 @@
     "health_exact_name": "88 TOFU",
     "permit_number": "43E7264D-8678-464C-B3AF-0182AD64FC85",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=43e7264d-8678-464c-b3af-0182ad64fc85",
-    "inspection_count": 1,
-    "avg_score": 96.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 76.2,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+    ]
   },
   {
     "id": "dph-rest-johnscreek-162",
@@ -6027,7 +6100,9 @@
     "inspection_count": 1,
     "avg_score": 99.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "주방 조명 조도 및 환기 후드 설비 유지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-164",
@@ -6324,10 +6399,14 @@
     "health_exact_name": "SGD TOFU HOUSE",
     "permit_number": "1C031612-417C-4D8A-A8B2-4AFECAE2D6D0",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=1c031612-417c-4d8a-a8b2-4afecae2d6d0",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 4,
+    "avg_score": 86.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지 [연속 반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-suwanee-172",
@@ -6422,10 +6501,14 @@
     },
     "raw_details": "COW WOW KOREAN BBQ | 2850 lawrenceville-suwanee RD ste F suwanee GA 30024 | 94 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=31c431bd-93fd-444d-85bf-39fe43d25f84",
-    "inspection_count": 1,
+    "inspection_count": 3,
     "avg_score": 94.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-174",
@@ -6469,10 +6552,13 @@
     },
     "raw_details": "GOPCHANG SALON | 2850 Lawrenceville-Suwanee Rd #10-12, Suwanee, GA 30024 | 95 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=0b7669ed-a804-4a76-a275-1cedae09abfe",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 3,
+    "avg_score": 89.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "화장실 위생 관리 및 환기·청결 유지",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-duluth-175",
@@ -6567,10 +6653,13 @@
     "health_exact_name": "BALLY BUDAEJJIGAE",
     "permit_number": "9AE29FF6-B900-4DA9-AB9C-82A4A0CD0111",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=9ae29ff6-b900-4da9-ab9c-82a4a0cd0111",
-    "inspection_count": 1,
-    "avg_score": 93.0,
+    "inspection_count": 5,
+    "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "행주·물수건 소독액 농도 및 위생적 보관"
+    ]
   },
   {
     "id": "dph-rest-duluth-177",
@@ -6614,10 +6703,14 @@
     "health_exact_name": "JANG DOK DAE",
     "permit_number": "BBA88DF4-4CD8-4A8C-B804-F23E2812EBD2",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=bba88df4-4cd8-4a8c-b804-f23e2812ebd2",
-    "inspection_count": 1,
-    "avg_score": 91.0,
+    "inspection_count": 5,
+    "avg_score": 90.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
+    ]
   },
   {
     "id": "dph-rest-duluth-178",
@@ -6661,8 +6754,8 @@
     "health_exact_name": "Jok Ga A Dong Chim",
     "permit_number": "B9DA4ECE-558E-4187-B4E6-F39A080A335A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=b9da4ece-558e-4187-b4e6-f39a080a335a",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 5,
+    "avg_score": 92.6,
     "has_recent_fail": false,
     "latest_violations_summary": []
   },
@@ -6859,10 +6952,14 @@
     "health_exact_name": "770 BBQ",
     "permit_number": "8FBCDF68-A9D1-4345-958F-678F4D68ED51",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=8fbcdf68-a9d1-4345-958f-678f4d68ed51",
-    "inspection_count": 1,
-    "avg_score": 90.0,
+    "inspection_count": 3,
+    "avg_score": 88.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "식품 용기 라벨링 및 원재료·알레르기 표기",
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-lagrange-184",
@@ -7197,10 +7294,14 @@
     },
     "raw_details": "BUTTUMAK | 45 Satellite Blvd NW, Suwanee, GA 30024 | 91 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=6378446f-1166-4eb7-a875-43a3b53e37b9",
-    "inspection_count": 1,
-    "avg_score": 91.0,
+    "inspection_count": 4,
+    "avg_score": 86.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관 [연속 반복 위반]",
+      "조리 기구, 냉장고 및 주방 설비 청결 유지 [연속 반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-hinesville-196",
@@ -7388,10 +7489,14 @@
     "health_exact_name": "Iron Age",
     "permit_number": "B12CED6E-6E7F-4052-8B03-F50A5017D2AE",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=b12ced6e-6e7f-4052-8b03-f50a5017d2ae",
-    "inspection_count": 1,
-    "avg_score": 91.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 87.0,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장",
+      "과일·채소 세척 및 오염 방지 관리"
+    ]
   },
   {
     "id": "dph-rest-doraville-203",
@@ -7681,10 +7786,13 @@
     "health_exact_name": "SODEULNYUK",
     "permit_number": "E55A4A8C-AC35-4D58-8CB0-71336FAED292",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=e55a4a8c-ac35-4d58-8cb0-71336faed292",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 4,
+    "avg_score": 90.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-211",
@@ -8029,10 +8137,12 @@
     "health_exact_name": "CREPES SQUARE",
     "permit_number": "AA922D21-CA15-452A-AE74-60CA244B9D71",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=aa922d21-ca15-452a-ae74-60ca244b9d71",
-    "inspection_count": 1,
-    "avg_score": 99.0,
+    "inspection_count": 4,
+    "avg_score": 95.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
+    ]
   },
   {
     "id": "dph-rest-unioncity-220",
@@ -8123,10 +8233,12 @@
     "health_exact_name": "GLAM",
     "permit_number": "52CE2A67-43E0-48A4-904C-960EE5305813",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=52ce2a67-43e0-48a4-904c-960ee5305813",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 3,
+    "avg_score": 92.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-columbus-222",
@@ -8217,10 +8329,12 @@
     "health_exact_name": "HANSHIN POCHA",
     "permit_number": "9354CC7C-7F30-42C4-8F7E-1A78F2FFC684",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=9354cc7c-7f30-42c4-8f7e-1a78f2ffc684",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 3,
+    "avg_score": 94.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-savannah-226",
@@ -8552,7 +8666,9 @@
     "inspection_count": 1,
     "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
+    ]
   },
   {
     "id": "dph-rest-doraville-242",
@@ -8740,10 +8856,14 @@
     "health_exact_name": "THE COFFEE BY HAND",
     "permit_number": "AFB04CB8-A5ED-426A-AC1E-9B5949D89D13",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=afb04cb8-a5ed-426a-ac1e-9b5949d89d13",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 5,
+    "avg_score": 92.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "행주·물수건 소독액 농도 및 위생적 보관",
+      "과일·채소 세척 및 오염 방지 관리",
+      "일회용 장갑 올바른 교체 및 사용"
+    ]
   },
   {
     "id": "dph-rest-suwanee-249",
@@ -8787,10 +8907,14 @@
     "health_exact_name": "CAFFE BEAN",
     "permit_number": "59A55D7A-C8C5-4470-8AAB-00D36E506528",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=59a55d7a-c8c5-4470-8aab-00d36e506528",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 4,
+    "avg_score": 95.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장"
+    ]
   },
   {
     "id": "dph-rest-duluth-250",
@@ -8834,10 +8958,13 @@
     "health_exact_name": "CAFE FLAT",
     "permit_number": "01DCBF8E-C8BB-47D6-9405-35CE8DEBAB1E",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=01dcbf8e-c8bb-47d6-9405-35ce8debab1e",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 4,
+    "avg_score": 90.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
+    ]
   },
   {
     "id": "dph-rest-buford-252",
@@ -9446,10 +9573,13 @@
     "health_exact_name": "EOMMA CHANS CATERING",
     "permit_number": "A63B67DC-8AF2-4F16-941F-EF4FEEAE842C",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=a63b67dc-8af2-4f16-941f-ef4feeae842c",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 3,
+    "avg_score": 91.7,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "농산물·식재료 세척 기준 준수 [연속 반복 위반]",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+    ]
   },
   {
     "id": "dph-rest-doraville-266",
@@ -9590,10 +9720,14 @@
     },
     "raw_details": "HANSEL AND GRETEL BAKERY CAFE | 2131 Pleasant Hill Rd #101, Duluth, GA 30096 | 93 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=a966c597-f9eb-4d19-b6c0-73b89f10c2cf",
-    "inspection_count": 1,
-    "avg_score": 93.0,
+    "inspection_count": 4,
+    "avg_score": 91.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
+      "개인 위생, 머리망·모자 착용 및 청결한 복장"
+    ]
   },
   {
     "id": "dph-rest-doraville-269",
@@ -10100,10 +10234,13 @@
     "health_exact_name": "SWEET HUT BAKERY AND CAFE",
     "permit_number": "5707417B-4712-485F-BFCC-E6217AC51D44",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=5707417b-4712-485f-bfcc-e6217ac51d44",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 5,
+    "avg_score": 82.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "조리 기구 및 식품 접촉면 세척·소독"
+    ]
   },
   {
     "id": "dph-rest-duluth-280",
@@ -10472,7 +10609,11 @@
     "inspection_count": 1,
     "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "직원 건강 상태 관리 및 보고 절차",
+      "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
+      "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-292",
@@ -10613,10 +10754,14 @@
     "health_exact_name": "GONGGAN",
     "permit_number": "20039569-1731-4C42-A7D0-A16333568CDD",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=20039569-1731-4c42-a7d0-a16333568cdd",
-    "inspection_count": 1,
-    "avg_score": 93.0,
+    "inspection_count": 2,
+    "avg_score": 94.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "식품 용기 라벨링 및 원재료·알레르기 표기"
+    ]
   },
   {
     "id": "dph-rest-duluth-295",
@@ -10758,10 +10903,13 @@
     "health_exact_name": "RAMYUN GALLERY",
     "permit_number": "F560BE28-BD85-4A82-9617-D6527333A301",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=f560be28-bd85-4a82-9617-d6527333a301",
-    "inspection_count": 1,
-    "avg_score": 91.0,
+    "inspection_count": 3,
+    "avg_score": 94.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "승인된 출처의 안전한 식재료 사용",
+      "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지"
+    ]
   },
   {
     "id": "dph-rest-duluth-298",
@@ -10954,10 +11102,12 @@
     "health_exact_name": "SSONGS HOTDOG",
     "permit_number": "76CE3655-B4ED-4641-A251-D9A9586E0EA8",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=76ce3655-b4ed-4641-a251-d9a9586e0ea8",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 2,
+    "avg_score": 98.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+    ]
   },
   {
     "id": "dph-rest-suwanee-302",
@@ -11202,10 +11352,13 @@
     "health_exact_name": "THE BIBIMBAB",
     "permit_number": "8001DA85-389B-4CD1-8DE9-DADB0637BCBF",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=8001da85-389b-4cd1-8de9-dadb0637bcbf",
-    "inspection_count": 1,
-    "avg_score": 95.0,
+    "inspection_count": 3,
+    "avg_score": 89.3,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-307",
@@ -11249,10 +11402,12 @@
     "health_exact_name": "WABA 2",
     "permit_number": "7DE8E86C-B886-4DC6-B16B-282AD249ED0D",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=7de8e86c-b886-4dc6-b16b-282ad249ed0d",
-    "inspection_count": 1,
-    "avg_score": 94.0,
+    "inspection_count": 3,
+    "avg_score": 94.7,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성 [연속 반복 위반]"
+    ]
   },
   {
     "id": "dph-rest-duluth-308",
@@ -11347,10 +11502,12 @@
     "health_exact_name": "BREAD MUSEUM",
     "permit_number": "13B363E5-3C63-4638-AD75-E47A5C9F50B4",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=13b363e5-3c63-4638-ad75-e47a5c9f50b4",
-    "inspection_count": 1,
-    "avg_score": 97.0,
+    "inspection_count": 4,
+    "avg_score": 96.2,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "개인 위생, 머리망·모자 착용 및 청결한 복장"
+    ]
   },
   {
     "id": "dph-rest-buford-310",
@@ -11397,7 +11554,9 @@
     "inspection_count": 1,
     "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "기타 공중보건 및 식품위생 관련 규정 준수"
+    ]
   },
   {
     "id": "dph-rest-suwanee-311",
@@ -11787,10 +11946,13 @@
     },
     "raw_details": "109 GOM BBQ | 1291 Old Peachtree Rd, Suwanee, GA 30024 | 95 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=f539c582-7af1-4eb8-a738-fdb269b0ed32",
-    "inspection_count": 1,
-    "avg_score": 95.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "inspection_count": 5,
+    "avg_score": 83.0,
+    "has_recent_fail": true,
+    "latest_violations_summary": [
+      "진공포장·훈제·초밥 산도 조절 등 특별 공정 계획 준수",
+      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
+    ]
   },
   {
     "id": "dph-rest-duluth-319",
@@ -11834,10 +11996,13 @@
     },
     "raw_details": "MINI HOT POT RESTAURANT | 2174 Pleasant Hill Rd, Duluth, GA 30096 | 92 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=2ab00a9d-74da-4985-be4a-703c3a0f64ee",
-    "inspection_count": 1,
-    "avg_score": 92.0,
+    "inspection_count": 5,
+    "avg_score": 94.4,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "조리 기구 및 식품 접촉면 세척·소독",
+      "조리 완료 식품(RTE) 7일 보관 날짜 표시"
+    ]
   },
   {
     "id": "dph-rest-buford-320",
@@ -11927,10 +12092,12 @@
     },
     "raw_details": "THRILL KOREAN STEAK AND BAR | 2925 Buford Dr Ste 1300, Buford, GA 30519 | 96 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=6be82a70-31cd-4154-99f7-a96ff34a5121",
-    "inspection_count": 1,
-    "avg_score": 96.0,
+    "inspection_count": 4,
+    "avg_score": 90.8,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "생식·덜 익힌 동물성 식품 소비자 주의문구 고지"
+    ]
   },
   {
     "id": "dph-rest-atlanta-322",
@@ -12212,10 +12379,12 @@
     },
     "raw_details": "AGING KATSU | 2820 Lawrenceville Suwanee Rd, Suwanee, GA 30024 | 99 / A",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=c5e4ed6c-2fae-4fcc-b752-2d4bb83b6b16",
-    "inspection_count": 1,
-    "avg_score": 99.0,
+    "inspection_count": 3,
+    "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "주방 조명 조도 및 환기 후드 설비 유지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-328",
@@ -12262,7 +12431,9 @@
     "inspection_count": 1,
     "avg_score": 99.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [
+      "일회용 식기·용기 위생적 보관 및 재사용 금지"
+    ]
   },
   {
     "id": "dph-rest-suwanee-329",

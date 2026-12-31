@@ -8,18 +8,41 @@
   --line: #e4dccf;
 }
 
-body {
-  background:
-    radial-gradient(900px 420px at 0% -10%, #efe2c8 0%, transparent 60%),
-    radial-gradient(700px 380px at 100% 0%, #e7efe4 0%, transparent 55%),
-    var(--background);
-  color: var(--foreground);
-  font-family:
-    "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI",
-    sans-serif;
-}
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
 
-button,
-input {
-  font-family: inherit;
+  @media (max-width: 639px) {
+    html {
+      font-size: 17px;
+    }
+  }
+
+  body {
+    background:
+      radial-gradient(900px 420px at 0% -10%, #efe2c8 0%, transparent 60%),
+      radial-gradient(700px 380px at 100% 0%, #e7efe4 0%, transparent 55%),
+      var(--background);
+    color: var(--foreground);
+    font-family:
+      "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI",
+      sans-serif;
+    line-height: 1.6;
+    letter-spacing: -0.015em;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
 }
