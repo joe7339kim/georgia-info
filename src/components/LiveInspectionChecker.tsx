@@ -31,12 +31,16 @@ export default function LiveInspectionChecker({
     return 'checking';
   });
   const [newDate, setNewDate] = useState<string>('');
+  const [fadingOut, setFadingOut] = useState<boolean>(false);
 
   useEffect(() => {
     if (!restaurantId || !permitNumber || permitNumber.startsWith('GDA-')) {
       setSyncState('hidden');
       return;
     }
+
+    setFadingOut(false);
+    setSyncState('checking');
 
     let isMounted = true;
     const controller = new AbortController();
@@ -87,11 +91,30 @@ export default function LiveInspectionChecker({
     };
   }, [restaurantId, permitNumber, onUpdateDetected]);
 
+  // 'up_to_date' 또는 'updated' 상태 진입 시 3초 후 페이드 아웃 및 공간 제거
+  useEffect(() => {
+    if (syncState !== 'up_to_date' && syncState !== 'updated') return;
+
+    const fadeTimer = setTimeout(() => {
+      setFadingOut(true);
+    }, 3000);
+
+    const hideTimer = setTimeout(() => {
+      setSyncState('hidden');
+    }, 3400);
+
+    return () => {
+      clearTimeout(fadeTimer);
+      clearTimeout(hideTimer);
+    };
+  }, [syncState]);
+
   if (syncState === 'hidden') return null;
 
+  const fadeClass = fadingOut ? 'opacity-0 pointer-events-none' : 'opacity-100';
   const baseClass = compact
-    ? 'px-3 py-2 text-xs rounded-lg border transition-all duration-300 flex items-center justify-between gap-2'
-    : 'px-4 py-2.5 text-xs sm:text-sm rounded-xl border transition-all duration-300 flex items-center justify-between gap-2';
+    ? `px-3 py-2 text-xs rounded-lg border transition-opacity duration-400 flex items-center justify-between gap-2 ${fadeClass}`
+    : `px-4 py-2.5 text-xs sm:text-sm rounded-xl border transition-opacity duration-400 flex items-center justify-between gap-2 ${fadeClass}`;
 
   if (syncState === 'checking') {
     return (

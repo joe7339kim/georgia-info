@@ -117,7 +117,22 @@ export default function RestaurantDetailClient({
       ? item.avg_score.toFixed(1)
       : null;
 
+  const exactPlaceName = item.health_exact_name || item.en_name || item.ko_name;
+  const mapQuery = encodeURIComponent(
+    `${exactPlaceName} ${item.address || `${item.city || ""} GA`}`.trim()
+  );
+  const baseMapUrl = [
+    "https://www" + ".google.com",
+    "maps",
+    "search",
+    "?api=1&query=" + mapQuery,
+  ].join("/");
+  const resolvedMapUrl = item.google_place_id
+    ? `${baseMapUrl}&query_place_id=${encodeURIComponent(item.google_place_id)}`
+    : mapUrl || baseMapUrl;
+
   return (
+
     <main className="max-w-3xl mx-auto px-4 pt-6 space-y-6">
       {/* 실시간 최신 검사 동기화 상태 배너 */}
       {!isGda && (
@@ -182,7 +197,7 @@ export default function RestaurantDetailClient({
               {item.address && (
                 <div>
                   <a
-                    href={mapUrl}
+                    href={resolvedMapUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     title="구글 지도에서 보기"
@@ -343,9 +358,9 @@ export default function RestaurantDetailClient({
           })()}
         {/* 구글 방문자 평점 & 후기 요약 바 */}
         {typeof item.google_rating === "number" && (
-          <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-3 rounded-xl bg-amber-50/75 border border-amber-200/85">
+          <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1 text-base sm:text-lg font-black text-amber-800 tabular-nums">
+              <span className="inline-flex items-center gap-1 text-base sm:text-lg font-black text-slate-900 tabular-nums">
                 <svg
                   viewBox="0 0 24 24"
                   fill="currentColor"
@@ -355,10 +370,10 @@ export default function RestaurantDetailClient({
                 </svg>
                 <span>{item.google_rating.toFixed(1)}</span>
               </span>
-              <span className="text-xs sm:text-sm font-bold text-slate-800 tabular-nums">
+              <span className="text-xs sm:text-sm font-bold text-slate-700 tabular-nums">
                 구글 후기{" "}
                 {typeof item.google_review_count === "number"
-                  ? `${item.google_review_count.toLocaleString()}개`
+                  ? `${item.google_review_count.toLocaleString("en-US")}개`
                   : "확인됨"}
               </span>
               {item.google_checked_date && (
@@ -368,15 +383,79 @@ export default function RestaurantDetailClient({
               )}
             </div>
             <a
-              href={mapUrl}
+              href={resolvedMapUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-amber-900 hover:text-amber-950 underline underline-offset-2"
+              className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-slate-700 hover:text-emerald-700 underline underline-offset-2"
             >
               <span>구글 리뷰 보기 ↗</span>
             </a>
           </div>
         )}
+        {typeof item.google_rating === "number" &&
+          currentNumericScore !== null &&
+          currentNumericScore > 0 && (
+            <div
+              className={`px-4 py-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center gap-2 ${
+                currentNumericScore >= 90 && item.google_rating >= 4.3
+                  ? "bg-emerald-50/90 border-emerald-200 text-emerald-900"
+                  : currentNumericScore <= 85 && item.google_rating >= 4.3
+                  ? "bg-amber-50/90 border-amber-300 text-amber-900"
+                  : "bg-slate-50 border-slate-200 text-slate-700"
+              }`}
+            >
+              {currentNumericScore >= 90 && item.google_rating >= 4.3 ? (
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4 text-emerald-600 shrink-0"
+                >
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                  <path d="m9 11 3 3L22 4" />
+                </svg>
+              ) : currentNumericScore <= 85 && item.google_rating >= 4.3 ? (
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4 text-amber-600 shrink-0"
+                >
+                  <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
+                  <path d="M12 9v4" />
+                  <path d="M12 17h.01" />
+                </svg>
+              ) : (
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="w-4 h-4 text-slate-500 shrink-0"
+                >
+                  <line x1="18" x2="18" y1="20" y2="10" />
+                  <line x1="12" x2="12" y1="20" y2="4" />
+                  <line x1="6" x2="6" y1="20" y2="14" />
+                </svg>
+              )}
+              <span>
+                {currentNumericScore >= 90 && item.google_rating >= 4.3
+                  ? "보건국 A등급(90점↑)과 구글 고평점(4.3★↑)을 모두 충족한 클린 맛집입니다."
+                  : currentNumericScore <= 85 && item.google_rating >= 4.3
+                  ? "구글 평점은 높지만 최근 위생점수가 85점 이하이므로 아래 세부 점검 내역을 확인하세요."
+                  : "정부 공식 위생점수와 실제 방문자 구글 평점을 함께 비교할 수 있습니다."}
+              </span>
+            </div>
+          )}
+
       </section>
 
       {/* 2. 회차별 검사 이력 & 위반 조항 상세 리스트 */}

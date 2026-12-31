@@ -32,7 +32,7 @@ export default function DetailModal({
   onShareItem,
   onOpenReport,
 }: DetailModalProps) {
-  const [openIdx, setOpenIdx] = useState<number>(0);
+  const [openIdx, setOpenIdx] = useState<number>(-1);
   const [expandedEnKeys, setExpandedEnKeys] = useState<Record<string, boolean>>(
     {}
   );
@@ -52,7 +52,7 @@ export default function DetailModal({
 
   useEffect(() => {
     if (!item) return;
-    setOpenIdx(0);
+    setOpenIdx(-1);
     setExpandedEnKeys({});
     setLiveScoreGrade(item.score_or_grade || "");
     setLiveScoreGradeEn(item.score_or_grade_en || item.score_or_grade || "");
@@ -68,7 +68,7 @@ export default function DetailModal({
     setLiveScoreGrade(payload.score_or_grade);
     setLiveScoreGradeEn(payload.score_or_grade);
     setLiveUpdatedDate(payload.updated_date);
-    setOpenIdx(0);
+    setOpenIdx(-1);
     setLiveEntries((prev) => {
       const incoming = payload.latestRecord as unknown as InspectionRecord;
       const filtered = prev.filter((e) => e.date !== incoming.date);
@@ -158,15 +158,19 @@ export default function DetailModal({
       : ["https://ga.healthinspections" + ".us", "stateofgeorgia", ""].join("/"));
 
   const exactPlaceName = item.health_exact_name || item.en_name || item.ko_name;
-  const mapUrl = [
+  const mapQuery = encodeURIComponent(
+    `${exactPlaceName} ${item.address || `${item.city || ""} GA`}`.trim()
+  );
+  const baseMapUrl = [
     "https://www" + ".google.com",
     "maps",
     "search",
-    "?api=1&query=" +
-      encodeURIComponent(
-        `${exactPlaceName} ${item.address || `${item.city || ""} GA`}`.trim()
-      ),
+    "?api=1&query=" + mapQuery,
   ].join("/");
+  const mapUrl = item.google_place_id
+    ? `${baseMapUrl}&query_place_id=${encodeURIComponent(item.google_place_id)}`
+    : baseMapUrl;
+
   return (
     <div
       onClick={onClose}
@@ -410,9 +414,9 @@ export default function DetailModal({
               );
             })()}
           {typeof item.google_rating === "number" && (
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-amber-50/75 border border-amber-200/85">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
               <div className="flex flex-wrap items-center gap-1.5">
-                <span className="inline-flex items-center gap-1 text-base font-black text-amber-800 tabular-nums">
+                <span className="inline-flex items-center gap-1 text-base font-black text-slate-900 tabular-nums">
                   <svg
                     viewBox="0 0 24 24"
                     fill="currentColor"
@@ -422,10 +426,10 @@ export default function DetailModal({
                   </svg>
                   <span>{item.google_rating.toFixed(1)}</span>
                 </span>
-                <span className="text-xs sm:text-sm font-bold text-slate-800 tabular-nums">
+                <span className="text-xs sm:text-sm font-bold text-slate-700 tabular-nums">
                   {isKo
-                    ? `구글 후기 ${(item.google_review_count ?? 0).toLocaleString()}개`
-                    : `${(item.google_review_count ?? 0).toLocaleString()} Google reviews`}
+                    ? `구글 후기 ${(item.google_review_count ?? 0).toLocaleString("en-US")}개`
+                    : `${(item.google_review_count ?? 0).toLocaleString("en-US")} Google reviews`}
                 </span>
                 {item.google_checked_date && (
                   <span className="text-xs text-slate-400 tabular-nums">
@@ -437,12 +441,83 @@ export default function DetailModal({
                 href={mapUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs sm:text-sm font-extrabold text-amber-900 hover:text-amber-950 underline underline-offset-2"
+                className="text-xs sm:text-sm font-extrabold text-slate-700 hover:text-emerald-700 underline underline-offset-2"
               >
                 {isKo ? "구글 리뷰 보기 ↗" : "Google Reviews ↗"}
               </a>
             </div>
-          )}            
+          )}  
+
+          {typeof item.google_rating === "number" &&
+            !Number.isNaN(currentScoreNum) &&
+            currentScoreNum > 0 && (
+              <div
+                className={`px-3.5 py-2.5 rounded-xl border text-xs font-bold flex items-center gap-2 ${
+                  currentScoreNum >= 90 && item.google_rating >= 4.3
+                    ? "bg-emerald-50/90 border-emerald-200 text-emerald-900"
+                    : currentScoreNum <= 85 && item.google_rating >= 4.3
+                    ? "bg-amber-50/90 border-amber-300 text-amber-900"
+                    : "bg-slate-50 border-slate-200 text-slate-700"
+                }`}
+              >
+                {currentScoreNum >= 90 && item.google_rating >= 4.3 ? (
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-4 h-4 text-emerald-600 shrink-0"
+                  >
+                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                    <path d="m9 11 3 3L22 4" />
+                  </svg>
+                ) : currentScoreNum <= 85 && item.google_rating >= 4.3 ? (
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-4 h-4 text-amber-600 shrink-0"
+                  >
+                    <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
+                    <path d="M12 9v4" />
+                    <path d="M12 17h.01" />
+                  </svg>
+                ) : (
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-4 h-4 text-slate-500 shrink-0"
+                  >
+                    <line x1="18" x2="18" y1="20" y2="10" />
+                    <line x1="12" x2="12" y1="20" y2="4" />
+                    <line x1="6" x2="6" y1="20" y2="14" />
+                  </svg>
+                )}
+                <span>
+                  {currentScoreNum >= 90 && item.google_rating >= 4.3
+                    ? isKo
+                      ? "보건국 A등급(90점↑)과 구글 고평점(4.3★↑)을 모두 충족한 클린 맛집입니다."
+                      : "Verified Clean & Top Rated: Meets both Grade A (90+) and Google 4.3★+."
+                    : currentScoreNum <= 85 && item.google_rating >= 4.3
+                    ? isKo
+                      ? "구글 평점은 높지만 최근 위생점수 85점 이하로 아래 세부 점검 내역을 확인하세요."
+                      : "High Google rating, but recent health score is ≤85. Check inspection details below."
+                    : isKo
+                    ? "정부 공식 위생점수와 실제 방문자 구글 평점을 함께 비교할 수 있습니다."
+                    : "Compare official health inspection scores alongside Google visitor ratings."}
+                </span>
+              </div>
+            )}
+
           {/* 회차별 검사 이력 & 위반 조항 아코디언 */}
           {hasScore && entries.length > 0 && (
             <div className="space-y-2.5">

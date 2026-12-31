@@ -3,7 +3,13 @@
 import React from "react";
 import { POPULAR_CITIES, getBadgeStyle } from "../lib/infoHelpers";
 
-export type QuickThemeFilter = "all" | "scored" | "perfect" | "gda" | "caution";
+export type QuickThemeFilter =
+  | "all"
+  | "scored"
+  | "perfect"
+  | "clean_top"
+  | "gda"
+  | "caution";
 
 interface HomeDashboardProps {
   lang: string;
@@ -12,6 +18,7 @@ interface HomeDashboardProps {
     diningScored: number;
     avgScore: number | null;
     perfectCount: number;
+    cleanTopCount?: number;
     gdaCount: number;
     cautionCount: number;
     cityStats?: Array<{
@@ -23,7 +30,7 @@ interface HomeDashboardProps {
       avg: number | null;
       gradeARate: number | null;
       googleAvg: number | null;
-    }>;    
+    }>;
     recentGood: any[];
     recentCaution: any[];
     latestSyncDate: string;
@@ -62,7 +69,7 @@ export default function HomeDashboard({
             {isKo ? "등록 한인 업소" : "Tracked Spots"}
           </p>
           <p className="text-2xl sm:text-3xl font-extrabold text-slate-900 tabular-nums mt-1">
-            {stats.diningTotal.toLocaleString()}
+            {stats.diningTotal.toLocaleString("en-US")}
             <span className="text-sm font-semibold text-slate-400 ml-0.5">
               {isKo ? "곳" : ""}
             </span>
@@ -131,6 +138,18 @@ export default function HomeDashboard({
       <section className="flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex flex-wrap items-center gap-2">
           <button
+            onClick={() => onSelectTheme("clean_top")}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-700 border border-emerald-700 text-sm font-bold text-white hover:bg-emerald-800 transition shadow-sm"
+          >
+            <span>
+              {isKo
+                ? `🏆 클린 맛집 · A등급+★4.3↑${
+                    typeof stats.cleanTopCount === "number" ? ` (${stats.cleanTopCount})` : ""
+                  }`
+                : "🏆 Clean & Top Rated"}
+            </span>
+          </button>
+          <button
             onClick={() => onSelectTheme("scored")}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
           >
@@ -194,11 +213,10 @@ export default function HomeDashboard({
           className="text-sm font-bold text-slate-700 hover:text-emerald-700 underline underline-offset-2 py-1"
         >
           {isKo
-            ? `전체 ${stats.diningTotal.toLocaleString()}곳 목록 보기 →`
-            : `Browse all ${stats.diningTotal.toLocaleString()} →`}
+            ? `전체 ${stats.diningTotal.toLocaleString("en-US")}곳 목록 보기 →`
+            : `Browse all ${stats.diningTotal.toLocaleString("en-US")} →`}
         </button>
       </section>
-
       {/* 3. 주요 한인 생활권 상권별 동적 위생·평점 통계 */}
       <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3.5">
         <div className="flex items-center justify-between gap-2">
@@ -279,8 +297,7 @@ export default function HomeDashboard({
           </div>
         )}
       </section>
-
-      {/* 4. 오늘의 하이라이트 큐레이션 (2열: 최근 우수 vs 최근 주의) */}
+      {/* 4. 오늘의 하이라이트 큐레이션 (위생점수 + 구글 별점 병기) */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
@@ -313,13 +330,20 @@ export default function HomeDashboard({
                     {isKo ? item.city_ko : item.city} · {item.updated_date}
                   </p>
                 </div>
-                <span
-                  className={`shrink-0 px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
-                    item.status_color
-                  )}`}
-                >
-                  {isKo ? item.score_or_grade : item.score_or_grade_en}
-                </span>
+                <div className="flex items-center gap-1.5 shrink-0">
+                  {typeof item.google_rating === "number" && (
+                    <span className="px-2 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold tabular-nums">
+                      ★ {item.google_rating.toFixed(1)}
+                    </span>
+                  )}
+                  <span
+                    className={`px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
+                      item.status_color
+                    )}`}
+                  >
+                    {isKo ? item.score_or_grade : item.score_or_grade_en}
+                  </span>
+                </div>
               </div>
             ))}
           </div>
@@ -357,13 +381,20 @@ export default function HomeDashboard({
                     {isKo ? item.city_ko : item.city} · {item.updated_date}
                   </p>
                 </div>
-                <span
-                  className={`shrink-0 px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
-                    item.status_color
-                  )}`}
-                >
-                  {isKo ? item.score_or_grade : item.score_or_grade_en}
-                </span>
+                <div className="flex items-center gap-1.5 shrink-0">
+                  {typeof item.google_rating === "number" && (
+                    <span className="px-2 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold tabular-nums">
+                      ★ {item.google_rating.toFixed(1)}
+                    </span>
+                  )}
+                  <span
+                    className={`px-3 py-1 rounded-full text-xs sm:text-sm font-bold border tabular-nums ${getBadgeStyle(
+                      item.status_color
+                    )}`}
+                  >
+                    {isKo ? item.score_or_grade : item.score_or_grade_en}
+                  </span>
+                </div>
               </div>
             ))}
           </div>
@@ -407,8 +438,8 @@ export default function HomeDashboard({
             </svg>
             <span>
               {isKo
-                ? `전체 ${stats.diningTotal.toLocaleString()}곳 한눈에 보기`
-                : `Browse All ${stats.diningTotal.toLocaleString()} Spots`}
+                ? `전체 ${stats.diningTotal.toLocaleString("en-US")}곳 한눈에 보기`
+                : `Browse All ${stats.diningTotal.toLocaleString("en-US")} Spots`}
             </span>
           </button>
           <button

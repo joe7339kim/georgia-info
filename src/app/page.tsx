@@ -14,7 +14,7 @@ import ItemCard from "../components/ItemCard";
 import DetailModal from "../components/DetailModal";
 import ReportModal from "../components/ReportModal";
 
-type ExtendedThemeFilter = QuickThemeFilter | "recent_fail";
+type ExtendedThemeFilter = QuickThemeFilter | "rating_gap" | "recent_fail";
 
 export default function Home() {
   const [lang, setLang] = useState("ko");
@@ -136,6 +136,7 @@ export default function Home() {
     let perfectCount = 0;
     let gdaCount = 0;
     let cautionCount = 0;
+    let cleanTopCount = 0;
     let latestSyncDate = "2026-12-29";
     const goodList: any[] = [];
     const cautionList: any[] = [];
@@ -182,6 +183,9 @@ export default function Home() {
           cityMap[item.city].scored++;
           cityMap[item.city].sum += sc;
           if (sc >= 90) cityMap[item.city].gradeA++;
+          if (sc >= 90 && gRating !== null && gRating >= 4.3) {
+            cleanTopCount++;
+          }          
         }
         if (gRating !== null) {
           cityMap[item.city].gSum += gRating;
@@ -235,6 +239,7 @@ export default function Home() {
       perfectCount,
       gdaCount,
       cautionCount,
+      cleanTopCount,
       cityStats,
       recentGood,
       recentCaution,
@@ -255,6 +260,22 @@ export default function Home() {
     if (theme === "scored") return sc !== null;
     if (theme === "perfect") return sc === 100;
     if (theme === "caution") return sc !== null && sc <= 89;
+    if (theme === "clean_top") {
+      return (
+        sc !== null &&
+        sc >= 90 &&
+        typeof item.google_rating === "number" &&
+        item.google_rating >= 4.3
+      );
+    }
+    if (theme === "rating_gap") {
+      return (
+        sc !== null &&
+        sc <= 85 &&
+        typeof item.google_rating === "number" &&
+        item.google_rating >= 4.3
+      );
+    }
     return true;
   };
 
@@ -369,10 +390,12 @@ export default function Home() {
 
   const themeLabels: Record<ExtendedThemeFilter, { ko: string; en: string }> = {
     all: { ko: "전체", en: "All" },
+    clean_top: { ko: "클린 맛집 (A등급+★4.3↑)", en: "Clean & Top Rated" },
     scored: { ko: "점수 공개", en: "Scored" },
     perfect: { ko: "100점 만점", en: "100 Score" },
     gda: { ko: "농무부(GDA)", en: "GDA" },
     caution: { ko: "89점 이하", en: "≤89" },
+    rating_gap: { ko: "평점·위생 갭 주의", en: "Rating/Score Gap" },
     recent_fail: { ko: "최근 1년 79점↓", en: "≤79 (12m)" },
   };
 
@@ -382,6 +405,23 @@ export default function Home() {
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
           <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
           <path d="m9 11 3 3L22 4" />
+        </svg>
+      );
+    }
+    if (t === "clean_top") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+          <path d="m9 11 3 3L22 4" />
+        </svg>
+      );
+    }
+    if (t === "rating_gap") {
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
+          <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
+          <path d="M12 9v4" />
+          <path d="M12 17h.01" />
         </svg>
       );
     }
@@ -671,7 +711,16 @@ export default function Home() {
                   {isKo ? `총 ${filteredItems.length}곳` : `${filteredItems.length} spots`}
                 </span>
                 {(
-                  ["all", "scored", "perfect", "gda", "caution", "recent_fail"] as ExtendedThemeFilter[]
+                  [
+                    "all",
+                    "clean_top",
+                    "scored",
+                    "perfect",
+                    "gda",
+                    "caution",
+                    "rating_gap",
+                    "recent_fail",
+                  ] as ExtendedThemeFilter[]
                 ).map((t) => (
                   <button
                     key={t}
@@ -700,23 +749,23 @@ export default function Home() {
                 </button>
               </div>
 
-              {/* 고도화된 5종 정렬 바 */}
-              <div className="flex items-center justify-end gap-1 text-xs sm:text-sm flex-wrap">
+              {/* 고도화된 7종 정렬 바 */}
+              <div className="flex items-center gap-1 text-xs sm:text-sm flex-nowrap sm:flex-wrap overflow-x-auto sm:overflow-visible whitespace-nowrap pb-1 sm:pb-0 -mx-1 px-1">
                 <button
                   onClick={() => setSortBy("recent")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "recent"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
                   }`}
                 >
-                  {isKo ? "최신 점검일순" : "Recent"}
+                  {isKo ? "최신순" : "Recent"}
                 </button>
                 <button
                   onClick={() =>
                     setSortBy(sortBy === "score_desc" ? "score_asc" : "score_desc")
                   }
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "score_desc" || sortBy === "score_asc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -724,25 +773,25 @@ export default function Home() {
                 >
                   {sortBy === "score_asc"
                     ? isKo
-                      ? "최신 점수 낮은순 ↑"
+                      ? "점수 낮은순 ↑"
                       : "Score Low ↑"
                     : isKo
-                    ? "최신 점수 높은순 ↓"
+                    ? "점수 높은순 ↓"
                     : "Score High ↓"}
                 </button>
                 <button
                   onClick={() => setSortBy("avg_desc")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "avg_desc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
                   }`}
                 >
-                  {isKo ? "다회차 평균순" : "Avg Score"}
+                  {isKo ? "평균 점수순" : "Avg Score"}
                 </button>
                 <button
                   onClick={() => setSortBy("count_desc")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "count_desc"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -752,7 +801,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("google_rating")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "google_rating"
                       ? "bg-amber-100 font-bold text-amber-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -762,7 +811,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("google_reviews")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "google_reviews"
                       ? "bg-amber-100 font-bold text-amber-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -772,7 +821,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("name")}
-                  className={`px-3 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition ${
                     sortBy === "name"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
