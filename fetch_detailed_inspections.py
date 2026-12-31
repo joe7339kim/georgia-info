@@ -340,6 +340,36 @@ def parse_violations_from_report_text(text):
             })
         return violations
 
+    # 패턴 C: 최신 GA DPH 포털 (MINOR / CRITICAL / PRIORITY 배지 + '카테고리 — 관찰내용' 포맷)
+    modern_dph_pattern = re.compile(
+        r"\b(MINOR|MAJOR|CRITICAL|PRIORITY(?:\s+FOUNDATION)?|CORE)\b\s+([^\n—-]+?)\s*[—–-]{1,2}\s*([^\n]+)",
+        re.IGNORECASE,
+    )
+    modern_matches = list(modern_dph_pattern.finditer(clean_txt))
+    if modern_matches:
+        for m in modern_matches:
+            sev = m.group(1).upper().strip()
+            cat_en = " ".join(m.group(2).split()).strip()
+            obs_en = " ".join(m.group(3).split()).strip()
+
+            is_critical = sev in ("CRITICAL", "PRIORITY", "MAJOR")
+            pts = 4 if is_critical else (2 if "FOUNDATION" in sev else 1)
+
+            cat_ko = translate_to_ko(cat_en)
+            obs_ko = clean_translated_ko(translate_to_ko(sanitize_for_translation(obs_en)))
+
+            violations.append({
+                "code": sev,
+                "points_deducted": pts,
+                "is_critical": is_critical,
+                "is_repeat": "REPEAT" in obs_en.upper(),
+                "title_en": f"{cat_en} ({sev})",
+                "title_ko": f"{cat_ko} ({sev})",
+                "comment_en": obs_en,
+                "comment_ko": obs_ko,
+            })
+        return violations
+
     return violations
 
 def fetch_gnr_permit_history(page, item):
@@ -602,7 +632,7 @@ def has_detailed_history(history, rest_id):
     if not entries:
         return False
     top = entries[0]
-    if isinstance(top.get("score"), int) and top["score"] < 100 and len(top.get("violations") or []) == 0:
+    if any(isinstance(e.get("score"), int) and e["score"] < 100 and len(e.get("violations") or []) == 0 for e in entries):
         return False
     if len(entries) >= 2:
         return True

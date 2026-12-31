@@ -978,25 +978,25 @@
     "status_color": "green",
     "updated_date": "2026-12",
     "dining_metrics": {
-      "history": "한식 · 고기구이 · 귀넷 보건국 관할",
+      "history": "카페 · 베이커리 · 귀넷 보건국 관할",
       "deduction": "하단 보건국 공식 조회 링크 확인",
       "cos": "해당 없음",
       "repeat": "해당 없음"
     },
     "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GNR Health",
+      "history": "카페 · 베이커리 · GNR Health",
       "deduction": "Check official health report below",
       "cos": "N/A",
       "repeat": "N/A"
     },
     "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 사라 도넛\n• 업종: 한식 · 고기구이\n• 전화번호: 770-271-1129\n• 등록 주소: 45 Satellite Blvd. #D Suwanee GA 30024",
+      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 카페 · 베이커리",
+      "detailed_report": "• 업소명: 사라 도넛\n• 업종: 카페 · 베이커리\n• 전화번호: 770-271-1129\n• 등록 주소: 45 Satellite Blvd. #D Suwanee GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: Sara Donut\n• Category: 한식 · 고기구이\n• Address: 45 Satellite Blvd. #D Suwanee GA 30024",
+      "one_line": "Korean dining in Suwanee (Gwinnett County) · 카페 · 베이커리",
+      "detailed_report": "• Name: Sara Donut\n• Category: 카페 · 베이커리\n• Address: 45 Satellite Blvd. #D Suwanee GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
@@ -1933,7 +1933,7 @@
     "city_ko": "존스크릭",
     "county": "Fulton",
     "en_name": "Sushi Momo",
-    "ko_name": "스시모모",
+    "ko_name": "스시 모모",
     "search_keyword": "Sushi Momo",
     "phone": "678-241-9937",
     "address": "9775 Medlock Bridge Rd Johns Creek GA 30097",
@@ -2810,59 +2810,6 @@
     "google_rating": 4.4,
     "google_review_count": 1567,
     "google_place_id": "ChIJrWuuhdBr9YgR51F82sofB7E",
-    "google_checked_date": "2026-12-31"
-  },
-  {
-    "id": "dph-rest-johnscreek-087",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Johns Creek",
-    "city_ko": "존스크릭",
-    "county": "Fulton",
-    "en_name": "Sushi Momo",
-    "ko_name": "스시 모모",
-    "search_keyword": "Sushi Momo",
-    "health_exact_name": "SUSHI MOMO",
-    "permit_number": "FSP-060-012502",
-    "phone": "678-241-9937",
-    "address": "9775 Medlock Bridge Rd # M, Johns Creek, GA 30097",
-    "score_or_grade": "97 / A",
-    "score_or_grade_en": "97 / A",
-    "status_color": "green",
-    "updated_date": "2026-12-22",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 97점 (A등급)",
-      "deduction": "Fulton 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 97 (A)",
-      "deduction": "Verified by Fulton Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "존스크릭(Fulton) 소재 한인 업소 · 일식 · 스시",
-      "detailed_report": "• 최신 검사 점수: 97 / A\n• 검사 일자: 2026-12-22\n• 업종: 일식 · 스시\n• 전화번호: 770-623-0566\n• 등록 주소: 9775 Medlock Bridge Rd. Duluth GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Johns Creek (Fulton County) · 일식 · 스시",
-      "detailed_report": "• Latest Score: 97 / A\n• Inspection Date: 2026-12-22\n• Category: 일식 · 스시\n• Address: 9775 Medlock Bridge Rd # M, Johns Creek, GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "SUSHI MOMO | 9775 Medlock Bridge Rd # M, Johns Creek, GA 30097 | 97 / A",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 5,
-    "avg_score": 98.4,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "기타 공중보건 및 식품위생 관련 규정 준수"
-    ],
-    "google_rating": 4.8,
-    "google_review_count": 204,
-    "google_place_id": "ChIJwxnMOc2h9YgRD6R3jqaMkRw",
     "google_checked_date": "2026-12-31"
   },
   {
@@ -4178,7 +4125,11 @@
     "latest_violations_summary": [
       "조리 기구 및 식품 접촉면 세척·소독",
       "기타 공중보건 및 식품위생 관련 규정 준수"
-    ]
+    ],
+    "google_rating": 3.7,
+    "google_review_count": 578,
+    "google_place_id": "ChIJ37P33A-j9YgRwTAqMUrSlL0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-buford-125",
@@ -4228,7 +4179,11 @@
     "latest_violations_summary": [
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "과일·채소 세척 및 오염 방지 관리"
-    ]
+    ],
+    "google_rating": 3.9,
+    "google_review_count": 700,
+    "google_place_id": "ChIJf5s9HweU9YgRubjPBV0pwPk",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-126",
@@ -4278,7 +4233,11 @@
     "latest_violations_summary": [
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "과일·채소 세척 및 오염 방지 관리"
-    ]
+    ],
+    "google_rating": 4.1,
+    "google_review_count": 421,
+    "google_place_id": "ChIJdzeUpJS99YgRlnxReUkENnw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-127",
@@ -4328,7 +4287,11 @@
     "latest_violations_summary": [
       "조리 후 냉각 속도 및 온도 기준 준수 [연속 반복 위반]",
       "적정 냉각 및 해동 방법 준수 [연속 반복 위반]"
-    ]
+    ],
+    "google_rating": 4.6,
+    "google_review_count": 1554,
+    "google_place_id": "ChIJi47GSzmj9YgRqixfMW4DOCU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-128",
@@ -4383,7 +4346,7 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "bb.q",
+    "en_name": "bb.q Chicken Suwanee",
     "ko_name": "비비큐 치킨 스와니",
     "search_keyword": "bb.q",
     "health_exact_name": "ALL THAT KOREAN BBQ",
@@ -4422,7 +4385,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 2542,
+    "google_place_id": "ChIJxU42b9yX9YgRz9ychTB_S6I",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-peachtreecorners-130",
@@ -4473,7 +4440,11 @@
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "식품 용기 라벨링 및 원재료·알레르기 표기 [연속 반복 위반]",
       "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 653,
+    "google_place_id": "ChIJmQXy_W6h9YgRoHJiDbpTS_w",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-buford-132",
@@ -4519,7 +4490,11 @@
     "inspection_count": 2,
     "avg_score": 89.0,
     "has_recent_fail": true,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 1211,
+    "google_place_id": "ChIJwdHj3l2T9YgR48iqXdb1lpE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-133",
@@ -4528,7 +4503,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Pelicana",
+    "en_name": "Pelicana Chicken",
     "ko_name": "페리카나 치킨",
     "search_keyword": "Pelicana",
     "phone": "470-985-4300",
@@ -4568,7 +4543,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 478,
+    "google_place_id": "ChIJK2VQ-N-j9YgRBSK6xvW-lQg",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-134",
@@ -4619,7 +4598,11 @@
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 185,
+    "google_place_id": "ChIJy0Iv6c6Y9YgRWsabe-HWnTc",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-135",
@@ -4674,11 +4657,11 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Bon Bon",
+    "en_name": "Bon Bon Chicken",
     "ko_name": "본본치킨",
     "search_keyword": "Bon Bon",
     "phone": "678-482-7555",
-    "address": "3131 Lawrenceville Suwanee Rd. #A6 Suwanee GA 30024",
+    "address": "3131 Lawrenceville-Suwanee Rd A6, Suwanee, GA 30024",
     "score_or_grade": "91 / A",
     "score_or_grade_en": "91 / A",
     "status_color": "green",
@@ -4697,15 +4680,15 @@
     },
     "ai_summary": {
       "one_line": "스와니(Gwinnett) 소재 한인 업소 · 치킨 · 펍",
-      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-07\n• 업종: 치킨 · 펍\n• 전화번호: 678-482-7555\n• 등록 주소: 3131 Lawrenceville Suwanee Rd. #A6 Suwanee GA 30024",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-07\n• 업종: 치킨 · 펍\n• 전화번호: 678-482-7555\n• 등록 주소: 3131 Lawrenceville-Suwanee Rd A6, Suwanee, GA 30024",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Suwanee (Gwinnett County) · 치킨 · 펍",
-      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-12-07\n• Category: 치킨 · 펍\n• Address: 3131 Lawrenceville Suwanee Rd. #A6 Suwanee GA 30024",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-12-07\n• Category: 치킨 · 펍\n• Address: 3131 Lawrenceville-Suwanee Rd A6, Suwanee, GA 30024",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "BON BON | 3131 Lawrenceville-Suwanee Rd Suite A-6 Suwanee, GA 30024 | December 7, 2026 | 91 A",
+    "raw_details": "BON BON | 3131 Lawrenceville-Suwanee Rd A6, Suwanee, GA 30024 | December 7, 2026 | 91 A",
     "health_exact_name": "BON BON",
     "permit_number": "16A7D4F6-2CD6-450C-B9CD-C75F698B5717",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=16a7d4f6-2cd6-450c-b9cd-c75f698b5717",
@@ -4716,7 +4699,11 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "식품 용기 라벨링 및 원재료·알레르기 표기",
       "일회용 장갑 올바른 교체 및 사용"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 530,
+    "google_place_id": "ChIJh6shYkiW9YgRLh-JKRrv9Yc",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-137",
@@ -4725,7 +4712,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Choong Man",
+    "en_name": "Choong Man Chicken",
     "ko_name": "충만치킨(둘루스)",
     "search_keyword": "Choong Man",
     "phone": "770-756-4455",
@@ -4767,7 +4754,11 @@
       "조리 기구, 냉장고 및 주방 설비 청결 유지",
       "화장실 위생 관리 및 환기·청결 유지",
       "주방 조명 조도 및 환기 후드 설비 유지"
-    ]
+    ],
+    "google_rating": 4.0,
+    "google_review_count": 852,
+    "google_place_id": "ChIJNbFxhN2j9YgRWSvGl5cMvhA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-138",
@@ -4818,7 +4809,11 @@
       "식재료 출처 및 안전성 기준",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 564,
+    "google_place_id": "ChIJbxdqnJuZ9YgRUJG0yHqybhw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-139",
@@ -4868,7 +4863,11 @@
     "latest_violations_summary": [
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "바닥·벽·천장 등 시설 청결 및 보수"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 1849,
+    "google_place_id": "ChIJKXvLPAOj9YgRt1bN4zURRiU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-141",
@@ -4877,7 +4876,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "K Factory",
+    "en_name": "K BBQ Factory",
     "ko_name": "K 팩토리",
     "search_keyword": "K Factory",
     "phone": "770-232-8881",
@@ -4919,7 +4918,11 @@
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "개인 위생 및 복장·장갑 착용"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 1212,
+    "google_place_id": "ChIJZzSeTwqj9YgRBd3AR8nlxPM",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-142",
@@ -4928,7 +4931,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Sambong",
+    "en_name": "Sambong Duluth",
     "ko_name": "삼봉냉면 (둘루스)",
     "search_keyword": "Sambong",
     "phone": "470-569-5995",
@@ -4968,7 +4971,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "조리 기구 및 식품 접촉면 세척·소독"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 1207,
+    "google_place_id": "ChIJcyukQFKj9YgRK2EUT6pZkCQ",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-143",
@@ -4977,7 +4984,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Seo Ra Beol",
+    "en_name": "Seo Ra Beol KBBQ",
     "ko_name": "서라벌",
     "search_keyword": "Seo Ra Beol",
     "phone": "770-497-1155",
@@ -5018,7 +5025,11 @@
     "latest_violations_summary": [
       "온장 보관 온도(135°F 이상) 유지",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
-    ]
+    ],
+    "google_rating": 3.8,
+    "google_review_count": 1566,
+    "google_place_id": "ChIJIeqkzACj9YgRxLbE7SEkoow",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-144",
@@ -5027,7 +5038,7 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Sambong",
+    "en_name": "Sambong Naengymun Suwanee",
     "ko_name": "삼봉냉면 (스와니)",
     "search_keyword": "Sambong",
     "phone": "470-266-1870",
@@ -5068,7 +5079,11 @@
     "latest_violations_summary": [
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_rating": 4.6,
+    "google_review_count": 281,
+    "google_place_id": "ChIJs8zV8AqX9YgREU6UVC3UWgo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-145",
@@ -5123,11 +5138,11 @@
     "city": "Doraville",
     "city_ko": "도라빌",
     "county": "DeKalb",
-    "en_name": "Dongne",
+    "en_name": "Dong Neh Bang Neh",
     "ko_name": "동네방네 소문난 집",
     "search_keyword": "Dongne",
     "phone": "770-458-1552",
-    "address": "3042 Oakcliff Rd. #104 Doraville GA 30024",
+    "address": "3042 Oakcliff Rd, Atlanta, GA 30340",
     "score_or_grade": "89 / B",
     "score_or_grade_en": "89 / B",
     "status_color": "yellow",
@@ -5146,12 +5161,12 @@
     },
     "ai_summary": {
       "one_line": "도라빌(DeKalb) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2025-11-13\n• 업종: 한식 · 고기구이\n• 전화번호: 770-458-1552\n• 등록 주소: 3042 Oakcliff Rd. #104 Doraville GA 30024",
+      "detailed_report": "• 최신 검사 점수: 89 / B\n• 검사 일자: 2025-11-13\n• 업종: 한식 · 고기구이\n• 전화번호: 770-458-1552\n• 등록 주소: 3042 Oakcliff Rd, Atlanta, GA 30340",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Doraville (DeKalb County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2025-11-13\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd. #104 Doraville GA 30024",
+      "detailed_report": "• Latest Score: 89 / B\n• Inspection Date: 2025-11-13\n• Category: 한식 · 고기구이\n• Address: 3042 Oakcliff Rd, Atlanta, GA 30340",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "raw_details": "LD\nWILCOX\nWILKES\nWILKINSON\nWORTH\nScore:    \nPermit Type:   \nselect an option\nFood Service\nTourist Accommodation\nSwimming Pool\nPermit Number:   \nLast Inspection Date:   From To\nMost Current Inspections\nDONGNEA BANGNEA\n3042 OAKCLIFF ROAD, SUITE 104 DORAVILLE, GA 30340\nPhone Number: (770) 458-1552\nPermit Type: Food Service\nPermit Number: FS044-884621 | Last Inspection Score:89\nLast Inspection Date: 11-13-2025\nFor More Information Call: (404) 508-7900\nPOWERED BY TYLER TECHNOLOGIES, INC.",
@@ -5164,7 +5179,11 @@
     "latest_violations_summary": [
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "화장실 위생 관리 및 환기·청결 유지"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 232,
+    "google_place_id": "ChIJlSwgNVyn9YgRiDKTjUsHKOo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-149",
@@ -5173,7 +5192,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "9292",
+    "en_name": "9292 Shabu",
     "ko_name": "9292(구이구이) 샤브 뷔페",
     "search_keyword": "9292",
     "phone": "470-448-4514",
@@ -5215,7 +5234,11 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "행주·물수건 소독액 농도 및 위생적 보관",
       "조리·배식 도구(국자·스쿱) 위생적 보관"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 2007,
+    "google_place_id": "ChIJf1qNlo2j9YgRPn4UpytZEKo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-150",
@@ -5224,8 +5247,8 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "678",
-    "ko_name": "강호동 678",
+    "en_name": "678 Korean BBQ",
+    "ko_name": "678 코리안 비비큐",
     "search_keyword": "678",
     "phone": "(678) 417-6780",
     "address": "3880 Satellite Blvd Duluth GA 30096",
@@ -5264,7 +5287,11 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 2118,
+    "google_place_id": "ChIJGxLC-gmj9YgR46RWMLuxbvc",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-151",
@@ -5277,7 +5304,7 @@
     "ko_name": "두부공방 둘루스",
     "search_keyword": "DUBU GONG BANG",
     "phone": "470-299-5776",
-    "address": "2180 PLEASANT HILL RD #D DULUTH GA 30096",
+    "address": "2180 Pleasant Hill Rd Unit D, Duluth, GA 30096",
     "score_or_grade": "91 / A",
     "score_or_grade_en": "91 / A",
     "status_color": "green",
@@ -5296,15 +5323,15 @@
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-11\n• 업종: 한식 · 고기구이\n• 전화번호: 470-299-5776\n• 등록 주소: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
+      "detailed_report": "• 최신 검사 점수: 91 / A\n• 검사 일자: 2026-12-11\n• 업종: 한식 · 고기구이\n• 전화번호: 470-299-5776\n• 등록 주소: 2180 Pleasant Hill Rd Unit D, Duluth, GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-12-11\n• Category: 한식 · 고기구이\n• Address: 2180 PLEASANT HILL RD #D DULUTH GA 30096",
+      "detailed_report": "• Latest Score: 91 / A\n• Inspection Date: 2026-12-11\n• Category: 한식 · 고기구이\n• Address: 2180 Pleasant Hill Rd Unit D, Duluth, GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
-    "raw_details": "DUBU GONG BANG 2180 Pleasant Hill Rd Unit D Duluth, GA 30096 | 91 A",
+    "raw_details": "DUBU GONG BANG 2180 Pleasant Hill Rd Unit D, Duluth, GA 30096 | 91 A",
     "health_exact_name": "DUBU GONG BANG",
     "permit_number": "857F2D3B-F048-409C-A44E-18B85915C0E1",
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=857f2d3b-f048-409c-a44e-18b85915c0e1",
@@ -5313,7 +5340,11 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 1441,
+    "google_place_id": "ChIJOyRJyv6j9YgRHq-Vj38MvSo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-152",
@@ -5360,7 +5391,11 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 236,
+    "google_place_id": "ChIJeSlApK-j9YgRsHVqOBF2aiY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-atlanta-153",
@@ -5411,7 +5446,11 @@
       "일회용 식기·용기 위생적 보관 및 재사용 금지",
       "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지",
       "바닥·벽·천장 등 시설 청결 및 보수"
-    ]
+    ],
+    "google_rating": 3.7,
+    "google_review_count": 3,
+    "google_place_id": "ChIJRx9AKY8F9YgR5Bx5z458bHI",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-154",
@@ -5420,13 +5459,13 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "9292",
+    "en_name": "9292 Korean BBQ #2",
     "ko_name": "9292(구이구이) 바베큐 2호점",
     "search_keyword": "9292",
     "health_exact_name": "9292 GOPCHANG",
     "permit_number": "18C41B31-691B-499D-93C7-DC798489481C",
     "phone": "470-395-2655",
-    "address": "3500 Gwinnett Place Dr. #1 Duluth GA 30096",
+    "address": "3500 Gwinnett Pl Dr NW #1, Duluth, GA 30096",
     "score_or_grade": "91 / A",
     "score_or_grade_en": "91 / A",
     "status_color": "green",
@@ -5445,12 +5484,12 @@
     },
     "ai_summary": {
       "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 9292(구이구이) 바베큐 2호점\n• 업종: 한식 · 고기구이\n• 전화번호: 470-395-2655\n• 등록 주소: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
+      "detailed_report": "• 업소명: 9292(구이구이) 바베큐 2호점\n• 업종: 한식 · 고기구이\n• 전화번호: 470-395-2655\n• 등록 주소: 3500 Gwinnett Pl Dr NW #1, Duluth, GA 30096",
       "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
     },
     "ai_summary_en": {
       "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 9292\n• Category: 한식 · 고기구이\n• Address: 3500 Gwinnett Place Dr. #1 Duluth GA 30096",
+      "detailed_report": "• Name: 9292\n• Category: 한식 · 고기구이\n• Address: 3500 Gwinnett Pl Dr NW #1, Duluth, GA 30096",
       "tip": "Click Official Health Report below for the latest inspection score."
     },
     "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=18c41b31-691b-499d-93c7-dc798489481c",
@@ -5459,7 +5498,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 331,
+    "google_place_id": "ChIJVc6NYrGj9YgRZvPyUMancvU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-155",
@@ -5468,7 +5511,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "9292",
+    "en_name": "9292 Korean BBQ",
     "ko_name": "9292(구이구이) 바베큐 1호점",
     "search_keyword": "9292",
     "phone": "770-680-2951",
@@ -5510,7 +5553,11 @@
       "조리 후 냉각 속도 및 온도 기준 준수",
       "적정 냉각 및 해동 방법 준수",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 10511,
+    "google_place_id": "ChIJ26Zqrh6j9YgRW7JQ6tQeuZY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-156",
@@ -5519,7 +5566,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Busan",
+    "en_name": "Busan Daegee Gukbap",
     "ko_name": "부산 돼지국밥",
     "search_keyword": "Busan",
     "phone": "770-674-5558",
@@ -5559,7 +5606,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "즉석섭취식품(RTE) 맨손 접촉 금지 준수"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 581,
+    "google_place_id": "ChIJn2VPX86j9YgRgAg34QpnoZI",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-157",
@@ -5568,7 +5619,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Gom Shabu",
+    "en_name": "Gom Shabu Shabu",
     "ko_name": "곰 샤브샤브(둘루스)",
     "search_keyword": "Gom Shabu",
     "phone": "770-495-9088",
@@ -5610,7 +5661,11 @@
       "조리 기구 및 식품 접촉면 세척·소독",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 305,
+    "google_place_id": "ChIJC-BiIxuj9YgRk_bBqA-ggqE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-158",
@@ -5619,7 +5674,7 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Korea Garden",
+    "en_name": "Korea Garden BBQ Restaurant",
     "ko_name": "한국관",
     "search_keyword": "Korea Garden",
     "phone": "678-288-9595",
@@ -5661,7 +5716,11 @@
       "조리 기구 및 식품 접촉면 세척·소독",
       "식품 용기 라벨링 및 원재료·알레르기 표기",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 600,
+    "google_place_id": "ChIJ6YSYbRSX9YgRkzPanmORobw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-160",
@@ -5670,7 +5729,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Naju",
+    "en_name": "Naju Myunok",
     "ko_name": "나주면옥",
     "search_keyword": "Naju",
     "phone": "470-709-4892",
@@ -5710,7 +5769,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "조리 기구 및 식품 접촉면 세척·소독"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 907,
+    "google_place_id": "ChIJWfUEYoij9YgRlbHkFiFolqU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-161",
@@ -5759,7 +5822,11 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "조리 완료 식품(RTE) 7일 보관 날짜 표시"
-    ]
+    ],
+    "google_rating": 4.0,
+    "google_review_count": 351,
+    "google_place_id": "ChIJy9Dj1Iaj9YgR7BciKwxlOrU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-162",
@@ -5808,7 +5875,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "냉장 보관 온도(41°F 이하) 유지"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 41,
+    "google_place_id": "ChIJgQYsVWiZ9YgRoGBJyiyQUl8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-163",
@@ -5817,7 +5888,7 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "Moo Bong Ri",
+    "en_name": "Moo Bong Ri Korean Restaurant",
     "ko_name": "무봉리 순대국 (스와니점)",
     "search_keyword": "Moo Bong Ri",
     "phone": "404-308-2120",
@@ -5857,7 +5928,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "주방 조명 조도 및 환기 후드 설비 유지"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 666,
+    "google_place_id": "ChIJSayrULyX9YgRgm5eSO-X-Y0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-164",
@@ -5866,7 +5941,7 @@
     "city": "Suwanee",
     "city_ko": "스와니",
     "county": "Gwinnett",
-    "en_name": "So Gong Dong Tofu",
+    "en_name": "So Gong Dong Tofu & BBQ 109",
     "ko_name": "소공동 순두부 (아씨 109)",
     "search_keyword": "So Gong Dong",
     "phone": "678-584-1488",
@@ -5908,7 +5983,11 @@
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "냉장 보관 온도(41°F 이하) 유지",
       "개인 위생, 머리망·모자 착용 및 청결한 복장"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 645,
+    "google_place_id": "ChIJp6BZMFy99YgR80CMh1nvgf0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-165",
@@ -5918,7 +5997,7 @@
     "city_ko": "스와니",
     "county": "Gwinnett",
     "en_name": "OJANGDONG SUWANEE",
-    "ko_name": "고등어 구이",
+    "ko_name": "오장동 스와니",
     "search_keyword": "OJANGDONG",
     "health_exact_name": "OJANGDONG",
     "permit_number": "6ADB425C-03A7-4C26-99D9-56BAE8BAD0AB",
@@ -5957,7 +6036,11 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 186,
+    "google_place_id": "ChIJa1KoOgCX9YgRxXu0_ztuZmo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-167",
@@ -5966,7 +6049,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "Kang",
+    "en_name": "Kang's Kitchen BBQ Duluth",
     "ko_name": "강식당",
     "search_keyword": "Kang",
     "phone": "770-557-1571",
@@ -6008,7 +6091,11 @@
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "일회용 식기·용기 위생적 보관 및 재사용 금지",
       "조리 기구, 냉장고 및 주방 설비 청결 유지"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 1572,
+    "google_place_id": "ChIJIV9oaYOj9YgRAFyUzwDifnU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-168",
@@ -6017,7 +6104,7 @@
     "city": "Duluth",
     "city_ko": "둘루스",
     "county": "Gwinnett",
-    "en_name": "MOOBONGRI",
+    "en_name": "Moo Bong Ri Korean Restaurant",
     "ko_name": "무봉리 순대국(둘루스)",
     "search_keyword": "MOOBONGRI",
     "phone": "678-825-2672",
@@ -6059,7 +6146,11 @@
       "조리 기구 및 식품 접촉면 세척·소독 [연속 반복 위반]",
       "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]",
       "조리 기구, 냉장고 및 주방 설비 청결 유지 [연속 반복 위반]"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 1074,
+    "google_place_id": "ChIJ7-hx-4yj9YgRbbdXev99TSE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-169",

@@ -3900,10 +3900,21 @@
       "score": 99,
       "grade": "A",
       "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "0 violation(s) cited.",
-      "violations": []
+      "violation_count": 1,
+      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
+      "summary_en": "1 violation(s) cited.",
+      "violations": [
+        {
+          "code": "MINOR",
+          "points_deducted": 1,
+          "is_critical": false,
+          "is_repeat": false,
+          "title_en": "Physical facilities installed, maintained, and clean (MINOR)",
+          "title_ko": "시설 설치·유지보수 및 청결 (경미 위반)",
+          "comment_en": "Observed broken and missing floor tiles in kitchen areas. Need to replace against injuries",
+          "comment_ko": "주방 구역 내 파손되거나 빠진 바닥 타일이 관찰되었습니다. 부상 방지를 위해 교체가 필요합니다."
+        }
+      ]
     },
     {
       "date": "2025-08-14",
@@ -25698,80 +25709,6 @@
           "comment_ko": "공인식품안전관리자(CFSM) 인증이 만료된 것으로 확인되었습니다. 승인되거나 공인된 식품 안전 인증 과정 및 시험을 성공적으로 이수한 소유자 또는 운영자에게 발급되거나 부여된 모든 면허증, 인증서, 졸업장 또는 기타 유사한 자격 증명은 자격 부여 조직이 결정한 만료일에 만료됩니다. CFSM 인증서 만료 후 90일 이내에 CFSM은 승인된 식품 안전 교육 과정에 등록하고 합격해야 합니다."
         }
       ]
-    }
-  ],
-  "dph-rest-johnscreek-087": [
-    {
-      "date": "2026-12-22",
-      "score": 97,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 1,
-      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "1 violation(s) cited.",
-      "violations": [
-        {
-          "code": "511-6-1.07(2)(k)",
-          "points_deducted": 1,
-          "is_critical": false,
-          "is_repeat": false,
-          "title_en": "18 (511-6-1.07(2)(k))",
-          "title_ko": "기타 공중보건 및 식품위생 관련 규정 준수",
-          "comment_en": "Observed pest control devices above the veggie sink. PIC removed the traps. Corrected On-Site. New Violation.",
-          "comment_ko": "야채 싱크대 위에서 해충 방제 장치를 관찰했습니다. PIC는 트랩을 제거했습니다. 현장에서 수정되었습니다."
-        }
-      ]
-    },
-    {
-      "date": "2026-02-02",
-      "score": 99,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "세부 감점 조항은 하단 보건국 원본 리포트에서 확인하실 수 있습니다.",
-      "summary_en": "Detailed violation notes could not be auto-extracted; please check the official report below.",
-      "violations": []
-    },
-    {
-      "date": "2025-08-14",
-      "score": 100,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "No violations cited during this inspection.",
-      "violations": []
-    },
-    {
-      "date": "2024-08-28",
-      "score": 96,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 1,
-      "summary_ko": "정기 점검 결과 총 1건의 위반/시정 사항이 기록되었습니다.",
-      "summary_en": "1 violation(s) cited.",
-      "violations": [
-        {
-          "code": "511-6-1.06(2)(o)",
-          "points_deducted": 4,
-          "is_critical": true,
-          "is_repeat": false,
-          "title_en": "2-2D (511-6-1.06(2)(o))",
-          "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
-          "comment_en": "Observed sanitizing buckets and cleaning supplies stored in both hand sinks in main kitchen area. COS: PIC removed items from sinks. A handwashing facility may not be used for purposes other than handwashing Corrected On-Site. New Violation.",
-          "comment_ko": "메인 주방 공간의 양손 싱크대에 보관된 소독용 양동이와 청소 용품을 관찰했습니다. PIC가 싱크대에서 항목을 제거했습니다. 손 세척 시설은 현장에서 손을 씻는 것 이외의 목적으로 사용할 수 없습니다."
-        }
-      ]
-    },
-    {
-      "date": "2024-06-20",
-      "score": 100,
-      "grade": "A",
-      "inspection_type": "Routine",
-      "violation_count": 0,
-      "summary_ko": "해당 점검에서 지적된 위반 사항이 없습니다.",
-      "summary_en": "No violations cited during this inspection.",
-      "violations": []
     }
   ],
   "dph-rest-johnscreek-162": [
