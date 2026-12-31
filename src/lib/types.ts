@@ -43,6 +43,10 @@ export type Place = {
   latest_violations_summary?: string[];
   prev_score?: number;
   prev_date?: string;
+  google_rating?: number;
+  google_review_count?: number;
+  google_place_id?: string;
+  google_checked_date?: string;
   score_or_grade: string;
   score_or_grade_en?: string;
   status_color: StatusColor;

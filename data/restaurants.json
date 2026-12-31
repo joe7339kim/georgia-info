@@ -48,7 +48,11 @@
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]"
-    ]
+    ],
+    "google_rating": 3.8,
+    "google_review_count": 1761,
+    "google_place_id": "ChIJp8xXPxWj9YgRLr9xxnkWLaY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-002",
@@ -99,7 +103,11 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "냉장 보관 온도(41°F 이하) 유지",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드)"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 2033,
+    "google_place_id": "ChIJm0ZzF1a99YgRGt-L6afbmWM",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-smyrna-003",
@@ -150,7 +158,11 @@
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
       "식품 용기 라벨링 및 원재료·알레르기 표기",
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
-    ]
+    ],
+    "google_rating": 3.8,
+    "google_review_count": 3179,
+    "google_place_id": "ChIJM7CF0VUQ9YgR-Cp8Qs0tJ8A",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-roswell-004",
@@ -201,7 +213,11 @@
       "식재료 분리 보관 및 교차오염 방지",
       "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
       "일회용 장갑 올바른 교체 및 사용 [반복 위반]"
-    ]
+    ],
+    "google_rating": 4.1,
+    "google_review_count": 1970,
+    "google_place_id": "ChIJ4fUxhbV09YgRzP29Vt3fly0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-006",
@@ -251,7 +267,11 @@
     "latest_violations_summary": [
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
       "주방 조명 조도 및 환기 후드 설비 유지"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 126,
+    "google_place_id": "ChIJc8d9XL2X9YgRPDJ34c7E2BY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-007",
@@ -302,7 +322,11 @@
       "조리 후 냉각 속도 및 온도 기준 준수",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준",
       "적정 냉각 및 해동 방법 준수"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 555,
+    "google_place_id": "ChIJRxy_XLuj9YgRiIxpJi9XVvU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-008",
@@ -351,7 +375,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 604,
+    "google_place_id": "ChIJ4eia8DiW9YgRr0cwa5fF2ss",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-009",
@@ -398,7 +426,11 @@
     "inspection_count": 5,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 367,
+    "google_place_id": "ChIJkV-4UveZ9YgRY3Rkp5SqAZE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-010",
@@ -445,7 +477,11 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.7,
+    "google_review_count": 413,
+    "google_place_id": "ChIJORx5NXmZ9YgR4PN9DXuqh1g",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-011",
@@ -540,7 +576,11 @@
     "latest_violations_summary": [
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
       "식품 용기 라벨링 및 원재료·알레르기 표기"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 998,
+    "google_place_id": "ChIJkaOmbwij9YgRpP1-7akfumo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-013",
@@ -591,54 +631,11 @@
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관",
       "화장실 위생 관리 및 환기·청결 유지",
       "기타 공중보건 및 식품위생 관련 규정 준수 [연속 반복 위반]"
-    ]
-  },
-  {
-    "id": "dph-rest-duluth-014",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "TASTE OF MIN",
-    "ko_name": "테이스트 오브 민",
-    "search_keyword": "TASTE OF MIN",
-    "phone": "",
-    "address": "3360 Satellite Blvd #B-1 Duluth GA 30096",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
-    "status_color": "green",
-    "updated_date": "2026-03-23",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 100 (A)",
-      "deduction": "Verified by Gwinnett Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 분식",
-      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-03-23\n• 업종: 한식 · 분식\n• 등록 주소: 3360 Satellite Blvd #B-1 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 분식",
-      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-03-23\n• Category: 한식 · 분식\n• Address: 3360 Satellite Blvd #B-1 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "TASTE OF MIN 3360 Satellite Blvd Suite B1 Duluth, GA 30096 | 100 A",
-    "health_exact_name": "TASTE OF MIN",
-    "permit_number": "050A0325-7E12-48A5-881A-81CA6C3E7916",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=050a0325-7e12-48a5-881a-81ca6c3e7916",
-    "inspection_count": 4,
-    "avg_score": 81.0,
-    "has_recent_fail": true,
-    "latest_violations_summary": []
+    ],
+    "google_rating": 4.6,
+    "google_review_count": 743,
+    "google_place_id": "ChIJP-vvolGj9YgRTdH5iGkQ7CE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-015",
@@ -685,7 +682,11 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 46,
+    "google_place_id": "ChIJK4aPFjuW9YgROiLaOvxRBvA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-016",
@@ -734,7 +735,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 446,
+    "google_place_id": "ChIJhU_0Zqa99YgR40AaoLFkNFk",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-017",
@@ -785,7 +790,11 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "조리 후 냉각 속도 및 온도 기준 준수",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 826,
+    "google_place_id": "ChIJ-0mZ3cCj9YgRTdIDPBTPbeA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-018",
@@ -836,7 +845,11 @@
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
       "조리 완료 식품(RTE) 7일 보관 날짜 표시",
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관 [연속 반복 위반]"
-    ]
+    ],
+    "google_rating": 3.5,
+    "google_review_count": 39,
+    "google_place_id": "ChIJRxNxqqqj9YgRV5QNQjtFsH8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-019",
@@ -885,7 +898,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "기타 공중보건 및 식품위생 관련 규정 준수"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 214,
+    "google_place_id": "ChIJhdIcEmSX9YgRpHH-_1US7xw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-021",
@@ -936,7 +953,11 @@
       "조리 기구 및 식품 접촉면 세척·소독",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "행주·물수건 소독액 농도 및 위생적 보관"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 880,
+    "google_place_id": "ChIJRxNxqqqj9YgRhydGiMO66Os",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-023",
@@ -983,300 +1004,6 @@
     "avg_score": null,
     "has_recent_fail": false,
     "latest_violations_summary": []
-  },
-  {
-    "id": "dph-rest-columbus-024",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Columbus",
-    "city_ko": "콜럼버스",
-    "county": "Muscogee",
-    "en_name": "Chef Chang's Asian Grill",
-    "ko_name": "쉐프 챙스 아시안 그릴",
-    "search_keyword": "Chef Chang's Asian Grill",
-    "health_exact_name": "CHEF CHANG'S ASIAN GRILL",
-    "permit_number": "106-328",
-    "phone": "706-563-6854",
-    "address": "6381 Milgen Rd. #8 Columbus GA 31907",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
-    "status_color": "green",
-    "updated_date": "2026-09-24",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "Muscogee 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 96 (A)",
-      "deduction": "Verified by Muscogee Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-09-24\n• 업종: 한식 · 고기구이\n• 전화번호: 706-563-6854\n• 등록 주소: 6381 Milgen Rd. #8 Columbus GA 31907",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-09-24\n• Category: 한식 · 고기구이\n• Address: 6381 Milgen Rd. #8 Columbus GA 31907",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "CHEF CHANG'S ASIAN GRILL | 6381 Milgen Rd. #8 Columbus GA 31907 | 96 / A",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 5,
-    "avg_score": 92.6,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "조리 기구 및 식품 접촉면 세척·소독"
-    ]
-  },
-  {
-    "id": "dph-rest-columbus-025",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Columbus",
-    "city_ko": "콜럼버스",
-    "county": "Muscogee",
-    "en_name": "씨씨스 플레이스",
-    "ko_name": "씨씨스 플레이스",
-    "search_keyword": "CC S PLACE",
-    "health_exact_name": "CC'S PLACE",
-    "permit_number": "FSP-106-000127",
-    "phone": "706-682-8888",
-    "address": "2023 Fort Benning Rd. Columbus GA 31903",
-    "score_or_grade": "99 / A",
-    "score_or_grade_en": "99 / A",
-    "status_color": "green",
-    "updated_date": "2026-10-07",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 99점 (A등급)",
-      "deduction": "Muscogee 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 99 (A)",
-      "deduction": "Verified by Muscogee Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "콜럼버스(Muscogee) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 99 / A\n• 검사 일자: 2026-10-07\n• 업종: 한식 · 고기구이\n• 전화번호: 706-682-8888\n• 등록 주소: 2023 Fort Benning Rd. Columbus GA 31903",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Columbus (Muscogee County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 99 / A\n• Inspection Date: 2026-10-07\n• Category: 한식 · 고기구이\n• Address: 2023 Fort Benning Rd. Columbus GA 31903",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "CC'S PLACE | 2023 Fort Benning Rd. Columbus GA 31903 | 99 / A",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 5,
-    "avg_score": 95.4,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "조리·배식 도구(국자·스쿱) 위생적 보관",
-      "일회용 장갑 올바른 교체 및 사용",
-      "일회용 장갑 올바른 교체 및 사용"
-    ]
-  },
-  {
-    "id": "dph-rest-savannah-026",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Savannah",
-    "city_ko": "사바나",
-    "county": "Chatham",
-    "en_name": "오믈렛 하우스",
-    "ko_name": "오믈렛 하우스",
-    "search_keyword": "5 DRAGON LLC",
-    "health_exact_name": "5 DRAGON LLC",
-    "permit_number": "",
-    "phone": "912-356-3388",
-    "address": "7400 Abercorn St. #701 Savannah GA 31406",
-    "score_or_grade": "주정부 DPH 조회",
-    "score_or_grade_en": "GA DPH",
-    "status_color": "green",
-    "updated_date": "2026-12",
-    "dining_metrics": {
-      "history": "한식 · 고기구이 · 조지아 DPH 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 고기구이 · GA DPH",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "사바나(Chatham) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 업소명: 오믈렛 하우스\n• 업종: 한식 · 고기구이\n• 전화번호: 912-356-3388\n• 등록 주소: 7400 Abercorn St. #701 Savannah GA 31406",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Savannah (Chatham County) · 한식 · 고기구이",
-      "detailed_report": "• Name: 오믈렛 하우스\n• Category: 한식 · 고기구이\n• Address: 7400 Abercorn St. #701 Savannah GA 31406",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 0,
-    "avg_score": null,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
-  },
-  {
-    "id": "dph-rest-suwanee-027",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "Mama",
-    "ko_name": "마마스 크로우피쉬 앤드 윙",
-    "search_keyword": "Mama's Crawfish",
-    "phone": "678-288-9880",
-    "address": "3103 Lawrenceville-suwanee Rd. suwanee GA 30024",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
-    "status_color": "green",
-    "updated_date": "2026-09-21",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 96 (A)",
-      "deduction": "Verified by Gwinnett Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-09-21\n• 업종: 한식 · 고기구이\n• 전화번호: 678-288-9880\n• 등록 주소: 3103 Lawrenceville-suwanee Rd. suwanee GA 30024",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-09-21\n• Category: 한식 · 고기구이\n• Address: 3103 Lawrenceville-suwanee Rd. suwanee GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "3\n82\n81\n80\n79\n78\n77\n76\n75\n74\n73\n72\n71\n70\n69\n68\n67\n66\n65\n64\n63\n62\n61\n60\n59\n58\n57\n56\n55\n54\n53\n52\n51\n50\n49\n48\n47\n46\n45\n44\n43\n42\n41\n40\n39\n38\n37\n36\n35\n34\n33\n32\n31\n30\n29\n28\n27\n26\n25\n24\n23\n22\n21\n20\n19\n18\n17\n16\n15\n14\n13\n12\n11\n10\n9\n8\n7\n6\n5\n4\n3\n2\n1\n0\nLetter Grade \nAny Letter Grade\nA\nB\nC\nU\nInspections List\nMAMA'S CRAWFISH AND WINGS\n3103 Lawrenceville-Suwanee Rd Suite A Suwanee, GA 30024\nMOST RECENT INSPECTION\nFood 2025 | Follow-up\nSeptember 21, 2026 | 96 A",
-    "health_exact_name": "MAMA S CRAWFISH AND WINGS",
-    "permit_number": "42B6D785-DE8C-453E-BA77-45603A3CBA1C",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=42b6d785-de8c-453e-ba77-45603a3cba1c",
-    "inspection_count": 3,
-    "avg_score": 79.7,
-    "has_recent_fail": true,
-    "latest_violations_summary": [
-      "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
-      "기타 공중보건 및 식품위생 관련 규정 준수"
-    ]
-  },
-  {
-    "id": "dph-rest-savannah-028",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Savannah",
-    "city_ko": "사바나",
-    "county": "Chatham",
-    "en_name": "데이비드 크랩 하우스",
-    "ko_name": "데이비드 크랩 하우스",
-    "search_keyword": "DAVID S CRAB HOUSE",
-    "health_exact_name": "DAVID'S CRAB HOUSE",
-    "permit_number": "FSP-025-004839",
-    "phone": "912-232-4876",
-    "address": "1824 Montgomery St. Savannah GA 31402",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
-    "status_color": "green",
-    "updated_date": "2026-06-15",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "Chatham 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 96 (A)",
-      "deduction": "Verified by Chatham Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "사바나(Chatham) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-06-15\n• 업종: 한식 · 고기구이\n• 전화번호: 912-232-4876\n• 등록 주소: 1824 Montgomery St. Savannah GA 31402",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Savannah (Chatham County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-06-15\n• Category: 한식 · 고기구이\n• Address: 1824 Montgomery St. Savannah GA 31402",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "DAVID'S CRAB HOUSE | 1824 Montgomery St. Savannah GA 31402 | 96 / A",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 4,
-    "avg_score": 97.8,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "조리 기구 및 식품 접촉면 세척·소독"
-    ]
-  },
-  {
-    "id": "dph-rest-duluth-029",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Captain Loui",
-    "ko_name": "캡틴 루이",
-    "search_keyword": "CAP T LOUI",
-    "health_exact_name": "CAP'T LOUI",
-    "permit_number": "475A60E7-89A7-4E6C-B08C-6BB2F3A985C2",
-    "phone": "678-740-8888",
-    "address": "3330 Satellite Blvd., Suite 4 Duluth GA 30096",
-    "score_or_grade": "96 / A",
-    "score_or_grade_en": "96 / A",
-    "status_color": "green",
-    "updated_date": "2026-10-14",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 96점 (A등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 96 (A)",
-      "deduction": "Verified by Gwinnett Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 96 / A\n• 검사 일자: 2026-10-14\n• 업종: 한식 · 고기구이\n• 전화번호: 678-740-8888\n• 등록 주소: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 96 / A\n• Inspection Date: 2026-10-14\n• Category: 한식 · 고기구이\n• Address: 3330 Satellite Blvd., Suite 4 Duluth GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "CAP'T LOUI | 3330 Satellite Blvd., Suite 4 Duluth GA 30096 | 96 / A",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=475a60e7-89a7-4e6c-b08c-6bb2f3a985c2",
-    "inspection_count": 5,
-    "avg_score": 96.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": [
-      "식품 용기 라벨링 및 원재료·알레르기 표기"
-    ]
   },
   {
     "id": "dph-rest-duluth-031",

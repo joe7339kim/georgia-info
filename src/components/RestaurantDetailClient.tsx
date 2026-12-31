@@ -131,105 +131,113 @@ export default function RestaurantDetailClient({
 
       {/* 1. 업소 기본 정보 & 최신 위생 점수 카드 */}
       <section className="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/90 shadow-sm space-y-4">
-        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
-          <div>
-            <div className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-500">
-              <span className="font-bold text-emerald-700">
-                {item.city_ko} ({item.city})
-              </span>
-              <span>·</span>
-              <span>{item.county} County</span>
+        <div className="space-y-2.5">
+          <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-slate-500">
+                <span className="font-bold text-emerald-700">
+                  {item.city_ko} ({item.city})
+                </span>
+                <span>·</span>
+                <span>{item.county} County</span>
+              </div>
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 tracking-tight">
+                {item.ko_name}
+              </h1>
+              <p className="text-sm sm:text-base text-slate-400 mt-0.5">{item.en_name}</p>
             </div>
-            <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 tracking-tight">
-              {item.ko_name}
-            </h1>
-            <p className="text-sm sm:text-base text-slate-400 mt-0.5">{item.en_name}</p>
 
-            {item.address && (
-              <div className="mt-2.5">
-                <a
-                  href={mapUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="구글 지도에서 보기"
-                  className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-emerald-700 group transition"
-                >
-                  <span className="w-7 h-7 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="w-4 h-4"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                      <circle cx="12" cy="10" r="3" />
-                    </svg>
-                  </span>
-                  <span className="group-hover:underline underline-offset-2">
-                    {item.address}
-                  </span>
-                </a>
-              </div>
-            )}
-            {item.phone && (
-              <div className="mt-1.5">
-                <a
-                  href={`tel:${String(item.phone).replace(/[^0-9+]/g, "")}`}
-                  title="전화 걸기"
-                  className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-emerald-700 group transition"
-                >
-                  <span className="w-7 h-7 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      className="w-4 h-4"
-                    >
-                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                    </svg>
-                  </span>
-                  <span className="group-hover:underline underline-offset-2 tabular-nums">
-                    {item.phone}
-                  </span>
-                </a>
-              </div>
-            )}
-          </div>
-
-          <div className="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
-            <span
-              className={`px-4 py-1.5 rounded-full text-sm sm:text-base font-extrabold border tabular-nums ${getBadgeStyle(
-                badgeColor
-              )}`}
-            >
-              {scoreOrGrade}
-            </span>
-            {item.has_recent_fail && (
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="w-3.5 h-3.5 text-rose-600 shrink-0"
-                >
-                  <circle cx="12" cy="12" r="10" />
-                  <line x1="12" x2="12" y1="8" y2="12" />
-                  <line x1="12" x2="12.01" y1="16" y2="16" />
-                </svg>
-                <span>최근 1년 내 79점 이하 이력</span>
+            <div className="flex sm:flex-col items-center sm:items-end gap-2 shrink-0">
+              <span
+                className={`px-4 py-1.5 rounded-full text-sm sm:text-base font-extrabold border tabular-nums ${getBadgeStyle(
+                  badgeColor
+                )}`}
+              >
+                {scoreOrGrade}
               </span>
-            )}
+              {item.has_recent_fail && (
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-xs font-bold">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="w-3.5 h-3.5 text-rose-600 shrink-0"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="12" x2="12" y1="8" y2="12" />
+                    <line x1="12" x2="12.01" y1="16" y2="16" />
+                  </svg>
+                  <span>최근 1년 내 79점 이하 이력</span>
+                </span>
+              )}
+            </div>
           </div>
+
+          {/* 주소 & 전화번호 전체 너비 배치 (줄바꿈 방지) */}
+          {(item.address || item.phone) && (
+            <div className="space-y-1.5 pt-0.5">
+              {item.address && (
+                <div>
+                  <a
+                    href={mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="구글 지도에서 보기"
+                    className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-emerald-700 group transition max-w-full"
+                  >
+                    <span className="w-7 h-7 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="w-4 h-4"
+                      >
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <span className="group-hover:underline underline-offset-2 sm:whitespace-nowrap truncate">
+                      {item.address}
+                    </span>
+                  </a>
+                </div>
+              )}
+              {item.phone && (
+                <div>
+                  <a
+                    href={`tel:${String(item.phone).replace(/[^0-9+]/g, "")}`}
+                    title="전화 걸기"
+                    className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-emerald-700 group transition"
+                  >
+                    <span className="w-7 h-7 rounded-full border border-slate-200 bg-slate-50 text-slate-500 group-hover:bg-emerald-50 group-hover:border-emerald-300 group-hover:text-emerald-700 flex items-center justify-center shrink-0 transition">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        className="w-4 h-4"
+                      >
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <span className="group-hover:underline underline-offset-2 tabular-nums">
+                      {item.phone}
+                    </span>
+                  </a>
+                </div>
+              )}
+            </div>
+          )}
         </div>
+
         {effectiveHasScore &&
           (() => {
             const [scNumStr, grStr] = String(scoreOrGrade || "")
@@ -333,6 +341,42 @@ export default function RestaurantDetailClient({
               </div>
             );
           })()}
+        {/* 구글 방문자 평점 & 후기 요약 바 */}
+        {typeof item.google_rating === "number" && (
+          <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-3 rounded-xl bg-amber-50/75 border border-amber-200/85">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1 text-base sm:text-lg font-black text-amber-800 tabular-nums">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  className="w-4 h-4 text-amber-500 shrink-0"
+                >
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <span>{item.google_rating.toFixed(1)}</span>
+              </span>
+              <span className="text-xs sm:text-sm font-bold text-slate-800 tabular-nums">
+                구글 후기{" "}
+                {typeof item.google_review_count === "number"
+                  ? `${item.google_review_count.toLocaleString()}개`
+                  : "확인됨"}
+              </span>
+              {item.google_checked_date && (
+                <span className="text-xs text-slate-400 tabular-nums">
+                  · {item.google_checked_date} 확인
+                </span>
+              )}
+            </div>
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-xs sm:text-sm font-extrabold text-amber-900 hover:text-amber-950 underline underline-offset-2"
+            >
+              <span>구글 리뷰 보기 ↗</span>
+            </a>
+          </div>
+        )}
       </section>
 
       {/* 2. 회차별 검사 이력 & 위반 조항 상세 리스트 */}

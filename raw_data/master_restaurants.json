@@ -18,7 +18,11 @@
     "regulator": "GNR",
     "verified_score": "81 / B",
     "verified_date": "2026-07-27",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.8,
+    "google_review_count": 1761,
+    "google_place_id": "ChIJp8xXPxWj9YgRLr9xxnkWLaY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-002",
@@ -39,7 +43,11 @@
     "regulator": "GNR",
     "verified_score": "82 / B",
     "verified_date": "2026-12-15",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.5,
+    "google_review_count": 2033,
+    "google_place_id": "ChIJm0ZzF1a99YgRGt-L6afbmWM",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-smyrna-003",
@@ -60,7 +68,11 @@
     "regulator": "DPH",
     "verified_score": "92 / A",
     "verified_date": "2026-08-20",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.8,
+    "google_review_count": 3179,
+    "google_place_id": "ChIJM7CF0VUQ9YgR-Cp8Qs0tJ8A",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-roswell-004",
@@ -81,7 +93,11 @@
     "regulator": "DPH",
     "verified_score": "87 / B",
     "verified_date": "2026-07-06",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.1,
+    "google_review_count": 1970,
+    "google_place_id": "ChIJ4fUxhbV09YgRzP29Vt3fly0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-006",
@@ -102,7 +118,11 @@
     "regulator": "GNR",
     "verified_score": "95 / A",
     "verified_date": "2026-07-24",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 126,
+    "google_place_id": "ChIJc8d9XL2X9YgRPDJ34c7E2BY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-007",
@@ -123,7 +143,11 @@
     "regulator": "GNR",
     "verified_score": "91 / A",
     "verified_date": "2026-05-19",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 555,
+    "google_place_id": "ChIJRxy_XLuj9YgRiIxpJi9XVvU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-008",
@@ -144,7 +168,11 @@
     "regulator": "GNR",
     "verified_score": "96 / A",
     "verified_date": "2026-08-04",
-    "notes": "KrudAlert Sitemap 매칭 (poetree-cafe-45-old-peachtree-rd-ne-suite-1500-suwanee)"
+    "notes": "KrudAlert Sitemap 매칭 (poetree-cafe-45-old-peachtree-rd-ne-suite-1500-suwanee)",
+    "google_rating": 4.5,
+    "google_review_count": 604,
+    "google_place_id": "ChIJ4eia8DiW9YgRr0cwa5fF2ss",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-009",
@@ -165,7 +193,11 @@
     "regulator": "DPH",
     "verified_score": "100 / A",
     "verified_date": "2026-12-08",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.7,
+    "google_review_count": 367,
+    "google_place_id": "ChIJkV-4UveZ9YgRY3Rkp5SqAZE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-010",
@@ -186,7 +218,11 @@
     "regulator": "DPH",
     "verified_score": "100 / A",
     "verified_date": "2026-10-20",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.7,
+    "google_review_count": 413,
+    "google_place_id": "ChIJORx5NXmZ9YgR4PN9DXuqh1g",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-011",
@@ -228,7 +264,11 @@
     "regulator": "GNR",
     "verified_score": "",
     "verified_date": "",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 998,
+    "google_place_id": "ChIJkaOmbwij9YgRpP1-7akfumo",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-013",
@@ -249,28 +289,11 @@
     "regulator": "GNR",
     "verified_score": "93 / A",
     "verified_date": "2026-03-31",
-    "notes": ""
-  },
-  {
-    "id": "dph-rest-duluth-014",
-    "master_index": 14,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "테이스트 오브 민",
-    "en_name": "TASTE OF MIN",
-    "search_keyword": "TASTE OF MIN",
-    "health_exact_name": "TASTE OF MIN",
-    "permit_number": "050A0325-7E12-48A5-881A-81CA6C3E7916",
-    "gda_license": null,
-    "city": "Duluth",
-    "county": "Gwinnett",
-    "address": "3360 Satellite Blvd #B-1 Duluth GA 30096",
-    "phone": "",
-    "specialty": "한식 · 분식",
-    "regulator": "GNR",
-    "verified_score": "100 / A",
-    "verified_date": "2026-03-23",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.6,
+    "google_review_count": 743,
+    "google_place_id": "ChIJP-vvolGj9YgRTdH5iGkQ7CE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-015",
@@ -291,7 +314,11 @@
     "regulator": "GNR",
     "verified_score": "100 / A",
     "verified_date": "November 19, 2026",
-    "notes": "KrudAlert Sitemap 매칭 (toreore-mandoo-2700-lawrenceville-suwanee-rd-suwanee)"
+    "notes": "KrudAlert Sitemap 매칭 (toreore-mandoo-2700-lawrenceville-suwanee-rd-suwanee)",
+    "google_rating": 4.2,
+    "google_review_count": 46,
+    "google_place_id": "ChIJK4aPFjuW9YgROiLaOvxRBvA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-016",
@@ -312,7 +339,11 @@
     "regulator": "GNR",
     "verified_score": "96 / A",
     "verified_date": "2026-11-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.8,
+    "google_review_count": 446,
+    "google_place_id": "ChIJhU_0Zqa99YgR40AaoLFkNFk",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-017",
@@ -333,7 +364,11 @@
     "regulator": "GNR",
     "verified_score": "82 / B",
     "verified_date": "2026-11-24",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.7,
+    "google_review_count": 826,
+    "google_place_id": "ChIJ-0mZ3cCj9YgRTdIDPBTPbeA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-018",
@@ -354,7 +389,11 @@
     "regulator": "GNR",
     "verified_score": "90 / A",
     "verified_date": "2026-07-15",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.5,
+    "google_review_count": 39,
+    "google_place_id": "ChIJRxNxqqqj9YgRV5QNQjtFsH8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-019",
@@ -375,7 +414,11 @@
     "regulator": "GNR",
     "verified_score": "97 / A",
     "verified_date": "December 5, 2026",
-    "notes": "GDA 오분류 복구 및 Sitemap 정식명칭 매칭"
+    "notes": "GDA 오분류 복구 및 Sitemap 정식명칭 매칭",
+    "google_rating": 4.7,
+    "google_review_count": 214,
+    "google_place_id": "ChIJhdIcEmSX9YgRpHH-_1US7xw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-021",
@@ -396,7 +439,11 @@
     "regulator": "GNR",
     "verified_score": "87 / B",
     "verified_date": "2026-07-31",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 880,
+    "google_place_id": "ChIJRxNxqqqj9YgRhydGiMO66Os",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-023",
@@ -418,132 +465,6 @@
     "verified_score": "",
     "verified_date": "",
     "notes": "카페/디저트 보건국(GNR) 관할 전환"
-  },
-  {
-    "id": "dph-rest-columbus-024",
-    "master_index": 24,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "쉐프 챙스 아시안 그릴",
-    "en_name": "Chef Chang's Asian Grill",
-    "search_keyword": "Chef Chang's Asian Grill",
-    "health_exact_name": "CHEF CHANG'S ASIAN GRILL",
-    "permit_number": "106-328",
-    "gda_license": null,
-    "city": "Columbus",
-    "county": "Muscogee",
-    "address": "6381 Milgen Rd. #8 Columbus GA 31907",
-    "phone": "706-563-6854",
-    "specialty": "한식 · 고기구이",
-    "regulator": "DPH",
-    "verified_score": "96 / A",
-    "verified_date": "09-24-2026",
-    "notes": "KrudAlert Sitemap 매칭 (chef-chang-s-asian-grill-6381-milgen-rd-8-and-9)"
-  },
-  {
-    "id": "dph-rest-columbus-025",
-    "master_index": 25,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "씨씨스 플레이스",
-    "en_name": "씨씨스 플레이스",
-    "search_keyword": "CC S PLACE",
-    "health_exact_name": "CC'S PLACE",
-    "permit_number": "FSP-106-000127",
-    "gda_license": null,
-    "city": "Columbus",
-    "county": "Muscogee",
-    "address": "2023 Fort Benning Rd. Columbus GA 31903",
-    "phone": "706-682-8888",
-    "specialty": "한식 · 고기구이",
-    "regulator": "DPH",
-    "verified_score": "99 / A",
-    "verified_date": "10-07-2026",
-    "notes": "KrudAlert Sitemap 매칭 (cc-s-place-2023-ft-benning-rd)"
-  },
-  {
-    "id": "dph-rest-savannah-026",
-    "master_index": 26,
-    "verification_status": "target",
-    "has_unapproved_candidate": false,
-    "ko_name": "오믈렛 하우스",
-    "en_name": "오믈렛 하우스",
-    "search_keyword": "5 DRAGON LLC",
-    "health_exact_name": "5 DRAGON LLC",
-    "permit_number": "",
-    "gda_license": null,
-    "city": "Savannah",
-    "county": "Chatham",
-    "address": "7400 Abercorn St. #701 Savannah GA 31406",
-    "phone": "912-356-3388",
-    "specialty": "한식 · 고기구이",
-    "regulator": "DPH",
-    "verified_score": "",
-    "verified_date": "",
-    "notes": "Sitemap 동일호수(#701) 한인법인명 매칭 완료"
-  },
-  {
-    "id": "dph-rest-suwanee-027",
-    "master_index": 27,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "마마스 크로우피쉬 앤드 윙",
-    "en_name": "Mama",
-    "search_keyword": "Mama's Crawfish",
-    "health_exact_name": "MAMA S CRAWFISH AND WINGS",
-    "permit_number": "42B6D785-DE8C-453E-BA77-45603A3CBA1C",
-    "gda_license": null,
-    "city": "Suwanee",
-    "county": "Gwinnett",
-    "address": "3103 Lawrenceville-suwanee Rd. suwanee GA 30024",
-    "phone": "678-288-9880",
-    "specialty": "한식 · 고기구이",
-    "regulator": "GNR",
-    "verified_score": "96 / A",
-    "verified_date": "2026-09-21",
-    "notes": ""
-  },
-  {
-    "id": "dph-rest-savannah-028",
-    "master_index": 28,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "데이비드 크랩 하우스",
-    "en_name": "데이비드 크랩 하우스",
-    "search_keyword": "DAVID S CRAB HOUSE",
-    "health_exact_name": "DAVID'S CRAB HOUSE",
-    "permit_number": "FSP-025-004839",
-    "gda_license": null,
-    "city": "Savannah",
-    "county": "Chatham",
-    "address": "1824 Montgomery St. Savannah GA 31402",
-    "phone": "912-232-4876",
-    "specialty": "한식 · 고기구이",
-    "regulator": "DPH",
-    "verified_score": "96 / A",
-    "verified_date": "06-15-2026",
-    "notes": "KrudAlert Sitemap 매칭 (david-s-crab-house-1824-montgomery-st)"
-  },
-  {
-    "id": "dph-rest-duluth-029",
-    "master_index": 29,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "캡틴 루이",
-    "en_name": "Captain Loui",
-    "search_keyword": "CAP T LOUI",
-    "health_exact_name": "CAP'T LOUI",
-    "permit_number": "475A60E7-89A7-4E6C-B08C-6BB2F3A985C2",
-    "gda_license": null,
-    "city": "Duluth",
-    "county": "Gwinnett",
-    "address": "3330 Satellite Blvd., Suite 4 Duluth GA 30096",
-    "phone": "678-740-8888",
-    "specialty": "한식 · 고기구이",
-    "regulator": "GNR",
-    "verified_score": "96 / A",
-    "verified_date": "October 14, 2026",
-    "notes": "KrudAlert Sitemap 매칭 (cap-t-loui-3330-satellite-blvd-suite-4-duluth)"
   },
   {
     "id": "dph-rest-duluth-031",

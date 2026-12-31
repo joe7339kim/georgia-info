@@ -129,6 +129,7 @@ export default function Home() {
     setOnlyFavorites(false);
     setBrowseAll(false);
   };
+
   const dashboardStats = useMemo(() => {
     let diningScored = 0;
     let scoreSum = 0;
@@ -139,11 +140,55 @@ export default function Home() {
     const goodList: any[] = [];
     const cautionList: any[] = [];
 
+    const cityMap: Record<
+      string,
+      {
+        id: string;
+        ko: string;
+        en: string;
+        total: number;
+        scored: number;
+        sum: number;
+        gradeA: number;
+        gSum: number;
+        gCount: number;
+      }
+    > = {};
+
     for (const item of restaurantData) {
       if (isGdaItem(item)) {
         gdaCount++;
       }
       const sc = extractNumericScore(item);
+      const gRating =
+        typeof item.google_rating === "number" ? item.google_rating : null;
+
+      if (item.city && item.city !== "OTHER_OUTSIDE") {
+        if (!cityMap[item.city]) {
+          cityMap[item.city] = {
+            id: item.city,
+            ko: item.city_ko || item.city,
+            en: item.city,
+            total: 0,
+            scored: 0,
+            sum: 0,
+            gradeA: 0,
+            gSum: 0,
+            gCount: 0,
+          };
+        }
+        cityMap[item.city].total++;
+        if (sc !== null) {
+          cityMap[item.city].scored++;
+          cityMap[item.city].sum += sc;
+          if (sc >= 90) cityMap[item.city].gradeA++;
+        }
+        if (gRating !== null) {
+          cityMap[item.city].gSum += gRating;
+          cityMap[item.city].gCount++;
+        }
+      }
+
       if (sc !== null) {
         diningScored++;
         scoreSum += sc;
@@ -158,6 +203,22 @@ export default function Home() {
         }
       }
     }
+
+    const cityStats = Object.values(cityMap)
+      .filter((c) => c.scored >= 3)
+      .sort((a, b) => b.total - a.total)
+      .slice(0, 6)
+      .map((c) => ({
+        id: c.id,
+        ko: c.ko,
+        en: c.en,
+        total: c.total,
+        scored: c.scored,
+        avg: c.scored > 0 ? c.sum / c.scored : null,
+        gradeARate:
+          c.scored > 0 ? Math.round((c.gradeA / c.scored) * 100) : null,
+        googleAvg: c.gCount > 0 ? c.gSum / c.gCount : null,
+      }));
 
     const recentGood = [...goodList]
       .sort((a, b) => parseDateTimestamp(b.updated_date) - parseDateTimestamp(a.updated_date))
@@ -174,11 +235,12 @@ export default function Home() {
       perfectCount,
       gdaCount,
       cautionCount,
+      cityStats,
       recentGood,
       recentCaution,
       latestSyncDate,
     };
-  }, [restaurantData]);
+  }, [restaurantData]); 
 
   const mainCityIds = useMemo(
     () => new Set(CITIES.filter((c) => c.id !== "OTHER_OUTSIDE").map((c) => c.id)),
@@ -269,6 +331,18 @@ export default function Home() {
         const aa = typeof a.avg_score === "number" ? a.avg_score : -1;
         const ab = typeof b.avg_score === "number" ? b.avg_score : -1;
         return ab - aa;
+      }
+      if (sortBy === "google_rating") {
+        const ra = typeof a.google_rating === "number" ? a.google_rating : -1;
+        const rb = typeof b.google_rating === "number" ? b.google_rating : -1;
+        if (rb !== ra) return rb - ra;
+        return (b.google_review_count || 0) - (a.google_review_count || 0);
+      }
+      if (sortBy === "google_reviews") {
+        const ca = typeof a.google_review_count === "number" ? a.google_review_count : -1;
+        const cb = typeof b.google_review_count === "number" ? b.google_review_count : -1;
+        if (cb !== ca) return cb - ca;
+        return (b.google_rating || 0) - (a.google_rating || 0);
       }
       if (sortBy === "recent") {
         return parseDateTimestamp(b.updated_date) - parseDateTimestamp(a.updated_date);
@@ -675,6 +749,26 @@ export default function Home() {
                   }`}
                 >
                   {isKo ? "점검 횟수순" : "Most Inspected"}
+                </button>
+                <button
+                  onClick={() => setSortBy("google_rating")}
+                  className={`px-3 py-1.5 rounded-lg transition ${
+                    sortBy === "google_rating"
+                      ? "bg-amber-100 font-bold text-amber-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {isKo ? "★ 구글 평점순" : "★ Google Rating"}
+                </button>
+                <button
+                  onClick={() => setSortBy("google_reviews")}
+                  className={`px-3 py-1.5 rounded-lg transition ${
+                    sortBy === "google_reviews"
+                      ? "bg-amber-100 font-bold text-amber-900"
+                      : "text-slate-500 hover:text-slate-800"
+                  }`}
+                >
+                  {isKo ? "구글 리뷰순" : "Most Reviews"}
                 </button>
                 <button
                   onClick={() => setSortBy("name")}

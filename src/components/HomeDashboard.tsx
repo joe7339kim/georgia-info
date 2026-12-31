@@ -14,6 +14,16 @@ interface HomeDashboardProps {
     perfectCount: number;
     gdaCount: number;
     cautionCount: number;
+    cityStats?: Array<{
+      id: string;
+      ko: string;
+      en: string;
+      total: number;
+      scored: number;
+      avg: number | null;
+      gradeARate: number | null;
+      googleAvg: number | null;
+    }>;    
     recentGood: any[];
     recentCaution: any[];
     latestSyncDate: string;
@@ -189,32 +199,87 @@ export default function HomeDashboard({
         </button>
       </section>
 
-      {/* 3. 주요 한인 생활권 도시 바로가기 */}
-      <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm">
-        <div className="flex items-center justify-between mb-3">
+      {/* 3. 주요 한인 생활권 상권별 동적 위생·평점 통계 */}
+      <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3.5">
+        <div className="flex items-center justify-between gap-2">
           <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-700 shrink-0">
               <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
               <circle cx="12" cy="10" r="3" />
             </svg>
-            <span>{isKo ? "한인 주요 상권·도시별 조회" : "Browse by Korean Hub City"}</span>
+            <span>
+              {isKo ? "한인 주요 상권별 위생·평점 현황" : "Korean Hub City Health & Rating Summary"}
+            </span>
           </h2>
           <span className="text-xs text-slate-500">
-            {isKo ? "도시 선택 시 즉시 필터링" : "Tap a city to filter"}
+            {isKo ? "상권 클릭 시 즉시 조회" : "Tap a hub to filter"}
           </span>
         </div>
-        <div className="flex flex-wrap gap-2">
-          {POPULAR_CITIES.map((c) => (
-            <button
-              key={c.id}
-              onClick={() => onSelectCity(c.id)}
-              className="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200/90 text-sm font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
-            >
-              {isKo ? `${c.ko} (${c.en})` : c.en}
-            </button>
-          ))}
-        </div>
+
+        {stats.cityStats && stats.cityStats.length > 0 ? (
+          <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            {stats.cityStats.map((c) => (
+              <button
+                key={c.id}
+                type="button"
+                onClick={() => onSelectCity(c.id)}
+                className="text-left p-3.5 rounded-xl bg-slate-50/90 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-300 transition space-y-2"
+              >
+                <div className="flex items-center justify-between gap-1">
+                  <span className="text-sm font-extrabold text-slate-900">
+                    {isKo ? c.ko : c.en}
+                  </span>
+                  <span className="text-xs font-semibold text-slate-500 tabular-nums">
+                    {isKo ? `총 ${c.total}곳` : `${c.total}`}
+                  </span>
+                </div>
+
+                <div className="flex items-baseline justify-between gap-1">
+                  <span className="text-lg font-black text-emerald-700 tabular-nums">
+                    {c.avg !== null ? c.avg.toFixed(1) : "-"}
+                    <span className="text-xs font-semibold text-slate-400 ml-0.5">
+                      {isKo ? "점" : "pts"}
+                    </span>
+                  </span>
+                  {typeof c.googleAvg === "number" && (
+                    <span className="inline-flex items-center gap-0.5 text-xs font-extrabold text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200/80 tabular-nums">
+                      ★ {c.googleAvg.toFixed(1)}
+                    </span>
+                  )}
+                </div>
+
+                {c.gradeARate !== null && (
+                  <div className="space-y-1">
+                    <div className="flex justify-between text-[11px] font-semibold text-slate-500">
+                      <span>{isKo ? "A등급 비율" : "Grade A"}</span>
+                      <span className="tabular-nums">{c.gradeARate}%</span>
+                    </div>
+                    <div className="w-full h-1.5 bg-slate-200/80 rounded-full overflow-hidden">
+                      <div
+                        className="h-full bg-emerald-600 rounded-full"
+                        style={{ width: `${Math.min(100, c.gradeARate)}%` }}
+                      />
+                    </div>
+                  </div>
+                )}
+              </button>
+            ))}
+          </div>
+        ) : (
+          <div className="flex flex-wrap gap-2">
+            {POPULAR_CITIES.map((c) => (
+              <button
+                key={c.id}
+                onClick={() => onSelectCity(c.id)}
+                className="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200/90 text-sm font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
+              >
+                {isKo ? `${c.ko} (${c.en})` : c.en}
+              </button>
+            ))}
+          </div>
+        )}
       </section>
+
       {/* 4. 오늘의 하이라이트 큐레이션 (2열: 최근 우수 vs 최근 주의) */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">

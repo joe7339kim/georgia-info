@@ -34,6 +34,11 @@ export default function ItemCard({
   const inspCount =
     typeof item.inspection_count === "number" ? item.inspection_count : 0;
 
+  const googleRating =
+    typeof item.google_rating === "number" ? item.google_rating : null;
+  const googleReviews =
+    typeof item.google_review_count === "number" ? item.google_review_count : null;
+
   const violationKeywords: string[] = Array.isArray(item.latest_violations_summary)
     ? item.latest_violations_summary.filter(
         (v: string) =>
@@ -44,8 +49,9 @@ export default function ItemCard({
       )
     : [];
 
+  const exactPlaceName = item.health_exact_name || item.en_name || item.ko_name;
   const mapQuery = encodeURIComponent(
-    `${item.en_name || item.ko_name} ${item.address || `${item.city || ""} GA`}`.trim()
+    `${exactPlaceName} ${item.address || `${item.city || ""} GA`}`.trim()
   );
 
   return (
@@ -91,9 +97,9 @@ export default function ItemCard({
           </p>
         </div>
 
-        {/* 다회차 평균 점수 & 누적 점검 횟수 배지 */}
+        {/* 다회차 평균 위생점수 + 구글 방문자 평점 배지 */}
         <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-        {!gda && currentScore !== null && avgScore && (
+          {!gda && currentScore !== null && avgScore && (
             <span
               className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-bold tabular-nums border ${
                 Number(avgScore) >= 95
@@ -115,13 +121,31 @@ export default function ItemCard({
               </span>
             </span>
           )}
+
+          {googleRating !== null && (
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50/95 border border-amber-200/90 text-amber-900 text-[11px] font-extrabold tabular-nums">
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                className="w-3 h-3 text-amber-500 shrink-0"
+              >
+                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+              </svg>
+              <span>{googleRating.toFixed(1)}</span>
+              {googleReviews !== null && googleReviews > 0 && (
+                <span className="font-semibold text-amber-700/90">
+                  ({isKo ? `구글 ${googleReviews.toLocaleString()}개` : `${googleReviews.toLocaleString()}`})
+                </span>
+              )}
+            </span>
+          )}
+
           {gda && dMetrics && (
             <span className="px-2 py-0.5 rounded-md bg-indigo-50/70 text-indigo-800 text-[11px] font-medium">
               {dMetrics.history}
             </span>
           )}
         </div>
-
         {/* 최근 주요 감점 키워드 칩 또는 일반 소개 */}
         {violationKeywords.length > 0 ? (
           <div className="flex flex-wrap items-center gap-1 pt-0.5">
