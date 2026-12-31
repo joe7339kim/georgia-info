@@ -467,27 +467,6 @@
     "notes": "카페/디저트 보건국(GNR) 관할 전환"
   },
   {
-    "id": "dph-rest-duluth-031",
-    "master_index": 31,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "I Hop",
-    "en_name": "IHOP",
-    "search_keyword": "IHOP",
-    "health_exact_name": "IHOP",
-    "permit_number": "202CAD13-507D-48D0-9353-64F6BE35F79E",
-    "gda_license": null,
-    "city": "Duluth",
-    "county": "Gwinnett",
-    "address": "2178 Pleasant Hill Rd. Duluth GA 30096",
-    "phone": "770-623-9626",
-    "specialty": "한식 · 고기구이",
-    "regulator": "GNR",
-    "verified_score": "90 / A",
-    "verified_date": "2026-10-28",
-    "notes": ""
-  },
-  {
     "id": "dph-rest-suwanee-032",
     "master_index": 32,
     "verification_status": "target",
@@ -507,27 +486,6 @@
     "verified_score": "",
     "verified_date": "",
     "notes": "KrudAlert Sitemap 매칭 (new-york-deli-and-wing-1197-old-peachtree-rd-nw-suite-c-suwanee)"
-  },
-  {
-    "id": "dph-rest-columbus-033",
-    "master_index": 33,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "체프 리스 페킹 레스토랑",
-    "en_name": "체프 리스 페킹 레스토랑",
-    "search_keyword": "CHEF LEE S PEKING RESTAURANT",
-    "health_exact_name": "CHEF LEE'S PEKING RESTAURANT",
-    "permit_number": "FSP-106-001248",
-    "gda_license": null,
-    "city": "Columbus",
-    "county": "Muscogee",
-    "address": "6100 Bradley Park Dr. Columbus GA 31904",
-    "phone": "706-653-8888",
-    "specialty": "한식 · 고기구이",
-    "regulator": "DPH",
-    "verified_score": "70 / C",
-    "verified_date": "08-25-2026",
-    "notes": "KrudAlert Sitemap 매칭 (chef-lee-s-peking-restaurant-6100-bradley-park-dr)"
   },
   {
     "id": "dph-rest-doraville-035",
@@ -590,7 +548,11 @@
     "regulator": "GNR",
     "verified_score": "100 / A",
     "verified_date": "2026-02-18",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 212,
+    "google_place_id": "ChIJCTPl60eX9YgRxhpqxMbCBJk",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-041",
@@ -611,7 +573,11 @@
     "regulator": "GNR",
     "verified_score": "87 / B",
     "verified_date": "2026-08-18",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 1438,
+    "google_place_id": "ChIJf78ZJn-99YgRKEdf3tMgsvQ",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-042",
@@ -633,27 +599,6 @@
     "verified_score": "",
     "verified_date": "",
     "notes": "KrudAlert Sitemap 매칭 (pho-house-3606-satellite-blvd-duluth)"
-  },
-  {
-    "id": "dph-rest-mulberry-044",
-    "master_index": 44,
-    "verification_status": "verified",
-    "has_unapproved_candidate": false,
-    "ko_name": "Atl Sushi Pho",
-    "en_name": "Atl Sushi Pho",
-    "search_keyword": "ATL SUSHI PHO",
-    "health_exact_name": "ATL SUSHI PHO",
-    "permit_number": "CC0626AB-7D0B-4946-85A2-926C812272B1",
-    "gda_license": null,
-    "city": "Mulberry",
-    "county": "Gwinnett",
-    "address": "1152 Auburn Rd. Suite 201 Mulberry GA 30019",
-    "phone": "678-587-5436",
-    "specialty": "월남국수 · 아시안",
-    "regulator": "GNR",
-    "verified_score": "92 / A",
-    "verified_date": "November 12, 2026",
-    "notes": "KrudAlert Sitemap 정밀매칭 (atl-sushi-pho-1152-auburn-rd-suite-201-dacula)"
   },
   {
     "id": "dph-rest-suwanee-046",
@@ -716,7 +661,11 @@
     "regulator": "GNR",
     "verified_score": "84 / B",
     "verified_date": "2026-10-16",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.5,
+    "google_review_count": 525,
+    "google_place_id": "ChIJF7-RfomV9YgRQhYNGfgOZH0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-049",
@@ -779,7 +728,11 @@
     "regulator": "DPH",
     "verified_score": "94 / A",
     "verified_date": "09-08-2026",
-    "notes": "동일건물 Sitemap 정밀 발굴 완료"
+    "notes": "동일건물 Sitemap 정밀 발굴 완료",
+    "google_rating": 4.9,
+    "google_review_count": 1921,
+    "google_place_id": "ChIJVwUyRQD39YgRIlEsxDPP--8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-052",
@@ -800,7 +753,11 @@
     "regulator": "GNR",
     "verified_score": "100 / A",
     "verified_date": "2026-08-04",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 609,
+    "google_place_id": "ChIJgTf7Wea99YgRC7FmmkDWjNQ",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-buford-053",
@@ -808,7 +765,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "Dai- Saki 스시",
-    "en_name": "DAI SAKI SUSHI",
+    "en_name": "DAI-SAKI SUSHI FUSION RESTAURANT",
     "search_keyword": "DAI SAKI SUSHI",
     "health_exact_name": "DAI SAKI SUSHI",
     "permit_number": "33113B47-A112-4504-AAC1-4A65E1079B35",
@@ -821,7 +778,11 @@
     "regulator": "GNR",
     "verified_score": "94 / A",
     "verified_date": "2026-10-28",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.8,
+    "google_review_count": 126,
+    "google_place_id": "ChIJIY-BSQDr9YgRjiMmZxp8aA8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-054",
@@ -842,7 +803,11 @@
     "regulator": "GNR",
     "verified_score": "88 / B",
     "verified_date": "2026-11-12",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.8,
+    "google_review_count": 242,
+    "google_place_id": "ChIJM4J-Y6ij9YgR_hNCqj8Zg_M",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-055",
@@ -863,7 +828,11 @@
     "regulator": "DPH",
     "verified_score": "85 / B",
     "verified_date": "2026-06-23",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 1088,
+    "google_place_id": "ChIJg7V6pa2Z9YgR-IEC2w6M2y0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-056",
@@ -871,7 +840,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "아지카츠",
-    "en_name": "Aji-Katsu",
+    "en_name": "Aji-Katsu Japanese Tonkatsu & Ramen",
     "search_keyword": "Aji-Katsu",
     "health_exact_name": "AJI-KATSU",
     "permit_number": "FSP-058-000978",
@@ -884,7 +853,11 @@
     "regulator": "DPH",
     "verified_score": "93 / A",
     "verified_date": "2026-02-12",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 285,
+    "google_place_id": "ChIJf5-0aQCZ9YgRSNGFQgZ2_h8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-057",
@@ -905,7 +878,11 @@
     "regulator": "DPH",
     "verified_score": "96 / A",
     "verified_date": "07-01-2026",
-    "notes": "KrudAlert Sitemap 매칭 (kura-revolving-sushi-bar-6035-peachtree-rd)"
+    "notes": "KrudAlert Sitemap 매칭 (kura-revolving-sushi-bar-6035-peachtree-rd)",
+    "google_rating": 4.4,
+    "google_review_count": 5300,
+    "google_place_id": "ChIJt136l8EJ9YgRpPST-qTXqrU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-058",
@@ -913,7 +890,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "도시스시",
-    "en_name": "Doshi",
+    "en_name": "Doshi Sushi",
     "search_keyword": "Doshi",
     "health_exact_name": "Doshi Sushi",
     "permit_number": "AC43B29E-B919-4044-9533-5665635C2DA2",
@@ -926,7 +903,11 @@
     "regulator": "GNR",
     "verified_score": "96 / A",
     "verified_date": "2026-10-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 889,
+    "google_place_id": "ChIJNal-YvGj9YgR4QZKeltICeA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-059",
@@ -934,7 +915,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "오주리 이자카야",
-    "en_name": "O Zuri",
+    "en_name": "Ozuri Izakaya",
     "search_keyword": "O Zuri",
     "health_exact_name": "IZAKAYA OZURI",
     "permit_number": "F1E0D9FA-AC6E-46F6-9602-E43A30F5FC3B",
@@ -947,7 +928,11 @@
     "regulator": "GNR",
     "verified_score": "80 / B",
     "verified_date": "2026-10-02",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.6,
+    "google_review_count": 658,
+    "google_place_id": "ChIJPzWfHhSj9YgR1pDmOLG0-Rk",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-060",
@@ -989,7 +974,11 @@
     "regulator": "DPH",
     "verified_score": "97 / A",
     "verified_date": "2026-12-22",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.8,
+    "google_review_count": 204,
+    "google_place_id": "ChIJwxnMOc2h9YgRD6R3jqaMkRw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-062",
@@ -997,7 +986,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "미송 일식",
-    "en_name": "Misong",
+    "en_name": "Sushi Misong",
     "search_keyword": "Misong",
     "health_exact_name": "SUSHI MISONG",
     "permit_number": "75B6C662-742C-4423-8EC9-2FFB2248D858",
@@ -1010,7 +999,11 @@
     "regulator": "GNR",
     "verified_score": "85 / B",
     "verified_date": "2026-10-02",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.0,
+    "google_review_count": 700,
+    "google_place_id": "ChIJoUMnKgij9YgR5Bs0HT9lQpc",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-riverdale-064",
@@ -1063,7 +1056,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "키쿠(훼잇빌)",
-    "en_name": "Kiku",
+    "en_name": "Kiku Japanese Steak & Seafood House",
     "search_keyword": "Kiku",
     "health_exact_name": "WF GROUP INC DBA KIKU JAPANESE STEAK AND SEAFOOD HOUSE",
     "permit_number": "FSP-056-001252",
@@ -1076,7 +1069,11 @@
     "regulator": "DPH",
     "verified_score": "87 / B",
     "verified_date": "2026-06-26",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 1933,
+    "google_place_id": "ChIJzdeUju_v9IgRfK09Nf32enQ",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-eastpoint-070",
@@ -1084,7 +1081,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "키쿠(이스트포인트)",
-    "en_name": "Kiku",
+    "en_name": "Kiku Japanese Steakhouse",
     "search_keyword": "Kiku",
     "health_exact_name": "KI-KU JAPENESE STEAKHOUSE & SUSHI",
     "permit_number": "FSP-060-008405",
@@ -1097,7 +1094,11 @@
     "regulator": "DPH",
     "verified_score": "96 / A",
     "verified_date": "2026-09-02",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.8,
+    "google_review_count": 2314,
+    "google_place_id": "ChIJAQB7QhPi9IgRVlNxmnVh31g",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-macon-073",
@@ -1118,7 +1119,11 @@
     "regulator": "DPH",
     "verified_score": "99 / A",
     "verified_date": "08-10-2026",
-    "notes": "KrudAlert Sitemap 매칭 (mikata-japanese-steak-house-and-sushi-bar-2972-riverside-dr)"
+    "notes": "KrudAlert Sitemap 매칭 (mikata-japanese-steak-house-and-sushi-bar-2972-riverside-dr)",
+    "google_rating": 4.3,
+    "google_review_count": 1005,
+    "google_place_id": "ChIJQQbaBzL_84gRvgudrNeY8ak",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-norcross-074",
@@ -1139,7 +1144,11 @@
     "regulator": "GNR",
     "verified_score": "84 / B",
     "verified_date": "December 21, 2026",
-    "notes": "KrudAlert Sitemap 정밀매칭 (happy-sumo-japanese-steak-and-sushi-bar-6135-peachtree-pkwy-suite-610-peachtree-corners)"
+    "notes": "KrudAlert Sitemap 정밀매칭 (happy-sumo-japanese-steak-and-sushi-bar-6135-peachtree-pkwy-suite-610-peachtree-corners)",
+    "google_rating": 3.9,
+    "google_review_count": 486,
+    "google_place_id": "ChIJA2NGdueg9YgRh79FZPJBAgY",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-075",
@@ -1160,7 +1169,11 @@
     "regulator": "DPH",
     "verified_score": "91 / A",
     "verified_date": "03-02-2026",
-    "notes": "동일건물 Sitemap 정밀 발굴 완료"
+    "notes": "동일건물 Sitemap 정밀 발굴 완료",
+    "google_rating": 4.7,
+    "google_review_count": 240,
+    "google_place_id": "ChIJS0sMp_Of9YgRr5AuLva5cLU",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-columbus-076",
@@ -1181,7 +1194,11 @@
     "regulator": "DPH",
     "verified_score": "96 / A",
     "verified_date": "12-01-2026",
-    "notes": "KrudAlert Sitemap 매칭 (mikata-5300-sidney-simmons-blvd-ste-19)"
+    "notes": "KrudAlert Sitemap 매칭 (mikata-5300-sidney-simmons-blvd-ste-19)",
+    "google_rating": 4.3,
+    "google_review_count": 647,
+    "google_place_id": "ChIJe8iwpKTMjIgR5O-4moww7Vs",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-077",
@@ -1210,7 +1227,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "하루 이찌반",
-    "en_name": "Haru",
+    "en_name": "Haru Ichiban Japanese Restaurant",
     "search_keyword": "Haru",
     "health_exact_name": "HARU ICHIBAN JAPANESE RESTAURANT",
     "permit_number": "F7F515CA-4E09-4957-B5F0-77344F60558E",
@@ -1223,7 +1240,11 @@
     "regulator": "GNR",
     "verified_score": "100 / A",
     "verified_date": "2026-10-01",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.5,
+    "google_review_count": 1290,
+    "google_place_id": "ChIJF_B3XQ-j9YgRarukooEdsPE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-cumming-079",
@@ -1231,7 +1252,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "카니 하우스(커밍)",
-    "en_name": "Kani House",
+    "en_name": "Kani House - Cumming",
     "search_keyword": "Kani House",
     "health_exact_name": "KANI HOUSE",
     "permit_number": "FSP-058-001042",
@@ -1244,7 +1265,11 @@
     "regulator": "DPH",
     "verified_score": "93 / A",
     "verified_date": "2026-12-02",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 1279,
+    "google_place_id": "ChIJ1eF4Dc6a9YgRvL6qj6dfGVE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-082",
@@ -1252,7 +1277,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "카니 하우스(잔스크릭)",
-    "en_name": "Kani House",
+    "en_name": "Kani House - Johns Creek",
     "search_keyword": "Kani House",
     "health_exact_name": "KANI HOUSE JAPANESE RESTAURANT",
     "permit_number": "FSP-060-014422",
@@ -1265,7 +1290,11 @@
     "regulator": "DPH",
     "verified_score": "100 / A",
     "verified_date": "2026-04-17",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 1003,
+    "google_place_id": "ChIJdyqXHc-Y9YgRFxO7xvuN0k4",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-083",
@@ -1307,7 +1336,11 @@
     "regulator": "GNR",
     "verified_score": "83 / B",
     "verified_date": "September 22, 2026",
-    "notes": "KrudAlert Sitemap 매칭 (shogun-japanese-steak-and-sushi-bar-3420-ga-20-e-710-buford)"
+    "notes": "KrudAlert Sitemap 매칭 (shogun-japanese-steak-and-sushi-bar-3420-ga-20-e-710-buford)",
+    "google_rating": 3.8,
+    "google_review_count": 889,
+    "google_place_id": "ChIJr6a41meU9YgRVGQChHoe0Do",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-woodstock-085",
@@ -1328,28 +1361,36 @@
     "regulator": "DPH",
     "verified_score": "82 / B",
     "verified_date": "2026-11-06",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 1567,
+    "google_place_id": "ChIJrWuuhdBr9YgR51F82sofB7E",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-087",
     "master_index": 87,
     "verification_status": "verified",
     "has_unapproved_candidate": false,
-    "ko_name": "스시 카시",
-    "en_name": "Sushi Kashi",
-    "search_keyword": "Sushi Kashi",
+    "ko_name": "스시 모모",
+    "en_name": "Sushi Momo",
+    "search_keyword": "Sushi Momo",
     "health_exact_name": "SUSHI MOMO",
     "permit_number": "FSP-060-012502",
     "gda_license": null,
     "city": "Johns Creek",
     "county": "Fulton",
-    "address": "9775 Medlock Bridge Rd. Duluth GA 30097",
-    "phone": "770-623-0566",
+    "address": "9775 Medlock Bridge Rd # M, Johns Creek, GA 30097",
+    "phone": "678-241-9937",
     "specialty": "일식 · 스시",
     "regulator": "DPH",
     "verified_score": "97 / A",
     "verified_date": "2026-12-22",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.8,
+    "google_review_count": 204,
+    "google_place_id": "ChIJwxnMOc2h9YgRD6R3jqaMkRw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-buford-088",
@@ -1357,7 +1398,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "카니 하우스(몰 오브 조지아)",
-    "en_name": "Kani House",
+    "en_name": "Kani House - Buford",
     "search_keyword": "Kani House",
     "health_exact_name": "KANI HOUSE",
     "permit_number": "250E646A-B154-4882-894F-F6F03EB21253",
@@ -1370,7 +1411,11 @@
     "regulator": "GNR",
     "verified_score": "93 / A",
     "verified_date": "2026-11-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 2068,
+    "google_place_id": "ChIJj1MhE0aU9YgRdgvSuBsQ1ao",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-atlanta-089",
@@ -1399,8 +1444,8 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "스시 키쿠(애틀란타)",
-    "en_name": "Kiku",
-    "search_keyword": "Kiku",
+    "en_name": "Sushi Kiku",
+    "search_keyword": "Sushi Kiku",
     "health_exact_name": "SUSHI KIKU",
     "permit_number": "FSP-060-001877",
     "gda_license": null,
@@ -1412,7 +1457,11 @@
     "regulator": "DPH",
     "verified_score": "89 / B",
     "verified_date": "2026-08-14",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 814,
+    "google_place_id": "ChIJMfxHNeIF9YgRwtPLtRoN47I",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-norcross-094",
@@ -1433,7 +1482,11 @@
     "regulator": "GNR",
     "verified_score": "81 / B",
     "verified_date": "September 24, 2026",
-    "notes": "KrudAlert Sitemap 정밀매칭 (sushi-mito-japanese-cuisine-6470-spalding-dr-suite-p-peachtree-corners)"
+    "notes": "KrudAlert Sitemap 정밀매칭 (sushi-mito-japanese-cuisine-6470-spalding-dr-suite-p-peachtree-corners)",
+    "google_rating": 4.7,
+    "google_review_count": 1238,
+    "google_place_id": "ChIJo-SMaI-g9YgRvSCyfPiBBJA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-096",
@@ -1454,7 +1507,11 @@
     "regulator": "GNR",
     "verified_score": "100 / A",
     "verified_date": "2026-11-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.1,
+    "google_review_count": 639,
+    "google_place_id": "ChIJId4TZACj9YgRqK_6MB_Vsdg",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-buford-097",
@@ -1462,7 +1519,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "스시 니코니코",
-    "en_name": "Niko Niko",
+    "en_name": "Sushi Niko Niko",
     "search_keyword": "Niko Niko",
     "health_exact_name": "SUSHI NIKO NIKO HIBACHI",
     "permit_number": "F6D62AD1-7A71-4AE8-B45B-5C17B9D69C4E",
@@ -1475,7 +1532,11 @@
     "regulator": "GNR",
     "verified_score": "87 / B",
     "verified_date": "2026-09-21",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.9,
+    "google_review_count": 1996,
+    "google_place_id": "ChIJla2EZ0SU9YgRQmkmsrm3LJA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-lithonia-099",
@@ -1496,7 +1557,11 @@
     "regulator": "DPH",
     "verified_score": "96 / A",
     "verified_date": "11-20-2026",
-    "notes": "KrudAlert Sitemap 정밀매칭 (kampai-sushi-and-hibachi-7105-stonecrest-pkwy-ste-101)"
+    "notes": "KrudAlert Sitemap 정밀매칭 (kampai-sushi-and-hibachi-7105-stonecrest-pkwy-ste-101)",
+    "google_rating": 3.7,
+    "google_review_count": 1934,
+    "google_place_id": "ChIJrambyYey9YgRwL3tKeOQBt0",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-lawrenceville-103",
@@ -1504,7 +1569,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "기린 하우스",
-    "en_name": "Kirin",
+    "en_name": "Kirin House Japanese Steak House & Sushi Bar",
     "search_keyword": "Kirin",
     "health_exact_name": "KIRIN HOUSE",
     "permit_number": "E4CEFF22-6C78-4881-81A1-647B20C04810",
@@ -1517,7 +1582,11 @@
     "regulator": "GNR",
     "verified_score": "97 / A",
     "verified_date": "2026-09-21",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.5,
+    "google_review_count": 720,
+    "google_place_id": "ChIJ5aKpRmW99YgRjfQWa9BPylQ",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-104",
@@ -1538,7 +1607,11 @@
     "regulator": "DPH",
     "verified_score": "84 / B",
     "verified_date": "02-05-2026",
-    "notes": "KrudAlert Sitemap 정밀매칭 (kang-nam-japanese-restaurant-5715-buford-highway)"
+    "notes": "KrudAlert Sitemap 정밀매칭 (kang-nam-japanese-restaurant-5715-buford-highway)",
+    "google_rating": 4.6,
+    "google_review_count": 1630,
+    "google_place_id": "ChIJD9gmNmCn9YgRv5xYneyDA9U",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-105",
@@ -1559,7 +1632,11 @@
     "regulator": "GNR",
     "verified_score": "95 / A",
     "verified_date": "2026-10-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.0,
+    "google_review_count": 636,
+    "google_place_id": "ChIJCe950J2j9YgRRXYiOQVGCTg",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-106",
@@ -1567,7 +1644,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "유키 아시안 퓨전 (한식/중식)",
-    "en_name": "Yuki",
+    "en_name": "YUKI Asian Fusion - Korean & Chinese Fusion",
     "search_keyword": "Yuki",
     "health_exact_name": "YUKI",
     "permit_number": "DBF35817-2333-426B-BF5E-DA1DCE38BE79",
@@ -1580,7 +1657,11 @@
     "regulator": "GNR",
     "verified_score": "93 / A",
     "verified_date": "2026-12-16",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.3,
+    "google_review_count": 1032,
+    "google_place_id": "ChIJzw4_kLWj9YgR3RDEGv-bDYE",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-107",
@@ -1588,7 +1669,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "영차우루",
-    "en_name": "Young Chow",
+    "en_name": "Young Chow Loo",
     "search_keyword": "Young Chow",
     "health_exact_name": "YOUNG CHOW LOO",
     "permit_number": "B4C88AC7-ABCE-49B5-81E5-19EAD7A9294D",
@@ -1601,7 +1682,11 @@
     "regulator": "GNR",
     "verified_score": "90 / A",
     "verified_date": "2026-09-14",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.7,
+    "google_review_count": 80,
+    "google_place_id": "ChIJ-aWrBduj9YgRgEiUMH72SHI",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-108",
@@ -1609,7 +1694,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "이스트 펄",
-    "en_name": "East Pearl",
+    "en_name": "East Pearl Seafood Restaurant",
     "search_keyword": "East Pearl",
     "health_exact_name": "East Pearl",
     "permit_number": "798765FA-DED7-40FA-B7A8-7ABF03F81D30",
@@ -1622,7 +1707,11 @@
     "regulator": "GNR",
     "verified_score": "82 / B",
     "verified_date": "2026-12-02",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.2,
+    "google_review_count": 1093,
+    "google_place_id": "ChIJG1Mq6xKj9YgRymjWsHE_F5s",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-109",
@@ -1643,7 +1732,11 @@
     "regulator": "DPH",
     "verified_score": "84 / B",
     "verified_date": "2026-04-09",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 1080,
+    "google_place_id": "ChIJYzl1i1yn9YgRzT4qmc3coWw",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-110",
@@ -1658,20 +1751,24 @@
     "gda_license": null,
     "city": "Duluth",
     "county": "Gwinnett",
-    "address": "2550 Pleasant Hill Rd. #408 Duluth GA 30096",
+    "address": "2550 Pleasant Hill Rd #408, Duluth, GA 30096",
     "phone": "470-282-1079",
     "specialty": "중식 · 면요리",
     "regulator": "GNR",
     "verified_score": "84 / B",
     "verified_date": "2026-11-23",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.4,
+    "google_review_count": 89,
+    "google_place_id": "ChIJcT2Y53uj9YgRwX2TxoXaTU8",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-suwanee-111",
     "master_index": 111,
     "verification_status": "verified",
     "has_unapproved_candidate": false,
-    "ko_name": "차이홍",
+    "ko_name": "차이홍 중화요리",
     "en_name": "Chai Hong K-Chinese Cuisine",
     "search_keyword": "CHAI HONG CHINESE RESTAURANT",
     "health_exact_name": "CHAI HONG CHINESE RESTAURANT",
@@ -1685,7 +1782,11 @@
     "regulator": "GNR",
     "verified_score": "85 / B",
     "verified_date": "November 6, 2026",
-    "notes": "동일건물 스캔 정밀 매칭 완료"
+    "notes": "동일건물 스캔 정밀 매칭 완료",
+    "google_rating": 4.2,
+    "google_review_count": 408,
+    "google_place_id": "ChIJGxR3DJiX9YgRGuhvUSxtrpA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-112",
@@ -1706,7 +1807,11 @@
     "regulator": "GNR",
     "verified_score": "82 / B",
     "verified_date": "2026-03-05",
-    "notes": ""
+    "notes": "",
+    "google_rating": 3.9,
+    "google_review_count": 514,
+    "google_place_id": "ChIJq6r6O0yi9YgRxIcV3TfJC_w",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-johnscreek-113",
@@ -1769,7 +1874,11 @@
     "regulator": "GNR",
     "verified_score": "86 / B",
     "verified_date": "November 12, 2026",
-    "notes": "KrudAlert Sitemap 매칭 (kitchen-master-3131-lawrenceville-suwanee-rd-suite-b5-suwanee)"
+    "notes": "KrudAlert Sitemap 매칭 (kitchen-master-3131-lawrenceville-suwanee-rd-suite-b5-suwanee)",
+    "google_rating": 4.4,
+    "google_review_count": 539,
+    "google_place_id": "ChIJcfMZOvOX9YgRpgajewKzzbA",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-116",
@@ -1819,7 +1928,7 @@
     "verification_status": "target",
     "has_unapproved_candidate": false,
     "ko_name": "중국집 스와니",
-    "en_name": "Zoong guk jib",
+    "en_name": "Zoong guk jib Suwanee",
     "search_keyword": "ZOONG GUK JIB",
     "health_exact_name": "ZOONG GUK JIB",
     "permit_number": "",
@@ -1832,7 +1941,11 @@
     "regulator": "DPH",
     "verified_score": "80 / B",
     "verified_date": "2026-10-05",
-    "notes": "KrudAlert Sitemap 매칭 (zoong-guk-jib-1291-old-peachtree-rd-nw-suite-103-suwanee)"
+    "notes": "KrudAlert Sitemap 매칭 (zoong-guk-jib-1291-old-peachtree-rd-nw-suite-103-suwanee)",
+    "google_rating": 4.1,
+    "google_review_count": 155,
+    "google_place_id": "ChIJt6jYHgC99YgR0jsowtfAe-Y",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-duluth-119",
@@ -1840,7 +1953,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "홍콩 반점",
-    "en_name": "Paik",
+    "en_name": "Paik’s Noodle by Hong Kong Banjum",
     "search_keyword": "Paik",
     "health_exact_name": "PAIK'S NOODLE",
     "permit_number": "F5EEE576-F65B-48D9-99B2-3FFA447439B8",
@@ -1853,7 +1966,11 @@
     "regulator": "GNR",
     "verified_score": "96 / A",
     "verified_date": "2026-10-28",
-    "notes": ""
+    "notes": "",
+    "google_rating": 4.0,
+    "google_review_count": 297,
+    "google_place_id": "ChIJH_GVLS6j9YgRILuIq-dBB-I",
+    "google_checked_date": "2026-12-31"
   },
   {
     "id": "dph-rest-doraville-120",
@@ -1882,14 +1999,14 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "밍스 바베큐",
-    "en_name": "Ming",
+    "en_name": "Ming's BBQ Duluth",
     "search_keyword": "Ming",
     "health_exact_name": "Mings BBQ",
     "permit_number": "2A7AE319-7BD0-4100-9C5F-A2E8405CD536",
     "gda_license": null,
     "city": "Duluth",
     "county": "Gwinnett",
-    "address": "2131 Pleasant Hill Rd. #134 Duluth GA 30096",
+    "address": "2131 Pleasant Hill Rd #134, Duluth, GA 30096",
     "phone": "770-623-9996",
     "specialty": "중식 · 중화요리",
     "regulator": "GNR",
@@ -1903,7 +2020,7 @@
     "verification_status": "verified",
     "has_unapproved_candidate": false,
     "ko_name": "리즈 골든 부다(뷰포드)",
-    "en_name": "Golden Buddha",
+    "en_name": "Lee's Golden Buddha",
     "search_keyword": "Golden Buddha",
     "health_exact_name": "GOLDEN BUDDHA RESTAURANT",
     "permit_number": "F698E2FD-3B53-4619-9432-A46FB17EA8AF",

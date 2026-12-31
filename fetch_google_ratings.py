@@ -12,8 +12,14 @@ def save_json_safe(path, data):
     tmp_path = f"{path}.tmp"
     with open(tmp_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    os.replace(tmp_path, path)
-
+    for attempt in range(5):
+        try:
+            os.replace(tmp_path, path)
+            return
+        except PermissionError:
+            if attempt == 4:
+                raise
+            time.sleep(0.3)
 
 def sync_google_fields_to_master(restaurants: list):
     if not os.path.exists(MASTER_FILE):
