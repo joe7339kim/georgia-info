@@ -24807,7 +24807,7 @@
           "title_en": "1-2B (511-6-1.03(3)(b))",
           "title_ko": "공인 식품안전 관리자 자격증 게시",
           "comment_en": "Observed an expired CFSM cert in the facility. CA - PIC will ensure that the certification is renewed. New Violation. Correct By: 03/06/2026",
-          "comment_ko": "시설에서 만료된 CFSM 인증서를 발견했습니다. CA - PIC는 인증이 갱신되었는지 확인합니다. 수정 날짜: 2026년 3월 6일"
+          "comment_ko": "시설에서 만료된 CFSM 인증서를 발견했습니다. CA - PIC는 인증이 갱신되었는지 확인합니다."
         },
         {
           "code": "511-6-1.03(4)(a)(b)(c)(e)(f)",
@@ -24817,7 +24817,7 @@
           "title_en": "2-2A (511-6-1.03(4)(a)(b)(c)(e)(f))",
           "title_ko": "직원 건강 상태 관리 및 보고 절차",
           "comment_en": "Observed employee health policy upon request. Red book provided. Corrected On-Site. New Violation.",
-          "comment_ko": "요청 시 직원 건강 정책을 준수합니다. 레드북 제공. 현장에서 수정되었습니다."
+          "comment_ko": "요청 시 직원 건강 정책을 준수합니다. 레드북이 제공됩니다. 현장에서 수정됨"
         },
         {
           "code": "511-6-1.06(2)(o)",
@@ -24827,7 +24827,7 @@
           "title_en": "2-2D (511-6-1.06(2)(o))",
           "title_ko": "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
           "comment_en": "Observed that the handsink was blocked by the sushi rice. PIC moved the rice out of the away. Corrected On-Site. New Violation.",
-          "comment_ko": "스시밥에 의해 싱크대가 막힌 것을 관찰했습니다. PIC는 쌀을 멀리 옮겼습니다. 현장에서 수정되었습니다."
+          "comment_ko": "스시밥에 의해 싱크대가 막힌 것을 관찰했습니다. PIC는 쌀을 멀리 옮겼습니다. 현장에서 수정됨"
         },
         {
           "code": "511-6-1.02(1)(f)(1)",
@@ -24837,7 +24837,7 @@
           "title_en": "13A (511-6-1.02(1)(f)(1))",
           "title_ko": "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시",
           "comment_en": "Observed an expired permit in the facility. CA - PIC will pay the fees for their permit food service permit. Legal notice issued. New Violation. Correct By: 03/06/2026",
-          "comment_ko": "시설에서 만료된 허가증을 발견했습니다. CA - PIC는 허가증 식품 서비스 허가증에 대한 수수료를 지불합니다. 법적 고지가 발행되었습니다. 수정 날짜: 2026년 3월 6일"
+          "comment_ko": "시설에서 만료된 허가증을 발견했습니다. CA - PIC는 허가증 식품 서비스 허가증에 대한 수수료를 지불합니다. 법적 고지가 발행됨"
         }
       ]
     },
