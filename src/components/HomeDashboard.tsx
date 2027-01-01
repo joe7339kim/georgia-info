@@ -277,8 +277,8 @@ export default function HomeDashboard({
                     </span>
                   </span>
                   {typeof c.googleAvg === "number" && (
-                    <span className="inline-flex items-center gap-0.5 text-xs font-extrabold text-amber-800 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200/80 tabular-nums">
-                      ★ {c.googleAvg.toFixed(1)}
+                    <span className="inline-flex items-center gap-0.5 text-xs font-extrabold text-slate-800 bg-white px-1.5 py-0.5 rounded border border-slate-200/90 tabular-nums">
+                      <span className="text-amber-500">★</span> {c.googleAvg.toFixed(1)}
                     </span>
                   )}
                 </div>
@@ -349,8 +349,8 @@ export default function HomeDashboard({
                 </div>
                 <div className="flex items-center gap-1.5 shrink-0">
                   {typeof item.google_rating === "number" && (
-                    <span className="px-2 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold tabular-nums">
-                      ★ {item.google_rating.toFixed(1)}
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-slate-200/90 text-slate-800 text-xs font-extrabold tabular-nums">
+                      <span className="text-amber-500">★</span> {item.google_rating.toFixed(1)}
                     </span>
                   )}
                   <span
@@ -400,8 +400,8 @@ export default function HomeDashboard({
                 </div>
                 <div className="flex items-center gap-1.5 shrink-0">
                   {typeof item.google_rating === "number" && (
-                    <span className="px-2 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold tabular-nums">
-                      ★ {item.google_rating.toFixed(1)}
+                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white border border-slate-200/90 text-slate-800 text-xs font-extrabold tabular-nums">
+                      <span className="text-amber-500">★</span> {item.google_rating.toFixed(1)}
                     </span>
                   )}
                   <span

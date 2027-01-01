@@ -152,7 +152,7 @@ export default function ItemCard({
             )}
   
             {googleRating !== null && (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50/95 border border-amber-200/90 text-amber-900 text-[11px] font-extrabold tabular-nums">
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200/90 text-slate-800 text-[11px] font-extrabold tabular-nums">
                 <svg
                   viewBox="0 0 24 24"
                   fill="currentColor"
@@ -162,13 +162,13 @@ export default function ItemCard({
                 </svg>
                 <span>{googleRating.toFixed(1)}</span>
                 {googleReviews !== null && googleReviews > 0 && (
-                  <span className="font-semibold text-amber-700/90">
+                  <span className="font-semibold text-slate-500">
                     ({isKo ? `구글 ${googleReviews.toLocaleString("en-US")}개` : `${googleReviews.toLocaleString("en-US")}`})
                   </span>
                 )}
               </span>
             )}
-  
+
             {gda && dMetrics && (
               <span className="px-2 py-0.5 rounded-md bg-indigo-50/70 text-indigo-800 text-[11px] font-medium">
                 {dMetrics.history}
