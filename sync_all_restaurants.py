@@ -50,6 +50,8 @@ GNR_UUID_REGEX = re.compile(
     re.IGNORECASE,
 )
 
+ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
 
 def extract_permit_number(text):
     if not text:
@@ -113,8 +115,8 @@ def parse_raw_details(raw_details):
 
 
 def to_iso_date(date_str):
-    s = str(date_str).strip()
-    if re.match(r"^\d{4}-\d{2}-\d{2}$", s):
+    s = str(date_str or "").strip()
+    if ISO_DATE_RE.match(s):
         return s
     m_num = re.match(r"^(\d{1,2})-(\d{1,2})-(\d{4})$", s)
     if m_num:
@@ -124,7 +126,8 @@ def to_iso_date(date_str):
             return datetime.strptime(s, fmt).strftime("%Y-%m-%d")
         except ValueError:
             pass
-    return default_ym()
+    return ""
+
 
 
 def is_verified_match(block_text, city, street_num, search_kw, exact_name="", permit_num=""):
@@ -245,7 +248,43 @@ def build_report_url(county, permit_number, is_gda=False):
         return base_gnr
     return "https://ga.healthinspections" + ".us/stateofgeorgia/"
 
-def enrich_restaurant_metrics(item, history=None):
+def extract_specialty(item):
+    one_line = str(item.get("ai_summary", {}).get("one_line", ""))
+    if "·" in one_line:
+        return one_line.split("·", 1)[1].strip()
+    hist_spec = str(item.get("dining_metrics", {}).get("history", "")).split("·")[0].strip()
+    return "" if hist_spec == "정기점검" else hist_spec
+
+
+def refresh_scored_summaries(item, score, grade, insp_date, trend_ko="", trend_en=""):
+    spec = extract_specialty(item)
+    if isinstance(item.get("dining_metrics"), dict):
+        item["dining_metrics"]["history"] = f"정기점검 · 최신 {score}점 ({grade}등급){trend_ko}"
+    if isinstance(item.get("dining_metrics_en"), dict):
+        item["dining_metrics_en"]["history"] = f"Latest Inspection: {score} ({grade}){trend_en}"
+
+    phone_line = f"• 전화번호: {item['phone']}\n" if item.get("phone") else ""
+    spec_line_ko = f"• 업종: {spec}\n" if spec else ""
+    spec_line_en = f"• Category: {spec}\n" if spec else ""
+
+    if isinstance(item.get("ai_summary"), dict):
+        item["ai_summary"]["detailed_report"] = (
+            f"• 최신 검사 점수: {score} / {grade}\n"
+            f"• 검사 일자: {insp_date}\n"
+            f"{spec_line_ko}"
+            f"{phone_line}"
+            f"• 등록 주소: {item['address']}"
+        )
+    if isinstance(item.get("ai_summary_en"), dict):
+        item["ai_summary_en"]["detailed_report"] = (
+            f"• Latest Score: {score} / {grade}\n"
+            f"• Inspection Date: {insp_date}\n"
+            f"{spec_line_en}"
+            f"• Address: {item['address']}"
+        )
+
+
+def enrich_restaurant_metrics(item, history=None, fallback_date=""):
     is_gda = "GDA" in str(item.get("score_or_grade", "")) or str(item.get("status_color", "")) == "blue"
     item["report_url"] = build_report_url(item.get("county"), item.get("permit_number"), is_gda=is_gda)
 
@@ -253,43 +292,50 @@ def enrich_restaurant_metrics(item, history=None):
     entries = list((history or {}).get(item_id, []))
     cur_sc, cur_gr = parse_score_grade(item.get("score_or_grade", ""))
     cur_dt = str(item.get("updated_date", "")).strip()
+    fb_dt = str(fallback_date or "").strip()
 
     if not is_gda and entries:
+        best_dt = cur_dt if ISO_DATE_RE.match(cur_dt) else (fb_dt if ISO_DATE_RE.match(fb_dt) else "")
+        for e in entries:
+            e_dt = str(e.get("date", "")).strip()
+            if not ISO_DATE_RE.match(e_dt):
+                e["date"] = best_dt
+        entries.sort(key=lambda e: str(e.get("date", "")), reverse=True)
+
         top_e = entries[0]
         top_dt = str(top_e.get("date", "")).strip()
         top_sc = top_e.get("score")
         top_gr = str(top_e.get("grade", "")).strip()
-        if isinstance(top_sc, int) and top_gr and re.match(r"^\d{4}-\d{2}-\d{2}$", top_dt):
-            if not re.match(r"^\d{4}-\d{2}-\d{2}$", cur_dt) or top_dt > cur_dt or (top_dt == cur_dt and cur_sc != top_sc):
-                item["score_or_grade"] = f"{top_sc} / {top_gr}"
-                item["score_or_grade_en"] = f"{top_sc} / {top_gr}"
-                item["status_color"] = "green" if top_sc >= 90 else ("yellow" if top_sc >= 80 else "red")
-                item["updated_date"] = top_dt
-                if isinstance(item.get("dining_metrics"), dict):
-                    item["dining_metrics"]["history"] = f"정기점검 · 최신 {top_sc}점 ({top_gr}등급)"
-                if isinstance(item.get("dining_metrics_en"), dict):
-                    item["dining_metrics_en"]["history"] = f"Latest Inspection: {top_sc} ({top_gr})"
-                if isinstance(item.get("ai_summary"), dict) and "detailed_report" in item["ai_summary"]:
-                    item["ai_summary"]["detailed_report"] = re.sub(
-                        r"• 최신 검사 점수:.*?\n• 검사 일자:.*?\n",
-                        f"• 최신 검사 점수: {top_sc} / {top_gr}\n• 검사 일자: {top_dt}\n",
-                        item["ai_summary"]["detailed_report"],
-                        count=1,
-                    )
-                cur_sc, cur_gr, cur_dt = top_sc, top_gr, top_dt
+        if isinstance(top_sc, int) and top_gr:
+            effective_dt = top_dt if ISO_DATE_RE.match(top_dt) else (
+                cur_dt if ISO_DATE_RE.match(cur_dt) else (fb_dt if ISO_DATE_RE.match(fb_dt) else "")
+            )
+            top_e["date"] = effective_dt
+            item["score_or_grade"] = f"{top_sc} / {top_gr}"
+            item["score_or_grade_en"] = f"{top_sc} / {top_gr}"
+            item["status_color"] = "green" if top_sc >= 90 else ("yellow" if top_sc >= 80 else "red")
+            item["updated_date"] = effective_dt
+            cur_sc, cur_gr, cur_dt = top_sc, top_gr, effective_dt
+            refresh_scored_summaries(item, cur_sc, cur_gr, cur_dt or "확인 중")
 
-    if not is_gda and cur_sc is not None and not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
-        sum_ko, sum_en = build_default_summary(cur_sc, [])
-        entries.insert(0, {
-            "date": cur_dt,
-            "score": cur_sc,
-            "grade": cur_gr or "A",
-            "inspection_type": "Routine",
-            "violation_count": 0,
-            "summary_ko": sum_ko,
-            "summary_en": sum_en,
-            "violations": [],
-        })
+    if not is_gda and cur_sc is not None:
+        if not ISO_DATE_RE.match(cur_dt):
+            cur_dt = fb_dt if ISO_DATE_RE.match(fb_dt) else ""
+            item["updated_date"] = cur_dt
+        refresh_scored_summaries(item, cur_sc, cur_gr or "A", cur_dt or "확인 중")
+
+        if not any(e.get("date") == cur_dt and e.get("score") == cur_sc for e in entries):
+            sum_ko, sum_en = build_default_summary(cur_sc, [])
+            entries.insert(0, {
+                "date": cur_dt,
+                "score": cur_sc,
+                "grade": cur_gr or "A",
+                "inspection_type": "Routine",
+                "violation_count": 0,
+                "summary_ko": sum_ko,
+                "summary_en": sum_en,
+                "violations": [],
+            })
 
     if not is_gda and entries:
         for e in entries:
@@ -304,6 +350,7 @@ def enrich_restaurant_metrics(item, history=None):
             e.setdefault("violations", [])
         if history is not None and item_id:
             history[item_id] = entries[:MAX_HISTORY_PER_ITEM]
+
 
     valid_scores = [int(e["score"]) for e in entries if isinstance(e.get("score"), int)]
     item["inspection_count"] = len(valid_scores)
@@ -452,6 +499,7 @@ def load_or_sync_restaurants():
 
     history = load_inspection_history()
     restaurants = []
+    master_updated = False
     ym_now = default_ym()
     for idx, row in enumerate(records, 1):
         status = str(row.get("verification_status") or "").strip().lower()
@@ -479,6 +527,7 @@ def load_or_sync_restaurants():
         snum = extract_num(addr)
         prev = existing_by_id.get(rec_id) or existing_by_ko.get((ko_name, snum)) or existing_by_en.get((en_name.lower(), snum))
 
+        v_date = to_clean_str(row.get("verified_date"))
         if prev and "/" in str(prev.get("score_or_grade", "")) and not is_gda:
             prev["id"] = rec_id
             prev["ko_name"] = ko_name
@@ -491,8 +540,21 @@ def load_or_sync_restaurants():
             prev["health_exact_name"] = exact_name or prev.get("health_exact_name", "")
             prev["permit_number"] = permit_num or prev.get("permit_number", "")
             prev["phone"] = phone
-            enrich_restaurant_metrics(prev, history=history)
+            enrich_restaurant_metrics(prev, history=history, fallback_date=v_date)
             restaurants.append(prev)
+            if prev.get("permit_number") and not permit_num:
+                row["permit_number"] = prev["permit_number"]
+                master_updated = True
+            if prev.get("health_exact_name") and not exact_name:
+                row["health_exact_name"] = prev["health_exact_name"]
+                master_updated = True
+            if "/" in str(prev.get("score_or_grade", "")):
+                if row.get("verified_score") != prev["score_or_grade"]:
+                    row["verified_score"] = prev["score_or_grade"]
+                    master_updated = True
+                if ISO_DATE_RE.match(str(prev.get("updated_date", ""))) and row.get("verified_date") != prev["updated_date"]:
+                    row["verified_date"] = prev["updated_date"]
+                    master_updated = True
             continue
 
         detail_lines = [f"• 업소명: {ko_name}", f"• 업종: {spec}"]
@@ -538,7 +600,7 @@ def load_or_sync_restaurants():
             "score_or_grade": badge_ko,
             "score_or_grade_en": badge_en,
             "status_color": badge_color,
-            "updated_date": ym_now,
+            "updated_date": v_date if ISO_DATE_RE.match(v_date) else "",
             "dining_metrics": {
                 "history": hist_ko,
                 "deduction": ded_ko,
@@ -564,15 +626,17 @@ def load_or_sync_restaurants():
         }
 
         v_score = str(row.get("verified_score") or "").strip()
-        v_date = str(row.get("verified_date") or "").strip()
         sc, gr = parse_score_grade(v_score)
         if not is_gda and sc is not None and gr:
-            apply_score_update(item, sc, gr, v_date or ym_now, f"{exact_name or en_name} | {addr} | {v_score}", history=history)
+            apply_score_update(item, sc, gr, v_date, f"{exact_name or en_name} | {addr} | {v_score}", history=history)
 
-        enrich_restaurant_metrics(item, history=history)
+        enrich_restaurant_metrics(item, history=history, fallback_date=v_date)
+
         restaurants.append(item)
 
     save_inspection_history(history)
+    if master_updated:
+        safe_write_json(MASTER_JSON, records)    
     return restaurants
 
 def crawl_gwinnett(page, targets, restaurants, history=None):
@@ -790,7 +854,7 @@ def main():
         if arg.startswith("--offset="):
             offset = int(arg.split("=")[1])
         if arg.startswith("--county="):
-            county_filter = arg.split("=", 1).strip().lower()
+            county_filter = arg.split("=", 1)[1].strip().lower()
 
     os.makedirs(DATA_DIR, exist_ok=True)
     restaurants = load_or_sync_restaurants()
