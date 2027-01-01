@@ -425,9 +425,8 @@ export default function Home() {
     }
     if (t === "clean_top") {
       return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
-          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
-          <path d="m9 11 3 3L22 4" />
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
         </svg>
       );
     }
@@ -539,34 +538,35 @@ export default function Home() {
               ? "조지아 한인 식당 위생 점수 조회"
               : "Georgia Korean Dining Health Scores"}
           </h1>
-          <p className="text-sm sm:text-base text-slate-500 mt-1.5">
+          <p className="hidden sm:block mt-1.5 text-sm text-slate-600 max-w-2xl mx-auto leading-relaxed">
             {isKo
-              ? "조지아 보건국(GNR·DPH) 위생점수와 농무부(GDA) 정식 인허가를 한눈에 확인하세요."
-              : "Verify official GA Health inspection scores, violations, and GDA food licenses."}
+              ? "조지아 보건국(GNR·DPH)·농무부(GDA) 위생점수와 구글 평점을 한눈에 확인하세요."
+              : "Compare official GA health scores (GNR·DPH), GDA licenses, and Google ratings at a glance."}
           </p>
+
         </div>
       </header>
 
       <div className="sticky top-0 z-30 bg-[#F8FAFC]/95 backdrop-blur-sm border-b border-slate-200/80 py-3 mb-5">
         <div className="max-w-3xl mx-auto px-4">
-          <div className="flex flex-wrap sm:flex-nowrap items-center gap-2">
-            <div className="relative w-full sm:flex-1 min-w-0">
+          <div className="flex items-center gap-2">
+            <div className="relative flex-1 min-w-0">
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={
                   isKo
-                    ? "상호명, 영문명, 도시, 감점 키워드(예: 온도, 손 씻기) 검색..."
-                    : "Search restaurant name, city, or violation keyword..."
+                    ? "상호명, 도시, 감점 키워드 검색..."
+                    : "Search name, city, or keyword..."
                 }
-                className="w-full pl-4 pr-10 py-3 rounded-xl bg-white border border-slate-200 shadow-sm text-base focus:outline-none focus:ring-2 focus:ring-emerald-600"
+                className="w-full pl-3.5 sm:pl-4 pr-9 sm:pr-10 py-2.5 sm:py-3 rounded-xl bg-white border border-slate-200 shadow-sm text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-emerald-600"
               />
               {searchQuery && (
                 <button
                   onClick={() => setSearchQuery("")}
                   aria-label="Clear search"
-                  className="absolute right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200 text-slate-600 hover:bg-slate-300 flex items-center justify-center text-sm font-bold"
+                  className="absolute right-2.5 sm:right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-slate-200 text-slate-600 hover:bg-slate-300 flex items-center justify-center text-sm font-bold"
                 >
                   ×
                 </button>
@@ -576,12 +576,13 @@ export default function Home() {
             <div className="relative shrink-0" data-dropdown-zone="true">
               <button
                 onClick={() => setOpenDropdown(openDropdown === "city" ? null : "city")}
-                className={`px-4 py-3 rounded-xl border text-sm font-semibold flex items-center gap-1.5 shadow-sm transition ${
+                className={`px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl border text-xs sm:text-sm font-semibold flex items-center gap-1 sm:gap-1.5 shadow-sm transition whitespace-nowrap ${
                   selectedCities.length > 0
                     ? "bg-slate-900 text-white border-slate-900"
                     : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                 }`}
               >
+
                 {isKo ? "도시·상권" : "Cities"}
                 {selectedCities.length > 0 && (
                   <span className="bg-emerald-500 text-white text-xs px-1.5 py-0.2 rounded-full font-bold">
