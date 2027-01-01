@@ -462,8 +462,8 @@ export default function RestaurantDetailClient({
       {effectiveHasScore && entries.length > 0 && (
         <section className="space-y-3.5">
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between">
-              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 inline-flex items-center gap-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="text-base sm:text-lg font-extrabold text-slate-900 inline-flex items-center gap-1.5 whitespace-nowrap">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
                   <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
                   <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
@@ -472,10 +472,18 @@ export default function RestaurantDetailClient({
                   <path d="M8 11h.01" />
                   <path d="M8 16h.01" />
                 </svg>
-                <span>공식 위생점검 이력 및 검사 내역 상세 (총 {entries.length}회)</span>
+                <span className="sm:hidden">
+                  위생점검 이력/ 검사 내역 상세 (총 {Math.max(1, inspCount)}회)
+                </span>
+                <span className="hidden sm:inline">
+                  공식 위생점검 이력 및 검사 내역 상세 (총 {Math.max(1, inspCount)}회)
+                </span>
               </h2>
-              <span className="text-xs sm:text-sm text-slate-400">최신순 정렬</span>
+              <span className="hidden sm:inline text-xs text-slate-400 shrink-0">
+                최신순 정렬
+              </span>
             </div>
+
             <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">
               ※ 아래 한국어 내용은 이용 편의를 위한 자동 번역 참고 자료이며, 모든 공식 사실 확인은 각 항목의{" "}
               <strong className="font-semibold text-slate-700">‘영문 원문’</strong> 및 하단{" "}
@@ -504,45 +512,58 @@ export default function RestaurantDetailClient({
                 key={`${entry.date}-${entry.score}-${idx}`}
                 className="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-3"
               >
-                <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
-                  <div className="flex items-center gap-2.5">
+                <div className="px-3.5 sm:px-5 py-3.5 bg-slate-50/70 border-b border-slate-100 flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
                     <span
-                      className={`px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold border tabular-nums ${badgeCls}`}
+                      className={`px-2.5 sm:px-3 py-1 rounded-lg text-xs sm:text-sm font-extrabold border tabular-nums whitespace-nowrap shrink-0 ${badgeCls}`}
                     >
                       {entry.grade} / {entry.score}
                     </span>
-                    <div>
-                      <p className="text-sm sm:text-base font-extrabold text-slate-900 tabular-nums">
+                    <div className="min-w-0">
+                      <p className="text-sm sm:text-base font-extrabold text-slate-900 tabular-nums whitespace-nowrap">
                         {entry.date}
                       </p>
-                      <p className="text-xs text-slate-400">
-                        {entry.inspection_type === "Follow-Up"
-                          ? "재검 (Follow-Up Inspection)"
-                          : "정기 위생점검 (Routine Inspection)"}
+                      <p className="text-xs text-slate-500 whitespace-nowrap">
+                        {entry.inspection_type === "Follow-Up" ? (
+                          <>
+                            재점검
+                            <span className="hidden sm:inline"> (Follow-Up)</span>
+                          </>
+                        ) : (
+                          <>
+                            정기 위생점검
+                            <span className="hidden sm:inline"> (Routine Inspection)</span>
+                          </>
+                        )}
                       </p>
                     </div>
                   </div>
 
                   <span
-                    className={`px-3 py-1 rounded-full text-xs font-bold ${
+                    className={`px-2.5 sm:px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap shrink-0 ${
                       vCount > 0
-                        ? "bg-amber-50 text-amber-800 border border-amber-200"
+                        ? "bg-amber-50 text-amber-800 border border-amber-200/80"
                         : isUnparsedDeduction
                         ? "bg-slate-100 text-slate-600 border border-slate-200"
-                        : "bg-emerald-50 text-emerald-700 border border-emerald-200"
+                        : "bg-emerald-50 text-emerald-700 border border-emerald-200/80"
                     }`}
                   >
                     {isUnparsedDeduction
                       ? "세부내역 미수집"
-                      : vCount > 0
-                      ? `위반·시정 ${vCount}건`
-                      : "감점 없음 (0건)"}
+                      : `위반·시정 ${vCount}건`}
                   </span>
                 </div>
 
+
                 {entry.summary_ko && (
-                  <p className="text-sm text-slate-600 leading-relaxed">
-                    {entry.summary_ko}
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    <span className="sm:hidden">
+                      {entry.summary_ko.replace(
+                        "사항이 기록되었습니다.",
+                        "사항 기록"
+                      )}
+                    </span>
+                    <span className="hidden sm:inline">{entry.summary_ko}</span>
                   </p>
                 )}
 

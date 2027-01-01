@@ -17,7 +17,6 @@ interface DetailModalProps {
   isFav: boolean;
   onClose: () => void;
   onToggleFavorite: (e: React.MouseEvent, id: string) => void;
-  onCopyAddress: (address: string) => void;
   onShareItem: (item: any) => void;
   onOpenReport: (item: any) => void;
 }
@@ -28,7 +27,6 @@ export default function DetailModal({
   isFav,
   onClose,
   onToggleFavorite,
-  onCopyAddress,
   onShareItem,
   onOpenReport,
 }: DetailModalProps) {
@@ -197,16 +195,18 @@ export default function DetailModal({
               </p>
             </div>
 
-            <div className="flex items-center gap-2 shrink-0">
-              <span
-                className={`px-3.5 py-1.5 rounded-full text-sm font-extrabold border tabular-nums ${getBadgeStyle(
-                  badgeColor
-                )}`}
-              >
-                {bText}
-              </span>
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               <button
                 onClick={(e) => onToggleFavorite(e, item.id)}
+                title={
+                  isFav
+                    ? isKo
+                      ? "즐겨찾기 해제"
+                      : "Remove saved"
+                    : isKo
+                    ? "즐겨찾기 추가"
+                    : "Save"
+                }
                 className={`w-9 h-9 rounded-full border flex items-center justify-center text-lg transition ${
                   isFav
                     ? "bg-amber-50 border-amber-300 text-amber-500"
@@ -215,7 +215,22 @@ export default function DetailModal({
               >
                 {isFav ? "★" : "☆"}
               </button>
+              <span
+                className={`px-3 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-extrabold border tabular-nums ${getBadgeStyle(
+                  badgeColor
+                )}`}
+              >
+                {bText}
+              </span>
+              <button
+                onClick={onClose}
+                aria-label="Close modal"
+                className="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center text-sm font-bold transition"
+              >
+                ✕
+              </button>
             </div>
+
           </div>
 
           {/* 주소 & 전화번호 전체 너비 배치 (줄바꿈 방지) */}
@@ -571,36 +586,34 @@ export default function DetailModal({
                       <button
                         type="button"
                         onClick={() => setOpenIdx(isOpen ? -1 : idx)}
-                        className="w-full px-4 py-3 flex items-center justify-between gap-2 text-left hover:bg-slate-50 transition"
+                        className="w-full px-3 sm:px-4 py-3 flex items-center justify-between gap-2 text-left hover:bg-slate-50 transition"
                       >
-                        <div className="flex items-center gap-2.5 min-w-0">
+                        <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
                           <span
-                            className={`px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-extrabold border tabular-nums ${badgeCls}`}
+                            className={`px-2 sm:px-2.5 py-0.5 rounded-lg text-xs sm:text-sm font-extrabold border tabular-nums whitespace-nowrap shrink-0 ${badgeCls}`}
                           >
                             {entry.grade} / {entry.score}
                           </span>
-                          <div className="min-w-0">
-                            <p className="text-sm font-bold text-slate-800 tabular-nums">
-                              {entry.date}
-                              {entry.inspection_type && (
-                                <span className="ml-1.5 font-normal text-xs sm:text-sm text-slate-400">
-                                  ·{" "}
-                                  {entry.inspection_type === "Follow-Up"
-                                    ? isKo
-                                      ? "재검"
-                                      : "Follow-Up"
-                                    : isKo
-                                    ? "정기점검"
-                                    : "Routine"}
-                                </span>
-                              )}
-                            </p>
-                          </div>
+                          <p className="text-xs sm:text-sm font-bold text-slate-800 tabular-nums whitespace-nowrap truncate">
+                            {entry.date}
+                            {entry.inspection_type && (
+                              <span className="ml-1 sm:ml-1.5 font-normal text-[11px] sm:text-xs text-slate-400">
+                                ·{" "}
+                                {entry.inspection_type === "Follow-Up"
+                                  ? isKo
+                                    ? "재검"
+                                    : "Follow-Up"
+                                  : isKo
+                                  ? "정기점검"
+                                  : "Routine"}
+                              </span>
+                            )}
+                          </p>
                         </div>
 
-                        <div className="flex items-center gap-2 shrink-0">
+                        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
                           <span
-                            className={`px-2.5 py-0.5 rounded-full text-xs font-semibold ${
+                            className={`px-2 sm:px-2.5 py-0.5 rounded-full text-[11px] sm:text-xs font-semibold whitespace-nowrap ${
                               vCount > 0
                                 ? "bg-amber-50 text-amber-800 border border-amber-200/80"
                                 : isUnparsedDeduction
@@ -621,6 +634,7 @@ export default function DetailModal({
                           </span>
                         </div>
                       </button>
+
                       {isOpen && (
                         <div className="px-4 pb-3.5 pt-1.5 border-t border-slate-100 bg-slate-50/50 space-y-2.5 text-sm">
                           {(() => {
@@ -872,24 +886,27 @@ export default function DetailModal({
         </div>
 
         {/* 하단 액션 바 */}
-        <div className="px-4 sm:px-5 py-3.5 bg-slate-50 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 shrink-0">
-          <div className="flex flex-wrap items-center gap-1.5">
+        <div className="px-3.5 sm:px-5 py-3 sm:py-3.5 bg-slate-50 border-t border-slate-200/80 flex items-center justify-between gap-1.5 sm:gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 min-w-0">
             <Link
               href={`/restaurants/${item.id}`}
               onClick={onClose}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 whitespace-nowrap"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
                 <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
                 <path d="M14 2v4a2 2 0 0 0 2 2h4" />
               </svg>
-              <span>{isKo ? "상세 페이지 ↗" : "Full Page ↗"}</span>
+              <span>
+                {isKo ? "상세 페이지" : "Full Page"}
+                <span className="hidden sm:inline"> ↗</span>
+              </span>
             </Link>
             <a
               href={officialUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
                 <line x1="3" x2="21" y1="22" y2="22" />
@@ -902,45 +919,42 @@ export default function DetailModal({
               <span>
                 {isGda
                   ? isKo
-                    ? "농무부 조회 ↗"
-                    : "GDA Lookup ↗"
+                    ? "농무부 조회"
+                    : "GDA Lookup"
                   : isKo
-                  ? "보건국 원문 ↗"
-                  : "Official Report ↗"}
+                  ? "보건국 원문"
+                  : "Official Report"}
+                <span className="hidden sm:inline"> ↗</span>
               </span>
             </a>
             <button
-              onClick={() => onCopyAddress(item.address)}
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
-                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
-                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
-              </svg>
-              <span>{isKo ? "주소" : "Copy"}</span>
-            </button>
-            <button
               onClick={() => onShareItem(item)}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
+              aria-label={isKo ? "공유" : "Share"}
+              title={isKo ? "공유" : "Share"}
+              className="inline-flex items-center justify-center gap-1.5 w-9 h-9 sm:w-auto sm:h-auto sm:px-3 sm:py-2 rounded-full sm:rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap shrink-0"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-600 shrink-0">
                 <circle cx="18" cy="5" r="3" />
                 <circle cx="6" cy="12" r="3" />
                 <circle cx="18" cy="19" r="3" />
                 <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
                 <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
               </svg>
-              <span>{isKo ? "공유" : "Share"}</span>
+              <span className="hidden sm:inline">{isKo ? "공유" : "Share"}</span>
             </button>
           </div>
+
           <button
             onClick={onClose}
             aria-label="Close modal"
-            className="shrink-0 px-3.5 py-2 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 whitespace-nowrap"
+            title={isKo ? "닫기" : "Close"}
+            className="inline-flex items-center justify-center w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-full sm:rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 whitespace-nowrap shrink-0"
           >
-            {isKo ? "닫기" : "Close"}
+            <span className="sm:hidden text-sm font-bold leading-none">✕</span>
+            <span className="hidden sm:inline">{isKo ? "닫기" : "Close"}</span>
           </button>
         </div>
+
       </div>
     </div>
   );

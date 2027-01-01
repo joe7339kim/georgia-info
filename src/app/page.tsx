@@ -91,24 +91,38 @@ export default function Home() {
     });
   };
 
-  const handleCopyAddress = (address: string) => {
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(address);
-      showToast(isKo ? "📋 주소가 복사되었습니다." : "📋 Address copied.");
-    }
-  };
-
   const handleShareItem = async (item: any) => {
-    const formattedText = buildShareText(item, lang);
+    const shareUrl = `${window.location.origin}/restaurants/${item.id}`;
+    const placeName = isKo ? item.ko_name : item.en_name;
+    const shareTitle = isKo
+      ? `${placeName} 위생점수 ${item.score_or_grade} - 조지아 한인 식당 위생조회`
+      : `${placeName} Health Score ${item.score_or_grade_en || item.score_or_grade}`;
+    const shareText = isKo
+      ? `${placeName} (${item.city_ko}) 위생점수 ${item.score_or_grade} 상세 이력 확인하기`
+      : `Check ${placeName} (${item.city}) health score ${item.score_or_grade_en || item.score_or_grade}`;
+
+    if (typeof navigator !== "undefined" && typeof navigator.share === "function") {
+      try {
+        await navigator.share({
+          title: shareTitle,
+          text: shareText,
+          url: shareUrl,
+        });
+        return;
+      } catch (err: any) {
+        if (err?.name === "AbortError") return;
+      }
+    }
+
     const toastMsg = isKo
-      ? "💬 카톡 공유용 상세 정보가 복사되었습니다!"
-      : "💬 Detailed info copied for sharing!";
+      ? "상세 페이지 링크가 복사되었습니다!"
+      : "Detail page link copied!";
     try {
-      await navigator.clipboard.writeText(formattedText);
+      await navigator.clipboard.writeText(shareUrl);
       showToast(toastMsg);
     } catch {
       const textarea = document.createElement("textarea");
-      textarea.value = formattedText;
+      textarea.value = shareUrl;
       document.body.appendChild(textarea);
       textarea.select();
       document.execCommand("copy");
@@ -489,8 +503,23 @@ export default function Home() {
       )}
 
       {copiedToast && (
-        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition">
-          {copiedToast}
+        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition inline-flex items-center gap-2 whitespace-nowrap">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="w-4 h-4 text-emerald-400 shrink-0"
+          >
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" x2="15.42" y1="13.51" y2="17.49" />
+            <line x1="15.41" x2="8.59" y1="6.51" y2="10.49" />
+          </svg>
+          <span>{copiedToast}</span>
         </div>
       )}
 
@@ -944,7 +973,6 @@ export default function Home() {
         isFav={selectedItem ? favorites.includes(selectedItem.id) : false}
         onClose={() => setSelectedItem(null)}
         onToggleFavorite={toggleFavorite}
-        onCopyAddress={handleCopyAddress}
         onShareItem={handleShareItem}
         onOpenReport={(item) => {
           setReportPresetItem(item);
