@@ -61,11 +61,12 @@ output = {
     "group_c": group_c,
 }
 
-with open("tmp_google_candidates.json", "w", encoding="utf-8") as out_f:
+with open("raw_data/tmp_google_candidates.json", "w", encoding="utf-8") as out_f:
     json.dump(output, out_f, ensure_ascii=False, indent=2)
 
 
-print("📊 사전 진단 완료 -> tmp_google_candidates.json 저장됨 (API 소모: 0건)")
+print("📊 사전 진단 완료 -> raw_data/tmp_google_candidates.json 저장됨 (API 소모: 0건)")
+
 print(f"  ✅ group_a (즉시 일괄 수집 가능): {len(group_a)}곳")
 print(f"  ⚠️ group_b (마트 입점/검토 필요): {len(group_b)}곳")
 print(f"  ❌ group_c (필수 정보 누락)     : {len(group_c)}곳")

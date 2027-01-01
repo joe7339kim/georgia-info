@@ -189,7 +189,7 @@ def find_verified_place(
         if candidate_q and candidate_q not in queries:
             queries.append(candidate_q)
 
-    for q_idx, q in enumerate(queries):
+    for q_idx, q in enumerate(queries[:2]):
         if verbose:
             print(f"  -> [쿼리 #{q_idx + 1}] '{q}'")
 
@@ -224,7 +224,14 @@ def find_verified_place(
                 expected_num and re.search(rf"\b{re.escape(expected_num)}\b", g_addr)
             )
 
-            if (zip_ok and num_ok) or (custom_query and q == custom_query and zip_ok):
+            name_tokens = [
+                w for w in re.findall(r"[a-z0-9]+", f"{en_name} {exact_name}".lower())
+                if len(w) >= 3 and w not in {"the", "and", "inc", "llc", "restaurant", "korean", "bbq", "cafe"}
+            ]
+            g_title_low = g_title.lower()
+            name_ok = (not name_tokens) or any(t in g_title_low for t in name_tokens)
+
+            if ((zip_ok and num_ok and name_ok) or (custom_query and q == custom_query and zip_ok)):
                 return {
                     "google_rating": float(rating),
                     "google_review_count": int(reviews) if reviews is not None else 0,
@@ -296,8 +303,9 @@ def main():
         if idx is None:
             continue
         r = restaurants[idx]
-        if not is_single_id_mode and args.missing_only and not args.force and bool(r.get("google_place_id")):
-            continue
+        if not is_single_id_mode and args.missing_only and not args.force:
+            if bool(r.get("google_place_id")) or bool(r.get("google_checked_date")):
+                continue
         targets.append((idx, r))
 
     if args.limit > 0:
@@ -332,6 +340,7 @@ def main():
                 f"(리뷰 {result['google_review_count']}개) | Place ID: {result['google_place_id']}"
             )
         else:
+            restaurants[idx]["google_checked_date"] = today_str
             skipped_cnt += 1
             print(f"⚠️ [{step}/{len(targets)}] {name_label} -> 보류 ({msg})")
 
