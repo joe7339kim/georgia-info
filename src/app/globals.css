@@ -46,3 +46,13 @@
     font-size: 16px;
   }
 }
+
+/* 가로 스크롤바 시각적 숨김 (터치/스크롤 기능은 유지) */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

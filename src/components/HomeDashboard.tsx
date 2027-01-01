@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import { POPULAR_CITIES, getBadgeStyle } from "../lib/infoHelpers";
 
 export type QuickThemeFilter =
@@ -56,6 +56,22 @@ export default function HomeDashboard({
   onOpenReport,
 }: HomeDashboardProps) {
   const isKo = lang === "ko";
+
+  const chipScrollRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const el = chipScrollRef.current;
+    if (!el) return;
+    const handleWheel = (e: WheelEvent) => {
+      if (el.scrollWidth <= el.clientWidth) return;
+      if (e.deltaY !== 0) {
+        e.preventDefault();
+        el.scrollLeft += e.deltaY;
+      }
+    };
+    el.addEventListener("wheel", handleWheel, { passive: false });
+    return () => el.removeEventListener("wheel", handleWheel);
+  }, []);
 
   return (
     <div className="space-y-6">
@@ -134,89 +150,80 @@ export default function HomeDashboard({
         </button>
       </section>
 
-      {/* 2. 상황별 빠른 필터 칩 */}
-      <section className="flex flex-wrap items-center justify-between gap-2.5">
-        <div className="flex flex-wrap items-center gap-2">
+      {/* 2. 상황별 빠른 필터 칩 (모바일 1줄 가로 스크롤 + 텍스트 압축) */}
+      <section className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div
+          ref={chipScrollRef}
+          className="flex items-center gap-1.5 flex-nowrap overflow-x-auto no-scrollbar whitespace-nowrap -mx-4 px-4 sm:mx-0 sm:px-0"
+        >
           <button
             onClick={() => onSelectTheme("clean_top")}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-emerald-700 border border-emerald-700 text-sm font-bold text-white hover:bg-emerald-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-700 border border-emerald-700 text-xs sm:text-sm font-bold text-white hover:bg-emerald-800 transition shadow-2xs shrink-0"
           >
-            <span>
-              {isKo
-                ? `🏆 클린 맛집 · A등급+★4.3↑${
-                    typeof stats.cleanTopCount === "number" ? ` (${stats.cleanTopCount})` : ""
-                  }`
-                : "🏆 Clean & Top Rated"}
-            </span>
-          </button>
-          <button
-            onClick={() => onSelectTheme("scored")}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-600 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 shrink-0">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
               <path d="m9 11 3 3L22 4" />
             </svg>
-            <span>{isKo ? "위생점수 공개 전체" : "All Scored"}</span>
+            <span>
+              {isKo
+                ? `클린 맛집${typeof stats.cleanTopCount === "number" ? ` (${stats.cleanTopCount})` : ""}`
+                : "Clean & Top"}
+            </span>
           </button>
+
+          <button
+            onClick={() => onSelectTheme("scored")}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-2xs shrink-0"
+          >
+            <span>{isKo ? "점수 공개" : "Scored"}</span>
+          </button>
+
           <button
             onClick={() => onSelectTheme("perfect")}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-2xs shrink-0"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-500 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-amber-500 shrink-0">
               <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
               <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
               <path d="M4 22h16" />
-              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
-              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
               <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
             </svg>
             <span>{isKo ? "100점 만점" : "100 Score"}</span>
           </button>
+
           <button
             onClick={() => onSelectTheme("gda")}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-2xs shrink-0"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-indigo-600 shrink-0">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
-              <path d="m9 12 2 2 4-4" />
-            </svg>
-            <span>{isKo ? "농무부(GDA) 인증" : "GDA Licensed"}</span>
+            <span>{isKo ? "농무부(GDA)" : "GDA"}</span>
           </button>
+
           <button
             onClick={() => onSelectTheme("caution")}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-slate-200 text-sm font-bold text-slate-800 hover:bg-amber-50 hover:border-amber-300 hover:text-amber-900 transition shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-amber-50 hover:border-amber-300 hover:text-amber-900 transition shadow-2xs shrink-0"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-600 shrink-0">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-amber-600 shrink-0">
               <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z" />
               <path d="M12 9v4" />
               <path d="M12 17h.01" />
             </svg>
             <span>
-              {isKo
-                ? `89점 이하 주의 (${stats.cautionCount})`
-                : `Below 90 (${stats.cautionCount})`}
+              {isKo ? `89점↓ (${stats.cautionCount})` : `≤89 (${stats.cautionCount})`}
             </span>
           </button>
+
           {favoritesCount > 0 && (
             <button
               onClick={onSelectFavorites}
-              className="px-3.5 py-2 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-sm font-bold hover:bg-amber-100 transition shadow-sm"
+              className="px-3 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs sm:text-sm font-bold hover:bg-amber-100 transition shadow-2xs shrink-0"
             >
               {isKo ? `★ 내 찜 (${favoritesCount})` : `★ Saved (${favoritesCount})`}
             </button>
           )}
         </div>
 
-        <button
-          onClick={onBrowseAll}
-          className="text-sm font-bold text-slate-700 hover:text-emerald-700 underline underline-offset-2 py-1"
-        >
-          {isKo
-            ? `전체 ${stats.diningTotal.toLocaleString("en-US")}곳 목록 보기 →`
-            : `Browse all ${stats.diningTotal.toLocaleString("en-US")} →`}
-        </button>
       </section>
+
       {/* 3. 주요 한인 생활권 상권별 동적 위생·평점 통계 */}
       <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3.5">
         <div className="flex items-center justify-between gap-2">

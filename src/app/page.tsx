@@ -1,7 +1,7 @@
 "use client";
 
-import React, { useState, useMemo, useEffect } from "react";
 import { allInfoData as rawData } from "../../data";
+import React, { useState, useMemo, useEffect, useRef } from "react";
 import {
   CITIES,
   extractNumericScore,
@@ -32,6 +32,7 @@ export default function Home() {
   const [copiedToast, setCopiedToast] = useState("");
   const [reportModalOpen, setReportModalOpen] = useState(false);
   const [reportPresetItem, setReportPresetItem] = useState<any>(null);
+  const filterScrollRef = useRef<HTMLDivElement | null>(null);
 
   const isKo = lang === "ko";
 
@@ -388,15 +389,29 @@ export default function Home() {
   const hasActiveFilters = onlyFavorites || themeFilter !== "all" || selectedCities.length > 0;
   const isHomeDashboard = !browseAll && !searchQuery.trim() && !hasActiveFilters;
 
+  useEffect(() => {
+    const el = filterScrollRef.current;
+    if (!el) return;
+    const handleWheel = (e: WheelEvent) => {
+      if (el.scrollWidth <= el.clientWidth) return;
+      if (e.deltaY !== 0) {
+        e.preventDefault();
+        el.scrollLeft += e.deltaY;
+      }
+    };
+    el.addEventListener("wheel", handleWheel, { passive: false });
+    return () => el.removeEventListener("wheel", handleWheel);
+  }, [isHomeDashboard]);
+
   const themeLabels: Record<ExtendedThemeFilter, { ko: string; en: string }> = {
     all: { ko: "전체", en: "All" },
-    clean_top: { ko: "클린 맛집 (A등급+★4.3↑)", en: "Clean & Top Rated" },
+    clean_top: { ko: "클린 맛집", en: "Clean & Top" },
     scored: { ko: "점수 공개", en: "Scored" },
     perfect: { ko: "100점 만점", en: "100 Score" },
     gda: { ko: "농무부(GDA)", en: "GDA" },
-    caution: { ko: "89점 이하", en: "≤89" },
-    rating_gap: { ko: "평점·위생 갭 주의", en: "Rating/Score Gap" },
-    recent_fail: { ko: "최근 1년 79점↓", en: "≤79 (12m)" },
+    caution: { ko: "89점↓", en: "≤89" },
+    rating_gap: { ko: "평점·위생 갭", en: "Score Gap" },
+    recent_fail: { ko: "1년 내 79점↓", en: "≤79 (12m)" },
   };
 
   const renderThemeIcon = (t: ExtendedThemeFilter) => {
@@ -705,11 +720,12 @@ export default function Home() {
         ) : (
           <>
             <div className="space-y-3 mb-4">
-              {/* 빠른 상태/등급 필터 칩 */}
-              <div className="flex flex-wrap items-center gap-1.5">
-                <span className="text-xs sm:text-sm font-bold text-slate-600 mr-1">
-                  {isKo ? `총 ${filteredItems.length}곳` : `${filteredItems.length} spots`}
-                </span>
+              {/* 1줄 테마 필터 바 (모바일 가로 스와이프 + 스크롤바 숨김 / PC 1줄 정렬) */}
+              <div
+                ref={filterScrollRef}
+                className="flex items-center gap-1.5 flex-nowrap overflow-x-auto no-scrollbar whitespace-nowrap -mx-4 px-4 sm:mx-0 sm:px-0"
+              >
+
                 {(
                   [
                     "all",
@@ -724,11 +740,18 @@ export default function Home() {
                 ).map((t) => (
                   <button
                     key={t}
-                    onClick={() => setThemeFilter(t)}
-                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ${
-                      themeFilter === t
-                        ? t === "recent_fail"
+                    onClick={() => {
+                      setOnlyFavorites(false);
+                      setThemeFilter(t);
+                    }}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition shrink-0 ${
+                      !onlyFavorites && themeFilter === t
+                        ? t === "clean_top"
+                          ? "bg-emerald-700 text-white border-emerald-700"
+                          : t === "recent_fail"
                           ? "bg-rose-600 text-white border-rose-600"
+                          : t === "caution" || t === "rating_gap"
+                          ? "bg-amber-600 text-white border-amber-600"
                           : "bg-slate-900 text-white border-slate-900"
                         : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
                     }`}
@@ -739,7 +762,7 @@ export default function Home() {
                 ))}
                 <button
                   onClick={() => setOnlyFavorites((prev) => !prev)}
-                  className={`px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition ${
+                  className={`px-3 py-1.5 rounded-full text-xs sm:text-sm font-semibold border transition shrink-0 ${
                     onlyFavorites
                       ? "bg-amber-500 text-white border-amber-500"
                       : "bg-white text-slate-700 border-slate-200 hover:bg-amber-50"
@@ -749,11 +772,16 @@ export default function Home() {
                 </button>
               </div>
 
-              {/* 고도화된 7종 정렬 바 */}
-              <div className="flex items-center gap-1 text-xs sm:text-sm flex-nowrap sm:flex-wrap overflow-x-auto sm:overflow-visible whitespace-nowrap pb-1 sm:pb-0 -mx-1 px-1">
+              {/* 2줄째: 총 건수 + 7종 텍스트 정렬 버튼 바 (스크롤바 숨김) */}
+              <div className="flex items-center gap-1 text-xs sm:text-sm flex-nowrap sm:flex-wrap overflow-x-auto sm:overflow-visible no-scrollbar whitespace-nowrap -mx-4 px-4 sm:mx-0 sm:px-0">
+                <span className="text-xs sm:text-sm font-bold text-slate-600 mr-2 shrink-0 tabular-nums">
+                  {isKo
+                    ? `총 ${filteredItems.length.toLocaleString("en-US")}곳`
+                    : `${filteredItems.length.toLocaleString("en-US")} spots`}
+                </span>
                 <button
                   onClick={() => setSortBy("recent")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "recent"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -765,7 +793,7 @@ export default function Home() {
                   onClick={() =>
                     setSortBy(sortBy === "score_desc" ? "score_asc" : "score_desc")
                   }
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "score_desc" || sortBy === "score_asc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -781,7 +809,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("avg_desc")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "avg_desc"
                       ? "bg-emerald-100 font-bold text-emerald-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -791,7 +819,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("count_desc")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "count_desc"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -801,7 +829,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("google_rating")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "google_rating"
                       ? "bg-amber-100 font-bold text-amber-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -811,7 +839,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("google_reviews")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "google_reviews"
                       ? "bg-amber-100 font-bold text-amber-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -821,7 +849,7 @@ export default function Home() {
                 </button>
                 <button
                   onClick={() => setSortBy("name")}
-                  className={`px-2.5 py-1.5 rounded-lg transition ${
+                  className={`px-2.5 py-1.5 rounded-lg transition shrink-0 ${
                     sortBy === "name"
                       ? "bg-slate-200 font-bold text-slate-900"
                       : "text-slate-500 hover:text-slate-800"
@@ -830,6 +858,7 @@ export default function Home() {
                   {isKo ? "이름순" : "Name"}
                 </button>
               </div>
+
             </div>
 
             {filteredItems.length === 0 ? (
