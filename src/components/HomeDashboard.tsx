@@ -166,8 +166,8 @@ export default function HomeDashboard({
             </svg>
             <span>
               {isKo
-                ? `클린 맛집${typeof stats.cleanTopCount === "number" ? ` (${stats.cleanTopCount})` : ""}`
-                : "Clean & Top"}
+                ? `🏆 클린 맛집${typeof stats.cleanTopCount === "number" ? ` (${stats.cleanTopCount})` : ""}`
+                : "🏆 Clean & Top"}
             </span>
           </button>
 
@@ -175,6 +175,10 @@ export default function HomeDashboard({
             onClick={() => onSelectTheme("scored")}
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-emerald-50 hover:border-emerald-300 hover:text-emerald-800 transition shadow-2xs shrink-0"
           >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-emerald-600 shrink-0">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <path d="m9 11 3 3L22 4" />
+            </svg>            
             <span>{isKo ? "점수 공개" : "Scored"}</span>
           </button>
 
@@ -186,16 +190,11 @@ export default function HomeDashboard({
               <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
               <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
               <path d="M4 22h16" />
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
               <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
             </svg>
             <span>{isKo ? "100점 만점" : "100 Score"}</span>
-          </button>
-
-          <button
-            onClick={() => onSelectTheme("gda")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-2xs shrink-0"
-          >
-            <span>{isKo ? "농무부(GDA)" : "GDA"}</span>
           </button>
 
           <button
@@ -212,6 +211,17 @@ export default function HomeDashboard({
             </span>
           </button>
 
+          <button
+            onClick={() => onSelectTheme("gda")}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 hover:bg-indigo-50 hover:border-indigo-300 hover:text-indigo-800 transition shadow-2xs shrink-0"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3.5 h-3.5 text-indigo-600 shrink-0">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>            
+            <span>{isKo ? "농무부(GDA)" : "GDA"}</span>
+          </button>
+          
           {favoritesCount > 0 && (
             <button
               onClick={onSelectFavorites}
