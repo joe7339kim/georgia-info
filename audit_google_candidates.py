@@ -61,6 +61,23 @@ output = {
     "group_c": group_c,
 }
 
+import os
+if os.path.exists("raw_data/tmp_google_candidates.json"):
+    try:
+        old_data = json.load(open("raw_data/tmp_google_candidates.json", encoding="utf-8"))
+        saved_queries = {
+            item["id"]: item["custom_query"]
+            for grp in ("group_a", "group_b", "group_c")
+            for item in old_data.get(grp, [])
+            if item.get("custom_query")
+        }
+        for grp in ("group_a", "group_b", "group_c"):
+            for item in output.get(grp, []):
+                if item["id"] in saved_queries:
+                    item["custom_query"] = saved_queries[item["id"]]
+    except Exception:
+        pass
+
 with open("raw_data/tmp_google_candidates.json", "w", encoding="utf-8") as out_f:
     json.dump(output, out_f, ensure_ascii=False, indent=2)
 

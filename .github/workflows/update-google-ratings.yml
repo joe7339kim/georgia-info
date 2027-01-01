@@ -1,0 +1,57 @@
+name: Update Google Ratings (Monthly Rotation)
+
+on:
+  schedule:
+    # 매월 1일, 15일 UTC 09:00 (미국 동부 EST 새벽 04:00) 자동 실행
+    - cron: "0 9 1,15 * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "실행 모드 (refresh: 오래된 120곳 순환 갱신 / missing: 미등록 잔여 업소 수집)"
+        required: true
+        default: "refresh"
+        type: choice
+        options:
+          - refresh
+          - missing
+
+permissions:
+  contents: write
+
+jobs:
+  update-google-ratings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Refresh candidate diagnostics
+        run: python audit_google_candidates.py
+
+      - name: Fetch Google ratings via SerpApi
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "missing" ]; then
+            python fetch_google_ratings.py --group A --missing-only --limit 100
+            python fetch_google_ratings.py --group B --missing-only
+          else
+            python fetch_google_ratings.py --refresh-oldest 120
+          fi
+
+      - name: Commit and push updated ratings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add data/restaurants.json raw_data/master_restaurants.json
+          if git diff --staged --quiet; then
+            echo "변경된 평점 데이터가 없습니다."
+          else
+            git commit -m "chore: auto-update google ratings ($(date -u +%Y-%m-%d))"
+            git push
+          fi

@@ -251,6 +251,7 @@ def main():
     parser.add_argument("--group", choices=["A", "B", "C"], help="tmp_google_candidates.json의 특정 그룹 실행")
     parser.add_argument("--id", default="", help="특정 업소 ID 1건만 지정 실행 (예: dph-rest-duluth-017)")
     parser.add_argument("--missing-only", action="store_true", help="google_place_id 미등록 업소만 대상")
+    parser.add_argument("--refresh-oldest", type=int, default=0, help="google_place_id 보유 업소 중 확인일이 가장 오래된 N곳 순환 갱신")
     parser.add_argument("--force", action="store_true", help="이미 등록된 업소도 강제 재조회/평점 갱신")
     parser.add_argument("--limit", type=int, default=0, help="최대 처리 건수 제한 (0=전체)")
     args = parser.parse_args()
@@ -278,8 +279,18 @@ def main():
 
     allowed_ids = None
     is_single_id_mode = bool(args.id.strip())
+    targets = []
 
-    if is_single_id_mode:
+    if args.refresh_oldest > 0:
+        registered = [
+            (idx, r)
+            for idx, r in enumerate(restaurants)
+            if str(r.get("google_place_id") or "").strip()
+        ]
+        registered.sort(key=lambda pair: str(pair[1].get("google_checked_date") or "0000-00-00"))
+        targets = registered[: args.refresh_oldest]
+        print(f"🔄 순환 갱신 모드: google_place_id 보유 {len(registered)}곳 중 가장 오래된 {len(targets)}곳 선택")
+    elif is_single_id_mode:
         target_id = args.id.strip()
         if target_id not in rest_index_map:
             print(f"❌ ID '{target_id}'를 {DATA_FILE}에서 찾을 수 없습니다.")
@@ -294,22 +305,22 @@ def main():
         grp_name = f"group_{args.group.lower()}"
         allowed_ids = [e["id"] for e in cand_data.get(grp_name, [])]
     else:
-        print("❌ --id <업소ID> 또는 --group A (또는 B) 옵션을 지정해 실행해 주세요.")
+        print("❌ --id <업소ID>, --group A (또는 B), 또는 --refresh-oldest <N> 옵션을 지정해 실행해 주세요.")
         return
 
-    targets = []
-    for rid in allowed_ids:
-        idx = rest_index_map.get(rid)
-        if idx is None:
-            continue
-        r = restaurants[idx]
-        if not is_single_id_mode and args.missing_only and not args.force:
-            if bool(r.get("google_place_id")) or bool(r.get("google_checked_date")):
+    if args.refresh_oldest <= 0:
+        for rid in allowed_ids:
+            idx = rest_index_map.get(rid)
+            if idx is None:
                 continue
-        targets.append((idx, r))
+            r = restaurants[idx]
+            if not is_single_id_mode and args.missing_only and not args.force:
+                if bool(r.get("google_place_id")) or bool(r.get("google_checked_date")):
+                    continue
+            targets.append((idx, r))
 
-    if args.limit > 0:
-        targets = targets[: args.limit]
+        if args.limit > 0:
+            targets = targets[: args.limit]
 
     today_str = datetime.date.today().isoformat()
     print(f"🔎 구글 평점·리뷰 수집 시작 (대상: {len(targets)}곳 / 기준일: {today_str})")
