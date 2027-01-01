@@ -8101,7 +8101,11 @@
     "street_num": "2850",
     "suite_num": "E",
     "score_or_grade": "84 / B",
-    "updated_date": "2026-03-09"
+    "updated_date": "2026-03-09",
+    "google_rating": 4.7,
+    "google_review_count": 2543,
+    "google_place_id": "ChIJxU42b9yX9YgRz9ychTB_S6I",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-cumming-330",
@@ -8130,7 +8134,11 @@
       "Q Korean Steakhouse"
     ],
     "street_num": "872",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.5,
+    "google_review_count": 1478,
+    "google_place_id": "ChIJXyYww0-b9YgRjUS-x1O7TyY",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-atlanta-332",
@@ -8159,7 +8167,11 @@
       "Heirloom Market BBQ"
     ],
     "street_num": "2243",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.7,
+    "google_review_count": 3353,
+    "google_place_id": "ChIJPSzsMdIR9YgRE4Se_4-OaTw",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-atlanta-333",
@@ -8188,7 +8200,11 @@
       "Hankook Taqueria"
     ],
     "street_num": "1341",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.7,
+    "google_review_count": 2259,
+    "google_place_id": "ChIJHYRuxy4F9YgR5ZrlTO6zKko",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-334",
@@ -8217,7 +8233,11 @@
     "street_num": "3631",
     "suite_num": "",
     "score_or_grade": "89 / B",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.3,
+    "google_review_count": 252,
+    "google_place_id": "ChIJ2SxuQhSi9YgRWwWm_HmmCNs",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-norcross-335",
@@ -8246,7 +8266,11 @@
     "street_num": "1560",
     "suite_num": "103",
     "score_or_grade": "100 / A",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.8,
+    "google_review_count": 356,
+    "google_place_id": "ChIJIfrdA1ml9YgRiC9XMQmVxpM",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-336",
@@ -8275,7 +8299,11 @@
     "street_num": "2790",
     "suite_num": "",
     "score_or_grade": "91 / A",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 2179,
+    "google_place_id": "ChIJrbTnmzuW9YgRli3NqtGPAAc",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-337",
@@ -8302,7 +8330,11 @@
       "SUSHI Cafe"
     ],
     "street_num": "3294",
-    "suite_num": "1005"
+    "suite_num": "1005",
+    "google_rating": 4.7,
+    "google_review_count": 504,
+    "google_place_id": "ChIJUcXp4LmZ9YgRRIbFLH8dauA",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-doraville-340",
@@ -8357,7 +8389,11 @@
     "street_num": "3751",
     "suite_num": "400",
     "score_or_grade": "86 / B",
-    "updated_date": "2026-05-29"
+    "updated_date": "2026-05-29",
+    "google_rating": 3.9,
+    "google_review_count": 9,
+    "google_place_id": "ChIJebg8ggWj9YgRh06Ak_uwCwA",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-alpharetta-343",
@@ -8386,7 +8422,11 @@
       "Kimchi Red"
     ],
     "street_num": "3630",
-    "suite_num": "110"
+    "suite_num": "110",
+    "google_rating": 4.6,
+    "google_review_count": 1454,
+    "google_place_id": "ChIJpy06gX2f9YgRQEbNsauGzC0",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-344",
@@ -8415,7 +8455,11 @@
     "street_num": "1291",
     "suite_num": "202",
     "score_or_grade": "91 / A",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.1,
+    "google_review_count": 155,
+    "google_place_id": "ChIJt6jYHgC99YgR0jsowtfAe-Y",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-345",
@@ -8444,7 +8488,11 @@
     "street_num": "2106",
     "suite_num": "A-3",
     "score_or_grade": "89 / B",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.8,
+    "google_review_count": 823,
+    "google_place_id": "ChIJS8O9PwCj9YgRL1x-cLJcOBY",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-buford-346",
@@ -8473,7 +8521,11 @@
     "street_num": "3480",
     "suite_num": "M1030",
     "score_or_grade": "83 / B",
-    "updated_date": "2026-11-12"
+    "updated_date": "2026-11-12",
+    "google_rating": 4.4,
+    "google_review_count": 1154,
+    "google_place_id": "ChIJLbYr9OqV9YgRLqifO1LQWyc",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-alpharetta-347",
@@ -8502,7 +8554,11 @@
       "Iron Age Korean Steakhouse-Alpharetta"
     ],
     "street_num": "6710",
-    "suite_num": "110"
+    "suite_num": "110",
+    "google_rating": 4.7,
+    "google_review_count": 1699,
+    "google_place_id": "ChIJT4dR4k-d9YgR34r62In5ee8",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-norcross-348",
@@ -8558,7 +8614,11 @@
     "street_num": "6035",
     "suite_num": "C",
     "score_or_grade": "95 / A",
-    "updated_date": "2026-11-13"
+    "updated_date": "2026-11-13",
+    "google_rating": 4.4,
+    "google_review_count": 545,
+    "google_place_id": "ChIJU2OhlCIJ9YgRBO-vlBCy-FM",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-350",
@@ -8585,7 +8645,11 @@
       "POCHA"
     ],
     "street_num": "3515",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.2,
+    "google_review_count": 666,
+    "google_place_id": "ChIJ1zsC9hqj9YgRQdDLSvJ-9G0",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-353",
@@ -8614,7 +8678,11 @@
     "street_num": "1291",
     "suite_num": "205",
     "score_or_grade": "88 / B",
-    "updated_date": "2026-11-23"
+    "updated_date": "2026-11-23",
+    "google_rating": 4.4,
+    "google_review_count": 254,
+    "google_place_id": "ChIJY-t9Jly99YgRmmU3qRBNM0M",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-355",
@@ -8643,7 +8711,11 @@
     "street_num": "3312",
     "suite_num": "",
     "score_or_grade": "93 / A",
-    "updated_date": "2026-10-21"
+    "updated_date": "2026-10-21",
+    "google_rating": 4.5,
+    "google_review_count": 430,
+    "google_place_id": "ChIJc531sgqi9YgRYQjYS3xXO0E",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-356",
@@ -8699,7 +8771,11 @@
       "Circle Sushi"
     ],
     "street_num": "8725",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.6,
+    "google_review_count": 683,
+    "google_place_id": "ChIJL0mX8mML9YgRebaVBJcLCos",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-359",

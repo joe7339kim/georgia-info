@@ -12715,7 +12715,8 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-329",
@@ -12766,7 +12767,11 @@
       "올바른 음식 섭취, 시식, 음주 및 흡연 구역 준수",
       "식재료 분리 보관 및 교차오염 방지",
       "기타 공중보건 및 식품위생 관련 규정 준수"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 2543,
+    "google_place_id": "ChIJxU42b9yX9YgRz9ychTB_S6I",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-cumming-330",
@@ -12813,7 +12818,11 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "NS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections G2 5285 LAKE POINTE CENTER DR CUMMING, GA 30041 Phone Number: (470) 979-1783 Permit Type: Food Service Permit Number: FSP-058-001237 | 100 Last Inspection Date: 12-31-2026 For More Information Call: (770) 781-6909 Q KOREAN STEAK HOUSE 872 BUFORD RD CUMMING, GA 30041 Phone Number: (678) 984-9680 Permit Type: Food"
+    "raw_details": "NS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections G2 5285 LAKE POINTE CENTER DR CUMMING, GA 30041 Phone Number: (470) 979-1783 Permit Type: Food Service Permit Number: FSP-058-001237 | 100 Last Inspection Date: 12-31-2026 For More Information Call: (770) 781-6909 Q KOREAN STEAK HOUSE 872 BUFORD RD CUMMING, GA 30041 Phone Number: (678) 984-9680 Permit Type: Food",
+    "google_rating": 4.5,
+    "google_review_count": 1478,
+    "google_place_id": "ChIJXyYww0-b9YgRjUS-x1O7TyY",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-atlanta-332",
@@ -12860,7 +12869,11 @@
     "avg_score": 96.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "N TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections HEIRLOOM MARKET BBQ 2243 AKERS MILL RD STE 110 ATLANTA, GA 30339 Phone Number: (404) 518-6749 Permit Type: Food Service Permit Number: 1-26898 | 96 Last Inspection Date: 06-04-2026 For More Information Call: (770) 435-7815 POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "N TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections HEIRLOOM MARKET BBQ 2243 AKERS MILL RD STE 110 ATLANTA, GA 30339 Phone Number: (404) 518-6749 Permit Type: Food Service Permit Number: 1-26898 | 96 Last Inspection Date: 06-04-2026 For More Information Call: (770) 435-7815 POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.7,
+    "google_review_count": 3353,
+    "google_place_id": "ChIJPSzsMdIR9YgRE4Se_4-OaTw",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-atlanta-333",
@@ -12907,7 +12920,11 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "TOWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections HANKOOK TAQUERIA 1341 COLLIER RD ATLANTA, GA 30318 Phone Number: (404) 210-1047 Permit Type: Food Service Permit Number: 1-32493 | 100 Last Inspection Date: 12-14-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "TOWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections HANKOOK TAQUERIA 1341 COLLIER RD ATLANTA, GA 30318 Phone Number: (404) 210-1047 Permit Type: Food Service Permit Number: 1-32493 | 100 Last Inspection Date: 12-14-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.7,
+    "google_review_count": 2259,
+    "google_place_id": "ChIJHYRuxy4F9YgR5ZrlTO6zKko",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-334",
@@ -12956,7 +12973,11 @@
     "has_recent_fail": true,
     "latest_violations_summary": [
       "조리 완료 식품(RTE) 7일 보관 날짜 표시"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 252,
+    "google_place_id": "ChIJ2SxuQhSi9YgRWwWm_HmmCNs",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-norcross-335",
@@ -13003,7 +13024,11 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 356,
+    "google_place_id": "ChIJIfrdA1ml9YgRiC9XMQmVxpM",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-336",
@@ -13050,7 +13075,11 @@
     "inspection_count": 3,
     "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 2179,
+    "google_place_id": "ChIJrbTnmzuW9YgRli3NqtGPAAc",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-337",
@@ -13101,7 +13130,11 @@
       "일회용 장갑 올바른 교체 및 사용",
       "주방 조명 조도 및 환기 후드 설비 유지"
     ],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | SUSHI CAFE\nSUSHI CAFE\n3294 Peachtree Industrial Blvd Suite 1005 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | May 26, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nMay 26, 2026\n88 B\nView Inspection\nFood 2023 | Routine\nNovember 19, 2025\n84 B\nView Inspection\nFood 2023 | Routine\nJanuary 2, 2025\n96 A\nView Inspect"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | SUSHI CAFE\nSUSHI CAFE\n3294 Peachtree Industrial Blvd Suite 1005 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | May 26, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nMay 26, 2026\n88 B\nView Inspection\nFood 2023 | Routine\nNovember 19, 2025\n84 B\nView Inspection\nFood 2023 | Routine\nJanuary 2, 2025\n96 A\nView Inspect",
+    "google_rating": 4.7,
+    "google_review_count": 504,
+    "google_place_id": "ChIJUcXp4LmZ9YgRRIbFLH8dauA",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-doraville-340",
@@ -13194,7 +13227,11 @@
     "inspection_count": 1,
     "avg_score": 86.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.9,
+    "google_review_count": 9,
+    "google_place_id": "ChIJebg8ggWj9YgRh06Ak_uwCwA",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-alpharetta-343",
@@ -13241,7 +13278,11 @@
     "avg_score": 85.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "OWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections KIMCHI RED 3630 OLD MILTON PKWY STE 110 ALPHARETTA, GA 30005 Phone Number: Permit Type: Food Service Permit Number: FSP-060-013289 | 85 Last Inspection Date: 10-26-2026 For More Information Call: (770) 520-7500 ext. KIMCHI RED 3651 PEACHTREE PKWY STE D SUWANEE, GA 30024 Phone Number: (804) 402-2113 Permit Type:"
+    "raw_details": "OWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections KIMCHI RED 3630 OLD MILTON PKWY STE 110 ALPHARETTA, GA 30005 Phone Number: Permit Type: Food Service Permit Number: FSP-060-013289 | 85 Last Inspection Date: 10-26-2026 For More Information Call: (770) 520-7500 ext. KIMCHI RED 3651 PEACHTREE PKWY STE D SUWANEE, GA 30024 Phone Number: (804) 402-2113 Permit Type:",
+    "google_rating": 4.6,
+    "google_review_count": 1454,
+    "google_place_id": "ChIJpy06gX2f9YgRQEbNsauGzC0",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-344",
@@ -13288,7 +13329,11 @@
     "inspection_count": 3,
     "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.1,
+    "google_review_count": 155,
+    "google_place_id": "ChIJt6jYHgC99YgR0jsowtfAe-Y",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-345",
@@ -13337,7 +13382,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "조리 후 냉각 속도 및 온도 기준 준수"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 823,
+    "google_place_id": "ChIJS8O9PwCj9YgRL1x-cLJcOBY",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-buford-346",
@@ -13384,7 +13433,11 @@
     "inspection_count": 1,
     "avg_score": 83.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 1154,
+    "google_place_id": "ChIJLbYr9OqV9YgRLqifO1LQWyc",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-alpharetta-347",
@@ -13431,7 +13484,11 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "ER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections IRON AGE KOREAN STEAK HOUSE 6710 TOWN SQ STE 110 ALPHARETTA, GA 30005 Phone Number: (770) 777-7773 Permit Type: Food Service Permit Number: FSP-058-000411 | 95 Last Inspection Date: 02-11-2026 For More Information Call: (770) 781-6909 POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "ER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections IRON AGE KOREAN STEAK HOUSE 6710 TOWN SQ STE 110 ALPHARETTA, GA 30005 Phone Number: (770) 777-7773 Permit Type: Food Service Permit Number: FSP-058-000411 | 95 Last Inspection Date: 02-11-2026 For More Information Call: (770) 781-6909 POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.7,
+    "google_review_count": 1699,
+    "google_place_id": "ChIJT4dR4k-d9YgR34r62In5ee8",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-norcross-348",
@@ -13524,7 +13581,11 @@
     "inspection_count": 1,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 545,
+    "google_place_id": "ChIJU2OhlCIJ9YgRBO-vlBCy-FM",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-350",
@@ -13571,7 +13632,11 @@
     "avg_score": 84.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | POCHA\nPOCHA\n3515 Mall Blvd NW Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | November 9, 2026 | 84 B\nInspections List\nFood 2025 | Routine\nNovember 9, 2026\n84 B\nView Inspection\nFood 2023 | Routine\nJanuary 28, 2026\n80 B\nView Inspection\nFood 2023 | Routine\nSeptember 17, 2025\n89 B\nView Inspection\nFood 2023 | Routine"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | POCHA\nPOCHA\n3515 Mall Blvd NW Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | November 9, 2026 | 84 B\nInspections List\nFood 2025 | Routine\nNovember 9, 2026\n84 B\nView Inspection\nFood 2023 | Routine\nJanuary 28, 2026\n80 B\nView Inspection\nFood 2023 | Routine\nSeptember 17, 2025\n89 B\nView Inspection\nFood 2023 | Routine",
+    "google_rating": 4.2,
+    "google_review_count": 666,
+    "google_place_id": "ChIJ1zsC9hqj9YgRQdDLSvJ-9G0",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-353",
@@ -13618,7 +13683,11 @@
     "inspection_count": 1,
     "avg_score": 88.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 254,
+    "google_place_id": "ChIJY-t9Jly99YgRmmU3qRBNM0M",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-355",
@@ -13665,7 +13734,11 @@
     "inspection_count": 1,
     "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 430,
+    "google_place_id": "ChIJc531sgqi9YgRYQjYS3xXO0E",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-356",
@@ -13758,7 +13831,11 @@
     "avg_score": 90.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "EUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections CIRCLE SUSHI 8725 ROSWELL RD STE 7 ATLANTA, GA 30350 Phone Number: (770) 998-7880 Permit Type: Food Service Permit Number: FSP-060-004154 | 90 Last Inspection Date: 08-25-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "EUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections CIRCLE SUSHI 8725 ROSWELL RD STE 7 ATLANTA, GA 30350 Phone Number: (770) 998-7880 Permit Type: Food Service Permit Number: FSP-060-004154 | 90 Last Inspection Date: 08-25-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.6,
+    "google_review_count": 683,
+    "google_place_id": "ChIJL0mX8mML9YgRebaVBJcLCos",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-359",
