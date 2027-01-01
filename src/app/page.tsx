@@ -262,9 +262,49 @@ export default function Home() {
     };
   }, [restaurantData]); 
 
+  const dynamicCities = useMemo(() => {
+    const presetMap = new Map(CITIES.map((c, idx) => [c.id, { ...c, order: idx }]));
+    const activeMap = new Map<string, { id: string; ko: string; en: string; order: number }>();
+
+    for (const item of restaurantData) {
+      const cityId = String(item.city || "").trim();
+      if (!cityId || cityId === "OTHER_OUTSIDE") continue;
+
+      if (!activeMap.has(cityId)) {
+        const preset = presetMap.get(cityId);
+        activeMap.set(cityId, {
+          id: cityId,
+          ko: preset?.ko || item.city_ko || cityId,
+          en: preset?.en || cityId,
+          order: preset ? preset.order : 999,
+        });
+      }
+    }
+
+    const list = Array.from(activeMap.values()).sort((a, b) =>
+      a.order !== b.order ? a.order - b.order : a.ko.localeCompare(b.ko)
+    );
+
+    const hasOutside = restaurantData.some((item) => {
+      const cid = String(item.city || "").trim();
+      return !cid || cid === "OTHER_OUTSIDE";
+    });
+    if (hasOutside) {
+      const outsidePreset = presetMap.get("OTHER_OUTSIDE");
+      list.push({
+        id: "OTHER_OUTSIDE",
+        ko: outsidePreset?.ko || "기타 외곽",
+        en: outsidePreset?.en || "Other Areas",
+        order: 1000,
+      });
+    }
+
+    return list;
+  }, [restaurantData]);
+
   const mainCityIds = useMemo(
-    () => new Set(CITIES.filter((c) => c.id !== "OTHER_OUTSIDE").map((c) => c.id)),
-    []
+    () => new Set(dynamicCities.filter((c) => c.id !== "OTHER_OUTSIDE").map((c) => c.id)),
+    [dynamicCities]
   );
 
   const matchTheme = (item: any, theme: ExtendedThemeFilter) => {
@@ -589,7 +629,7 @@ export default function Home() {
                     ? "상호명, 도시, 감점 키워드 검색..."
                     : "Search name, city, or keyword..."
                 }
-                className="w-full pl-3.5 sm:pl-4 pr-9 sm:pr-10 py-2.5 sm:py-3 rounded-xl bg-white border border-slate-200 shadow-sm text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-emerald-600"
+                className="w-full pl-3.5 sm:pl-4 pr-9 sm:pr-10 py-2.5 sm:py-3 rounded-lg bg-white border border-slate-200 shadow-sm text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-emerald-600"
               />
               {searchQuery && (
                 <button
@@ -605,7 +645,7 @@ export default function Home() {
             <div className="relative shrink-0" data-dropdown-zone="true">
               <button
                 onClick={() => setOpenDropdown(openDropdown === "city" ? null : "city")}
-                className={`px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl border text-xs sm:text-sm font-semibold flex items-center gap-1 sm:gap-1.5 shadow-sm transition whitespace-nowrap ${
+                className={`px-3 sm:px-4 py-2.5 sm:py-3 rounded-lg border text-xs sm:text-sm font-semibold flex items-center gap-1 sm:gap-1.5 shadow-sm transition whitespace-nowrap ${
                   selectedCities.length > 0
                     ? "bg-slate-900 text-white border-slate-900"
                     : "bg-white text-slate-700 border-slate-200 hover:bg-slate-50"
@@ -622,7 +662,7 @@ export default function Home() {
               </button>
 
               {openDropdown === "city" && (
-                <div className="absolute right-0 mt-1.5 w-56 max-h-72 overflow-y-auto bg-white rounded-xl shadow-lg border border-slate-200 py-1.5 z-50">
+                <div className="absolute right-0 mt-1.5 w-56 max-h-72 overflow-y-auto bg-white rounded-lg shadow-lg border border-slate-200 py-1.5 z-50">
                   <button
                     onClick={() => setSelectedCities([])}
                     className="w-full px-4 py-2.5 text-left text-sm flex items-center justify-between hover:bg-slate-50 border-b border-slate-100"
@@ -649,7 +689,7 @@ export default function Home() {
                       {selectedCities.length === 0 ? "✓" : "○"}
                     </span>
                   </button>
-                  {CITIES.map((city) => {
+                  {dynamicCities.map((city) => {
                     const checked = selectedCities.includes(city.id);
                     const count = cityCounts[city.id] || 0;
                     return (
@@ -709,7 +749,7 @@ export default function Home() {
                 </button>
               )}
               {selectedCities.map((cityId) => {
-                const found = CITIES.find((c) => c.id === cityId);
+                const found = dynamicCities.find((c) => c.id === cityId);
                 return (
                   <button
                     key={cityId}
@@ -892,7 +932,7 @@ export default function Home() {
             </div>
 
             {filteredItems.length === 0 ? (
-              <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-3">
+              <div className="bg-white rounded-xl border border-slate-200 p-10 text-center space-y-3">
                 <p className="text-base font-semibold text-slate-700">
                   {isKo
                     ? "선택하신 조건에 맞는 한인 업소가 없습니다."
@@ -900,7 +940,7 @@ export default function Home() {
                 </p>
                 <button
                   onClick={resetAllFilters}
-                  className="px-5 py-2.5 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition"
+                  className="px-5 py-2.5 rounded-lg bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition"
                 >
                   {isKo ? "홈으로 돌아가기" : "Back to Home"}
                 </button>
@@ -924,7 +964,7 @@ export default function Home() {
               <div className="mt-6 text-center">
                 <button
                   onClick={() => setVisibleCount((prev) => prev + 12)}
-                  className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-white border border-slate-300 shadow-sm text-base font-bold text-slate-800 hover:bg-slate-50 transition"
+                  className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-white border border-slate-300 shadow-sm text-base font-bold text-slate-800 hover:bg-slate-50 transition"
                 >
                   {isKo
                     ? `더 보기 (${visibleItems.length} / ${filteredItems.length})`

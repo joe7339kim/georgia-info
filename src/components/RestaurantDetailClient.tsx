@@ -145,7 +145,7 @@ export default function RestaurantDetailClient({
       )}
 
       {/* 1. 업소 기본 정보 & 최신 위생 점수 카드 */}
-      <section className="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/90 shadow-sm space-y-4">
+      <section className="bg-white rounded-xl p-5 sm:p-6 border border-slate-200/90 shadow-sm space-y-4">
         <div className="space-y-2.5">
           <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
             <div className="min-w-0">
@@ -302,11 +302,11 @@ export default function RestaurantDetailClient({
             }, 0);
 
             return (
-              <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 space-y-3">
+              <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-4 sm:p-5 space-y-3">
                 <div className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-4 min-w-0">
                     <div
-                      className={`w-15 h-15 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center text-2xl sm:text-3xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
+                      className={`w-15 h-15 sm:w-16 sm:h-16 rounded-xl flex items-center justify-center text-2xl sm:text-3xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
                     >
                       {gradeLetter}
                     </div>
@@ -358,7 +358,7 @@ export default function RestaurantDetailClient({
           })()}
         {/* 구글 방문자 평점 & 후기 요약 바 */}
         {typeof item.google_rating === "number" && (
-          <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-3 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
+          <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-3 rounded-lg bg-white border border-slate-200/90 shadow-2xs">
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1 text-base sm:text-lg font-black text-slate-900 tabular-nums">
                 <svg
@@ -396,7 +396,7 @@ export default function RestaurantDetailClient({
           currentNumericScore !== null &&
           currentNumericScore > 0 && (
             <div
-              className={`px-4 py-3 rounded-xl border text-xs sm:text-sm font-bold flex items-center gap-2 ${
+              className={`px-4 py-3 rounded-lg border text-xs sm:text-sm font-bold flex items-center gap-2 ${
                 currentNumericScore >= 90 && item.google_rating >= 4.3
                   ? "bg-emerald-50/90 border-emerald-200 text-emerald-900"
                   : currentNumericScore <= 85 && item.google_rating >= 4.3
@@ -510,7 +510,7 @@ export default function RestaurantDetailClient({
             return (
               <div
                 key={`${entry.date}-${entry.score}-${idx}`}
-                className="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-3"
+                className="bg-white rounded-xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-3"
               >
                 <div className="px-3.5 sm:px-5 py-3.5 bg-slate-50/70 border-b border-slate-100 flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
@@ -574,7 +574,7 @@ export default function RestaurantDetailClient({
                         return (
                           <div
                             key={vIdx}
-                            className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 text-sm text-slate-700"
+                            className="p-3.5 rounded-lg bg-slate-50 border border-slate-200/80 text-sm text-slate-700"
                           >
                             {v}
                           </div>
@@ -586,7 +586,7 @@ export default function RestaurantDetailClient({
                       return (
                         <div
                           key={vIdx}
-                          className="p-4 rounded-xl bg-slate-50/80 border border-slate-200/90 space-y-2"
+                          className="p-4 rounded-lg bg-slate-50/80 border border-slate-200/90 space-y-2"
                         >
                           <div className="flex items-start justify-between gap-2">
                             <p className="text-sm sm:text-base font-bold text-slate-900">
@@ -660,7 +660,7 @@ export default function RestaurantDetailClient({
       )}
       {/* 농무부(GDA) 전용 안내 */}
       {!effectiveHasScore && isGda && (
-        <section className="bg-indigo-50/70 border border-indigo-200/80 rounded-2xl p-5 space-y-2">
+        <section className="bg-indigo-50/70 border border-indigo-200/80 rounded-xl p-5 space-y-2">
           <h2 className="text-base font-extrabold text-indigo-950 inline-flex items-center gap-1.5">
             <svg
               viewBox="0 0 24 24"
@@ -690,7 +690,7 @@ export default function RestaurantDetailClient({
       )}
 
       {/* 2-1. 공식 데이터 출처 (KrudAlert Source 스타일 하이브리드 블록) */}
-      <section className="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm space-y-3">
+      <section className="bg-white rounded-xl p-5 border border-slate-200/90 shadow-sm space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h3 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
@@ -724,7 +724,7 @@ export default function RestaurantDetailClient({
             href={officialUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-700 text-white text-sm font-bold hover:bg-emerald-800 transition"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-lg bg-emerald-700 text-white text-sm font-bold hover:bg-emerald-800 transition"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
               <line x1="3" x2="21" y1="22" y2="22" />
@@ -754,7 +754,7 @@ export default function RestaurantDetailClient({
               <Link
                 key={nb.id}
                 href={`/restaurants/${nb.id}`}
-                className="bg-white rounded-xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition flex items-center justify-between gap-2"
+                className="bg-white rounded-lg p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition flex items-center justify-between gap-2"
               >
                 <div className="min-w-0">
                   <p className="text-base font-bold text-slate-900 truncate">
@@ -778,7 +778,7 @@ export default function RestaurantDetailClient({
       )}
 
       {/* 4. 공공데이터 출처 및 면책 조항 */}
-      <footer className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/80 text-xs text-slate-500 leading-relaxed space-y-1.5">
+      <footer className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/80 text-xs text-slate-500 leading-relaxed space-y-1.5">
         <p className="font-bold text-slate-700 text-sm">공공데이터 출처 및 면책 고지</p>
         <p>
           본 페이지의 위생점수 및 인허가 정보는 조지아주 공중보건국(GA DPH·GNR) 및

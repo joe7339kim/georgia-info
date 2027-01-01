@@ -113,7 +113,7 @@ export default function ReportModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4"
+        className="bg-white rounded-xl max-w-md w-full p-6 shadow-2xl space-y-4"
       >
         <div className="flex items-start justify-between gap-2">
           <div>
@@ -190,7 +190,7 @@ export default function ReportModal({
                   type="button"
                   key={t.id}
                   onClick={() => setReportType(t.id)}
-                  className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border text-xs font-semibold text-left transition ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-lg border text-xs font-semibold text-left transition ${
                     reportType === t.id
                       ? "bg-emerald-700 text-white border-emerald-700 shadow-sm"
                       : "bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100"
@@ -215,7 +215,7 @@ export default function ReportModal({
               placeholder={
                 isKo ? "예: 둘루스 ○○순두부" : "e.g., Duluth Korean Restaurant"
               }
-              className="w-full px-3 py-2 rounded-xl bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              className="w-full px-3 py-2 rounded-lg bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
             />
           </div>
 
@@ -232,7 +232,7 @@ export default function ReportModal({
                   ? "예: 스와니 / 1234 Peachtree Industrial Blvd"
                   : "e.g., Suwanee / Street Address"
               }
-              className="w-full px-3 py-2 rounded-xl bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              className="w-full px-3 py-2 rounded-lg bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600"
             />
           </div>
 
@@ -250,7 +250,7 @@ export default function ReportModal({
                   ? "변경된 주소, 전화번호, 최신 위생점수 또는 신규 오픈 정보를 자유롭게 적어주세요."
                   : "Share updated address, phone number, latest inspection score, or new opening info."
               }
-              className="w-full px-3 py-2 rounded-xl bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 resize-none"
+              className="w-full px-3 py-2 rounded-lg bg-gray-50 border border-gray-200 text-sm focus:bg-white focus:outline-none focus:ring-2 focus:ring-emerald-600 resize-none"
             />
           </div>
 
@@ -259,14 +259,14 @@ export default function ReportModal({
               type="button"
               disabled={submitting}
               onClick={onClose}
-              className="px-4 py-2 rounded-xl bg-gray-100 text-gray-700 text-xs font-semibold hover:bg-gray-200 transition"
+              className="px-4 py-2 rounded-lg bg-gray-100 text-gray-700 text-xs font-semibold hover:bg-gray-200 transition"
             >
               {isKo ? "취소" : "Cancel"}
             </button>
             <button
               type="submit"
               disabled={submitting}
-              className="px-5 py-2 rounded-xl bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 disabled:opacity-50 transition shadow-sm"
+              className="px-5 py-2 rounded-lg bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 disabled:opacity-50 transition shadow-sm"
             >
               {submitting
                 ? isKo

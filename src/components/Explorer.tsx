@@ -110,7 +110,7 @@ export function Explorer({ places }: { places: Place[] }) {
             onChange={(event) => setQuery(event.target.value)}
             type="search"
             placeholder='검색: 서라벌, 둘루스, Bakery, Northview'
-            className="w-full rounded-2xl border border-stone-300 bg-white px-4 py-3 text-base text-stone-900 shadow-sm outline-none ring-emerald-700 placeholder:text-stone-400 focus:ring-2"
+            className="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-base text-stone-900 shadow-sm outline-none ring-emerald-700 placeholder:text-stone-400 focus:ring-2"
           />
         </label>
 
@@ -189,7 +189,7 @@ export function Explorer({ places }: { places: Place[] }) {
                     <p className="text-sm text-stone-500">{place.en_name}</p>
                   </div>
                   <span
-                    className={`shrink-0 rounded-2xl px-2.5 py-1.5 text-center text-xs font-bold leading-tight ring-1 ${badgeClass[place.status_color]}`}
+                    className={`shrink-0 rounded-xl px-2.5 py-1.5 text-center text-xs font-bold leading-tight ring-1 ${badgeClass[place.status_color]}`}
                   >
                     {place.score_or_grade}
                   </span>
@@ -242,7 +242,7 @@ export function Explorer({ places }: { places: Place[] }) {
 
             <div className="mt-4 flex flex-wrap items-center gap-2">
               <span
-                className={`rounded-2xl px-3 py-2 text-sm font-bold ring-1 ${badgeClass[selected.status_color]}`}
+                className={`rounded-xl px-3 py-2 text-sm font-bold ring-1 ${badgeClass[selected.status_color]}`}
               >
                 {selected.score_or_grade}
               </span>
@@ -274,7 +274,7 @@ export function Explorer({ places }: { places: Place[] }) {
               </ul>
             </section>
 
-            <section className="mt-6 rounded-2xl bg-amber-50 px-4 py-4 ring-1 ring-amber-200">
+            <section className="mt-6 rounded-xl bg-amber-50 px-4 py-4 ring-1 ring-amber-200">
               <h3 className="text-sm font-bold text-amber-950">팁</h3>
               <p className="mt-2 text-[17px] font-medium leading-7 text-amber-950">
                 {selected.ai_summary.tip}

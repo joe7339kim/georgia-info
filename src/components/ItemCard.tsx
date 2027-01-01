@@ -76,7 +76,7 @@ export default function ItemCard({
     return (
       <div
         onClick={() => onSelect(item)}
-        className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition cursor-pointer flex justify-between items-start gap-3"
+        className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/90 shadow-sm hover:shadow-md hover:border-slate-300 transition cursor-pointer flex justify-between items-start gap-3"
       >
         <div className="space-y-1.5 min-w-0 flex-1">
           {/* 상단 메타: 도시 · 카운티 · 허가관할 · 교차 검증 배지 · 1년 내 저점 경고 */}

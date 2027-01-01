@@ -176,7 +176,7 @@ export default function DetailModal({
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="bg-white rounded-2xl max-w-xl w-full shadow-2xl border border-slate-200 flex flex-col max-h-[88vh] overflow-hidden"
+        className="bg-white rounded-xl max-w-xl w-full shadow-2xl border border-slate-200 flex flex-col max-h-[88vh] overflow-hidden"
       >
         {/* 모달 헤더 */}
         <div className="p-4 sm:p-5 border-b border-slate-100 shrink-0 space-y-2.5">
@@ -362,11 +362,11 @@ export default function DetailModal({
               }, 0);
 
               return (
-                <div className="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 space-y-3">
+                <div className="bg-slate-50 border border-slate-200/90 rounded-xl p-4 space-y-3">
                   <div className="flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3.5 min-w-0">
                       <div
-                        className={`w-14 h-14 sm:w-15 sm:h-15 rounded-2xl flex items-center justify-center text-2xl sm:text-3xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
+                        className={`w-14 h-14 sm:w-15 sm:h-15 rounded-xl flex items-center justify-center text-2xl sm:text-3xl font-black shadow-sm shrink-0 ${gradeBoxCls}`}
                       >
                         {gradeLetter}
                       </div>
@@ -429,7 +429,7 @@ export default function DetailModal({
               );
             })()}
           {typeof item.google_rating === "number" && (
-            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/90 shadow-2xs">
+            <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-lg bg-white border border-slate-200/90 shadow-2xs">
               <div className="flex flex-wrap items-center gap-1.5">
                 <span className="inline-flex items-center gap-1 text-base font-black text-slate-900 tabular-nums">
                   <svg
@@ -467,7 +467,7 @@ export default function DetailModal({
             !Number.isNaN(currentScoreNum) &&
             currentScoreNum > 0 && (
               <div
-                className={`px-3.5 py-2.5 rounded-xl border text-xs font-bold flex items-center gap-2 ${
+                className={`px-3.5 py-2.5 rounded-lg border text-xs font-bold flex items-center gap-2 ${
                   currentScoreNum >= 90 && item.google_rating >= 4.3
                     ? "bg-emerald-50/90 border-emerald-200 text-emerald-900"
                     : currentScoreNum <= 85 && item.google_rating >= 4.3
@@ -524,7 +524,7 @@ export default function DetailModal({
                       : "Verified Clean & Top Rated: Meets both Grade A (90+) and Google 4.3★+."
                     : currentScoreNum <= 85 && item.google_rating >= 4.3
                     ? isKo
-                      ? "구글 평점은 높지만 최근 위생점수 85점 이하로 아래 세부 점검 내역을 확인하세요."
+                      ? "구글 평점은 높지만 최근 위생점수 85점 이하로 아래의 세부 점검 내역을 확인하세요."
                       : "High Google rating, but recent health score is ≤85. Check inspection details below."
                     : isKo
                     ? "정부 공식 위생점수와 실제 방문자 구글 평점을 함께 비교할 수 있습니다."
@@ -581,7 +581,7 @@ export default function DetailModal({
                   return (
                     <div
                       key={`${entry.date}-${entry.score}-${idx}`}
-                      className="rounded-xl border border-slate-200/90 bg-white overflow-hidden"
+                      className="rounded-lg border border-slate-200/90 bg-white overflow-hidden"
                     >
                       <button
                         type="button"
@@ -765,7 +765,7 @@ export default function DetailModal({
 
           {/* 농무부(GDA) 관할 공식 라이선스 안내 */}
           {!hasScore && isGda && (
-            <div className="bg-indigo-50/70 border border-indigo-200/80 rounded-xl p-4 text-sm text-indigo-950 space-y-2">
+            <div className="bg-indigo-50/70 border border-indigo-200/80 rounded-lg p-4 text-sm text-indigo-950 space-y-2">
               <div className="flex flex-wrap items-center justify-between gap-1.5">
                 <span className="font-bold text-indigo-900 inline-flex items-center gap-1.5">
                   <svg
@@ -813,7 +813,7 @@ export default function DetailModal({
 
           {/* 점수 미확보 일반 안내 */}
           {!hasScore && !isGda && (
-            <div className="bg-slate-50 border border-slate-200/80 rounded-xl p-4 text-sm text-slate-600 leading-relaxed flex items-start gap-2">
+            <div className="bg-slate-50 border border-slate-200/80 rounded-lg p-4 text-sm text-slate-600 leading-relaxed flex items-start gap-2">
               <svg
                 viewBox="0 0 24 24"
                 fill="none"
@@ -837,7 +837,7 @@ export default function DetailModal({
 
           {/* 업소 기본 정보 및 지역 팁 */}
           {s && (
-            <div className="bg-slate-50 rounded-xl p-4 space-y-2.5 text-sm text-slate-700 border border-slate-200/70">
+            <div className="bg-slate-50 rounded-lg p-4 space-y-2.5 text-sm text-slate-700 border border-slate-200/70">
               <div className="flex items-center justify-between">
                 <span className="font-bold text-slate-900">
                   {isKo ? "업소 안내" : "Location Info"}
@@ -891,7 +891,7 @@ export default function DetailModal({
             <Link
               href={`/restaurants/${item.id}`}
               onClick={onClose}
-              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-lg bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 whitespace-nowrap"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0">
                 <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
@@ -906,7 +906,7 @@ export default function DetailModal({
               href={officialUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
                 <line x1="3" x2="21" y1="22" y2="22" />
@@ -931,7 +931,7 @@ export default function DetailModal({
               onClick={() => onShareItem(item)}
               aria-label={isKo ? "공유" : "Share"}
               title={isKo ? "공유" : "Share"}
-              className="inline-flex items-center justify-center gap-1.5 w-9 h-9 sm:w-auto sm:h-auto sm:px-3 sm:py-2 rounded-full sm:rounded-xl bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-1.5 w-9 h-9 sm:w-auto sm:h-auto sm:px-3 sm:py-2 rounded-full sm:rounded-lg bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap shrink-0"
             >
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-600 shrink-0">
                 <circle cx="18" cy="5" r="3" />
@@ -948,7 +948,7 @@ export default function DetailModal({
             onClick={onClose}
             aria-label="Close modal"
             title={isKo ? "닫기" : "Close"}
-            className="inline-flex items-center justify-center w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-full sm:rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 whitespace-nowrap shrink-0"
+            className="inline-flex items-center justify-center w-9 h-9 sm:w-auto sm:h-auto sm:px-3.5 sm:py-2 rounded-full sm:rounded-lg bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 whitespace-nowrap shrink-0"
           >
             <span className="sm:hidden text-sm font-bold leading-none">✕</span>
             <span className="hidden sm:inline">{isKo ? "닫기" : "Close"}</span>

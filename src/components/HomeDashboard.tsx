@@ -79,7 +79,7 @@ export default function HomeDashboard({
       <section className="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <button
           onClick={onBrowseAll}
-          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-slate-300 transition"
+          className="text-left bg-white rounded-xl p-4 border border-slate-200/90 shadow-sm hover:border-slate-300 transition"
         >
           <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "등록 한인 업소" : "Tracked Spots"}
@@ -97,7 +97,7 @@ export default function HomeDashboard({
 
         <button
           onClick={() => onSelectTheme("scored")}
-          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+          className="text-left bg-white rounded-xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
         >
           <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "전체 평균 위생점수" : "Avg. Health Score"}
@@ -115,7 +115,7 @@ export default function HomeDashboard({
 
         <button
           onClick={() => onSelectTheme("perfect")}
-          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
+          className="text-left bg-white rounded-xl p-4 border border-slate-200/90 shadow-sm hover:border-emerald-300 transition"
         >
           <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "100점 만점 클린 업소" : "100-Point Clean"}
@@ -133,7 +133,7 @@ export default function HomeDashboard({
 
         <button
           onClick={() => onSelectTheme("gda")}
-          className="text-left bg-white rounded-2xl p-4 border border-slate-200/90 shadow-sm hover:border-indigo-300 transition"
+          className="text-left bg-white rounded-xl p-4 border border-slate-200/90 shadow-sm hover:border-indigo-300 transition"
         >
           <p className="text-xs sm:text-sm font-semibold text-slate-600">
             {isKo ? "농무부(GDA) 인허가" : "GDA Licensed"}
@@ -235,7 +235,7 @@ export default function HomeDashboard({
       </section>
 
       {/* 3. 주요 한인 생활권 상권별 동적 위생·평점 통계 */}
-      <section className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3.5">
+      <section className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3.5">
         <div className="flex items-center justify-between gap-2">
           <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-700 shrink-0">
@@ -246,7 +246,7 @@ export default function HomeDashboard({
               {isKo ? "한인 주요 상권별 위생·평점 현황" : "Korean Hub City Health & Rating Summary"}
             </span>
           </h2>
-          <span className="text-xs text-slate-500">
+          <span className="text-xs text-slate-500 hidden sm:inline">
             {isKo ? "상권 클릭 시 즉시 조회" : "Tap a hub to filter"}
           </span>
         </div>
@@ -258,7 +258,7 @@ export default function HomeDashboard({
                 key={c.id}
                 type="button"
                 onClick={() => onSelectCity(c.id)}
-                className="text-left p-3.5 rounded-xl bg-slate-50/90 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-300 transition space-y-2"
+                className="text-left p-3.5 rounded-lg bg-slate-50/90 hover:bg-emerald-50/60 border border-slate-200/80 hover:border-emerald-300 transition space-y-2"
               >
                 <div className="flex items-center justify-between gap-1">
                   <span className="text-sm font-extrabold text-slate-900">
@@ -306,7 +306,7 @@ export default function HomeDashboard({
               <button
                 key={c.id}
                 onClick={() => onSelectCity(c.id)}
-                className="px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200/90 text-sm font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
+                className="px-4 py-2.5 rounded-lg bg-slate-50 border border-slate-200/90 text-sm font-bold text-slate-800 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition"
               >
                 {isKo ? `${c.ko} (${c.en})` : c.en}
               </button>
@@ -316,7 +316,7 @@ export default function HomeDashboard({
       </section>
       {/* 4. 오늘의 하이라이트 큐레이션 (위생점수 + 구글 별점 병기) */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
+        <div className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-emerald-600 shrink-0">
@@ -337,7 +337,7 @@ export default function HomeDashboard({
               <div
                 key={`good-${item.id}-${idx}`}
                 onClick={() => onSelectItem(item)}
-                className="p-3.5 rounded-xl bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-100 hover:border-emerald-200 transition cursor-pointer flex items-center justify-between gap-2.5"
+                className="p-3.5 rounded-lg bg-slate-50/70 hover:bg-emerald-50/50 border border-slate-100 hover:border-emerald-200 transition cursor-pointer flex items-center justify-between gap-2.5"
               >
                 <div className="min-w-0">
                   <p className="text-base font-bold text-slate-900 truncate">
@@ -366,7 +366,7 @@ export default function HomeDashboard({
           </div>
         </div>
 
-        <div className="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
+        <div className="bg-white rounded-xl p-4 sm:p-5 border border-slate-200/90 shadow-sm space-y-3">
           <div className="flex items-center justify-between">
             <h2 className="text-base font-extrabold text-slate-900 inline-flex items-center gap-1.5">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-amber-600 shrink-0">
@@ -388,7 +388,7 @@ export default function HomeDashboard({
               <div
                 key={`caution-${item.id}-${idx}`}
                 onClick={() => onSelectItem(item)}
-                className="p-3.5 rounded-xl bg-slate-50/70 hover:bg-amber-50/50 border border-slate-100 hover:border-amber-200 transition cursor-pointer flex items-center justify-between gap-2.5"
+                className="p-3.5 rounded-lg bg-slate-50/70 hover:bg-amber-50/50 border border-slate-100 hover:border-amber-200 transition cursor-pointer flex items-center justify-between gap-2.5"
               >
                 <div className="min-w-0">
                   <p className="text-base font-bold text-slate-900 truncate">
@@ -419,7 +419,7 @@ export default function HomeDashboard({
       </section>
 
       {/* 5. 공공데이터 출처 신뢰도 배너 & 제보 버튼 */}
-      <section className="bg-white border border-slate-200/90 rounded-2xl p-5 sm:p-6 text-center space-y-3 shadow-sm">
+      <section className="bg-white border border-slate-200/90 rounded-xl p-5 sm:p-6 text-center space-y-3 shadow-sm">
         <p className="text-sm font-bold text-slate-800 inline-flex items-center justify-center gap-1.5">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-600 shrink-0">
             <line x1="3" x2="21" y1="22" y2="22" />
