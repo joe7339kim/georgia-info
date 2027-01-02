@@ -5860,7 +5860,10 @@
     "street_num": "5273",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.9,
+    "google_review_count": 124,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-255",
@@ -5891,7 +5894,10 @@
     "street_num": "1299",
     "suite_num": "104",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 3.0,
+    "google_review_count": 2,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-256",
@@ -5922,7 +5928,10 @@
     "street_num": "2174",
     "suite_num": "104",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.7,
+    "google_review_count": 16,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-257",
@@ -5953,7 +5962,10 @@
     "street_num": "1291",
     "suite_num": "206",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.2,
+    "google_review_count": 19,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-258",
@@ -6018,7 +6030,10 @@
     "street_num": "2900",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 74,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-260",
@@ -6049,7 +6064,10 @@
     "street_num": "5302",
     "suite_num": "A-1",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.7,
+    "google_review_count": 23,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-261",
@@ -6080,7 +6098,10 @@
     "street_num": "2550",
     "suite_num": "300",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.2,
+    "google_review_count": 344,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-262",
@@ -6145,7 +6166,10 @@
     "street_num": "3230",
     "suite_num": "104",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.6,
+    "google_review_count": 34,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-264",
@@ -6333,7 +6357,10 @@
     "street_num": "5252",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.3,
+    "google_review_count": 909,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-270",
@@ -6364,7 +6391,10 @@
     "street_num": "5881",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.4,
+    "google_review_count": 1305,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-271",
@@ -6428,7 +6458,10 @@
     "street_num": "1290",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.6,
+    "google_review_count": 489,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-273",
@@ -6459,7 +6492,10 @@
     "street_num": "2550",
     "suite_num": "415",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.3,
+    "google_review_count": 558,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-274",
@@ -6490,7 +6526,10 @@
     "street_num": "3230",
     "suite_num": "105",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.4,
+    "google_review_count": 340,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-275",
@@ -6522,7 +6561,10 @@
     "street_num": "2550",
     "suite_num": "300",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 3.4,
+    "google_review_count": 25,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-276",
@@ -6553,7 +6595,10 @@
     "street_num": "1291",
     "suite_num": "405",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.3,
+    "google_review_count": 632,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-277",
@@ -6584,7 +6629,10 @@
     "street_num": "10900",
     "suite_num": "106",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 560,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-278",
@@ -6615,7 +6663,10 @@
     "street_num": "3131",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.4,
+    "google_review_count": 104,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-279",
@@ -6679,7 +6730,10 @@
     "street_num": "3492",
     "suite_num": "100",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.2,
+    "google_review_count": 1419,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-284",
@@ -6710,7 +6764,10 @@
     "street_num": "2442",
     "suite_num": "A",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 515,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-chamblee-285",
@@ -6742,7 +6799,10 @@
     "street_num": "6035",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.3,
+    "google_review_count": 85,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-286",
@@ -6773,7 +6833,10 @@
     "street_num": "1291",
     "suite_num": "300",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 3.3,
+    "google_review_count": 3,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-287",
@@ -6804,7 +6867,10 @@
     "street_num": "2131",
     "suite_num": "148",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.3,
+    "google_review_count": 1269,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-289",
@@ -6836,7 +6902,10 @@
     "street_num": "10820",
     "suite_num": "S",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.2,
+    "google_review_count": 51,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-riverdale-290",
@@ -6867,7 +6936,10 @@
     "street_num": "6335",
     "suite_num": "T",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 3.5,
+    "google_review_count": 30,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-peachtreecorners-291",
@@ -7863,7 +7935,10 @@
     "street_num": "2925",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 828,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-321",
@@ -10310,7 +10385,10 @@
     "street_num": "2400",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": "2026-11-02"
+    "updated_date": "2026-11-02",
+    "google_rating": 4.5,
+    "google_review_count": 29,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-420",
@@ -11505,7 +11583,10 @@
     "street_num": "2131",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.9,
+    "google_review_count": 189,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-459",
@@ -11537,7 +11618,10 @@
     "street_num": "4500",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.4,
+    "google_review_count": 64,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-460",
@@ -11783,7 +11867,10 @@
     "street_num": "2850",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.5,
+    "google_review_count": 31,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-468",
@@ -11907,7 +11994,10 @@
     "street_num": "2615",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.8,
+    "google_review_count": 64,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-472",
@@ -11937,7 +12027,10 @@
       "Soon's Bakery"
     ],
     "street_num": "2855",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.8,
+    "google_review_count": 60,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-473",
@@ -11997,7 +12090,10 @@
     "street_num": "6135",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.1,
+    "google_review_count": 164,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-475",
@@ -12029,7 +12125,10 @@
     "street_num": "1331",
     "suite_num": "",
     "score_or_grade": "",
-    "updated_date": ""
+    "updated_date": "",
+    "google_rating": 4.3,
+    "google_review_count": 475,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-476",
@@ -12061,7 +12160,10 @@
     "street_num": "10820",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 3.9,
+    "google_review_count": 18,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-477",
@@ -12125,7 +12227,10 @@
     "street_num": "130",
     "suite_num": "",
     "updated_date": "",
-    "score_or_grade": ""
+    "score_or_grade": "",
+    "google_rating": 4.2,
+    "google_review_count": 408,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-479",

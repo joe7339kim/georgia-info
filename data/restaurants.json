@@ -9158,7 +9158,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 124,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-255",
@@ -9204,7 +9207,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.0,
+    "google_review_count": 2,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-256",
@@ -9250,7 +9256,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 16,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-257",
@@ -9296,7 +9305,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 19,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-258",
@@ -9397,7 +9409,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 74,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-260",
@@ -9443,7 +9458,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 23,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-261",
@@ -9489,7 +9507,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 344,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-262",
@@ -9590,7 +9611,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 34,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-264",
@@ -9896,7 +9920,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 909,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-270",
@@ -9942,7 +9969,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 1305,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-271",
@@ -10041,7 +10071,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 489,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-273",
@@ -10087,7 +10120,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 558,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-274",
@@ -10133,7 +10169,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 340,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-275",
@@ -10179,7 +10218,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.4,
+    "google_review_count": 25,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-276",
@@ -10225,7 +10267,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 632,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-277",
@@ -10271,7 +10316,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 560,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-278",
@@ -10317,7 +10365,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 104,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-279",
@@ -10417,7 +10468,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 1419,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-284",
@@ -10463,7 +10517,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 515,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-chamblee-285",
@@ -10509,7 +10566,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 85,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-286",
@@ -10555,7 +10615,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.3,
+    "google_review_count": 3,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-287",
@@ -10601,7 +10664,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 1269,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-289",
@@ -10647,7 +10713,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 51,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-riverdale-290",
@@ -10693,7 +10762,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.5,
+    "google_review_count": 30,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-peachtreecorners-291",
@@ -12295,7 +12367,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 828,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-321",
@@ -16183,7 +16258,10 @@
     "inspection_count": 1,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 29,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-420",
@@ -18095,7 +18173,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 189,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-459",
@@ -18141,7 +18222,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 64,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-460",
@@ -18529,7 +18613,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 31,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-468",
@@ -18725,7 +18812,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 64,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-472",
@@ -18771,7 +18861,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 60,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-473",
@@ -18864,7 +18957,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.1,
+    "google_review_count": 164,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-475",
@@ -18910,7 +19006,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 475,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-476",
@@ -18956,7 +19055,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.9,
+    "google_review_count": 18,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-477",
@@ -19048,7 +19150,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 408,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-479",
