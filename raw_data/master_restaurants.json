@@ -325,7 +325,10 @@
     "street_num": "1291",
     "suite_num": "300",
     "score_or_grade": "100 / A",
-    "updated_date": "2026-10-20"
+    "updated_date": "2026-10-20",
+    "google_rating": 2.9,
+    "google_review_count": 38,
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-012",
@@ -1425,7 +1428,11 @@
     "street_num": "2550",
     "suite_num": "",
     "updated_date": "2026-02-18",
-    "score_or_grade": "100 / A"
+    "score_or_grade": "100 / A",
+    "google_rating": 4.4,
+    "google_review_count": 17,
+    "google_place_id": "ChIJkyqj3eaj9YgRIXuoYfnWMVk",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-fayetteville-068",
@@ -1656,7 +1663,11 @@
     "street_num": "10820",
     "suite_num": "",
     "score_or_grade": "91 / A",
-    "updated_date": "2026-07-30"
+    "updated_date": "2026-07-30",
+    "google_rating": 2.2,
+    "google_review_count": 30,
+    "google_place_id": "ChIJ2wRZNqCZ9YgRBmTl3yokcbk",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-078",
@@ -1787,7 +1798,11 @@
     "street_num": "1291",
     "suite_num": "B-5",
     "score_or_grade": "100 / A",
-    "updated_date": "2026-11-04"
+    "updated_date": "2026-11-04",
+    "google_rating": 4.2,
+    "google_review_count": 40,
+    "google_place_id": "ChIJt7J1bFy99YgRjUUCtmicZrA",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-buford-084",
@@ -2449,7 +2464,11 @@
     "street_num": "10820",
     "suite_num": "",
     "score_or_grade": "95 / A",
-    "updated_date": "2026-12-16"
+    "updated_date": "2026-12-16",
+    "google_rating": 3.4,
+    "google_review_count": 48,
+    "google_place_id": "ChIJdyqXHc-Y9YgRY5MKxccuUAU",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-114",
@@ -2516,7 +2535,7 @@
   {
     "id": "dph-rest-doraville-116",
     "master_index": 116,
-    "verification_status": "target",
+    "verification_status": "deleted",
     "has_unapproved_candidate": false,
     "ko_name": "연경",
     "en_name": "Yun Kyung",
@@ -2529,10 +2548,10 @@
     "address": "5302 Buford Hwy Ste A6 Doraville GA 30340",
     "phone": "7704546688",
     "specialty": "중식 · 중화요리",
-    "regulator": "DPH",
+    "regulator": "DELETE",
     "verified_score": "100 / A",
     "verified_date": "2026-10-01",
-    "notes": "영업확인 및 정식명칭 보강 완료",
+    "notes": "폐업 확인(Permanently Closed) (2027-01-01) | 폐업 확인(Permanently Closed)",
     "alt_names": [
       "YUN KYUNG",
       "Yun Kyung"
@@ -2669,7 +2688,11 @@
     "street_num": "6035",
     "suite_num": "DORAVILLE",
     "score_or_grade": "94 / A",
-    "updated_date": "2026-07-23"
+    "updated_date": "2026-07-23",
+    "google_rating": 3.9,
+    "google_review_count": 140,
+    "google_place_id": "ChIJ2RDhs8EJ9YgRKtAY9NhoPV8",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-122",
@@ -4679,7 +4702,11 @@
     "street_num": "844",
     "suite_num": "",
     "score_or_grade": "99 / A",
-    "updated_date": "2026-07-27"
+    "updated_date": "2026-07-27",
+    "google_rating": 4.2,
+    "google_review_count": 382,
+    "google_place_id": "ChIJZzDGaBTk-ogRy-HFvv7GOCM",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-197",
@@ -5072,7 +5099,11 @@
     "street_num": "2790",
     "suite_num": "130",
     "score_or_grade": "89 / B",
-    "updated_date": "2026-12-17"
+    "updated_date": "2026-12-17",
+    "google_rating": 4.2,
+    "google_review_count": 689,
+    "google_place_id": "ChIJCThHmjuW9YgR_5xCGuIf3Ys",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-doraville-215",
@@ -5727,7 +5758,11 @@
     "street_num": "3131",
     "suite_num": "",
     "score_or_grade": "92 / A",
-    "updated_date": "2026-10-29"
+    "updated_date": "2026-10-29",
+    "google_rating": 4.3,
+    "google_review_count": 757,
+    "google_place_id": "ChIJUxfnTEiW9YgRotyu2zixt6I",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-250",
@@ -6197,7 +6232,10 @@
     "street_num": "6067",
     "suite_num": "B-1",
     "score_or_grade": "89 / B",
-    "updated_date": "2026-09-03"
+    "updated_date": "2026-09-03",
+    "google_rating": 3.4,
+    "google_review_count": 214,
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-267",
@@ -7289,7 +7327,11 @@
     "street_num": "1291",
     "suite_num": "B2",
     "score_or_grade": "81 / B",
-    "updated_date": "2026-12-29"
+    "updated_date": "2026-12-29",
+    "google_rating": 3.6,
+    "google_review_count": 48,
+    "google_place_id": "ChIJt7J1bFy99YgRBtLu9ONYC-8",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-305",
@@ -7384,7 +7426,11 @@
     "street_num": "1291",
     "suite_num": "109",
     "updated_date": "2026-12-16",
-    "score_or_grade": "94 / A"
+    "score_or_grade": "94 / A",
+    "google_rating": 1.0,
+    "google_review_count": 2,
+    "google_place_id": "ChIJxcqgGFy99YgRkOdX4j0vono",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-308",
@@ -8042,7 +8088,11 @@
     "street_num": "2820",
     "suite_num": "",
     "score_or_grade": "99 / A",
-    "updated_date": "2026-11-03"
+    "updated_date": "2026-11-03",
+    "google_rating": 4.6,
+    "google_review_count": 151,
+    "google_place_id": "ChIJmevYfn2X9YgRmSkOa2Ge8wE",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-suwanee-328",

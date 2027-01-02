@@ -48,16 +48,13 @@ def sync_google_fields_to_candidates(restaurants: list):
         return
     with open(CANDIDATE_FILE, encoding="utf-8") as cf:
         cand_data = json.load(cf)
-    g_map = {
-        r["id"]: r
-        for r in restaurants
-        if r.get("google_rating") is not None or r.get("google_place_id")
-    }
+    r_map = {r["id"]: r for r in restaurants if r.get("id")}
     updated = 0
     for grp_key in ("group_a", "group_b", "group_c"):
         for entry in cand_data.get(grp_key, []):
-            src = g_map.get(entry.get("id"))
+            src = r_map.get(entry.get("id"))
             if not src:
+                entry.setdefault("status", "pending")
                 continue
             if src.get("google_place_id"):
                 entry["google_place_id"] = src["google_place_id"]
@@ -65,6 +62,14 @@ def sync_google_fields_to_candidates(restaurants: list):
                 entry["google_rating"] = src["google_rating"]
             if src.get("google_review_count") is not None:
                 entry["google_review_count"] = src["google_review_count"]
+            if src.get("google_checked_date"):
+                entry["google_checked_date"] = src["google_checked_date"]
+            if src.get("google_rating") is not None or src.get("google_place_id"):
+                entry["status"] = "matched"
+            elif src.get("google_checked_date"):
+                entry["status"] = "skipped"
+            else:
+                entry["status"] = "pending"
             updated += 1
     if updated > 0:
         save_json_safe(CANDIDATE_FILE, cand_data)
@@ -315,9 +320,10 @@ def main():
                 continue
             r = restaurants[idx]
             if not is_single_id_mode and args.missing_only and not args.force:
-                if bool(r.get("google_place_id")) or bool(r.get("google_checked_date")):
+                c_status = str((cand_entry_map.get(rid) or {}).get("status") or "").lower()
+                if bool(r.get("google_place_id")) or bool(r.get("google_checked_date")) or c_status in ("matched", "skipped"):
                     continue
-            targets.append((idx, r))
+                targets.append((idx, r))
 
         if args.limit > 0:
             targets = targets[: args.limit]

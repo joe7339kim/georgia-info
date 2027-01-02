@@ -528,7 +528,11 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 2.9,
+    "google_review_count": 38,
+    "google_place_id": "ChIJt7J1bFy99YgRPke8oyZxUq8",
+    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-duluth-012",
@@ -2155,7 +2159,11 @@
     "inspection_count": 2,
     "avg_score": 93.5,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 17,
+    "google_checked_date": "2027-01-01",
+    "google_place_id": "ChIJkyqj3eaj9YgRIXuoYfnWMVk"
   },
   {
     "id": "dph-rest-fayetteville-068",
@@ -2527,7 +2535,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "식재료 분리 보관 및 교차오염 방지"
-    ]
+    ],
+    "google_rating": 2.2,
+    "google_review_count": 30,
+    "google_checked_date": "2027-01-01",
+    "google_place_id": "ChIJ2wRZNqCZ9YgRBmTl3yokcbk"
   },
   {
     "id": "dph-rest-duluth-078",
@@ -2731,7 +2743,11 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 40,
+    "google_checked_date": "2027-01-01",
+    "google_place_id": "ChIJt7J1bFy99YgRjUUCtmicZrA"
   },
   {
     "id": "dph-rest-buford-084",
@@ -3807,7 +3823,11 @@
     "latest_violations_summary": [
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
       "조리·배식 도구(국자·스쿱·집게) 위생적 보관"
-    ]
+    ],
+    "google_rating": 3.4,
+    "google_review_count": 48,
+    "google_checked_date": "2027-01-01",
+    "google_place_id": "ChIJdyqXHc-Y9YgRY5MKxccuUAU"
   },
   {
     "id": "dph-rest-suwanee-115",
@@ -3863,54 +3883,6 @@
     "google_review_count": 539,
     "google_place_id": "ChIJcfMZOvOX9YgRpgajewKzzbA",
     "google_checked_date": "2026-12-31"
-  },
-  {
-    "id": "dph-rest-doraville-116",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Doraville",
-    "city_ko": "도라빌",
-    "county": "DeKalb",
-    "en_name": "Yun Kyung",
-    "ko_name": "연경",
-    "search_keyword": "YUN KYUNG",
-    "health_exact_name": "YUN KYUNG",
-    "permit_number": "",
-    "phone": "7704546688",
-    "address": "5302 Buford Hwy Ste A6 Doraville GA 30340",
-    "score_or_grade": "100 / A",
-    "score_or_grade_en": "100 / A",
-    "status_color": "green",
-    "updated_date": "2026-10-01",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 100점 (A등급)",
-      "deduction": "DeKalb 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 100 (A)",
-      "deduction": "Verified by DeKalb Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "도라빌(DeKalb) 소재 한인 업소 · 중식 · 중화요리",
-      "detailed_report": "• 최신 검사 점수: 100 / A\n• 검사 일자: 2026-10-01\n• 업종: 중식 · 중화요리\n• 전화번호: 7704546688\n• 등록 주소: 5302 Buford Hwy Ste A6 Doraville GA 30340",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Doraville (DeKalb County) · 중식 · 중화요리",
-      "detailed_report": "• Latest Score: 100 / A\n• Inspection Date: 2026-10-01\n• Category: 중식 · 중화요리\n• Address: 5302 Buford Hwy Ste A6 Doraville GA 30340",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "YUN KYUNG | 5302 Buford Hwy Ste A6 Doraville GA 30340 | 100 / A",
-    "report_url": "https://ga.healthinspections.us/stateofgeorgia/",
-    "inspection_count": 1,
-    "avg_score": 100.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_checked_date": "2027-01-01"
   },
   {
     "id": "dph-rest-decatur-117",
@@ -4118,7 +4090,11 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "비식품 접촉면(선반·후드·외부 표면) 청결 유지 [반복 위반]"
-    ]
+    ],
+    "google_rating": 3.9,
+    "google_review_count": 140,
+    "google_checked_date": "2027-01-01",
+    "google_place_id": "ChIJ2RDhs8EJ9YgRKtAY9NhoPV8"
   },
   {
     "id": "dph-rest-duluth-122",
@@ -7325,7 +7301,10 @@
     "latest_violations_summary": [
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 4.2,
+    "google_review_count": 382,
+    "google_place_id": "ChIJZzDGaBTk-ogRy-HFvv7GOCM"
   },
   {
     "id": "dph-rest-duluth-197",
@@ -7967,7 +7946,10 @@
       "음식 덮개 사용 및 밀폐 보관 (교차오염 방지)",
       "농산물·식재료 세척 기준 준수"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 4.2,
+    "google_review_count": 689,
+    "google_place_id": "ChIJCThHmjuW9YgR_5xCGuIf3Ys"
   },
   {
     "id": "dph-rest-doraville-215",
@@ -9020,7 +9002,10 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "개인 위생, 머리망·모자 착용 및 청결한 복장"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 4.3,
+    "google_review_count": 757,
+    "google_place_id": "ChIJUxfnTEiW9YgRotyu2zixt6I"
   },
   {
     "id": "dph-rest-duluth-250",
@@ -9753,7 +9738,9 @@
     "avg_score": 89.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 3.4,
+    "google_review_count": 214
   },
   {
     "id": "dph-rest-duluth-267",
@@ -11455,7 +11442,10 @@
       "냉장 보관 온도(41°F 이하) 유지",
       "조리 기구, 냉장고 및 주방 설비 청결 유지"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 3.6,
+    "google_review_count": 48,
+    "google_place_id": "ChIJt7J1bFy99YgRBtLu9ONYC-8"
   },
   {
     "id": "dph-rest-suwanee-305",
@@ -11613,7 +11603,10 @@
     "latest_violations_summary": [
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성 [연속 반복 위반]"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 1.0,
+    "google_review_count": 2,
+    "google_place_id": "ChIJxcqgGFy99YgRkOdX4j0vono"
   },
   {
     "id": "dph-rest-duluth-308",
@@ -12666,7 +12659,10 @@
     "latest_violations_summary": [
       "주방 조명 조도 및 환기 후드 설비 유지"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-01",
+    "google_rating": 4.6,
+    "google_review_count": 151,
+    "google_place_id": "ChIJmevYfn2X9YgRmSkOa2Ge8wE"
   },
   {
     "id": "dph-rest-suwanee-328",

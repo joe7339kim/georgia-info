@@ -32,6 +32,9 @@ for r in restaurants:
         for k in mall_keywords
     )
 
+    has_rating = r.get("google_rating") is not None or bool(r.get("google_place_id"))
+    status_val = "matched" if has_rating else ("skipped" if r.get("google_checked_date") else "pending")
+
     entry = {
         "id": r["id"],
         "ko_name": ko_name,
@@ -40,7 +43,17 @@ for r in restaurants:
         "address": addr,
         "default_query": f"{en_name} {addr}".strip(),
         "custom_query": "",  # 구글 지도에서 직접 확인한 검색어가 있을 때 여기에 입력
+        "status": status_val,
     }
+    if r.get("google_place_id"):
+        entry["google_place_id"] = r["google_place_id"]
+    if r.get("google_rating") is not None:
+        entry["google_rating"] = r["google_rating"]
+    if r.get("google_review_count") is not None:
+        entry["google_review_count"] = r["google_review_count"]
+    if r.get("google_checked_date"):
+        entry["google_checked_date"] = r["google_checked_date"]
+
 
     if not addr or not en_name:
         group_c.append(entry)
@@ -65,18 +78,26 @@ import os
 if os.path.exists("raw_data/tmp_google_candidates.json"):
     try:
         old_data = json.load(open("raw_data/tmp_google_candidates.json", encoding="utf-8"))
-        saved_queries = {
-            item["id"]: item["custom_query"]
+        saved_items = {
+            item["id"]: item
             for grp in ("group_a", "group_b", "group_c")
             for item in old_data.get(grp, [])
-            if item.get("custom_query")
+            if item.get("id")
         }
         for grp in ("group_a", "group_b", "group_c"):
             for item in output.get(grp, []):
-                if item["id"] in saved_queries:
-                    item["custom_query"] = saved_queries[item["id"]]
+                old_it = saved_items.get(item["id"])
+                if not old_it:
+                    continue
+                if old_it.get("custom_query"):
+                    item["custom_query"] = old_it["custom_query"]
+                if item["status"] == "pending" and old_it.get("status") in ("matched", "skipped"):
+                    item["status"] = old_it["status"]
+                    if old_it.get("google_checked_date"):
+                        item["google_checked_date"] = old_it["google_checked_date"]
     except Exception:
         pass
+
 
 with open("raw_data/tmp_google_candidates.json", "w", encoding="utf-8") as out_f:
     json.dump(output, out_f, ensure_ascii=False, indent=2)

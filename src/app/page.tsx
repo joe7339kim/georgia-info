@@ -91,6 +91,13 @@ export default function Home() {
     });
   };
 
+  const handleCopyAddress = (address: string) => {
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(address);
+      showToast(isKo ? "📋 주소가 복사되었습니다." : "📋 Address copied.");
+    }
+  };
+
   const handleShareItem = async (item: any) => {
     const shareUrl = `${window.location.origin}/restaurants/${item.id}`;
     const placeName = isKo ? item.ko_name : item.en_name;
@@ -1013,6 +1020,7 @@ export default function Home() {
         isFav={selectedItem ? favorites.includes(selectedItem.id) : false}
         onClose={() => setSelectedItem(null)}
         onToggleFavorite={toggleFavorite}
+        onCopyAddress={handleCopyAddress}
         onShareItem={handleShareItem}
         onOpenReport={(item) => {
           setReportPresetItem(item);

@@ -17,6 +17,7 @@ interface DetailModalProps {
   isFav: boolean;
   onClose: () => void;
   onToggleFavorite: (e: React.MouseEvent, id: string) => void;
+  onCopyAddress: (address: string) => void;
   onShareItem: (item: any) => void;
   onOpenReport: (item: any) => void;
 }
@@ -27,6 +28,7 @@ export default function DetailModal({
   isFav,
   onClose,
   onToggleFavorite,
+  onCopyAddress,
   onShareItem,
   onOpenReport,
 }: DetailModalProps) {
@@ -916,17 +918,35 @@ export default function DetailModal({
                 <line x1="18" x2="18" y1="18" y2="11" />
                 <polygon points="12 2 20 7 4 7" />
               </svg>
-              <span>
-                {isGda
-                  ? isKo
-                    ? "농무부 조회"
-                    : "GDA Lookup"
-                  : isKo
-                  ? "보건국 원문"
-                  : "Official Report"}
-                <span className="hidden sm:inline"> ↗</span>
+              <span className="sm:hidden">
+                {isGda 
+                  ? isKo 
+                    ? "농무부 ↗" 
+                    : "GDA ↗" 
+                  : isKo 
+                    ? "보건국 ↗" 
+                    : "GNR/DPH ↗"}
+              </span>  
+              <span className="hidden sm:inline">
+                {isGda 
+                  ? isKo 
+                    ? "농무부 조회 ↗" 
+                    : "GDA Lookup ↗" 
+                  : isKo 
+                    ? "보건국 원문 ↗" 
+                    : "GNR/DPH Report ↗"}
               </span>
             </a>
+            <button
+              onClick={() => onCopyAddress(item.address)}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full sm:rounded-lg bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-semibold hover:bg-slate-200 whitespace-nowrap"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 text-slate-500 shrink-0">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+              <span className="hidden sm:inline">{isKo ? "주소" : "Copy"}</span>
+            </button>			
             <button
               onClick={() => onShareItem(item)}
               aria-label={isKo ? "공유" : "Share"}

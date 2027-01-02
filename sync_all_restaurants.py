@@ -634,6 +634,10 @@ def load_or_sync_restaurants():
 
         restaurants.append(item)
 
+    active_ids = {str(r.get("id")) for r in restaurants if r.get("id")}
+    for hid in [k for k in list(history.keys()) if k not in active_ids]:
+        history.pop(hid, None)
+
     save_inspection_history(history)
     if master_updated:
         safe_write_json(MASTER_JSON, records)    
