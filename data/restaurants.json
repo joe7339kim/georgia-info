@@ -1422,7 +1422,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 10692,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-gainesville-051",
@@ -4674,7 +4677,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 1206,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-136",
@@ -5155,7 +5161,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 394,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-147",
@@ -7141,7 +7150,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 930,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-194",
@@ -9158,10 +9170,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.9,
-    "google_review_count": 124,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-255",
@@ -9207,10 +9216,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 3.0,
-    "google_review_count": 2,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-256",
@@ -9256,10 +9262,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.7,
-    "google_review_count": 16,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-257",
@@ -9305,10 +9308,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.2,
-    "google_review_count": 19,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-258",
@@ -9409,10 +9409,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 74,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-doraville-260",
@@ -9458,10 +9455,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.7,
-    "google_review_count": 23,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-261",
@@ -9507,10 +9501,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.2,
-    "google_review_count": 344,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-262",
@@ -9611,10 +9602,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.6,
-    "google_review_count": 34,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-264",
@@ -9660,7 +9648,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.0,
+    "google_review_count": 18,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-265",
@@ -9920,10 +9911,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 909,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-doraville-270",
@@ -9969,10 +9957,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.4,
-    "google_review_count": 1305,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-doraville-271",
@@ -10071,10 +10056,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.6,
-    "google_review_count": 489,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-273",
@@ -10120,10 +10102,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 558,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-274",
@@ -10169,10 +10148,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.4,
-    "google_review_count": 340,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-275",
@@ -10218,10 +10194,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 3.4,
-    "google_review_count": 25,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-276",
@@ -10267,10 +10240,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 632,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-johnscreek-277",
@@ -10316,10 +10286,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 560,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-278",
@@ -10365,10 +10332,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.4,
-    "google_review_count": 104,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-279",
@@ -10468,10 +10432,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.2,
-    "google_review_count": 1419,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-284",
@@ -10517,10 +10478,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 515,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-chamblee-285",
@@ -10566,10 +10524,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 85,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-286",
@@ -10615,10 +10570,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 3.3,
-    "google_review_count": 3,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-287",
@@ -10664,10 +10616,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 1269,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-johnscreek-289",
@@ -10713,10 +10662,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.2,
-    "google_review_count": 51,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-riverdale-290",
@@ -10762,10 +10708,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 3.5,
-    "google_review_count": 30,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-peachtreecorners-291",
@@ -12367,10 +12310,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 828,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-buford-321",
@@ -13253,7 +13193,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 1268,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-342",
@@ -13607,7 +13550,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 4040,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-349",
@@ -13857,7 +13803,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 261,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-roswell-358",
@@ -14004,7 +13953,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 2335,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-361",
@@ -14104,53 +14056,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
-  },
-  {
-    "id": "dph-rest-duluth-364",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "99K Chicken & Pizza-Duluth",
-    "ko_name": "99 K 치킨 & 피자 - 둘루스",
-    "search_keyword": "99K CHICKEN AND PIZZA",
-    "health_exact_name": "99K CHICKEN AND PIZZA",
-    "permit_number": "",
-    "phone": "7708248583",
-    "address": "10820 Abbotts Bridge Rd #350, Duluth, GA 30097",
-    "score_or_grade": "귀넷 보건국 조회",
-    "score_or_grade_en": "Gwinnett Health",
-    "status_color": "green",
-    "updated_date": "",
-    "dining_metrics": {
-      "history": "한식 · 치킨 · 귀넷 보건국 관할",
-      "deduction": "하단 보건국 공식 조회 링크 확인",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "한식 · 치킨 · GNR Health",
-      "deduction": "Check official health report below",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 치킨",
-      "detailed_report": "• 업소명: 99 K 치킨 & 피자 - 둘루스\n• 업종: 한식 · 치킨\n• 전화번호: 7708248583\n• 등록 주소: 10820 Abbotts Bridge Rd #350, Duluth, GA 30097",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 치킨",
-      "detailed_report": "• Name: 99K Chicken & Pizza-Duluth\n• Category: 한식 · 치킨\n• Address: 10820 Abbotts Bridge Rd #350, Duluth, GA 30097",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
-    "inspection_count": 0,
-    "avg_score": null,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 588,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-365",
@@ -14396,7 +14305,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 307,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-370",
@@ -14442,7 +14354,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 743,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-371",
@@ -14642,7 +14557,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 450,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-375",
@@ -16071,53 +15989,6 @@
     "google_checked_date": "2027-01-02"
   },
   {
-    "id": "dph-rest-duluth-413",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Duluth",
-    "city_ko": "둘루스",
-    "county": "Gwinnett",
-    "en_name": "Hwangso Gozip",
-    "ko_name": "황소고집",
-    "search_keyword": "HWANGSO GOZIP",
-    "health_exact_name": "HWANGSO GOZIP",
-    "permit_number": "C65A6C84-52E8-4D2D-9A54-0CCA8CBE9588",
-    "phone": "",
-    "address": "2180 Merchants Way, Duluth, GA 30096",
-    "score_or_grade": "88 / B",
-    "score_or_grade_en": "88 / B",
-    "status_color": "yellow",
-    "updated_date": "2026-07-15",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 88점 (B등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 88 (B)",
-      "deduction": "Verified by Gwinnett Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "둘루스(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 88 / B\n• 검사 일자: 2026-07-15\n• 업종: 한식 · 고기구이\n• 등록 주소: 2180 Merchants Way, Duluth, GA 30096",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Duluth (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 88 / B\n• Inspection Date: 2026-07-15\n• Category: 한식 · 고기구이\n• Address: 2180 Merchants Way, Duluth, GA 30096",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "HWANGSO GOZIP | 2180 Merchants Way, Duluth, GA 30096 | 88 / B",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga/permit/?permitID=c65a6c84-52e8-4d2d-9a54-0cca8cbe9588",
-    "inspection_count": 1,
-    "avg_score": 88.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": []
-  },
-  {
     "id": "dph-rest-duluth-415",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -16258,10 +16129,7 @@
     "inspection_count": 1,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 29,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-420",
@@ -16717,56 +16585,6 @@
     "google_checked_date": "2027-01-02"
   },
   {
-    "id": "dph-rest-suwanee-430",
-    "category": "restaurant",
-    "category_label": "식당 위생",
-    "city": "Suwanee",
-    "city_ko": "스와니",
-    "county": "Gwinnett",
-    "en_name": "BA Butcher & Grill Korean BBQ",
-    "ko_name": "BA 부처 & 그릴 코리안 BBQ",
-    "search_keyword": "BA BUTCHER & GRILL",
-    "health_exact_name": "BA BUTCHER & GRILL",
-    "permit_number": "",
-    "phone": "6789263617",
-    "address": "2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-    "score_or_grade": "99 / A",
-    "score_or_grade_en": "99 / A",
-    "status_color": "green",
-    "updated_date": "2026-11-12",
-    "dining_metrics": {
-      "history": "정기점검 · 최신 99점 (A등급)",
-      "deduction": "Gwinnett 보건국 공식 검증",
-      "cos": "해당 없음",
-      "repeat": "해당 없음"
-    },
-    "dining_metrics_en": {
-      "history": "Latest Inspection: 99 (A)",
-      "deduction": "Verified by Gwinnett Health Dept",
-      "cos": "N/A",
-      "repeat": "N/A"
-    },
-    "ai_summary": {
-      "one_line": "스와니(Gwinnett) 소재 한인 업소 · 한식 · 고기구이",
-      "detailed_report": "• 최신 검사 점수: 99 / A\n• 검사 일자: 2026-11-12\n• 업종: 한식 · 고기구이\n• 전화번호: 6789263617\n• 등록 주소: 2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "하단 보건국 공식 조회 버튼으로 최신 위생점수를 확인하세요."
-    },
-    "ai_summary_en": {
-      "one_line": "Korean dining in Suwanee (Gwinnett County) · 한식 · 고기구이",
-      "detailed_report": "• Latest Score: 99 / A\n• Inspection Date: 2026-11-12\n• Category: 한식 · 고기구이\n• Address: 2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
-      "tip": "Click Official Health Report below for the latest inspection score."
-    },
-    "raw_details": "BA BUTCHER & GRILL | 2850 Lawrenceville-Suwanee Rd, Suwanee, GA 30024 | 99 / A",
-    "report_url": "https://inspections.myhealthdepartment.com/gwinnett-ga",
-    "inspection_count": 1,
-    "avg_score": 99.0,
-    "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.7,
-    "google_review_count": 12,
-    "google_checked_date": "2027-01-02"
-  },
-  {
     "id": "dph-rest-suwanee-431",
     "category": "restaurant",
     "category_label": "식당 위생",
@@ -17023,7 +16841,7 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "Miga Korean Food H Mart Food Court",
+    "en_name": "Miga",
     "ko_name": "미가 한식당 (존스크릭 H마트)",
     "search_keyword": "MIGA",
     "health_exact_name": "MIGA",
@@ -18173,10 +17991,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.9,
-    "google_review_count": 189,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-459",
@@ -18222,10 +18037,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.4,
-    "google_review_count": 64,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-460",
@@ -18371,7 +18183,10 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 172,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-463",
@@ -18613,10 +18428,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.5,
-    "google_review_count": 31,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-468",
@@ -18812,10 +18624,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.8,
-    "google_review_count": 64,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-472",
@@ -18861,10 +18670,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.8,
-    "google_review_count": 60,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-suwanee-473",
@@ -18957,10 +18763,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.1,
-    "google_review_count": 164,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-atlanta-475",
@@ -19006,10 +18809,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.3,
-    "google_review_count": 475,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-johnscreek-476",
@@ -19055,10 +18855,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 3.9,
-    "google_review_count": 18,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-duluth-477",
@@ -19150,10 +18947,7 @@
     "inspection_count": 0,
     "avg_score": null,
     "has_recent_fail": false,
-    "latest_violations_summary": [],
-    "google_rating": 4.2,
-    "google_review_count": 408,
-    "google_checked_date": "2027-01-02"
+    "latest_violations_summary": []
   },
   {
     "id": "dph-rest-buford-479",

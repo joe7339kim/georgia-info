@@ -969,7 +969,10 @@
       "Lee Kyu"
     ],
     "street_num": "5979",
-    "suite_num": "A2"
+    "suite_num": "A2",
+    "google_rating": 4.9,
+    "google_review_count": 10692,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-gainesville-051",
@@ -3052,7 +3055,10 @@
       "bb.q Chicken Johns Creek"
     ],
     "street_num": "11300",
-    "suite_num": "350"
+    "suite_num": "350",
+    "google_rating": 4.7,
+    "google_review_count": 1206,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-136",
@@ -3350,7 +3356,10 @@
       "TUDARI"
     ],
     "street_num": "80",
-    "suite_num": "103"
+    "suite_num": "103",
+    "google_rating": 4.4,
+    "google_review_count": 394,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-147",
@@ -4608,7 +4617,10 @@
       "Byulmi"
     ],
     "street_num": "5507",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.6,
+    "google_review_count": 930,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-doraville-194",
@@ -6195,7 +6207,10 @@
       "The Party"
     ],
     "street_num": "3370",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.0,
+    "google_review_count": 18,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-265",
@@ -8490,7 +8505,10 @@
       "Miss Gogi Korean BBQ Restaurant"
     ],
     "street_num": "6035",
-    "suite_num": "C115"
+    "suite_num": "C115",
+    "google_rating": 4.2,
+    "google_review_count": 1268,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-342",
@@ -8714,7 +8732,10 @@
       "H&W Steakhouse"
     ],
     "street_num": "5242",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.8,
+    "google_review_count": 4040,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-349",
@@ -8871,7 +8892,10 @@
       "Enzo Sushi & Steak-Suwanee"
     ],
     "street_num": "3630",
-    "suite_num": "602"
+    "suite_num": "602",
+    "google_rating": 4.3,
+    "google_review_count": 261,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-roswell-358",
@@ -8963,7 +8987,10 @@
       "Choong Man Chicken – Norcross"
     ],
     "street_num": "5270",
-    "suite_num": "115"
+    "suite_num": "115",
+    "google_rating": 4.9,
+    "google_review_count": 2335,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-361",
@@ -9022,12 +9049,15 @@
       "All That Korean BBQ"
     ],
     "street_num": "2850",
-    "suite_num": "G1"
+    "suite_num": "G1",
+    "google_rating": 4.2,
+    "google_review_count": 588,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-364",
     "master_index": 364,
-    "verification_status": "target",
+    "verification_status": "deleted",
     "has_unapproved_candidate": false,
     "ko_name": "99 K 치킨 & 피자 - 둘루스",
     "en_name": "99K Chicken & Pizza-Duluth",
@@ -9197,7 +9227,10 @@
       "Bull Gogi"
     ],
     "street_num": "5500",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.4,
+    "google_review_count": 307,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-370",
@@ -9224,7 +9257,10 @@
       "KIMCHI RED Johns Creek"
     ],
     "street_num": "3651",
-    "suite_num": "D"
+    "suite_num": "D",
+    "google_rating": 4.6,
+    "google_review_count": 743,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-371",
@@ -9347,7 +9383,10 @@
       "DanMooJi Johns Creek"
     ],
     "street_num": "8020",
-    "suite_num": "103"
+    "suite_num": "103",
+    "google_rating": 4.9,
+    "google_review_count": 450,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-375",
@@ -9762,7 +9801,7 @@
   {
     "id": "dph-rest-suwanee-390",
     "master_index": 390,
-    "verification_status": "deleted",
+    "verification_status": "target",
     "has_unapproved_candidate": false,
     "ko_name": "왕짜장 (스와니 H마트)",
     "en_name": "King Jajang",
@@ -10269,7 +10308,7 @@
   {
     "id": "dph-rest-duluth-413",
     "master_index": 413,
-    "verification_status": "target",
+    "verification_status": "deleted",
     "has_unapproved_candidate": false,
     "ko_name": "황소고집",
     "en_name": "Hwangso Gozip",
@@ -10672,7 +10711,7 @@
   {
     "id": "dph-rest-suwanee-430",
     "master_index": 430,
-    "verification_status": "target",
+    "verification_status": "deleted",
     "has_unapproved_candidate": false,
     "ko_name": "BA 부처 & 그릴 코리안 BBQ",
     "en_name": "BA Butcher & Grill Korean BBQ",
@@ -11711,7 +11750,10 @@
       "Noir Atelier"
     ],
     "street_num": "2645",
-    "suite_num": ""
+    "suite_num": "",
+    "google_rating": 4.7,
+    "google_review_count": 172,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-463",
