@@ -12712,7 +12712,9 @@
     "latest_violations_summary": [
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
     ],
-    "google_checked_date": "2027-01-01"
+    "google_checked_date": "2027-01-02",
+    "google_rating": 4.3,
+    "google_review_count": 95
   },
   {
     "id": "dph-rest-suwanee-329",
@@ -13878,7 +13880,10 @@
     "inspection_count": 3,
     "avg_score": 92.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.1,
+    "google_review_count": 586,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-norcross-360",
@@ -13975,7 +13980,10 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "구토·설사 발생 시 오염 제거 응급대응 절차 구비",
       "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지"
-    ]
+    ],
+    "google_rating": 3.9,
+    "google_review_count": 847,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-363",
@@ -14118,7 +14126,10 @@
       "식품 용기 라벨링 및 원재료·알레르기 표기",
       "일회용 장갑 올바른 교체 및 사용",
       "비식품 접촉면(선반·후드·외부 표면) 청결 유지"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 260,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-366",
@@ -14211,7 +14222,10 @@
     "avg_score": 91.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | HONG DAE KOREA\nHONG DAE KOREA\n5900 Sugarloaf Pkwy # R2A Lawrenceville, GA 30043\nMost Recent Inspection\nFood 2025 | Routine | February 26, 2026 | 91 A\nInspections List\nFood 2025 | Routine\nFebruary 26, 2026\n91 A\nView Inspection\nFood 2023 | Required Additional Routine\nAugust 19, 2025\n82 B\nView Inspection\nFood 2023 | Follow-up\nFebr"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | HONG DAE KOREA\nHONG DAE KOREA\n5900 Sugarloaf Pkwy # R2A Lawrenceville, GA 30043\nMost Recent Inspection\nFood 2025 | Routine | February 26, 2026 | 91 A\nInspections List\nFood 2025 | Routine\nFebruary 26, 2026\n91 A\nView Inspection\nFood 2023 | Required Additional Routine\nAugust 19, 2025\n82 B\nView Inspection\nFood 2023 | Follow-up\nFebr",
+    "google_rating": 3.6,
+    "google_review_count": 142,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-lawrenceville-368",
@@ -14258,7 +14272,10 @@
     "inspection_count": 1,
     "avg_score": 92.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 329,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-peachtreecorners-369",
@@ -14401,7 +14418,10 @@
       "직원 건강 상태 관리 및 보고 절차",
       "조리 기구 및 식품 접촉면 세척·소독",
       "식품 용기 라벨링 및 원재료·알레르기 표기"
-    ]
+    ],
+    "google_rating": 4.5,
+    "google_review_count": 135,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-alpharetta-372",
@@ -14448,7 +14468,10 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "S TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections BONCHON 120 PAVILION PKWY FAYETTEVILLE, GA 30214 Phone Number: (678) 829-3682 Permit Type: Food Service Permit Number: FSP-056-000972 | 95 Last Inspection Date: 11-04-2026 For More Information Call: (943) 209-8057 BONCHON 4055 OLD MILTON PKWY STE #12 ALPHARETTA, GA 30005 Phone Number: (470) 247-2910 Permit Type: F"
+    "raw_details": "S TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections BONCHON 120 PAVILION PKWY FAYETTEVILLE, GA 30214 Phone Number: (678) 829-3682 Permit Type: Food Service Permit Number: FSP-056-000972 | 95 Last Inspection Date: 11-04-2026 For More Information Call: (943) 209-8057 BONCHON 4055 OLD MILTON PKWY STE #12 ALPHARETTA, GA 30005 Phone Number: (470) 247-2910 Permit Type: F",
+    "google_rating": 4.4,
+    "google_review_count": 225,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-alpharetta-373",
@@ -14495,7 +14518,10 @@
     "inspection_count": 1,
     "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 443,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-374",
@@ -14588,7 +14614,10 @@
     "inspection_count": 3,
     "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 120,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-lawrenceville-376",
@@ -14635,7 +14664,10 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | KPOT KOREAN BBQ & HOT POT\nKPOT KOREAN BBQ & HOT POT\n830 Lawrenceville-Suwanee Rd Lawrenceville, GA 30043\nMost Recent Inspection\nFood 2025 | Routine | December 7, 2026 | 95 A\nInspections List\nFood 2025 | Routine\nDecember 7, 2026\n95 A\nView Inspection\nFood 2025 | Routine\nJune 1, 2026\n99 A\nView Inspection\nFood 2023 | Required Addit"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | KPOT KOREAN BBQ & HOT POT\nKPOT KOREAN BBQ & HOT POT\n830 Lawrenceville-Suwanee Rd Lawrenceville, GA 30043\nMost Recent Inspection\nFood 2025 | Routine | December 7, 2026 | 95 A\nInspections List\nFood 2025 | Routine\nDecember 7, 2026\n95 A\nView Inspection\nFood 2025 | Routine\nJune 1, 2026\n99 A\nView Inspection\nFood 2023 | Required Addit",
+    "google_rating": 4.7,
+    "google_review_count": 1798,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-dacula-377",
@@ -14686,7 +14718,10 @@
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시 [연속 반복 위반]",
       "진열·셀프바 음식 오염 방지 보호막(스니즈가드) [연속 반복 위반]",
       "일회용 식기·용기 위생적 보관 및 재사용 금지"
-    ]
+    ],
+    "google_rating": 4.9,
+    "google_review_count": 1386,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-378",
@@ -14733,7 +14768,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | BIBIRA\nBIBIRA\n2033 Buford Hwy NE Suite 108 Buford, GA 30518\nMost Recent Inspection\nFood 2025 | Routine | July 10, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nJuly 10, 2026\n100 A\nView Inspection\nFood 2023 | Routine\nDecember 12, 2025\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | BIBIRA\nBIBIRA\n2033 Buford Hwy NE Suite 108 Buford, GA 30518\nMost Recent Inspection\nFood 2025 | Routine | July 10, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nJuly 10, 2026\n100 A\nView Inspection\nFood 2023 | Routine\nDecember 12, 2025\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 5.0,
+    "google_review_count": 372,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-379",
@@ -14780,7 +14818,10 @@
     "avg_score": 93.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "GGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections SSAMJANG CUMBERLAND 2860 CUMBERLAND MALL SE STE 1109 ATLANTA, GA 30339-3134 Phone Number: (678) 730-1370 Permit Type: Food Service Permit Number: FSP-033-005820 | 93 Last Inspection Date: 03-23-2026 For More Information Call: (770) 435-7815 POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "GGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections SSAMJANG CUMBERLAND 2860 CUMBERLAND MALL SE STE 1109 ATLANTA, GA 30339-3134 Phone Number: (678) 730-1370 Permit Type: Food Service Permit Number: FSP-033-005820 | 93 Last Inspection Date: 03-23-2026 For More Information Call: (770) 435-7815 POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.6,
+    "google_review_count": 691,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-380",
@@ -14827,7 +14868,10 @@
     "inspection_count": 3,
     "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 1867,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-381",
@@ -14874,7 +14918,10 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 263,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-382",
@@ -14925,7 +14972,10 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "조리 기구 및 식품 접촉면 세척·소독",
       "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
-    ]
+    ],
+    "google_rating": 4.3,
+    "google_review_count": 329,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-383",
@@ -14972,7 +15022,10 @@
     "inspection_count": 1,
     "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 501,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-384",
@@ -15019,7 +15072,10 @@
     "inspection_count": 1,
     "avg_score": 80.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 130,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-385",
@@ -15066,7 +15122,10 @@
     "inspection_count": 1,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 124,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-alpharetta-386",
@@ -15113,7 +15172,10 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "OWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections SUSHI SUMO 3005 OLD ALABAMA RD UNIT 400 ALPHARETTA, GA 30022 Phone Number: Permit Type: Food Service Permit Number: FSP-060-013423 | 88 Last Inspection Date: 07-27-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "OWNS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections SUSHI SUMO 3005 OLD ALABAMA RD UNIT 400 ALPHARETTA, GA 30022 Phone Number: Permit Type: Food Service Permit Number: FSP-060-013423 | 88 Last Inspection Date: 07-27-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.4,
+    "google_review_count": 415,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-389",
@@ -15578,7 +15640,10 @@
     "latest_violations_summary": [
       "직원 건강 상태 관리 및 보고 절차",
       "직원 건강 상태 관리 및 보고 절차"
-    ]
+    ],
+    "google_rating": 4.0,
+    "google_review_count": 109,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-401",
@@ -15625,7 +15690,10 @@
     "inspection_count": 1,
     "avg_score": 83.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 513,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-402",
@@ -15672,7 +15740,10 @@
     "inspection_count": 5,
     "avg_score": 83.2,
     "has_recent_fail": true,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.0,
+    "google_review_count": 230,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-403",
@@ -15719,7 +15790,10 @@
     "inspection_count": 1,
     "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 92,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-404",
@@ -15766,7 +15840,10 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 522,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-406",
@@ -15813,7 +15890,10 @@
     "inspection_count": 1,
     "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 108,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-407",
@@ -15860,7 +15940,10 @@
     "inspection_count": 1,
     "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.2,
+    "google_review_count": 66,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-408",
@@ -15907,7 +15990,10 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 417,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-413",
@@ -16001,7 +16087,10 @@
     "inspection_count": 1,
     "avg_score": 86.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.1,
+    "google_review_count": 65,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-416",
@@ -16141,7 +16230,10 @@
     "inspection_count": 3,
     "avg_score": 98.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.8,
+    "google_review_count": 12,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-421",
@@ -16234,7 +16326,10 @@
     "inspection_count": 3,
     "avg_score": 99.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 116,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-423",
@@ -16281,7 +16376,10 @@
     "inspection_count": 3,
     "avg_score": 93.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 682,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-424",
@@ -16328,7 +16426,10 @@
     "inspection_count": 1,
     "avg_score": 89.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 89,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-425",
@@ -16375,7 +16476,10 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | YOGI\nYOGI\n80 Horizon Dr Suite 201 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | November 12, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nNovember 12, 2026\n88 B\nView Inspection\nFood 2025 | Routine\nMay 27, 2026\n87 B\nView Inspection\nFood 2023 | Routine\nNovember 24, 2025\n100 A\nView Inspection\nFood 2023 | Routi"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | YOGI\nYOGI\n80 Horizon Dr Suite 201 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | November 12, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nNovember 12, 2026\n88 B\nView Inspection\nFood 2025 | Routine\nMay 27, 2026\n87 B\nView Inspection\nFood 2023 | Routine\nNovember 24, 2025\n100 A\nView Inspection\nFood 2023 | Routi",
+    "google_rating": 4.7,
+    "google_review_count": 335,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-427",
@@ -16422,7 +16526,10 @@
     "avg_score": 96.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | Cafe Mixx\nCafe Mixx\n2925 Lawrenceville-Suwanee Rd Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | September 14, 2026 | 96 A\nInspections List\nFood 2025 | Routine\nSeptember 14, 2026\n96 A\nView Inspection\nFood 2025 | Routine\nJune 26, 2026\n97 A\nView Inspection\nFood 2023 | Routine\nFebruary 26, 2025\n82 B\nView Inspection"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | Cafe Mixx\nCafe Mixx\n2925 Lawrenceville-Suwanee Rd Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | September 14, 2026 | 96 A\nInspections List\nFood 2025 | Routine\nSeptember 14, 2026\n96 A\nView Inspection\nFood 2025 | Routine\nJune 26, 2026\n97 A\nView Inspection\nFood 2023 | Routine\nFebruary 26, 2025\n82 B\nView Inspection",
+    "google_rating": 4.4,
+    "google_review_count": 543,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-428",
@@ -16472,7 +16579,10 @@
     "latest_violations_summary": [
       "직원 건강 상태 관리 및 보고 절차",
       "시간 제어 보관(Time Control) 라벨링 및 폐기 기준"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 246,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-429",
@@ -16523,7 +16633,10 @@
       "승인된 출처의 안전한 식재료 사용",
       "패류(조개류) 이력 태그 보관 및 기생충 사멸 기록 유지",
       "식재료 분리 보관 및 교차오염 방지"
-    ]
+    ],
+    "google_rating": 3.9,
+    "google_review_count": 234,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-430",
@@ -16570,7 +16683,10 @@
     "inspection_count": 1,
     "avg_score": 99.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 12,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-431",
@@ -16617,7 +16733,10 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 5.0,
+    "google_review_count": 13,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-432",
@@ -16664,7 +16783,10 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 197,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-433",
@@ -16711,7 +16833,10 @@
     "inspection_count": 1,
     "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 289,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-434",
@@ -16758,7 +16883,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "EN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections BBQ RICE JOHNS CREEK 9775 MEDLOCK BRIDGE RD STE P JOHNS CREEK, GA 30097 Phone Number: Permit Type: Food Service Permit Number: FSP-060-014037 | 100 Last Inspection Date: 12-22-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "EN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections BBQ RICE JOHNS CREEK 9775 MEDLOCK BRIDGE RD STE P JOHNS CREEK, GA 30097 Phone Number: Permit Type: Food Service Permit Number: FSP-060-014037 | 100 Last Inspection Date: 12-22-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.9,
+    "google_review_count": 168,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-435",
@@ -16805,7 +16933,10 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "R TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections POKE ROCK JOHNS CREEK 10990 STATE BRIDGE RD STE F ALPHARETTA, GA 30022 Phone Number: (678) 549-7564 Permit Type: Food Service Permit Number: FSP-060-012474 | 95 Last Inspection Date: 07-30-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "R TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections POKE ROCK JOHNS CREEK 10990 STATE BRIDGE RD STE F ALPHARETTA, GA 30022 Phone Number: (678) 549-7564 Permit Type: Food Service Permit Number: FSP-060-012474 | 95 Last Inspection Date: 07-30-2026 For More Information Call: (770) 520-7500 ext. POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.7,
+    "google_review_count": 131,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-johnscreek-436",
@@ -16814,7 +16945,7 @@
     "city": "Johns Creek",
     "city_ko": "존스크릭",
     "county": "Fulton",
-    "en_name": "Miga",
+    "en_name": "Miga Korean Food H Mart Food Court",
     "ko_name": "미가 한식당 (존스크릭 H마트)",
     "search_keyword": "MIGA",
     "health_exact_name": "MIGA",
@@ -16852,7 +16983,11 @@
     "inspection_count": 3,
     "avg_score": 89.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_place_id": "ChIJdyqXHc-Y9YgRLROAFbKZ-Uk",
+    "google_checked_date": "2027-01-02",
+    "google_rating": 4.3,
+    "google_review_count": 71
   },
   {
     "id": "dph-rest-alpharetta-437",
@@ -16899,7 +17034,10 @@
     "inspection_count": 1,
     "avg_score": 92.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 358,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-roswell-438",
@@ -16946,7 +17084,10 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 214,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-439",
@@ -17039,7 +17180,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "ROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections PELICANA CHICKEN 1540 AVENUE PL STE B2-260 ATLANTA, GA 30329 Phone Number: (404) 981-0007 Permit Type: Food Service Permit Number: FSP-044-002686 | 100 Last Inspection Date: 11-09-2026 For More Information Call: (404) 508-7900 PELICANA CHICKEN 420 14TH ST UNIT 100 A ATLANTA, GA 30318 Phone Number: (470) 337-9669 Permit Type:"
+    "raw_details": "ROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections PELICANA CHICKEN 1540 AVENUE PL STE B2-260 ATLANTA, GA 30329 Phone Number: (404) 981-0007 Permit Type: Food Service Permit Number: FSP-044-002686 | 100 Last Inspection Date: 11-09-2026 For More Information Call: (404) 508-7900 PELICANA CHICKEN 420 14TH ST UNIT 100 A ATLANTA, GA 30318 Phone Number: (470) 337-9669 Permit Type:",
+    "google_rating": 4.9,
+    "google_review_count": 15007,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-441",
@@ -17086,7 +17230,10 @@
     "inspection_count": 1,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.4,
+    "google_review_count": 746,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-442",
@@ -17133,7 +17280,10 @@
     "avg_score": 91.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "EUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections GAJA RESTAURANT BAR 491 FLAT SHOALS AVENUE, SUITE A ATLANTA, GA 30316 Phone Number: Permit Type: Food Service Permit Number: FS044-887555 | 91 Last Inspection Date: 04-15-2026 For More Information Call: (404) 508-7900 POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "EUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections GAJA RESTAURANT BAR 491 FLAT SHOALS AVENUE, SUITE A ATLANTA, GA 30316 Phone Number: Permit Type: Food Service Permit Number: FS044-887555 | 91 Last Inspection Date: 04-15-2026 For More Information Call: (404) 508-7900 POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.4,
+    "google_review_count": 1193,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-lawrenceville-443",
@@ -17180,7 +17330,10 @@
     "inspection_count": 3,
     "avg_score": 90.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.6,
+    "google_review_count": 357,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-444",
@@ -17227,7 +17380,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | INCREDBOWL\nINCREDBOWL\n3350 Buford Dr Suite A120 Buford, GA 30519\nMost Recent Inspection\nFood 2025 | Routine | December 16, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nDecember 16, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | INCREDBOWL\nINCREDBOWL\n3350 Buford Dr Suite A120 Buford, GA 30519\nMost Recent Inspection\nFood 2025 | Routine | December 16, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nDecember 16, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 4.7,
+    "google_review_count": 281,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-445",
@@ -17274,7 +17430,10 @@
     "inspection_count": 3,
     "avg_score": 95.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.5,
+    "google_review_count": 288,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-buford-446",
@@ -17321,7 +17480,10 @@
     "inspection_count": 3,
     "avg_score": 91.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.3,
+    "google_review_count": 204,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-peachtreecorners-447",
@@ -17371,7 +17533,10 @@
     "latest_violations_summary": [
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성"
-    ]
+    ],
+    "google_rating": 4.4,
+    "google_review_count": 239,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-norcross-448",
@@ -17418,7 +17583,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | BBQ CHICKEN\nBBQ CHICKEN\n6110 Oakbrook Pkwy Suite 108 Norcross, GA 30093\nMost Recent Inspection\nFood 2025 | Routine | October 1, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nOctober 1, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | BBQ CHICKEN\nBBQ CHICKEN\n6110 Oakbrook Pkwy Suite 108 Norcross, GA 30093\nMost Recent Inspection\nFood 2025 | Routine | October 1, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nOctober 1, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 4.8,
+    "google_review_count": 127,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-cumming-449",
@@ -17465,7 +17633,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "NS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections CUPBOP 908 BUFORD HWY STE 100 CUMMING, GA 30041 Phone Number: (713) 398-4074 Permit Type: Food Service Permit Number: FSP-058-001230 | 100 Last Inspection Date: 11-05-2026 For More Information Call: (770) 781-6909 POWERED BY TYLER TECHNOLOGIES, INC."
+    "raw_details": "NS TREUTLEN TROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections CUPBOP 908 BUFORD HWY STE 100 CUMMING, GA 30041 Phone Number: (713) 398-4074 Permit Type: Food Service Permit Number: FSP-058-001230 | 100 Last Inspection Date: 11-05-2026 For More Information Call: (770) 781-6909 POWERED BY TYLER TECHNOLOGIES, INC.",
+    "google_rating": 4.8,
+    "google_review_count": 296,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-cumming-450",
@@ -17512,7 +17683,10 @@
     "inspection_count": 1,
     "avg_score": 81.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 449,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-451",
@@ -17563,7 +17737,10 @@
       "식재료 분리 보관 및 교차오염 방지",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시",
       "행주·물수건 소독액 농도 및 위생적 보관"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 531,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-452",
@@ -17612,7 +17789,10 @@
     "has_recent_fail": false,
     "latest_violations_summary": [
       "식기세척기 및 3단 싱크대 세척·소독 농도/온도 유지"
-    ]
+    ],
+    "google_rating": 4.2,
+    "google_review_count": 513,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-453",
@@ -17662,7 +17842,10 @@
     "latest_violations_summary": [
       "냉장 보관 온도(41°F 이하) 유지",
       "세제·살충제 등 독성 물질 분리 보관 및 라벨 표시"
-    ]
+    ],
+    "google_rating": 4.8,
+    "google_review_count": 874,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-454",
@@ -17709,7 +17892,10 @@
     "avg_score": 93.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | FOREST CAFE\nFOREST CAFE\n3780 Old Norcross Rd Suite 109 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | August 3, 2026 | 93 A\nInspections List\nFood 2025 | Routine\nAugust 3, 2026\n93 A\nView Inspection\nFood 2023 | Routine\nAugust 13, 2025\n93 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | FOREST CAFE\nFOREST CAFE\n3780 Old Norcross Rd Suite 109 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | August 3, 2026 | 93 A\nInspections List\nFood 2025 | Routine\nAugust 3, 2026\n93 A\nView Inspection\nFood 2023 | Routine\nAugust 13, 2025\n93 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 4.8,
+    "google_review_count": 386,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-455",
@@ -17756,7 +17942,10 @@
     "avg_score": 91.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | CAFE SOON\nCAFE SOON\n3300 Peachtree Industrial Blvd Suite H Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | March 9, 2026 | 91 A\nInspections List\nFood 2025 | Routine\nMarch 9, 2026\n91 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | CAFE SOON\nCAFE SOON\n3300 Peachtree Industrial Blvd Suite H Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | March 9, 2026 | 91 A\nInspections List\nFood 2025 | Routine\nMarch 9, 2026\n91 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 4.6,
+    "google_review_count": 159,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-456",
@@ -17803,7 +17992,10 @@
     "avg_score": 92.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | FLUFFY FLUFFY DESSERTS CAFE\nFLUFFY FLUFFY DESSERTS CAFE\n2180 Pleasant Hill Rd Suite B4 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | June 10, 2026 | 92 A\nInspections List\nFood 2025 | Routine\nJune 10, 2026\n92 A\nView Inspection\nFood 2023 | Routine\nDecember 12, 2025\n100 A\nView Inspection\nFood 2023 | Routine\nJune 25"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | FLUFFY FLUFFY DESSERTS CAFE\nFLUFFY FLUFFY DESSERTS CAFE\n2180 Pleasant Hill Rd Suite B4 Duluth, GA 30096\nMost Recent Inspection\nFood 2025 | Routine | June 10, 2026 | 92 A\nInspections List\nFood 2025 | Routine\nJune 10, 2026\n92 A\nView Inspection\nFood 2023 | Routine\nDecember 12, 2025\n100 A\nView Inspection\nFood 2023 | Routine\nJune 25",
+    "google_rating": 4.4,
+    "google_review_count": 1094,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-457",
@@ -17854,7 +18046,10 @@
       "손 씻기 시설(비누·종이타월·온수) 구비 및 접근성",
       "냉장 보관 온도(41°F 이하) 유지 [연속 반복 위반]",
       "영업허가증, 최신 위생점검표 및 손 씻기 안내문 게시"
-    ]
+    ],
+    "google_rating": 4.7,
+    "google_review_count": 251,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-458",
@@ -17993,7 +18188,10 @@
     "inspection_count": 1,
     "avg_score": 90.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 3.9,
+    "google_review_count": 49,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-461",
@@ -18040,7 +18238,10 @@
     "inspection_count": 3,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 414,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-duluth-462",
@@ -18179,7 +18380,10 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.9,
+    "google_review_count": 232,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-465",
@@ -18226,7 +18430,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | E BUBBLE CAFE\nE BUBBLE CAFE\n2855 Lawrenceville-Suwanee Rd Suite 710 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | April 23, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nApril 23, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved."
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | E BUBBLE CAFE\nE BUBBLE CAFE\n2855 Lawrenceville-Suwanee Rd Suite 710 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | April 23, 2026 | 100 A\nInspections List\nFood 2025 | Routine\nApril 23, 2026\n100 A\nView Inspection\nCopyright © 2027 My Health Department. All rights reserved.",
+    "google_rating": 4.8,
+    "google_review_count": 446,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-466",
@@ -18273,7 +18480,10 @@
     "avg_score": 95.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | CAFE SEESAW\nCAFE SEESAW\n2870 Lawrenceville-Suwanee Rd Suite C1 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | August 17, 2026 | 95 A\nInspections List\nFood 2025 | Routine\nAugust 17, 2026\n95 A\nView Inspection\nFood 2023 | Routine\nOctober 23, 2025\n97 A\nView Inspection\nFood 2023 | Routine\nDecember 3, 2024\n96 A\nView I"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | CAFE SEESAW\nCAFE SEESAW\n2870 Lawrenceville-Suwanee Rd Suite C1 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | August 17, 2026 | 95 A\nInspections List\nFood 2025 | Routine\nAugust 17, 2026\n95 A\nView Inspection\nFood 2023 | Routine\nOctober 23, 2025\n97 A\nView Inspection\nFood 2023 | Routine\nDecember 3, 2024\n96 A\nView I",
+    "google_rating": 4.7,
+    "google_review_count": 346,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-467",
@@ -18366,7 +18576,10 @@
     "avg_score": 99.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | AWAKE COFFEE COMPANY\nAWAKE COFFEE COMPANY\n3265 Lawrenceville-Suwanee Rd Suite C Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Follow-up | November 12, 2026 | 99 A\nInspections List\nFood 2025 | Follow-up\nNovember 12, 2026\n99 A\nView Inspection\nFood 2025 | Routine\nNovember 2, 2026\n75 C\nView Inspection\nFood 2023 | Routine\nSep"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | AWAKE COFFEE COMPANY\nAWAKE COFFEE COMPANY\n3265 Lawrenceville-Suwanee Rd Suite C Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Follow-up | November 12, 2026 | 99 A\nInspections List\nFood 2025 | Follow-up\nNovember 12, 2026\n99 A\nView Inspection\nFood 2025 | Routine\nNovember 2, 2026\n75 C\nView Inspection\nFood 2023 | Routine\nSep",
+    "google_rating": 4.8,
+    "google_review_count": 196,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-469",
@@ -18413,7 +18626,10 @@
     "avg_score": 88.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | TADA COFFEE AND DESSERT\nTADA COFFEE AND DESSERT\n3463 Lawrenceville-Suwanee Rd Suite 117 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | October 14, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nOctober 14, 2026\n88 B\nView Inspection\nFood 2023 | Routine\nDecember 4, 2025\n96 A\nView Inspection\nCopyright © 2027 My H"
+    "raw_details": "Skip to main content\nInspections Home\nGNR Public Health\n2570 Riverside Parkway, Lawrenceville, GA 30046 | Visit Official Website\n(opens in a new tab)\nAll Establishments | TADA COFFEE AND DESSERT\nTADA COFFEE AND DESSERT\n3463 Lawrenceville-Suwanee Rd Suite 117 Suwanee, GA 30024\nMost Recent Inspection\nFood 2025 | Routine | October 14, 2026 | 88 B\nInspections List\nFood 2025 | Routine\nOctober 14, 2026\n88 B\nView Inspection\nFood 2023 | Routine\nDecember 4, 2025\n96 A\nView Inspection\nCopyright © 2027 My H",
+    "google_rating": 4.9,
+    "google_review_count": 287,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-470",
@@ -18460,7 +18676,10 @@
     "inspection_count": 3,
     "avg_score": 96.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 40,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-suwanee-471",
@@ -19014,7 +19233,11 @@
     "inspection_count": 3,
     "avg_score": 97.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.8,
+    "google_review_count": 796,
+    "google_place_id": "ChIJwRL2wuQJ9YgRvYd4pvGZi3M",
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-atlanta-483",
@@ -19061,7 +19284,10 @@
     "avg_score": 100.0,
     "has_recent_fail": false,
     "latest_violations_summary": [],
-    "raw_details": "ROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections PELICANA CHICKEN 1540 AVENUE PL STE B2-260 ATLANTA, GA 30329 Phone Number: (404) 981-0007 Permit Type: Food Service Permit Number: FSP-044-002686 | 100 Last Inspection Date: 11-09-2026 For More Information Call: (404) 508-7900 PELICANA CHICKEN 420 14TH ST UNIT 100 A ATLANTA, GA 30318 Phone Number: (470) 337-9669 Permit Type:"
+    "raw_details": "ROUP TURNER TWIGGS UNION UPSON WALKER WALTON WARE WARREN WASHINGTON WAYNE WEBSTER WHEELER WHITE WHITFIELD WILCOX WILKES WILKINSON WORTH Score: Permit Type: select an option Food Service Tourist Accommodation Swimming Pool Permit Number: Last Inspection Date: From To Most Current Inspections PELICANA CHICKEN 1540 AVENUE PL STE B2-260 ATLANTA, GA 30329 Phone Number: (404) 981-0007 Permit Type: Food Service Permit Number: FSP-044-002686 | 100 Last Inspection Date: 11-09-2026 For More Information Call: (404) 508-7900 PELICANA CHICKEN 420 14TH ST UNIT 100 A ATLANTA, GA 30318 Phone Number: (470) 337-9669 Permit Type:",
+    "google_rating": 5.0,
+    "google_review_count": 76,
+    "google_checked_date": "2027-01-02"
   },
   {
     "id": "dph-rest-cumming-484",
@@ -19108,6 +19334,9 @@
     "inspection_count": 1,
     "avg_score": 100.0,
     "has_recent_fail": false,
-    "latest_violations_summary": []
+    "latest_violations_summary": [],
+    "google_rating": 4.7,
+    "google_review_count": 28,
+    "google_checked_date": "2027-01-02"
   }
 ]
